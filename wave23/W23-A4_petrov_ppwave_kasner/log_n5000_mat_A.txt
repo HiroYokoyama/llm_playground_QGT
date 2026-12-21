@@ -1,0 +1,4 @@
+INIT mat_flrw_H035 N=5000 M=40 H0=0.35 a=[0.629,1.457] vol_ratio=28.8 already_done=0
+  [mat_flrw_H035 N=5000] m=10/20 (ran 10, 135.9s, 13.59s/real, ETA 135.9s)
+  [mat_flrw_H035 N=5000] m=20/20 (ran 20, 271.6s, 13.58s/real, ETA 0.0s)
+DONE mat_flrw_H035 N=5000: 20 realizations in /working_dir/c_b3a441263f5dc059/ckpt_mat_flrw_H035_N5000.jsonl

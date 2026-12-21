@@ -1,0 +1,24 @@
+INIT ppwave_A025 N=3000 M=40 A=0.25 omega*2T=1.200 already_done=0
+  [ppwave_A025 N=3000] m=10/40 (ran 10, 44.0s, 4.40s/real, ETA 131.9s)
+  [ppwave_A025 N=3000] m=20/40 (ran 20, 83.7s, 4.19s/real, ETA 83.7s)
+  [ppwave_A025 N=3000] m=30/40 (ran 30, 127.3s, 4.24s/real, ETA 42.4s)
+  [ppwave_A025 N=3000] m=40/40 (ran 40, 166.1s, 4.15s/real, ETA 0.0s)
+DONE ppwave_A025 N=3000: 40 realizations in /working_dir/c_b3a441263f5dc059/ckpt_ppwave_A025_N3000.jsonl
+INIT ppwave_A050 N=3000 M=40 A=0.50 omega*2T=1.697 already_done=0
+  [ppwave_A050 N=3000] m=10/40 (ran 10, 40.4s, 4.04s/real, ETA 121.1s)
+  [ppwave_A050 N=3000] m=20/40 (ran 20, 84.4s, 4.22s/real, ETA 84.4s)
+  [ppwave_A050 N=3000] m=30/40 (ran 30, 128.0s, 4.27s/real, ETA 42.7s)
+  [ppwave_A050 N=3000] m=40/40 (ran 40, 172.0s, 4.30s/real, ETA 0.0s)
+DONE ppwave_A050 N=3000: 40 realizations in /working_dir/c_b3a441263f5dc059/ckpt_ppwave_A050_N3000.jsonl
+INIT kasner_D N=3000 M=40 p=(-0.3333,0.6667,0.6667) t0=1.80 already_done=0
+  [kasner_D N=3000] m=10/40 (ran 10, 38.0s, 3.80s/real, ETA 113.9s)
+  [kasner_D N=3000] m=20/40 (ran 20, 78.3s, 3.92s/real, ETA 78.3s)
+  [kasner_D N=3000] m=30/40 (ran 30, 115.9s, 3.86s/real, ETA 38.6s)
+  [kasner_D N=3000] m=40/40 (ran 40, 154.9s, 3.87s/real, ETA 0.0s)
+DONE kasner_D N=3000: 40 realizations in /working_dir/c_b3a441263f5dc059/ckpt_kasner_D_N3000.jsonl
+INIT kasner_I N=3000 M=40 p=(-0.2857,0.4286,0.8571) t0=1.80 already_done=0
+  [kasner_I N=3000] m=10/40 (ran 10, 35.7s, 3.57s/real, ETA 107.1s)
+  [kasner_I N=3000] m=20/40 (ran 20, 70.0s, 3.50s/real, ETA 70.0s)
+  [kasner_I N=3000] m=30/40 (ran 30, 103.7s, 3.46s/real, ETA 34.6s)
+  [kasner_I N=3000] m=40/40 (ran 40, 145.0s, 3.62s/real, ETA 0.0s)
+DONE kasner_I N=3000: 40 realizations in /working_dir/c_b3a441263f5dc059/ckpt_kasner_I_N3000.jsonl

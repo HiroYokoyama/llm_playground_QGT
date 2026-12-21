@@ -1,0 +1,57 @@
+{
+  "method": "1+1D_RK4_FD4_MatrixPencil_Prony_vs_Hyperboloidal_Teukolsky",
+  "results": [
+    {
+      "a": 0.0,
+      "ell_over_ell_max": 0.0,
+      "ell_over_M": 0.0,
+      "wR_prony": 0.38104201652336067,
+      "wI_prony": 0.07217075775120517,
+      "amp_prony": 0.11733120059936783,
+      "wR_spectral": 0.37367171092214857,
+      "wI_spectral": 0.08896236396553443,
+      "rel_diff_wR_pct": 1.972401277855268,
+      "rel_diff_wI_pct": -18.87495505496529,
+      "sv_ratio_spectral": 3.102238728563046e-16
+    },
+    {
+      "a": 0.0,
+      "ell_over_ell_max": 0.5,
+      "ell_over_M": 0.3849001794597416,
+      "wR_prony": 0.38239757133757557,
+      "wI_prony": 0.06953381357342908,
+      "amp_prony": 0.13794414771888924,
+      "wR_spectral": 0.38300981472867207,
+      "wI_spectral": 0.0896950220015835,
+      "rel_diff_wR_pct": -0.15985057498597524,
+      "rel_diff_wI_pct": -22.477510990296075,
+      "sv_ratio_spectral": 2.0361666399924027e-17
+    },
+    {
+      "a": 0.0,
+      "ell_over_ell_max": 0.9,
+      "ell_over_M": 0.6928203230275348,
+      "wR_prony": 0.4263306230478382,
+      "wI_prony": 0.14467343565712018,
+      "amp_prony": 0.42250178820389733,
+      "wR_spectral": 0.38013262304856194,
+      "wI_spectral": 0.23928982165289772,
+      "rel_diff_wR_pct": 12.153126882081486,
+      "rel_diff_wI_pct": -39.54049751979151,
+      "sv_ratio_spectral": 2.7672029775108164e-16
+    },
+    {
+      "a": 0.0,
+      "ell_over_ell_max": 0.98,
+      "ell_over_M": 0.7544043517410935,
+      "wR_prony": 0.4164387775343417,
+      "wI_prony": 0.14007260558960982,
+      "amp_prony": 0.447799215239136,
+      "wR_spectral": 0.3853905775155698,
+      "wI_spectral": 0.22930490719074018,
+      "rel_diff_wR_pct": 8.056294530843207,
+      "rel_diff_wI_pct": -38.91425730671574,
+      "sv_ratio_spectral": 1.9284230213083274e-16
+    }
+  ]
+}

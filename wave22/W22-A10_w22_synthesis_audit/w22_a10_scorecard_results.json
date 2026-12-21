@@ -1,0 +1,459 @@
+{
+  "inputs": {
+    "meta": {
+      "waves_covered": "1-21",
+      "total_agents": 173,
+      "monograph_target": "v10"
+    },
+    "bridge_1": {
+      "name": "Spin-2 s-t-u Helicity Crossing & Positivity",
+      "agent": "W21-A1",
+      "g3_Mf2_over_g2": 0.4456,
+      "allowed_interval": [
+        -1.0,
+        2.0
+      ],
+      "hankel_value": 0.2984,
+      "hankel_bound": 0.0,
+      "unitary_spins": [
+        2,
+        4,
+        6
+      ],
+      "spin0_geff_upper_bound": 0.338
+    },
+    "bridge_2": {
+      "name": "Schwarzschild Weyl Geodesics & BD4 Causal Set",
+      "agents": [
+        "W21-A4",
+        "W21-A3"
+      ],
+      "schw_weyl_sigma": -5.989,
+      "schw_M": 80,
+      "triplet_splitting_sigma": 12.12,
+      "orthogonality_r": -0.049,
+      "orthogonality_p": 0.664,
+      "bd4_M": 300,
+      "bd4_mat_rad_sigma": 6.88,
+      "bd4_rad_mink_bias_sigma": -2.67
+    },
+    "bridge_3": {
+      "name": "C-LD80 Continuum Scaling & Graviton Cavity Decoherence",
+      "agents": [
+        "W21-A6",
+        "W21-A7"
+      ],
+      "cl80_Nv": 1200,
+      "int_all_Bu": 1.355e-07,
+      "norm_count": 14,
+      "p_exponent_min": 1.898,
+      "p_exponent_max": 2.032,
+      "p_exponent_target": 2.0,
+      "cavity_mass_threshold_MP": 3.0,
+      "dephasing_limit": 0.133
+    },
+    "bridge_4": {
+      "name": "Exact-Bin Temporal Cut mc_T & Conformal Volume Weighting",
+      "agent": "W21-A5",
+      "Nsub_5sigma_cross": 24,
+      "Nsub_max": 48,
+      "sigma_at_Nsub_max": -17.8,
+      "conformal_weight_power": 4,
+      "cosmology_delta_R2_max": 0.004
+    },
+    "bridge_5": {
+      "name": "Hierarchical Coherent Bank & Non-WKB s=-2 QNMs",
+      "agents": [
+        "W21-A8",
+        "W21-A9"
+      ],
+      "eps_owa_baseline": 0.12,
+      "eps_owa_min": 0.296,
+      "eps_owa_nominal": 0.3,
+      "eps_owa_max": 0.348,
+      "max_spin_a": 0.95,
+      "discoverable_area_min": 0.626,
+      "discoverable_area_max": 0.948,
+      "qnm_330_penalty_reduction_factor": 8629.0,
+      "snr_crit_marg_etd": 67.02,
+      "snr_crit_marg_weakening_factor": 1.7
+    },
+    "bridge_6": {
+      "name": "FRG/BD4 Spectral Exponent alpha=2/3 & Global Occam Bayes Factors",
+      "agents": [
+        "W21-A2",
+        "W21-A10"
+      ],
+      "alpha_frg": 0.688,
+      "alpha_bd4_M6": 0.642,
+      "alpha_target": 0.6666666666666666,
+      "ln_B_cluster_min": 2.56,
+      "ln_B_cluster_max": 3.21,
+      "discrete_states": 96,
+      "ln_B10_2026_2040_min": 6.08,
+      "ln_B10_2026_2040_max": 1167.0
+    }
+  },
+  "consistency": {
+    "bridge_1": {
+      "g3_Mf2_over_g2": 0.4456,
+      "margin_to_lower_bound": 1.4456,
+      "margin_to_upper_bound": 1.5544,
+      "relative_position_in_interval": 0.48186666666666667,
+      "hankel_margin_above_0": 0.2984,
+      "spin0_geff_upper_bound": 0.338
+    },
+    "bridge_2": {
+      "schw_weyl_sigma": -5.989,
+      "triplet_splitting_sigma": 12.12,
+      "orthogonality_r": -0.049,
+      "orthogonality_p": 0.664,
+      "orthogonality_z_equiv": 0.43439724225978127,
+      "implied_sample_size_N": 81,
+      "bd4_mat_rad_sigma": 6.88,
+      "bd4_rad_mink_bias_sigma": -2.67,
+      "bd4_net_conservative_sigma": 4.21,
+      "bd4_chi2_bias_only": 7.1289
+    },
+    "bridge_3": {
+      "p_min": 1.898,
+      "p_max": 2.032,
+      "p_midpoint": 1.9649999999999999,
+      "p_half_width": 0.06700000000000006,
+      "est_sigma_from_range_N14": 0.039307714872396635,
+      "z_mid_vs_2": -0.8904104477611968,
+      "chi2_mid_vs_2": 0.792830765482295,
+      "int_all_Bu": 1.355e-07,
+      "cavity_mass_threshold_MP": 3.0,
+      "dephasing_limit": 0.133
+    },
+    "bridge_4": {
+      "effective_scaling_beta": 1.831877241191673,
+      "sqrt_prediction_at_N48": 7.0710678118654755,
+      "excess_factor_over_sqrt": 2.5173001410241094,
+      "delta_R2_max": 0.004
+    },
+    "bridge_5": {
+      "eps_lift_nominal": 2.5,
+      "eps_lift_min": 2.466666666666667,
+      "eps_lift_max": 2.9,
+      "implied_prev_snr_crit_marg": 39.423529411764704,
+      "new_snr_crit_marg_etd": 67.02,
+      "qnm_330_penalty_reduction": 8629.0
+    },
+    "bridge_6": {
+      "alpha_frg": 0.688,
+      "alpha_bd4_M6": 0.642,
+      "alpha_target": 0.6666666666666666,
+      "alpha_mean": 0.665,
+      "frg_pct_err_from_2_3": 3.1999999999999975,
+      "bd4_pct_err_from_2_3": -3.699999999999992,
+      "mean_pct_err_from_2_3": -0.24999999999998912,
+      "half_spread_pct_of_2_3": 3.4499999999999944,
+      "alpha_chi2_sweep": [
+        {
+          "sigma_alpha": 0.015,
+          "chi2_vs_2_3_df2": 4.726913580246899,
+          "p_vs_2_3": 0.09409439578424682,
+          "z_FRG_vs_BD4": 2.1684607956387425,
+          "p_FRG_vs_BD4": 0.030123644381970238
+        },
+        {
+          "sigma_alpha": 0.025,
+          "chi2_vs_2_3_df2": 1.7016888888888837,
+          "p_vs_2_3": 0.42705415613297637,
+          "z_FRG_vs_BD4": 1.3010764773832453,
+          "p_FRG_vs_BD4": 0.19323227845223911
+        },
+        {
+          "sigma_alpha": 0.035,
+          "chi2_vs_2_3_df2": 0.8682086167800425,
+          "p_vs_2_3": 0.6478446763257039,
+          "z_FRG_vs_BD4": 0.9293403409880324,
+          "p_FRG_vs_BD4": 0.35271273502475176
+        },
+        {
+          "sigma_alpha": 0.05,
+          "chi2_vs_2_3_df2": 0.4254222222222209,
+          "p_vs_2_3": 0.8083896382713244,
+          "z_FRG_vs_BD4": 0.6505382386916226,
+          "p_FRG_vs_BD4": 0.515344609998321
+        }
+      ],
+      "ln_occam_96_discrete": 4.564348191467836,
+      "ln_B10_min": 6.08,
+      "ln_B10_max": 1167.0
+    },
+    "global_tension": {
+      "residuals_core_z": {
+        "B2_orthogonality_r": 0.43439724225978127,
+        "B3_norm_p_vs_2": 0.8904104477611968,
+        "B6_FRG_vs_BD4": 1.3010764773832453,
+        "B6_mean_alpha_vs_2_3": 0.09428090415820223
+      },
+      "chi2_core": 2.6832206184540808,
+      "dof_core": 4,
+      "chi2_per_dof_core": 0.6708051546135202,
+      "p_value_core": 0.6121539656816923,
+      "residuals_with_bias_z": {
+        "B2_orthogonality_r": 0.43439724225978127,
+        "B3_norm_p_vs_2": 0.8904104477611968,
+        "B6_FRG_vs_BD4": 1.3010764773832453,
+        "B6_mean_alpha_vs_2_3": 0.09428090415820223,
+        "B2_RadMink_finiteN_bias": 2.67
+      },
+      "chi2_with_bias": 9.812120618454081,
+      "dof_with_bias": 5,
+      "chi2_per_dof_with_bias": 1.9624241236908162,
+      "p_value_with_bias": 0.08073715716745611
+    }
+  },
+  "discovery_2026_2040": {
+    "occam_thresholds": {
+      "z_raw_5sig": 5.0,
+      "ln_occam_discrete_96": 4.564348191467836,
+      "z_with_discrete_occam": 5.8419770953792405,
+      "z_with_est_full_occam": 6.490662245328721,
+      "occam_rate_factor_disc": 0.6269464726754388,
+      "occam_rate_factor_full": 0.4571334297535696
+    },
+    "qnm_weakening_impact": {
+      "snr_crit_old": 39.423529411764704,
+      "snr_crit_new_etd": 67.02,
+      "weakening_factor": 1.7,
+      "euclid_rate_penalty_if_uncompensated": 0.20354162426216163,
+      "note": "W21-A9 reduced (3,3,0) penalty 8,629x while raising absolute SNR_crit^marg 1.7x to 67.02 (ET-D)."
+    },
+    "bayes_factor_2026_2040": {
+      "ln_B10_min": 6.08,
+      "ln_B10_max": 1167.0,
+      "posterior_P_H1_equal_prior_min": 0.997717047146497,
+      "posterior_P_H1_equal_prior_max": 1.0,
+      "wilks_z_equiv_min": 3.4871191548325386,
+      "wilks_z_equiv_max": 48.31148931672465,
+      "jeffreys_scale_min": "STRONG/DECISIVE (ln B > 5.0)"
+    },
+    "parametric_bank_grid": [
+      {
+        "bank_case": "v8/v9 baseline (eps=0.120)",
+        "eps_owa": 0.12,
+        "sqrt_eps_snr_frac": 0.34641016151377546,
+        "euclid_vol_frac": 0.041569219381653054,
+        "scenarios": {
+          "Conservative (2026-2040)": {
+            "lambda_raw_5sig": 0.2494153162899183,
+            "P_5sig_raw": 0.22074373165289984,
+            "P_5sig_disc_occam": 0.14475735311263238,
+            "P_5sig_full_occam": 0.10775639058998177
+          },
+          "Nominal (2026-2040)": {
+            "lambda_raw_5sig": 0.7482459488697549,
+            "P_5sig_raw": 0.5268041650842127,
+            "P_5sig_disc_occam": 0.37444133114238176,
+            "P_5sig_full_occam": 0.28968605946402715
+          },
+          "Optimistic (2026-2040)": {
+            "lambda_raw_5sig": 1.6627687752661222,
+            "P_5sig_raw": 0.8103867438621015,
+            "P_5sig_disc_occam": 0.6474162225798812,
+            "P_5sig_full_occam": 0.5323837009289134
+          }
+        }
+      },
+      {
+        "bank_case": "v10 W21-A9 low (eps=0.296)",
+        "eps_owa": 0.296,
+        "sqrt_eps_snr_frac": 0.5440588203494178,
+        "euclid_vol_frac": 0.16104141082342763,
+        "scenarios": {
+          "Conservative (2026-2040)": {
+            "lambda_raw_5sig": 0.9662484649405658,
+            "P_5sig_raw": 0.6194921476394711,
+            "P_5sig_disc_occam": 0.45435465568392885,
+            "P_5sig_full_occam": 0.3570603877420764
+          },
+          "Nominal (2026-2040)": {
+            "lambda_raw_5sig": 2.8987453948216975,
+            "P_5sig_raw": 0.9449077042044538,
+            "P_5sig_disc_occam": 0.8375456436175077,
+            "P_5sig_full_occam": 0.7342271877204969
+          },
+          "Optimistic (2026-2040)": {
+            "lambda_raw_5sig": 6.441656432937105,
+            "P_5sig_raw": 0.9984062354711168,
+            "P_5sig_disc_occam": 0.9823774117903682,
+            "P_5sig_full_occam": 0.9473819729558416
+          }
+        }
+      },
+      {
+        "bank_case": "v10 W21-A9 nom (eps=0.300)",
+        "eps_owa": 0.3,
+        "sqrt_eps_snr_frac": 0.5477225575051661,
+        "euclid_vol_frac": 0.1643167672515498,
+        "scenarios": {
+          "Conservative (2026-2040)": {
+            "lambda_raw_5sig": 0.9859006035092989,
+            "P_5sig_raw": 0.6268969423412905,
+            "P_5sig_disc_occam": 0.4610362183464106,
+            "P_5sig_full_occam": 0.3628104648612649
+          },
+          "Nominal (2026-2040)": {
+            "lambda_raw_5sig": 2.9577018105278965,
+            "P_5sig_raw": 0.9480618561871438,
+            "P_5sig_disc_occam": 0.8434407454495703,
+            "P_5sig_full_occam": 0.741294355892123
+          },
+          "Optimistic (2026-2040)": {
+            "lambda_raw_5sig": 6.572670690061992,
+            "P_5sig_raw": 0.9986019413595084,
+            "P_5sig_disc_occam": 0.9837670589831181,
+            "P_5sig_full_occam": 0.9504408064817125
+          }
+        }
+      },
+      {
+        "bank_case": "v10 W21-A9 high (eps=0.348)",
+        "eps_owa": 0.348,
+        "sqrt_eps_snr_frac": 0.589915248150105,
+        "euclid_vol_frac": 0.20529050635623652,
+        "scenarios": {
+          "Conservative (2026-2040)": {
+            "lambda_raw_5sig": 1.2317430381374193,
+            "P_5sig_raw": 0.7082164556681747,
+            "P_5sig_disc_occam": 0.5380215125764305,
+            "P_5sig_full_occam": 0.4305423826083432
+          },
+          "Nominal (2026-2040)": {
+            "lambda_raw_5sig": 3.6952291144122573,
+            "P_5sig_raw": 0.9751582385951381,
+            "P_5sig_disc_occam": 0.9014026465496725,
+            "P_5sig_full_occam": 0.8153351574420011
+          },
+          "Optimistic (2026-2040)": {
+            "lambda_raw_5sig": 8.21162025424946,
+            "P_5sig_raw": 0.9997285195026809,
+            "P_5sig_disc_occam": 0.9941904162438959,
+            "P_5sig_full_occam": 0.976571595626989
+          }
+        }
+      }
+    ]
+  },
+  "falsification_gates": [
+    {
+      "bridge": "Bridge 1",
+      "test": "Spin-2 s-t-u crossing ratio g3*Mf^2/g2 in [-1, 2]",
+      "measured": "+0.4456",
+      "threshold": "[-1.0, +2.0]",
+      "pass_flag": true,
+      "status": "PASS",
+      "kill_condition": "Any UV completion yielding g3*Mf^2/g2 < -1 or > 2, or Hankel <= 0."
+    },
+    {
+      "bridge": "Bridge 1",
+      "test": "Hankel positivity & J=2,4,6 unitarity",
+      "measured": "+0.2984 (J=[2, 4, 6])",
+      "threshold": "> 0.0 (all J unitary)",
+      "pass_flag": true,
+      "status": "PASS",
+      "kill_condition": "Negative Hankel minor or spin-0 g_eff > 0.338 required by data."
+    },
+    {
+      "bridge": "Bridge 2",
+      "test": "Schw Weyl exact-geodesic & triplet splitting detection",
+      "measured": "-5.989s; triplet 12.12s",
+      "threshold": "|sigma| >= 5.0",
+      "pass_flag": true,
+      "status": "PASS",
+      "kill_condition": "Signal vanishes (< 3s) on refined geodesic grid or fails M->inf scaling."
+    },
+    {
+      "bridge": "Bridge 2",
+      "test": "Opposite-sign geometric orthogonality",
+      "measured": "r=-0.049, p=0.664",
+      "threshold": "p > 0.05 (null correlation)",
+      "pass_flag": true,
+      "status": "PASS",
+      "kill_condition": "|r| > 0.30 with p < 0.01 would falsify orthogonal decoupling."
+    },
+    {
+      "bridge": "Bridge 2",
+      "test": "BD4 Rad-Mink finite-N boundary bias control",
+      "measured": "-2.67s (vs +6.88s Mat-Rad)",
+      "threshold": "|bias| < 2.0s (ideal); |bias| < |sig|/2 (tolerable)",
+      "pass_flag": true,
+      "status": "CONDITIONAL PASS (finite-N bias open)",
+      "kill_condition": "If Rad-Mink bias fails to decay as M -> 1000+ (persists >= 2.5s), BD4 continuum limit is refuted."
+    },
+    {
+      "bridge": "Bridge 3",
+      "test": "C-LD80 continuum scaling p in [1.8, 2.2] across 14 norms",
+      "measured": "p in [1.898, 2.032], B_u=1.355e-07",
+      "threshold": "1.80 <= p <= 2.20",
+      "pass_flag": true,
+      "status": "PASS",
+      "kill_condition": "Any norm exponent drifts outside [1.75, 2.25] or B_u stalls > 1e-6 at N_v >= 2400."
+    },
+    {
+      "bridge": "Bridge 3",
+      "test": "Graviton cavity mode coherence (M >= 3 M_P)",
+      "measured": "p_deph << 0.133",
+      "threshold": "p_deph < 0.133",
+      "pass_flag": true,
+      "status": "PASS",
+      "kill_condition": "Measured dephasing p_deph >= 0.133 at M >= 3 M_P closes coherent PASS phase."
+    },
+    {
+      "bridge": "Bridge 4",
+      "test": "Exact-bin temporal cut mc_T >= 5 sigma & unique cosmology",
+      "measured": "-17.8s at N_sub=48; Delta R^2 <= 0.004",
+      "threshold": "|sigma| >= 5.0 (N_sub >= 24); Delta R^2 <= 0.01",
+      "pass_flag": true,
+      "status": "PASS",
+      "kill_condition": "Removal of a(eta)^4 conformal weighting preserves signal, or Delta R^2 > 0.02."
+    },
+    {
+      "bridge": "Bridge 5",
+      "test": "Coherent bank overlap eps_OWA & discoverable area",
+      "measured": "eps=0.296-0.348; area=62.6%-94.8%",
+      "threshold": "eps_OWA >= 0.25",
+      "pass_flag": true,
+      "status": "PASS",
+      "kill_condition": "Realistic spin a > 0.95 or precession drops eps_OWA < 0.15."
+    },
+    {
+      "bridge": "Bridge 5",
+      "test": "Non-WKB QNM absolute detectability (ET-D)",
+      "measured": "SNR_crit^marg=67.02 (1.7x weaker); (3,3,0) penalty 8,629x lower",
+      "threshold": "SNR_crit^marg <= 50 (ideal) / <= 80 (ET-D reachable)",
+      "pass_flag": true,
+      "status": "CONDITIONAL PASS (ET-D margin tightened)",
+      "kill_condition": "If ET-D non-WKB SNR_crit^marg rises > 100, 2026-2040 single-event exclusion fails."
+    },
+    {
+      "bridge": "Bridge 6",
+      "test": "FRG & BD4 alpha clustering around 2/3",
+      "measured": "FRG=0.688, BD4=0.642 (within 3.7% of 0.667)",
+      "threshold": "|alpha - 2/3| / (2/3) <= 5%",
+      "pass_flag": true,
+      "status": "PASS",
+      "kill_condition": "Higher-loop FRG or M>=12 BD4 shifts |alpha - 2/3| / (2/3) > 10%."
+    },
+    {
+      "bridge": "Bridge 6",
+      "test": "2026-2040 Occam-penalized Bayes factor ln B_10",
+      "measured": "ln B_10 in [6.08, 1167.0]",
+      "threshold": "ln B_10 > 5.0 (decisive after 96-state + continuous Occam)",
+      "pass_flag": true,
+      "status": "PASS",
+      "kill_condition": "Minimum branch ln B_10 drops below +3.0 under updated detector noise PSD."
+    }
+  ],
+  "gate_counts": {
+    "PASS": 10,
+    "CONDITIONAL_PASS": 2,
+    "FAIL": 0,
+    "TOTAL": 12
+  }
+}

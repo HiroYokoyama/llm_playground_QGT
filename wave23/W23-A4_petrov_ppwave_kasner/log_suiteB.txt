@@ -1,0 +1,24 @@
+INIT rad_flrw_H060 N=3000 M=40 H0=0.60 a=[0.280,1.720] vol_ratio=1423.9 already_done=0
+  [rad_flrw_H060 N=3000] m=10/40 (ran 10, 44.0s, 4.40s/real, ETA 132.1s)
+  [rad_flrw_H060 N=3000] m=20/40 (ran 20, 82.4s, 4.12s/real, ETA 82.4s)
+  [rad_flrw_H060 N=3000] m=30/40 (ran 30, 122.1s, 4.07s/real, ETA 40.7s)
+  [rad_flrw_H060 N=3000] m=40/40 (ran 40, 159.0s, 3.98s/real, ETA 0.0s)
+DONE rad_flrw_H060 N=3000: 40 realizations in /working_dir/c_b3a441263f5dc059/ckpt_rad_flrw_H060_N3000.jsonl
+INIT rad_flrw_H075 N=3000 M=40 H0=0.75 a=[0.100,1.900] vol_ratio=130321.0 already_done=0
+  [rad_flrw_H075 N=3000] m=10/40 (ran 10, 33.9s, 3.39s/real, ETA 101.6s)
+  [rad_flrw_H075 N=3000] m=20/40 (ran 20, 72.2s, 3.61s/real, ETA 72.2s)
+  [rad_flrw_H075 N=3000] m=30/40 (ran 30, 113.0s, 3.77s/real, ETA 37.7s)
+  [rad_flrw_H075 N=3000] m=40/40 (ran 40, 155.3s, 3.88s/real, ETA 0.0s)
+DONE rad_flrw_H075 N=3000: 40 realizations in /working_dir/c_b3a441263f5dc059/ckpt_rad_flrw_H075_N3000.jsonl
+INIT mat_flrw_H060 N=3000 M=40 H0=0.60 a=[0.427,1.812] vol_ratio=322.9 already_done=0
+  [mat_flrw_H060 N=3000] m=10/40 (ran 10, 40.1s, 4.01s/real, ETA 120.4s)
+  [mat_flrw_H060 N=3000] m=20/40 (ran 20, 73.1s, 3.65s/real, ETA 73.1s)
+  [mat_flrw_H060 N=3000] m=30/40 (ran 30, 109.9s, 3.66s/real, ETA 36.6s)
+  [mat_flrw_H060 N=3000] m=40/40 (ran 40, 144.1s, 3.60s/real, ETA 0.0s)
+DONE mat_flrw_H060 N=3000: 40 realizations in /working_dir/c_b3a441263f5dc059/ckpt_mat_flrw_H060_N3000.jsonl
+INIT mat_flrw_H085 N=3000 M=40 H0=0.85 a=[0.276,2.174] vol_ratio=3835.0 already_done=0
+  [mat_flrw_H085 N=3000] m=10/40 (ran 10, 33.6s, 3.36s/real, ETA 100.7s)
+  [mat_flrw_H085 N=3000] m=20/40 (ran 20, 65.5s, 3.28s/real, ETA 65.5s)
+  [mat_flrw_H085 N=3000] m=30/40 (ran 30, 97.3s, 3.24s/real, ETA 32.4s)
+  [mat_flrw_H085 N=3000] m=40/40 (ran 40, 128.5s, 3.21s/real, ETA 0.0s)
+DONE mat_flrw_H085 N=3000: 40 realizations in /working_dir/c_b3a441263f5dc059/ckpt_mat_flrw_H085_N3000.jsonl

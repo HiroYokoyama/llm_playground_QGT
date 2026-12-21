@@ -1,0 +1,4 @@
+INIT ds4_H035 N=5000 M=40 H0=0.35 a=[0.716,1.658] vol_ratio=28.8 already_done=0
+  [ds4_H035 N=5000] m=10/20 (ran 10, 121.9s, 12.19s/real, ETA 121.9s)
+  [ds4_H035 N=5000] m=20/20 (ran 20, 237.2s, 11.86s/real, ETA 0.0s)
+DONE ds4_H035 N=5000: 20 realizations in /working_dir/c_b3a441263f5dc059/ckpt_ds4_H035_N5000.jsonl

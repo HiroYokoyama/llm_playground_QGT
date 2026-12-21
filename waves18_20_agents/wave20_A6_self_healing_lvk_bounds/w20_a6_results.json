@@ -1,0 +1,522 @@
+{
+  "cosmology": {
+    "H0_km_s_Mpc": 67.66,
+    "Omega_m": 0.30966,
+    "Omega_L": 0.69034,
+    "Omega_r": 9.2e-05
+  },
+  "horizon_redshifts": [
+    {
+      "detector": "LVK-O4",
+      "M_msun": 60.0,
+      "z_hor_0p1pct": 0.01784320763744391,
+      "z_hor_0p5pct": 0.042214117186433364,
+      "z_hor_1p0pct": 0.06245278313746291,
+      "z_hor_4p3pct": 0.15599766138237742
+    },
+    {
+      "detector": "LVK-O5",
+      "M_msun": 60.0,
+      "z_hor_0p1pct": 0.03986012895586904,
+      "z_hor_0p5pct": 0.10170067522337994,
+      "z_hor_1p0pct": 0.16106387635768776,
+      "z_hor_4p3pct": 0.5282997488165873
+    },
+    {
+      "detector": "ET-D",
+      "M_msun": 60.0,
+      "z_hor_0p1pct": 0.47777908198782904,
+      "z_hor_0p5pct": 4.4073561442258296,
+      "z_hor_1p0pct": 8.157250878656457,
+      "z_hor_4p3pct": 16.4320588578191
+    },
+    {
+      "detector": "CE",
+      "M_msun": 60.0,
+      "z_hor_0p1pct": 0.5231095046107229,
+      "z_hor_0p5pct": 20.0,
+      "z_hor_1p0pct": 20.0,
+      "z_hor_4p3pct": 20.0
+    },
+    {
+      "detector": "LVK-O4",
+      "M_msun": 30.0,
+      "z_hor_0p1pct": 0.002008157615556735,
+      "z_hor_0p5pct": 0.004498559568980327,
+      "z_hor_1p0pct": 0.0063818587247814074,
+      "z_hor_4p3pct": 0.013365714117349688
+    },
+    {
+      "detector": "LVK-O5",
+      "M_msun": 30.0,
+      "z_hor_0p1pct": 0.004262023624251497,
+      "z_hor_0p5pct": 0.009587617847978208,
+      "z_hor_1p0pct": 0.013697717094445021,
+      "z_hor_4p3pct": 0.029334312851396423
+    },
+    {
+      "detector": "ET-D",
+      "M_msun": 30.0,
+      "z_hor_0p1pct": 0.07478605041854249,
+      "z_hor_0p5pct": 0.19628431767651955,
+      "z_hor_1p0pct": 0.32309077524777063,
+      "z_hor_4p3pct": 14.351499469556945
+    },
+    {
+      "detector": "CE",
+      "M_msun": 30.0,
+      "z_hor_0p1pct": 0.12695651665796134,
+      "z_hor_0p5pct": 0.33978431470129344,
+      "z_hor_1p0pct": 0.5683748652447689,
+      "z_hor_4p3pct": 20.0
+    },
+    {
+      "detector": "LISA",
+      "M_msun": 100000.0,
+      "z_hor_0p1pct": 20.0,
+      "z_hor_0p5pct": 20.0,
+      "z_hor_1p0pct": 20.0,
+      "z_hor_4p3pct": 20.0
+    },
+    {
+      "detector": "LISA",
+      "M_msun": 1000000.0,
+      "z_hor_0p1pct": 20.0,
+      "z_hor_0p5pct": 20.0,
+      "z_hor_1p0pct": 20.0,
+      "z_hor_4p3pct": 20.0
+    },
+    {
+      "detector": "LISA",
+      "M_msun": 10000000.0,
+      "z_hor_0p1pct": 17.212705638077008,
+      "z_hor_0p5pct": 20.0,
+      "z_hor_1p0pct": 20.0,
+      "z_hor_4p3pct": 20.0
+    }
+  ],
+  "annual_detection_rates": [
+    {
+      "detector": "LVK-O4",
+      "pop": "stellar",
+      "ell_over_ellmax": 1.0,
+      "N_det_0p1pct": 0.04967549879362775,
+      "N_det_0p5pct": 0.6890157907131939,
+      "N_det_1p0pct": 2.2762086784788242,
+      "N_det_4p3pct": 33.93018474540905
+    },
+    {
+      "detector": "LVK-O4",
+      "pop": "stellar",
+      "ell_over_ellmax": 0.5,
+      "N_det_0p1pct": 0.033932849036003854,
+      "N_det_0p5pct": 0.48177806722461736,
+      "N_det_1p0pct": 1.620562659914736,
+      "N_det_4p3pct": 25.73380719350335
+    },
+    {
+      "detector": "LVK-O4",
+      "pop": "stellar",
+      "ell_over_ellmax": 0.1,
+      "N_det_0p1pct": 0.024625047977127036,
+      "N_det_0p5pct": 0.3553605586200585,
+      "N_det_1p0pct": 1.2114182217437497,
+      "N_det_4p3pct": 20.133762348595944
+    },
+    {
+      "detector": "LVK-O5",
+      "pop": "stellar",
+      "ell_over_ellmax": 1.0,
+      "N_det_0p1pct": 0.576687911907686,
+      "N_det_0p5pct": 9.87694484694832,
+      "N_det_1p0pct": 37.064145959958765,
+      "N_det_4p3pct": 703.5765670431196
+    },
+    {
+      "detector": "LVK-O5",
+      "pop": "stellar",
+      "ell_over_ellmax": 0.5,
+      "N_det_0p1pct": 0.4023354321715771,
+      "N_det_0p5pct": 7.246462744331514,
+      "N_det_1p0pct": 28.198090276438357,
+      "N_det_4p3pct": 596.5948092327822
+    },
+    {
+      "detector": "LVK-O5",
+      "pop": "stellar",
+      "ell_over_ellmax": 0.1,
+      "N_det_0p1pct": 0.2962401815275964,
+      "N_det_0p5pct": 5.533928427851331,
+      "N_det_1p0pct": 22.103021813666334,
+      "N_det_4p3pct": 509.2014166773896
+    },
+    {
+      "detector": "ET-D",
+      "pop": "stellar",
+      "ell_over_ellmax": 1.0,
+      "N_det_0p1pct": 1264.181981045538,
+      "N_det_0p5pct": 23034.5661514429,
+      "N_det_1p0pct": 31460.125944501593,
+      "N_det_4p3pct": 43691.00775630275
+    },
+    {
+      "detector": "ET-D",
+      "pop": "stellar",
+      "ell_over_ellmax": 0.5,
+      "N_det_0p1pct": 942.9009268318069,
+      "N_det_0p5pct": 21314.58063864137,
+      "N_det_1p0pct": 29925.466600006464,
+      "N_det_4p3pct": 40342.5744033743
+    },
+    {
+      "detector": "ET-D",
+      "pop": "stellar",
+      "ell_over_ellmax": 0.1,
+      "N_det_0p1pct": 744.3963957083424,
+      "N_det_0p5pct": 19630.354191443213,
+      "N_det_1p0pct": 29341.29481652349,
+      "N_det_4p3pct": 40294.73003813388
+    },
+    {
+      "detector": "CE",
+      "pop": "stellar",
+      "ell_over_ellmax": 1.0,
+      "N_det_0p1pct": 1333.3469695602757,
+      "N_det_0p5pct": 25865.3940582655,
+      "N_det_1p0pct": 32774.29193418457,
+      "N_det_4p3pct": 44349.69165498345
+    },
+    {
+      "detector": "CE",
+      "pop": "stellar",
+      "ell_over_ellmax": 0.5,
+      "N_det_0p1pct": 1047.4883937846798,
+      "N_det_0p5pct": 25543.902104075412,
+      "N_det_1p0pct": 32584.25459452553,
+      "N_det_4p3pct": 44093.07807604058
+    },
+    {
+      "detector": "CE",
+      "pop": "stellar",
+      "ell_over_ellmax": 0.1,
+      "N_det_0p1pct": 765.3060163936159,
+      "N_det_0p5pct": 20577.397998055047,
+      "N_det_1p0pct": 30290.216174479738,
+      "N_det_4p3pct": 43967.503832987066
+    },
+    {
+      "detector": "LISA",
+      "pop": "smbbh",
+      "ell_over_ellmax": 1.0,
+      "N_det_0p1pct": 7.962586599672837,
+      "N_det_0p5pct": 9.038565328043534,
+      "N_det_1p0pct": 9.038575074765845,
+      "N_det_4p3pct": 10.216928848688326
+    },
+    {
+      "detector": "LISA",
+      "pop": "smbbh",
+      "ell_over_ellmax": 0.5,
+      "N_det_0p1pct": 7.962584377395209,
+      "N_det_0p5pct": 9.03856357340035,
+      "N_det_1p0pct": 9.038569698507994,
+      "N_det_4p3pct": 10.216925611121841
+    },
+    {
+      "detector": "LISA",
+      "pop": "smbbh",
+      "ell_over_ellmax": 0.1,
+      "N_det_0p1pct": 7.962583315680095,
+      "N_det_0p5pct": 9.03856274360015,
+      "N_det_1p0pct": 9.038567156779541,
+      "N_det_4p3pct": 10.216924108702162
+    }
+  ],
+  "sgwb_spectrum": [
+    {
+      "f_Hz": 0.0001,
+      "omega_stellar_all": 0.0,
+      "omega_stellar_unres_O4": 0.0,
+      "omega_stellar_unres_ET": 0.0,
+      "omega_smbbh_all": 0.0,
+      "omega_smbbh_unres_LISA": 0.0,
+      "omega_total": 0.0
+    },
+    {
+      "f_Hz": 0.0003,
+      "omega_stellar_all": 0.0,
+      "omega_stellar_unres_O4": 0.0,
+      "omega_stellar_unres_ET": 0.0,
+      "omega_smbbh_all": 1.5872365466517613e-12,
+      "omega_smbbh_unres_LISA": 0.0,
+      "omega_total": 1.5872365466517613e-12
+    },
+    {
+      "f_Hz": 0.001,
+      "omega_stellar_all": 0.0,
+      "omega_stellar_unres_O4": 0.0,
+      "omega_stellar_unres_ET": 0.0,
+      "omega_smbbh_all": 7.185282366947267e-11,
+      "omega_smbbh_unres_LISA": 0.0,
+      "omega_total": 7.185282366947267e-11
+    },
+    {
+      "f_Hz": 0.003,
+      "omega_stellar_all": 0.0,
+      "omega_stellar_unres_O4": 0.0,
+      "omega_stellar_unres_ET": 0.0,
+      "omega_smbbh_all": 1.4015131557286744e-10,
+      "omega_smbbh_unres_LISA": 0.0,
+      "omega_total": 1.4015131557286744e-10
+    },
+    {
+      "f_Hz": 0.01,
+      "omega_stellar_all": 0.0,
+      "omega_stellar_unres_O4": 0.0,
+      "omega_stellar_unres_ET": 0.0,
+      "omega_smbbh_all": 5.782344308337021e-11,
+      "omega_smbbh_unres_LISA": 0.0,
+      "omega_total": 5.782344308337021e-11
+    },
+    {
+      "f_Hz": 0.03,
+      "omega_stellar_all": 0.0,
+      "omega_stellar_unres_O4": 0.0,
+      "omega_stellar_unres_ET": 0.0,
+      "omega_smbbh_all": 2.5773891961194036e-11,
+      "omega_smbbh_unres_LISA": 9.832151764225595e-15,
+      "omega_total": 2.5773891961194036e-11
+    },
+    {
+      "f_Hz": 0.1,
+      "omega_stellar_all": 0.0,
+      "omega_stellar_unres_O4": 0.0,
+      "omega_stellar_unres_ET": 0.0,
+      "omega_smbbh_all": 1.0212583727387076e-11,
+      "omega_smbbh_unres_LISA": 1.5820178314968988e-12,
+      "omega_total": 1.0212583727387076e-11
+    },
+    {
+      "f_Hz": 1.0,
+      "omega_stellar_all": 0.0,
+      "omega_stellar_unres_O4": 0.0,
+      "omega_stellar_unres_ET": 0.0,
+      "omega_smbbh_all": 1.4656214340200956e-12,
+      "omega_smbbh_unres_LISA": 1.2932907137997512e-12,
+      "omega_total": 1.4656214340200956e-12
+    },
+    {
+      "f_Hz": 10.0,
+      "omega_stellar_all": 0.0,
+      "omega_stellar_unres_O4": 0.0,
+      "omega_stellar_unres_ET": 0.0,
+      "omega_smbbh_all": 0.0,
+      "omega_smbbh_unres_LISA": 0.0,
+      "omega_total": 0.0
+    },
+    {
+      "f_Hz": 25.0,
+      "omega_stellar_all": 1.937165158660622e-14,
+      "omega_stellar_unres_O4": 1.9371651586606217e-14,
+      "omega_stellar_unres_ET": 1.9371651586606214e-14,
+      "omega_smbbh_all": 0.0,
+      "omega_smbbh_unres_LISA": 0.0,
+      "omega_total": 1.937165158660622e-14
+    },
+    {
+      "f_Hz": 50.0,
+      "omega_stellar_all": 1.5101915282801123e-12,
+      "omega_stellar_unres_O4": 1.5101915282801123e-12,
+      "omega_stellar_unres_ET": 1.5101915282801123e-12,
+      "omega_smbbh_all": 0.0,
+      "omega_smbbh_unres_LISA": 0.0,
+      "omega_total": 1.5101915282801123e-12
+    },
+    {
+      "f_Hz": 100.0,
+      "omega_stellar_all": 2.8929739703447368e-11,
+      "omega_stellar_unres_O4": 2.8929739703447368e-11,
+      "omega_stellar_unres_ET": 2.57542365890727e-11,
+      "omega_smbbh_all": 0.0,
+      "omega_smbbh_unres_LISA": 0.0,
+      "omega_total": 2.8929739703447368e-11
+    },
+    {
+      "f_Hz": 200.0,
+      "omega_stellar_all": 8.72156754181819e-11,
+      "omega_stellar_unres_O4": 8.680703644468382e-11,
+      "omega_stellar_unres_ET": 6.288164156261928e-11,
+      "omega_smbbh_all": 0.0,
+      "omega_smbbh_unres_LISA": 0.0,
+      "omega_total": 8.72156754181819e-11
+    },
+    {
+      "f_Hz": 400.0,
+      "omega_stellar_all": 5.724987856456602e-11,
+      "omega_stellar_unres_O4": 5.363961107684787e-11,
+      "omega_stellar_unres_ET": 3.621460820687922e-11,
+      "omega_smbbh_all": 0.0,
+      "omega_smbbh_unres_LISA": 0.0,
+      "omega_total": 5.724987856456602e-11
+    },
+    {
+      "f_Hz": 1000.0,
+      "omega_stellar_all": 2.9815881616778364e-11,
+      "omega_stellar_unres_O4": 2.8908513478998296e-11,
+      "omega_stellar_unres_ET": 2.8556509762743786e-11,
+      "omega_smbbh_all": 0.0,
+      "omega_smbbh_unres_LISA": 0.0,
+      "omega_total": 2.9815881616778364e-11
+    }
+  ],
+  "sgwb_25Hz_bounds": [
+    {
+      "ell_over_ellmax": 1.0,
+      "R0_gpc3_yr": 15.0,
+      "omega_25Hz_at_prod_1e-3": 1.2107282241628886e-14,
+      "bound_f_overspin_x_eps": 280.82272570715025,
+      "omega_peak_at_prod_1e-3": 5.617914536017585e-11,
+      "f_peak_Hz": 219.4339986143604
+    },
+    {
+      "ell_over_ellmax": 1.0,
+      "R0_gpc3_yr": 24.0,
+      "omega_25Hz_at_prod_1e-3": 1.937165158660622e-14,
+      "bound_f_overspin_x_eps": 175.5142035669689,
+      "omega_peak_at_prod_1e-3": 8.988663257628137e-11,
+      "f_peak_Hz": 219.4339986143604
+    },
+    {
+      "ell_over_ellmax": 1.0,
+      "R0_gpc3_yr": 39.0,
+      "omega_25Hz_at_prod_1e-3": 3.1478933828235103e-14,
+      "bound_f_overspin_x_eps": 108.00874065659625,
+      "omega_peak_at_prod_1e-3": 1.4606577793645722e-10,
+      "f_peak_Hz": 219.4339986143604
+    },
+    {
+      "ell_over_ellmax": 0.5,
+      "R0_gpc3_yr": 15.0,
+      "omega_25Hz_at_prod_1e-3": 4.825057075030474e-15,
+      "bound_f_overspin_x_eps": 704.6548770572888,
+      "omega_peak_at_prod_1e-3": 5.65524676579701e-11,
+      "f_peak_Hz": 219.4339986143604
+    },
+    {
+      "ell_over_ellmax": 0.5,
+      "R0_gpc3_yr": 24.0,
+      "omega_25Hz_at_prod_1e-3": 7.72009132004876e-15,
+      "bound_f_overspin_x_eps": 440.40929816080535,
+      "omega_peak_at_prod_1e-3": 9.04839482527522e-11,
+      "f_peak_Hz": 219.4339986143604
+    },
+    {
+      "ell_over_ellmax": 0.5,
+      "R0_gpc3_yr": 39.0,
+      "omega_25Hz_at_prod_1e-3": 1.2545148395079233e-14,
+      "bound_f_overspin_x_eps": 271.0211065604957,
+      "omega_peak_at_prod_1e-3": 1.4703641591072226e-10,
+      "f_peak_Hz": 219.4339986143604
+    },
+    {
+      "ell_over_ellmax": 0.1,
+      "R0_gpc3_yr": 15.0,
+      "omega_25Hz_at_prod_1e-3": 2.3095781218196488e-15,
+      "bound_f_overspin_x_eps": 1472.1303288590384,
+      "omega_peak_at_prod_1e-3": 5.6373299628427884e-11,
+      "f_peak_Hz": 219.4339986143604
+    },
+    {
+      "ell_over_ellmax": 0.1,
+      "R0_gpc3_yr": 24.0,
+      "omega_25Hz_at_prod_1e-3": 3.695324994911438e-15,
+      "bound_f_overspin_x_eps": 920.081455536899,
+      "omega_peak_at_prod_1e-3": 9.019727940548463e-11,
+      "f_peak_Hz": 219.4339986143604
+    },
+    {
+      "ell_over_ellmax": 0.1,
+      "R0_gpc3_yr": 39.0,
+      "omega_25Hz_at_prod_1e-3": 6.004903116731086e-15,
+      "bound_f_overspin_x_eps": 566.2039726380917,
+      "omega_peak_at_prod_1e-3": 1.4657057903391251e-10,
+      "f_peak_Hz": 219.4339986143604
+    }
+  ],
+  "lvk_nondetection_bounds": [
+    {
+      "detector": "LVK-O4",
+      "T_obs_yr": 1.0,
+      "eps_rad": 0.001,
+      "N_det_unit_yr": 0.04967549879362775,
+      "f_overspin_90CL": 1.0,
+      "f_overspin_raw": 46.360883250867786,
+      "prod_f_x_eps_90CL": 0.001
+    },
+    {
+      "detector": "LVK-O4",
+      "T_obs_yr": 1.0,
+      "eps_rad": 0.005,
+      "N_det_unit_yr": 0.6890157907131939,
+      "f_overspin_90CL": 1.0,
+      "f_overspin_raw": 3.342448795863134,
+      "prod_f_x_eps_90CL": 0.005
+    },
+    {
+      "detector": "LVK-O4",
+      "T_obs_yr": 1.0,
+      "eps_rad": 0.01,
+      "N_det_unit_yr": 2.2762086784788242,
+      "f_overspin_90CL": 1.0,
+      "f_overspin_raw": 1.0117701517327842,
+      "prod_f_x_eps_90CL": 0.01
+    },
+    {
+      "detector": "LVK-O4",
+      "T_obs_yr": 1.0,
+      "eps_rad": 0.043,
+      "N_det_unit_yr": 33.93018474540905,
+      "f_overspin_90CL": 0.06787466726987418,
+      "f_overspin_raw": 0.06787466726987418,
+      "prod_f_x_eps_90CL": 0.0029186106926045894
+    },
+    {
+      "detector": "LVK-O5",
+      "T_obs_yr": 2.0,
+      "eps_rad": 0.001,
+      "N_det_unit_yr": 0.576687911907686,
+      "f_overspin_90CL": 1.0,
+      "f_overspin_raw": 1.9967472461679199,
+      "prod_f_x_eps_90CL": 0.001
+    },
+    {
+      "detector": "LVK-O5",
+      "T_obs_yr": 2.0,
+      "eps_rad": 0.005,
+      "N_det_unit_yr": 9.87694484694832,
+      "f_overspin_90CL": 0.11658463399800992,
+      "f_overspin_raw": 0.11658463399800992,
+      "prod_f_x_eps_90CL": 0.0005829231699900497
+    },
+    {
+      "detector": "LVK-O5",
+      "T_obs_yr": 2.0,
+      "eps_rad": 0.01,
+      "N_det_unit_yr": 37.064145959958765,
+      "f_overspin_90CL": 0.031067760235025825,
+      "f_overspin_raw": 0.031067760235025825,
+      "prod_f_x_eps_90CL": 0.00031067760235025825
+    },
+    {
+      "detector": "LVK-O5",
+      "T_obs_yr": 2.0,
+      "eps_rad": 0.043,
+      "N_det_unit_yr": 703.5765670431196,
+      "f_overspin_90CL": 0.0016366377931535472,
+      "f_overspin_raw": 0.0016366377931535472,
+      "prod_f_x_eps_90CL": 7.037542510560252e-05
+    }
+  ],
+  "f_peak_stellar_Hz": 219.4339986143604,
+  "omega_peak_stellar_at_1e-3": 8.988663257628137e-11
+}

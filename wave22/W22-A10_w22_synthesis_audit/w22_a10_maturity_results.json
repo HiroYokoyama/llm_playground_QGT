@@ -1,0 +1,129 @@
+{
+  "dimensions": [
+    "Theoretical Closure",
+    "Numerical/Lattice Convergence",
+    "Cross-Sector Consistency",
+    "Observational Readiness",
+    "Occam/Falsifiability Robustness"
+  ],
+  "base_weights": [
+    0.22,
+    0.22,
+    0.2,
+    0.18,
+    0.18
+  ],
+  "mc_draws": 10000,
+  "per_bridge": {
+    "Bridge 1": {
+      "v8_W18": 0.4720000000000001,
+      "v9_W20": 0.6028,
+      "v10_W21": 0.8603999999999999,
+      "delta_v8_to_v9": 0.13079999999999992,
+      "delta_v9_to_v10": 0.25759999999999994,
+      "delta_v8_to_v10": 0.38839999999999986,
+      "mc_90ci_v10": [
+        0.8357947686453403,
+        0.8800648501969135
+      ],
+      "mc_prob_unified_v10": 0.9999,
+      "status_v8": "OPEN",
+      "status_v9": "PARTIAL",
+      "status_v10": "UNIFIED / RESOLVED"
+    },
+    "Bridge 2": {
+      "v8_W18": 0.532,
+      "v9_W20": 0.6606,
+      "v10_W21": 0.7904,
+      "delta_v8_to_v9": 0.12859999999999994,
+      "delta_v9_to_v10": 0.12980000000000003,
+      "delta_v8_to_v10": 0.25839999999999996,
+      "mc_90ci_v10": [
+        0.7669062116156969,
+        0.8134187687852216
+      ],
+      "mc_prob_unified_v10": 0.2491,
+      "status_v8": "OPEN",
+      "status_v9": "PARTIAL",
+      "status_v10": "PARTIAL"
+    },
+    "Bridge 3": {
+      "v8_W18": 0.5738,
+      "v9_W20": 0.7215999999999999,
+      "v10_W21": 0.8907999999999999,
+      "delta_v8_to_v9": 0.14779999999999993,
+      "delta_v9_to_v10": 0.16920000000000002,
+      "delta_v8_to_v10": 0.31699999999999995,
+      "mc_90ci_v10": [
+        0.8777076760617023,
+        0.902591716989563
+      ],
+      "mc_prob_unified_v10": 1.0,
+      "status_v8": "PARTIAL",
+      "status_v9": "PARTIAL",
+      "status_v10": "UNIFIED / RESOLVED"
+    },
+    "Bridge 4": {
+      "v8_W18": 0.4706,
+      "v9_W20": 0.6114,
+      "v10_W21": 0.8432,
+      "delta_v8_to_v9": 0.14080000000000004,
+      "delta_v9_to_v10": 0.2317999999999999,
+      "delta_v8_to_v10": 0.37259999999999993,
+      "mc_90ci_v10": [
+        0.825197826476111,
+        0.8576877105437831
+      ],
+      "mc_prob_unified_v10": 0.9999,
+      "status_v8": "OPEN",
+      "status_v9": "PARTIAL",
+      "status_v10": "UNIFIED / RESOLVED"
+    },
+    "Bridge 5": {
+      "v8_W18": 0.47000000000000003,
+      "v9_W20": 0.5994,
+      "v10_W21": 0.748,
+      "delta_v8_to_v9": 0.12940000000000002,
+      "delta_v9_to_v10": 0.14859999999999995,
+      "delta_v8_to_v10": 0.27799999999999997,
+      "mc_90ci_v10": [
+        0.7311269952771878,
+        0.7626672480709873
+      ],
+      "mc_prob_unified_v10": 0.0,
+      "status_v8": "OPEN",
+      "status_v9": "PARTIAL",
+      "status_v10": "PARTIAL"
+    },
+    "Bridge 6": {
+      "v8_W18": 0.4908,
+      "v9_W20": 0.6297999999999999,
+      "v10_W21": 0.8543999999999999,
+      "delta_v8_to_v9": 0.1389999999999999,
+      "delta_v9_to_v10": 0.22460000000000002,
+      "delta_v8_to_v10": 0.3635999999999999,
+      "mc_90ci_v10": [
+        0.8409845664199079,
+        0.8680275273443852
+      ],
+      "mc_prob_unified_v10": 1.0,
+      "status_v8": "OPEN",
+      "status_v9": "PARTIAL",
+      "status_v10": "UNIFIED / RESOLVED"
+    }
+  },
+  "overall": {
+    "v8_W18": 0.5015333333333334,
+    "v9_W20": 0.6376000000000001,
+    "v10_W21": 0.8311999999999999,
+    "pct_gain_v8_v9": 27.13013425495148,
+    "pct_gain_v9_v10": 30.363864491844407,
+    "pct_gain_v8_v10": 65.73175594842479,
+    "counts_v10": {
+      "UNIFIED_RESOLVED": 4,
+      "PARTIAL": 2,
+      "OPEN": 0
+    }
+  },
+  "caveat": "Rubric-based maturity scores synthesized from Wave 21 milestone deltas; exact v8/v9 historical numerical baselines were not provided verbatim."
+}

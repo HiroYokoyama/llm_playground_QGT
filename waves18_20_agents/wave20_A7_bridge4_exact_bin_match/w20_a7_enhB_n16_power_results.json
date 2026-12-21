@@ -1,0 +1,430 @@
+{
+  "N16_chi2_brickwork": {
+    "N_sub": 16,
+    "N_bdry": 8,
+    "chi": 2,
+    "M": 100,
+    "depth_results": {
+      "0": {
+        "S1_over_ln_chi": {
+          "raw_mean": {
+            "minkowski": 1.2955725217028913,
+            "matter": 1.2613504328387128,
+            "radiation": 1.1983650938123527
+          },
+          "resid_mean": {
+            "minkowski": 0.043800855683393855,
+            "matter": 0.00962041636258303,
+            "radiation": -0.05342127204598047
+          },
+          "corr_n1": 1.2046974788526163e-15,
+          "corr_n2": 6.622582648587238e-16,
+          "mono_raw": true,
+          "mono_resid": true,
+          "Rad-Mink": {
+            "t": -1.520901368622017,
+            "p_welch": 0.12988127437966787,
+            "p_perm": 0.12958704129587043,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Mink": {
+            "t": -0.5055914073232777,
+            "p_welch": 0.6137094710507874,
+            "p_perm": 0.6111388861113889,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Rad": {
+            "t": 0.9448956481040572,
+            "p_welch": 0.34587737415391584,
+            "p_perm": 0.34556544345565443,
+            "bonf_sig": false,
+            "five_sigma": false
+          }
+        },
+        "S2_over_ln_chi": {
+          "raw_mean": {
+            "minkowski": 0.944978751265486,
+            "matter": 0.9225819804219355,
+            "radiation": 0.8660774576713836
+          },
+          "resid_mean": {
+            "minkowski": 0.03388128495299438,
+            "matter": 0.010950110731020842,
+            "radiation": -0.04483139568401771
+          },
+          "corr_n1": 1.0004540971445296e-15,
+          "corr_n2": 5.758496327233857e-16,
+          "mono_raw": true,
+          "mono_resid": true,
+          "Rad-Mink": {
+            "t": -1.3260495478818795,
+            "p_welch": 0.18635322635054427,
+            "p_perm": 0.17988201179882013,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Mink": {
+            "t": -0.36510671622105706,
+            "p_welch": 0.7154234849374843,
+            "p_perm": 0.7138286171382862,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Rad": {
+            "t": 0.9038303634271457,
+            "p_welch": 0.36719711165177304,
+            "p_perm": 0.36566343365663434,
+            "bonf_sig": false,
+            "five_sigma": false
+          }
+        }
+      },
+      "1": {
+        "S1_over_ln_chi": {
+          "raw_mean": {
+            "minkowski": 2.3075454022523383,
+            "matter": 2.306694801762308,
+            "radiation": 2.196562758249384
+          },
+          "resid_mean": {
+            "minkowski": 0.038757563516215975,
+            "matter": 0.031046000940152106,
+            "radiation": -0.06980356445637363
+          },
+          "corr_n1": -1.976418947272485e-17,
+          "corr_n2": -7.105861143156935e-17,
+          "mono_raw": true,
+          "mono_resid": true,
+          "Rad-Mink": {
+            "t": -1.4122819065109031,
+            "p_welch": 0.15945560574820322,
+            "p_perm": 0.1658834116588341,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Mink": {
+            "t": -0.09140511099437097,
+            "p_welch": 0.9272636814515177,
+            "p_perm": 0.928907109289071,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Rad": {
+            "t": 1.253812992338296,
+            "p_welch": 0.2114398658452385,
+            "p_perm": 0.21647835216478353,
+            "bonf_sig": false,
+            "five_sigma": false
+          }
+        },
+        "S2_over_ln_chi": {
+          "raw_mean": {
+            "minkowski": 1.8307471837773568,
+            "matter": 1.807881902603359,
+            "radiation": 1.7294521857316365
+          },
+          "resid_mean": {
+            "minkowski": 0.04271099178356787,
+            "matter": 0.01370608931622414,
+            "radiation": -0.056417081099795256
+          },
+          "corr_n1": 4.249438344925989e-16,
+          "corr_n2": 2.4767178875680473e-16,
+          "mono_raw": true,
+          "mono_resid": true,
+          "Rad-Mink": {
+            "t": -1.4091409734701419,
+            "p_welch": 0.16039460054994847,
+            "p_perm": 0.16718328167183283,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Mink": {
+            "t": -0.37701108172157566,
+            "p_welch": 0.7065698809661463,
+            "p_perm": 0.700929907009299,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Rad": {
+            "t": 0.9719087188270477,
+            "p_welch": 0.33232290748484505,
+            "p_perm": 0.3307669233076692,
+            "bonf_sig": false,
+            "five_sigma": false
+          }
+        }
+      },
+      "2": {
+        "S1_over_ln_chi": {
+          "raw_mean": {
+            "minkowski": 3.3583101179053627,
+            "matter": 3.3123988687386894,
+            "radiation": 3.2286479529627705
+          },
+          "resid_mean": {
+            "minkowski": 0.05905563732447407,
+            "matter": 0.010681709640453077,
+            "radiation": -0.06973734696493765
+          },
+          "corr_n1": 8.254653557932918e-16,
+          "corr_n2": 7.254451400791942e-16,
+          "mono_raw": true,
+          "mono_resid": true,
+          "Rad-Mink": {
+            "t": -1.9561784639947895,
+            "p_welch": 0.051852422080207454,
+            "p_perm": 0.05549445055494451,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Mink": {
+            "t": -0.7223372518468236,
+            "p_welch": 0.4709433785409757,
+            "p_perm": 0.47065293470652936,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Rad": {
+            "t": 1.1805330551835236,
+            "p_welch": 0.23920598608312404,
+            "p_perm": 0.23897610238976102,
+            "bonf_sig": false,
+            "five_sigma": false
+          }
+        },
+        "S2_over_ln_chi": {
+          "raw_mean": {
+            "minkowski": 2.9052171720613074,
+            "matter": 2.849197477797453,
+            "radiation": 2.7715570039840576
+          },
+          "resid_mean": {
+            "minkowski": 0.06376187502290141,
+            "matter": 0.0052605474527443906,
+            "radiation": -0.06902242247565472
+          },
+          "corr_n1": 2.1728375162280074e-16,
+          "corr_n2": 1.6027930920071937e-16,
+          "mono_raw": true,
+          "mono_resid": true,
+          "Rad-Mink": {
+            "t": -2.275112149316417,
+            "p_welch": 0.023970400410697142,
+            "p_perm": 0.022297770222977704,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Mink": {
+            "t": -0.9691513941561554,
+            "p_welch": 0.33365785529116854,
+            "p_perm": 0.3324667533246675,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Rad": {
+            "t": 1.2274141216636276,
+            "p_welch": 0.2211303971646055,
+            "p_perm": 0.22517748225177484,
+            "bonf_sig": false,
+            "five_sigma": false
+          }
+        }
+      },
+      "4": {
+        "S1_over_ln_chi": {
+          "raw_mean": {
+            "minkowski": 3.9352877875545347,
+            "matter": 3.9943323900249585,
+            "radiation": 3.852425760212624
+          },
+          "resid_mean": {
+            "minkowski": 0.00872197187520548,
+            "matter": 0.06413708863468237,
+            "radiation": -0.07285906050989978
+          },
+          "corr_n1": 5.573194847685581e-16,
+          "corr_n2": 4.545153956874428e-16,
+          "mono_raw": false,
+          "mono_resid": false,
+          "Rad-Mink": {
+            "t": -0.9049347116354107,
+            "p_welch": 0.36661998952337504,
+            "p_perm": 0.36436356364363565,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Mink": {
+            "t": 0.6623265935015515,
+            "p_welch": 0.5085321261069304,
+            "p_perm": 0.5132486751324867,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Rad": {
+            "t": 1.5218934424643928,
+            "p_welch": 0.12966203595523887,
+            "p_perm": 0.13338666133386662,
+            "bonf_sig": false,
+            "five_sigma": false
+          }
+        },
+        "S2_over_ln_chi": {
+          "raw_mean": {
+            "minkowski": 3.6577448453799843,
+            "matter": 3.710583437555251,
+            "radiation": 3.5653430477697077
+          },
+          "resid_mean": {
+            "minkowski": 0.01425757814048055,
+            "matter": 0.06213598915488026,
+            "radiation": -0.0763935672953739
+          },
+          "corr_n1": 6.160551918929313e-16,
+          "corr_n2": 4.598661528468365e-16,
+          "mono_raw": false,
+          "mono_resid": false,
+          "Rad-Mink": {
+            "t": -1.1678579374806048,
+            "p_welch": 0.24429084795731737,
+            "p_perm": 0.24987501249875013,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Mink": {
+            "t": 0.6683482283711466,
+            "p_welch": 0.5046902264528812,
+            "p_perm": 0.5057494250574942,
+            "bonf_sig": false,
+            "five_sigma": false
+          },
+          "Mat-Rad": {
+            "t": 1.8044786212760275,
+            "p_welch": 0.07271082605455793,
+            "p_perm": 0.071992800719928,
+            "bonf_sig": false,
+            "five_sigma": false
+          }
+        }
+      }
+    }
+  },
+  "N16_high_power_M400": {
+    "N_sub": 16,
+    "N_bdry": 8,
+    "M": 400,
+    "min_cut": {
+      "raw_mean": {
+        "minkowski": 6.23,
+        "matter": 6.1925,
+        "radiation": 5.9475
+      },
+      "resid_mean": {
+        "minkowski": 0.09294007393042043,
+        "matter": 0.07783609365794421,
+        "radiation": -0.17077616758843064
+      },
+      "corr_n1": -1.1102411601644371e-15,
+      "corr_n2": -6.709200851725515e-16,
+      "mono_raw": true,
+      "mono_resid": true,
+      "Rad-Mink": {
+        "t": -2.7274945892297353,
+        "p_welch": 0.006522614755365409,
+        "p_perm": 0.005499450054994501,
+        "bonf_sig": false,
+        "five_sigma": false
+      },
+      "Mat-Mink": {
+        "t": -0.15054511485990266,
+        "p_welch": 0.8803726050240639,
+        "p_perm": 0.8768123187681232,
+        "bonf_sig": false,
+        "five_sigma": false
+      },
+      "Mat-Rad": {
+        "t": 2.563367102910297,
+        "p_welch": 0.01054948915920977,
+        "p_perm": 0.0100989901009899,
+        "bonf_sig": false,
+        "five_sigma": false
+      }
+    },
+    "chi2_S1": {
+      "raw_mean": {
+        "minkowski": 1.3345983412501032,
+        "matter": 1.3090028944077434,
+        "radiation": 1.2855382234743848
+      },
+      "resid_mean": {
+        "minkowski": 0.023895014021216136,
+        "matter": -8.488546698510624e-05,
+        "radiation": -0.023810128554240046
+      },
+      "corr_n1": -6.044101585187028e-16,
+      "corr_n2": -2.7861254181107233e-16,
+      "mono_raw": true,
+      "mono_resid": true,
+      "Rad-Mink": {
+        "t": -1.6243869656457286,
+        "p_welch": 0.10468842857813325,
+        "p_perm": 0.0983901609839016,
+        "bonf_sig": false,
+        "five_sigma": false
+      },
+      "Mat-Mink": {
+        "t": -0.8200737753067985,
+        "p_welch": 0.4124192511204965,
+        "p_perm": 0.41215878412158785,
+        "bonf_sig": false,
+        "five_sigma": false
+      },
+      "Mat-Rad": {
+        "t": 0.8227978872943117,
+        "p_welch": 0.4108687554434751,
+        "p_perm": 0.39966003399660033,
+        "bonf_sig": false,
+        "five_sigma": false
+      }
+    },
+    "chi2_S2": {
+      "raw_mean": {
+        "minkowski": 0.9736598778698725,
+        "matter": 0.9528442074513757,
+        "radiation": 0.9348833660435958
+      },
+      "resid_mean": {
+        "minkowski": 0.01884408437633878,
+        "matter": -0.00030741406692553206,
+        "radiation": -0.018536670309420335
+      },
+      "corr_n1": -3.7307668859430114e-16,
+      "corr_n2": -8.891686317710213e-17,
+      "mono_raw": true,
+      "mono_resid": true,
+      "Rad-Mink": {
+        "t": -1.3684554312554666,
+        "p_welch": 0.17155549876743062,
+        "p_perm": 0.17368263173682633,
+        "bonf_sig": false,
+        "five_sigma": false
+      },
+      "Mat-Mink": {
+        "t": -0.697899110816902,
+        "p_welch": 0.4854438520506754,
+        "p_perm": 0.48785121487851213,
+        "bonf_sig": false,
+        "five_sigma": false
+      },
+      "Mat-Rad": {
+        "t": 0.6798279663654251,
+        "p_welch": 0.4968105722934416,
+        "p_perm": 0.49635036496350365,
+        "bonf_sig": false,
+        "five_sigma": false
+      }
+    }
+  }
+}

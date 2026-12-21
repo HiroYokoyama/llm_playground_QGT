@@ -1,0 +1,6 @@
+INIT minkowski N=5000 M=40 tau=2.40 H0=0.35 T_eta=1.2000 a_range=[1.0000,1.0000] vol_ratio=1.00 already_done=0
+  [minkowski N=5000] m=10/40 (ran 10, 136.0s, 13.60s/real, ETA 408.1s)
+  [minkowski N=5000] m=20/40 (ran 20, 277.8s, 13.89s/real, ETA 277.8s)
+  [minkowski N=5000] m=30/40 (ran 30, 405.2s, 13.51s/real, ETA 135.1s)
+  [minkowski N=5000] m=40/40 (ran 40, 550.9s, 13.77s/real, ETA 0.0s)
+DONE minkowski N=5000: 40 realizations in /working_dir/c_88a3853206309dcd/ckpt_minkowski_N5000.jsonl

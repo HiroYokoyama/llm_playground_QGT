@@ -1,0 +1,635 @@
+{
+  "metadata": {
+    "wave": 23,
+    "agent": 10,
+    "title": "ICSF-HTN Wave 22-23 Master Cross-Bridge Consistency & Monograph v10 Readiness Audit",
+    "generated_local_time": "2026-12-21T19:33:00+09:00",
+    "source_policy": "Pure local Python (numpy/scipy); inputs strictly from finalized Wave 22 summary.",
+    "recommended_branch": "Branch A (UV-Minimal Starobinsky alpha = 1)",
+    "epistemic_verdict": "PARTIAL",
+    "verdict_rationale": "Core geometry (W22-A1), exact TN remnant bound (W22-A7), and Fisher pivot (W22-A9) are strongly PASS; 1-loop FRG cleanly resolves the alpha fork in favor of Branch A (alpha=1) while falsifying 1-loop alpha=2/3 (W22-A6). However, 1 hard systematic FAIL (G9: W22-A8 high-spin 3-sigma fluid floor) and 4 CONDITIONAL gates (G4 O(h) in u_phys, G6 spacelike pole/Hankel, G10 a=0.98-0.99 trials calibration, G11 Mat-Rad statistical power) preclude an unconditional PASS for Monograph v10 without explicit scoping."
+  },
+  "w22_inputs": {
+    "W22-A1": {
+      "status": "PASS",
+      "q_sym_z_raw": 19.07,
+      "q_sym_z_joint": 14.83,
+      "n_samples": 5000,
+      "null_max_abs_t_joint": 0.88,
+      "null_spacetimes": [
+        "dS4",
+        "Rad-FLRW",
+        "Mat-FLRW"
+      ]
+    },
+    "W22-A2": {
+      "status": "PARTIAL",
+      "n_noise": 2500,
+      "neff_pr_underest_factor_range": [
+        2.0,
+        6.0
+      ],
+      "beta_trials": 1.0,
+      "a095_pass_fraction": "5/6",
+      "a095_threshold": 0.25,
+      "a098_099_range": [
+        0.161,
+        0.255
+      ]
+    },
+    "W22-A3": {
+      "status": "PARTIAL",
+      "abs_a_J_max": 0.945,
+      "optical_theorem_residual": 3.3e-16,
+      "g4_pppp_cs_violation_pct": 0.38,
+      "lorentzian_G_spacelike_pole": true,
+      "planck_G_hol_breaks_hankel": true
+    },
+    "W22-A4": {
+      "status": "PARTIAL",
+      "ld80_float128_parity": 1e-16,
+      "int_all_B_u_Nv1600": 9.915e-08,
+      "bs_h_digits_range": [
+        5.5,
+        7.1
+      ],
+      "hidden_Oh_in_u_phys": true
+    },
+    "W22-A5": {
+      "status": "PARTIAL",
+      "frac15_frac25_null_pure_N": [
+        8000,
+        12000,
+        16000
+      ],
+      "core35_equator_trap_sigma": 17.0,
+      "mat_rad_underpowered_M": [
+        50,
+        16,
+        6
+      ]
+    },
+    "W22-A6": {
+      "status": "FAIL",
+      "alpha_frg_min": 0.922,
+      "alpha_frg_max": 1.152,
+      "n_gauges": 3,
+      "alpha_starobinsky": 1.0,
+      "alpha_discrete_hyp": 0.6666666666666666
+    },
+    "W22-A7": {
+      "status": "PASS",
+      "tn_N": 4,
+      "tn_chi": 4,
+      "p_crit": 0.10187,
+      "T2_omega_peak": 7.16e-06,
+      "T2_avg_E": 0.0199,
+      "remnant_1MP_val": 0.05915,
+      "previous_status": "FAIL"
+    },
+    "W22-A8": {
+      "status": "PARTIAL",
+      "tail_bias_eliminated_pct": 19.0,
+      "kerr_residual_pct_range": [
+        0.085,
+        0.276
+      ],
+      "kerr_pass_fraction": "5/6",
+      "high_spin_a_min": 0.7,
+      "high_spin_ell_min": 0.9,
+      "high_spin_floor_sigma": 3.0
+    },
+    "W22-A9": {
+      "status": "PARTIAL",
+      "cond_before": 199.0,
+      "cond_after_range": [
+        1.04,
+        4.65
+      ],
+      "delta_bg_before": 99.0,
+      "delta_bg_after": 1.0,
+      "jacobian_invariance": 8.88e-16
+    },
+    "W22-A10_baseline": {
+      "status": "PARTIAL",
+      "core_chi2_per_dof": 0.671,
+      "core_dof": 4,
+      "core_chi2": 2.684,
+      "core_p_reported": 0.6122,
+      "gates_pass": 10,
+      "gates_conditional": 2,
+      "gates_fail": 0,
+      "maturity_baseline": 0.831
+    }
+  },
+  "frg_alpha_fork_W22_A6": {
+    "alpha_mid": 1.037,
+    "half_width_1sigma_cons": 0.115,
+    "sigma_uniform_gauge": 0.0664,
+    "branch_A_alpha1": {
+      "delta_from_mid": 0.037,
+      "inside_gauge_band": true,
+      "z_half_width": 0.3217,
+      "chi2_half_width": 0.1035,
+      "z_uniform": 0.5573,
+      "chi2_uniform": 0.3105
+    },
+    "branch_B_alpha23": {
+      "delta_from_mid": 0.3703,
+      "delta_from_lower_edge": 0.2553,
+      "inside_gauge_band": false,
+      "z_half_width": 3.2203,
+      "chi2_half_width": 10.3703,
+      "z_uniform": 5.5777,
+      "chi2_uniform": 31.1108,
+      "z_from_edge_uniform": 3.8457
+    }
+  },
+  "cross_bridge_chi2": {
+    "W22_A10_pre_final_baseline": {
+      "chi2": 2.684,
+      "dof": 4,
+      "chi2_per_dof": 0.671,
+      "p_value": 0.6120172963713568,
+      "ln_p": -0.49099473482447425
+    },
+    "W22_A1_null_leakage_worst_case": {
+      "chi2": 2.3232,
+      "dof": 3,
+      "chi2_per_dof": 0.7744,
+      "p_value": 0.5080909786068823,
+      "ln_p": -0.6770947556928362
+    },
+    "Branch_A_clean_core_cons": {
+      "chi2": 5.1107,
+      "dof": 8,
+      "chi2_per_dof": 0.6388,
+      "p_value": 0.7456815103245443,
+      "ln_p": -0.293456699798736
+    },
+    "Branch_A_clean_core_unif": {
+      "chi2": 5.3177,
+      "dof": 8,
+      "chi2_per_dof": 0.6647,
+      "p_value": 0.723142654240963,
+      "ln_p": -0.32414876751583777
+    },
+    "Branch_B_1loop_clean_core_cons": {
+      "chi2": 15.3775,
+      "dof": 8,
+      "chi2_per_dof": 1.9222,
+      "p_value": 0.05220770366607771,
+      "ln_p": -2.952525215172455
+    },
+    "Branch_B_1loop_clean_core_unif": {
+      "chi2": 36.118,
+      "dof": 8,
+      "chi2_per_dof": 4.5148,
+      "p_value": 1.6707885976029938e-05,
+      "ln_p": -10.999629735866042
+    },
+    "Branch_A_full_unmasked_cons": {
+      "chi2": 14.1107,
+      "dof": 9,
+      "chi2_per_dof": 1.5679,
+      "p_value": 0.11844154497814274,
+      "ln_p": -2.133335731438833
+    },
+    "Branch_B_1loop_full_unmasked_cons": {
+      "chi2": 24.3775,
+      "dof": 9,
+      "chi2_per_dof": 2.7086,
+      "p_value": 0.0037427449097641604,
+      "ln_p": -5.58793600366086
+    },
+    "Branch_B_axiom_full_unmasked": {
+      "chi2": 14.0072,
+      "dof": 8,
+      "chi2_per_dof": 1.7509,
+      "p_value": 0.08157794385586464,
+      "ln_p": -2.506196349432604
+    }
+  },
+  "meta_analysis": {
+    "W22_A1_Qsym_joint_alone": {
+      "z": 14.83,
+      "log10_p_two_sided": -49.028
+    },
+    "W22_A1_trials_penalty_sensitivity_beta1": {
+      "M_1x": {
+        "multiplier": 1.0,
+        "z_joint_penalized": 14.83,
+        "log10_p_two_sided": -49.028
+      },
+      "M_2x": {
+        "multiplier": 2.0,
+        "z_joint_penalized": 14.7834,
+        "log10_p_two_sided": -48.727
+      },
+      "M_4x": {
+        "multiplier": 4.0,
+        "z_joint_penalized": 14.7366,
+        "log10_p_two_sided": -48.426
+      },
+      "M_6x": {
+        "multiplier": 6.0,
+        "z_joint_penalized": 14.7092,
+        "log10_p_two_sided": -48.25
+      }
+    },
+    "stouffer_two_channel_A1_plus_A6_cons": {
+      "Branch_A": {
+        "k": 2,
+        "z_stouffer": 10.258917313488787,
+        "ln_p_one_sided": -55.87906388553909,
+        "log10_p_one_sided": -24.267969099408905,
+        "p_one_sided": 5.395490107308034e-25
+      },
+      "Branch_B_1loop": {
+        "k": 2,
+        "z_stouffer": 8.209297597541461,
+        "ln_p_one_sided": -36.73481392590281,
+        "log10_p_one_sided": -15.95372698176232,
+        "p_one_sided": 1.1124308346249545e-16
+      }
+    },
+    "stouffer_three_channel_A1_plus_A6_plus_A8_cons": {
+      "Branch_A": {
+        "k": 3,
+        "z_stouffer": 6.64432010291497,
+        "ln_p_one_sided": -24.9076885958658,
+        "log10_p_one_sided": -10.81727171414907,
+        "p_one_sided": 1.523099536108561e-11
+      },
+      "Branch_B_1loop": {
+        "k": 3,
+        "z_stouffer": 4.970812612641922,
+        "ln_p_one_sided": -14.914029873333677,
+        "log10_p_one_sided": -6.477080876929069,
+        "p_one_sided": 3.333643258736192e-07
+      }
+    },
+    "fisher_GOF_clean_core_cons": {
+      "Branch_A": {
+        "k": 3,
+        "fisher_chi2": 2.917739440347848,
+        "dof": 6,
+        "ln_p": -0.1995511011621215,
+        "log10_p": -0.08666394209242693,
+        "p": 0.819098362865204
+      },
+      "Branch_B_1loop": {
+        "k": 3,
+        "fisher_chi2": 15.65708659141031,
+        "dof": 6,
+        "ln_p": -4.152962164578374,
+        "log10_p": -1.8036085516293718,
+        "p": 0.015717788782303004
+      }
+    },
+    "fisher_GOF_full_unmasked_cons": {
+      "Branch_A": {
+        "k": 4,
+        "fisher_chi2": 14.746897522248657,
+        "dof": 8,
+        "ln_p": -2.7448522492800027,
+        "log10_p": -1.192074185502034,
+        "p": 0.06425779437853983
+      },
+      "Branch_B_1loop": {
+        "k": 4,
+        "fisher_chi2": 27.48624467331112,
+        "dof": 8,
+        "ln_p": -7.44822867700031,
+        "log10_p": -3.2347246143747923,
+        "p": 0.0005824724457945169
+      }
+    }
+  },
+  "gates_12": [
+    {
+      "id": "G1",
+      "bridge": "B1: Discrete Curvature",
+      "criterion": "Quadrupolar Weyl triplet Q_sym detection (N=5000)",
+      "evidence": "W22-A1: +19.07s raw / +14.83s joint",
+      "pre_W22_A10": "PASS",
+      "branch_A": "PASS",
+      "branch_B_1loop": "PASS",
+      "branch_B_axiom": "PASS"
+    },
+    {
+      "id": "G2",
+      "bridge": "B1: Discrete Curvature",
+      "criterion": "Zero cosmological/dS4 null leakage (dS4, Rad/Mat-FLRW)",
+      "evidence": "W22-A1: max |t_joint| = 0.88",
+      "pre_W22_A10": "PASS",
+      "branch_A": "PASS",
+      "branch_B_1loop": "PASS",
+      "branch_B_axiom": "PASS"
+    },
+    {
+      "id": "G3",
+      "bridge": "B2: RG / UV Completion",
+      "criterion": "4D Litim-FRG 1-loop Weyl mixing consistency (3 gauges)",
+      "evidence": "W22-A6: alpha_FRG in [0.922, 1.152]",
+      "pre_W22_A10": "PASS",
+      "branch_A": "PASS",
+      "branch_B_1loop": "FAIL",
+      "branch_B_axiom": "CONDITIONAL"
+    },
+    {
+      "id": "G4",
+      "bridge": "B2: RG / UV Completion",
+      "criterion": "Precision parity & continuum BS(h) convergence",
+      "evidence": "W22-A4: parity 1e-16, B_u=9.915e-8, 5.5-7.1 digits, O(h) in u_phys",
+      "pre_W22_A10": "PASS",
+      "branch_A": "CONDITIONAL",
+      "branch_B_1loop": "CONDITIONAL",
+      "branch_B_axiom": "CONDITIONAL"
+    },
+    {
+      "id": "G5",
+      "bridge": "B3: Unitarity & Analyticity",
+      "criterion": "Partial-wave unitarity, optical theorem & CS positivity",
+      "evidence": "W22-A3: |a_J|<=0.945, OT=3.3e-16, g_{4,++++} CS=0.38%",
+      "pre_W22_A10": "PASS",
+      "branch_A": "PASS",
+      "branch_B_1loop": "PASS",
+      "branch_B_axiom": "PASS"
+    },
+    {
+      "id": "G6",
+      "bridge": "B3: Unitarity & Analyticity",
+      "criterion": "Lorentzian dispersion (no spacelike pole) & Hankel positivity",
+      "evidence": "W22-A3: naive G(s) pole & Planck G_hol breaks Hankel",
+      "pre_W22_A10": "CONDITIONAL",
+      "branch_A": "CONDITIONAL",
+      "branch_B_1loop": "CONDITIONAL",
+      "branch_B_axiom": "CONDITIONAL"
+    },
+    {
+      "id": "G7",
+      "bridge": "B4: BH / TN Remnant",
+      "criterion": "Exact N=4,chi=4 TN 1 M_P remnant bound (< p_crit=0.10187)",
+      "evidence": "W22-A7: 0.05915 < 0.10187 (REVERSED from FAIL)",
+      "pre_W22_A10": "PASS",
+      "branch_A": "PASS",
+      "branch_B_1loop": "PASS",
+      "branch_B_axiom": "PASS"
+    },
+    {
+      "id": "G8",
+      "bridge": "B4: BH / TN Remnant",
+      "criterion": "Rotating Kerr SN TD-PDE accuracy (vacuum/moderate spin)",
+      "evidence": "W22-A8: 0.085-0.276% on 5/6 Kerr, -19% tail bias",
+      "pre_W22_A10": "PASS",
+      "branch_A": "PASS",
+      "branch_B_1loop": "PASS",
+      "branch_B_axiom": "PASS"
+    },
+    {
+      "id": "G9",
+      "bridge": "B5: High-Spin & Trials",
+      "criterion": "High-spin (a>=0.70, ell>=0.90) template systematic floor",
+      "evidence": "W22-A8: 3.0 sigma non-vacuum fluid floor",
+      "pre_W22_A10": "PASS",
+      "branch_A": "FAIL",
+      "branch_B_1loop": "FAIL",
+      "branch_B_axiom": "FAIL"
+    },
+    {
+      "id": "G10",
+      "bridge": "B5: High-Spin & Trials",
+      "criterion": "Empirical N_noise=2500 trials calibration (beta=1)",
+      "evidence": "W22-A2: 2x-6x N_eff^PR bias; a=0.95 5/6, a=0.98-0.99 0.161-0.255",
+      "pre_W22_A10": "CONDITIONAL",
+      "branch_A": "CONDITIONAL",
+      "branch_B_1loop": "CONDITIONAL",
+      "branch_B_axiom": "CONDITIONAL"
+    },
+    {
+      "id": "G11",
+      "bridge": "B6: Cosmology & Fisher",
+      "criterion": "Null-pure cosmological masks & Mat-Rad power",
+      "evidence": "W22-A5: frac15/25 null-pure, core35 +17s trap, Mat-Rad low power",
+      "pre_W22_A10": "PASS",
+      "branch_A": "CONDITIONAL",
+      "branch_B_1loop": "CONDITIONAL",
+      "branch_B_axiom": "CONDITIONAL"
+    },
+    {
+      "id": "G12",
+      "bridge": "B6: Cosmology & Fisher",
+      "criterion": "Fisher orthogonal pivot conditioning & Jacobian invariance",
+      "evidence": "W22-A9: cond 199->1.04-4.65, Delta_BG 99->1.00, J=8.88e-16",
+      "pre_W22_A10": "PASS",
+      "branch_A": "PASS",
+      "branch_B_1loop": "PASS",
+      "branch_B_axiom": "PASS"
+    }
+  ],
+  "gate_counts": {
+    "W22_A10_pre_final_reported": {
+      "PASS": 10,
+      "CONDITIONAL": 2,
+      "FAIL": 0
+    },
+    "Branch_A_starobinsky_alpha1": {
+      "PASS": 7,
+      "CONDITIONAL": 4,
+      "FAIL": 1
+    },
+    "Branch_B_discrete_alpha23_1loop": {
+      "PASS": 6,
+      "CONDITIONAL": 4,
+      "FAIL": 2
+    },
+    "Branch_B_discrete_alpha23_axiom": {
+      "PASS": 6,
+      "CONDITIONAL": 5,
+      "FAIL": 1
+    }
+  },
+  "occam_fork_ln_B10": [
+    {
+      "scenario": "Minimal: drop 1 binary discrete choice (|D_A|=3, |D_B|=6)",
+      "D_A": 3,
+      "D_B": 6,
+      "ln_D_A": 1.0986,
+      "ln_D_B": 1.7918,
+      "delta_occam_ln_B_over_A": 0.6931,
+      "ln_B10_A_6x_trials": 107.03,
+      "ln_B10_B_1loop_6x_trials": 101.2,
+      "ln_B10_B_axiom_6x_trials": 106.39,
+      "ln_B_AB_1loop_cons": 5.83,
+      "ln_B_AB_1loop_unif": 16.09,
+      "ln_B_AB_axiom": 0.64
+    },
+    {
+      "scenario": "Moderate: drop 1 ternary rational choice (|D_A|=4, |D_B|=12)",
+      "D_A": 4,
+      "D_B": 12,
+      "ln_D_A": 1.3863,
+      "ln_D_B": 2.4849,
+      "delta_occam_ln_B_over_A": 1.0986,
+      "ln_B10_A_6x_trials": 106.74,
+      "ln_B10_B_1loop_6x_trials": 100.51,
+      "ln_B10_B_axiom_6x_trials": 105.7,
+      "ln_B_AB_1loop_cons": 6.23,
+      "ln_B_AB_1loop_unif": 16.5,
+      "ln_B_AB_axiom": 1.05
+    },
+    {
+      "scenario": "Broad: drop compound discrete axiom (|D_A|=6, |D_B|=36)",
+      "D_A": 6,
+      "D_B": 36,
+      "ln_D_A": 1.7918,
+      "ln_D_B": 3.5835,
+      "delta_occam_ln_B_over_A": 1.7918,
+      "ln_B10_A_6x_trials": 106.34,
+      "ln_B10_B_1loop_6x_trials": 99.41,
+      "ln_B10_B_axiom_6x_trials": 104.6,
+      "ln_B_AB_1loop_cons": 6.93,
+      "ln_B_AB_1loop_unif": 17.19,
+      "ln_B_AB_axiom": 1.74
+    }
+  ],
+  "epistemic_maturity_M_v10": {
+    "rubric_primary": {
+      "PASS": 1.0,
+      "CONDITIONAL": 0.55,
+      "FAIL": 0.0
+    },
+    "rubric_alt_sensitivity": {
+      "PASS": 1.0,
+      "CONDITIONAL": 0.65,
+      "FAIL": 0.0
+    },
+    "results_primary": {
+      "branch_A": {
+        "per_bridge": {
+          "B1: Discrete Curvature": 1.0,
+          "B2: RG / UV Completion": 0.775,
+          "B3: Unitarity & Analyticity": 0.775,
+          "B4: BH / TN Remnant": 1.0,
+          "B5: High-Spin & Trials": 0.275,
+          "B6: Cosmology & Fisher": 0.775
+        },
+        "M_v10": 0.7667,
+        "delta_vs_W22_A10_0831": -0.0643
+      },
+      "branch_B_1loop": {
+        "per_bridge": {
+          "B1: Discrete Curvature": 1.0,
+          "B2: RG / UV Completion": 0.275,
+          "B3: Unitarity & Analyticity": 0.775,
+          "B4: BH / TN Remnant": 1.0,
+          "B5: High-Spin & Trials": 0.275,
+          "B6: Cosmology & Fisher": 0.775
+        },
+        "M_v10": 0.6833,
+        "delta_vs_W22_A10_0831": -0.1477
+      },
+      "branch_B_axiom": {
+        "per_bridge": {
+          "B1: Discrete Curvature": 1.0,
+          "B2: RG / UV Completion": 0.55,
+          "B3: Unitarity & Analyticity": 0.775,
+          "B4: BH / TN Remnant": 1.0,
+          "B5: High-Spin & Trials": 0.275,
+          "B6: Cosmology & Fisher": 0.775
+        },
+        "M_v10": 0.7292,
+        "delta_vs_W22_A10_0831": -0.1018
+      }
+    },
+    "results_alt_M_v10": {
+      "branch_A": 0.8,
+      "branch_B_1loop": 0.7167,
+      "branch_B_axiom": 0.7708
+    }
+  },
+  "open_problems_classification": {
+    "solved_in_W22": [
+      "Quadrupolar Weyl triplet Q_sym detection (+19.07s raw / +14.83s joint) & exact zero leakage (max |t_joint|=0.88) [W22-A1]",
+      "1 M_P black-hole remnant survival under exact N=4, chi=4 TN (0.05915 < p_crit=0.10187) [W22-A7]",
+      "19% tail bias eliminated in rotating SN TD-PDE (0.085-0.276% on 5/6 Kerr) [W22-A8]",
+      "Linearized Fisher collinearity (cond: 199 -> 1.04-4.65; Delta_BG: 99 -> 1.00; J=8.88e-16) [W22-A9]",
+      "Spin-0 partial-wave unitarity (|a_J|<=0.945, optical theorem 3.3e-16) & g_{4,++++} CS (0.38%) [W22-A3]",
+      "1-loop FRG resolution of alpha fork (alpha=1 inside [0.922,1.152]; 1-loop alpha=2/3 falsified) [W22-A6]"
+    ],
+    "engineering_limited": [
+      "Hidden O(h) error term in u_phys limiting BS(h) extrapolation beyond 5.5-7.1 digits [W22-A4]",
+      "Empirical noise/trials calibration for ultra-high spin a=0.98-0.99 (0.161-0.255 vs 0.25 target) under 2x-6x N_eff^PR bias [W22-A2]",
+      "Underpowered Mat-Rad transition discrimination at M=50,16,6 & equator-trap masking in core35 [W22-A5]",
+      "Nonlinear posterior propagation beyond the linearized Fisher orthogonal pivot [W22-A9]"
+    ],
+    "genuinely_open_theoretical": [
+      "Real spacelike pole in naive Lorentzian G(s) & Hankel positivity breaking in Planck-scale G_hol [W22-A3]",
+      "Non-vacuum fluid gravitational-wave templates to remove the 3-sigma systematic floor at a>=0.70, ell>=0.90 [W22-A8]",
+      "Non-perturbative discrete-geometry derivation if Branch B (alpha=2/3) is retained outside 1-loop FRG [W22-A6]"
+    ]
+  },
+  "latex_canonical_rows": [
+    {
+      "id": "W22-A1",
+      "observable": "$Q_{\\mathrm{sym}}$ joint (Schwarzschild, $N=5000$)",
+      "value": "$+14.83\\sigma$ ($+19.07\\sigma$ raw)",
+      "status": "PASS"
+    },
+    {
+      "id": "W22-A1",
+      "observable": "Null leakage ($\\mathrm{dS}_4$, Rad/Mat-FLRW)",
+      "value": "$\\max |t_{\\mathrm{joint}}| = 0.88$",
+      "status": "PASS"
+    },
+    {
+      "id": "W22-A2",
+      "observable": "Trials-calibrated pass rate ($a=0.95$ / $a=0.98$--$0.99$)",
+      "value": "5/6 ($\\ge 0.25$) / $0.161$--$0.255$",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "W22-A3",
+      "observable": "Unitarity $|a_J|$ / optical thm / $g_{4,++++}$ CS",
+      "value": "$\\le 0.945$ / $3.3\\times 10^{-16}$ / $0.38\\%$",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "W22-A4",
+      "observable": "Precision parity / $B_u$ ($N_v=1600$) / BS($h$)",
+      "value": "$10^{-16}$ / $9.915\\times 10^{-8}$ / $5.5$--$7.1$ digits",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "W22-A5",
+      "observable": "Null-pure masks / `core35` trap",
+      "value": "`frac15`/`25` pure ($8$--$16$k) / $+17\\sigma$ trap",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "W22-A6",
+      "observable": "4D Litim-FRG 1-loop $\\alpha_{\\mathrm{FRG}}$ (3 gauges)",
+      "value": "$[0.922, 1.152]$ ($\\alpha=1$ in band)",
+      "status": "FAIL ($\\alpha=2/3$)"
+    },
+    {
+      "id": "W22-A7",
+      "observable": "$1\\,M_P$ remnant ($N=4,\\chi=4$ TN, $p_{\\mathrm{crit}}=0.10187$)",
+      "value": "$0.05915 < 0.10187$ ($\\langle T_2\\rangle_E=1.99\\times 10^{-2}$)",
+      "status": "PASS"
+    },
+    {
+      "id": "W22-A8",
+      "observable": "Kerr SN TD-PDE residual / high-spin floor",
+      "value": "$0.085$--$0.276\\%$ (5/6) / $3.0\\sigma$ ($a\\ge 0.70$)",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "W22-A9",
+      "observable": "Fisher pivot $\\mathrm{cond}(C)$ / $\\Delta_{\\mathrm{BG}}$ / Jacobian",
+      "value": "$199\\to 1.04$--$4.65$ / $99\\to 1.00$ / $8.88\\times 10^{-16}$",
+      "status": "PARTIAL"
+    }
+  ]
+}

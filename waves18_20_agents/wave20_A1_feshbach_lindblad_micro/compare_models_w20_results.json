@@ -1,0 +1,937 @@
+{
+  "W19_max_T22_consistency_err": 0.00010034399840891384,
+  "floors": {
+    "unimodal": 0.0719,
+    "hierarchical": 0.0943
+  },
+  "models": {
+    "Model I (Full scrambling, lambda_L=1.0)": {
+      "rows": [
+        {
+          "a": 0.6,
+          "T_22": 0.4803,
+          "kappa_rad": 0.1622,
+          "Gamma_abs_over_Gamma_rad": 378.0970226941495,
+          "R_echo_HF": 0.0006620227688719722,
+          "R_echo_BR": 0.03559435327437337,
+          "sigma_phi_rad": 1.7950222062031715,
+          "V_BM": 0.0013240449574492708,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.7,
+          "T_22": 0.4778,
+          "kappa_rad": 0.161,
+          "Gamma_abs_over_Gamma_rad": 380.0753453327752,
+          "R_echo_HF": 0.0006592941838669572,
+          "R_echo_BR": 0.0354093249018941,
+          "sigma_phi_rad": 1.7949804663109972,
+          "V_BM": 0.0013185877945849124,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.8,
+          "T_22": 0.466,
+          "kappa_rad": 0.1556,
+          "Gamma_abs_over_Gamma_rad": 389.6995708154506,
+          "R_echo_HF": 0.0006459145626374529,
+          "R_echo_BR": 0.03453595670988576,
+          "sigma_phi_rad": 1.794807059250356,
+          "V_BM": 0.0012918285863167567,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.9,
+          "T_22": 0.4207,
+          "kappa_rad": 0.1356,
+          "Gamma_abs_over_Gamma_rad": 431.66151652008546,
+          "R_echo_HF": 0.0005933865015932213,
+          "R_echo_BR": 0.03118258550696706,
+          "sigma_phi_rad": 1.7941196241620863,
+          "V_BM": 0.0011867725853148667,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.95,
+          "T_22": 0.3461,
+          "kappa_rad": 0.1058,
+          "Gamma_abs_over_Gamma_rad": 524.7038428199942,
+          "R_echo_HF": 0.0005011139355384957,
+          "R_echo_BR": 0.02565843855361776,
+          "sigma_phi_rad": 1.7930408742221002,
+          "V_BM": 0.001002227619402426,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.99,
+          "T_22": 0.1191,
+          "kappa_rad": 0.0317,
+          "Gamma_abs_over_Gamma_rad": 1524.7691015952983,
+          "R_echo_HF": 0.00018466284991151317,
+          "R_echo_BR": 0.008835100070082438,
+          "sigma_phi_rad": 1.7899289794680158,
+          "V_BM": 0.00036932568722888447,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        }
+      ],
+      "extra": {
+        "lambda_L": 1.0
+      }
+    },
+    "Model I (Full scrambling, lambda_L=0.1)": {
+      "rows": [
+        {
+          "a": 0.6,
+          "T_22": 0.4803,
+          "kappa_rad": 0.1622,
+          "Gamma_abs_over_Gamma_rad": 37.809702269414956,
+          "R_echo_HF": 0.017724088726522112,
+          "R_echo_BR": 0.11124644404516247,
+          "sigma_phi_rad": 1.631886132487009,
+          "V_BM": 0.03543704514199031,
+          "status_HF": "FAIL",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.7,
+          "T_22": 0.4778,
+          "kappa_rad": 0.161,
+          "Gamma_abs_over_Gamma_rad": 38.00753453327752,
+          "R_echo_HF": 0.017649182481594684,
+          "R_echo_BR": 0.11067481937889179,
+          "sigma_phi_rad": 1.6314667774037594,
+          "V_BM": 0.035287373170794306,
+          "status_HF": "FAIL",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.8,
+          "T_22": 0.466,
+          "kappa_rad": 0.1556,
+          "Gamma_abs_over_Gamma_rad": 38.96995708154507,
+          "R_echo_HF": 0.017285077787082843,
+          "R_echo_BR": 0.10797572216395726,
+          "sigma_phi_rad": 1.629711676251232,
+          "V_BM": 0.03455982999848621,
+          "status_HF": "FAIL",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.9,
+          "T_22": 0.4207,
+          "kappa_rad": 0.1356,
+          "Gamma_abs_over_Gamma_rad": 43.16615165200855,
+          "R_echo_HF": 0.01585639149031005,
+          "R_echo_BR": 0.09759812545186936,
+          "sigma_phi_rad": 1.6227560074527372,
+          "V_BM": 0.031704811593574786,
+          "status_HF": "FAIL",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.95,
+          "T_22": 0.3461,
+          "kappa_rad": 0.1058,
+          "Gamma_abs_over_Gamma_rad": 52.470384281999415,
+          "R_echo_HF": 0.013363700919760406,
+          "R_echo_BR": 0.0804533527005487,
+          "sigma_phi_rad": 1.6117734438480038,
+          "V_BM": 0.026722629485144273,
+          "status_HF": "FAIL",
+          "status_BR": "PASS (uni only)"
+        },
+        {
+          "a": 0.99,
+          "T_22": 0.1191,
+          "kappa_rad": 0.0317,
+          "Gamma_abs_over_Gamma_rad": 152.47691015952984,
+          "R_echo_HF": 0.004900652864539468,
+          "R_echo_BR": 0.027857000828242943,
+          "sigma_phi_rad": 1.5797215065287025,
+          "V_BM": 0.009801070342667872,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        }
+      ],
+      "extra": {
+        "lambda_L": 0.1
+      }
+    },
+    "Model IIa (Bare H0 FGR doorway, M_eff=1)": {
+      "rows": [
+        {
+          "a": 0.6,
+          "T_22": 0.4803,
+          "kappa_rad": 0.1622,
+          "Gamma_abs_over_Gamma_rad": 282.8292982709614,
+          "R_echo_HF": 0.001016450323159413,
+          "R_echo_BR": 0.041136532541490654,
+          "sigma_phi_rad": 1.7887213580697643,
+          "V_BM": 0.0020328985459864748,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.7,
+          "T_22": 0.4778,
+          "kappa_rad": 0.161,
+          "Gamma_abs_over_Gamma_rad": 284.3091501874064,
+          "R_echo_HF": 0.0010122560011825985,
+          "R_echo_BR": 0.04092278883070232,
+          "sigma_phi_rad": 1.788665503904671,
+          "V_BM": 0.0020245099279263762,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.8,
+          "T_22": 0.466,
+          "kappa_rad": 0.1556,
+          "Gamma_abs_over_Gamma_rad": 291.50839476296727,
+          "R_echo_HF": 0.000991697177160065,
+          "R_echo_BR": 0.03991386564395033,
+          "sigma_phi_rad": 1.7884333884536836,
+          "V_BM": 0.001983392403726509,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.9,
+          "T_22": 0.4207,
+          "kappa_rad": 0.1356,
+          "Gamma_abs_over_Gamma_rad": 322.89734242819765,
+          "R_echo_HF": 0.0009109861270326344,
+          "R_echo_BR": 0.036039815887773295,
+          "sigma_phi_rad": 1.7875131971110094,
+          "V_BM": 0.0018219707420195413,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.95,
+          "T_22": 0.3461,
+          "kappa_rad": 0.1058,
+          "Gamma_abs_over_Gamma_rad": 392.49613394840435,
+          "R_echo_HF": 0.0007692508734576109,
+          "R_echo_BR": 0.02965722859789208,
+          "sigma_phi_rad": 1.7860687347759614,
+          "V_BM": 0.0015385008365121113,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.99,
+          "T_22": 0.1191,
+          "kappa_rad": 0.0317,
+          "Gamma_abs_over_Gamma_rad": 1140.5786058735748,
+          "R_echo_HF": 0.00028340232294983824,
+          "R_echo_BR": 0.010214167375026133,
+          "sigma_phi_rad": 1.7818991368960566,
+          "V_BM": 0.0005668046003757013,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        }
+      ],
+      "extra": {
+        "M_eff": 1,
+        "Gamma_down_per_mode_over_Delta": 135.84291195954276
+      }
+    },
+    "Model IIa (Bare H0 FGR doorway, M_eff=5)": {
+      "rows": [
+        {
+          "a": 0.6,
+          "T_22": 0.4803,
+          "kappa_rad": 0.1622,
+          "Gamma_abs_over_Gamma_rad": 1414.146491354807,
+          "R_echo_HF": 9.287835913949499e-05,
+          "R_echo_BR": 0.01842279815359803,
+          "sigma_phi_rad": 1.8087688269531623,
+          "V_BM": 0.00018575671667658017,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.7,
+          "T_22": 0.4778,
+          "kappa_rad": 0.161,
+          "Gamma_abs_over_Gamma_rad": 1421.545750937032,
+          "R_echo_HF": 9.249656099314205e-05,
+          "R_echo_BR": 0.018326939716852335,
+          "sigma_phi_rad": 1.8087576933754634,
+          "V_BM": 0.00018499312040355442,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.8,
+          "T_22": 0.466,
+          "kappa_rad": 0.1556,
+          "Gamma_abs_over_Gamma_rad": 1457.5419738148364,
+          "R_echo_HF": 9.062278088756429e-05,
+          "R_echo_BR": 0.017874483136640706,
+          "sigma_phi_rad": 1.8087114704854876,
+          "V_BM": 0.0001812455602866515,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.9,
+          "T_22": 0.4207,
+          "kappa_rad": 0.1356,
+          "Gamma_abs_over_Gamma_rad": 1614.4867121409884,
+          "R_echo_HF": 8.326587311025709e-05,
+          "R_echo_BR": 0.01613743704154119,
+          "sigma_phi_rad": 1.8085282397602553,
+          "V_BM": 0.00016653174506591536,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.95,
+          "T_22": 0.3461,
+          "kappa_rad": 0.1058,
+          "Gamma_abs_over_Gamma_rad": 1962.480669742022,
+          "R_echo_HF": 7.033340245527233e-05,
+          "R_echo_BR": 0.013276618760553251,
+          "sigma_phi_rad": 1.808240914072798,
+          "V_BM": 0.00014066680421469588,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.99,
+          "T_22": 0.1191,
+          "kappa_rad": 0.0317,
+          "Gamma_abs_over_Gamma_rad": 5702.893029367874,
+          "R_echo_HF": 2.5932717598728332e-05,
+          "R_echo_BR": 0.004569515919210716,
+          "sigma_phi_rad": 1.8074132849506528,
+          "V_BM": 5.186543516257686e-05,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        }
+      ],
+      "extra": {
+        "M_eff": 5,
+        "Gamma_down_per_mode_over_Delta": 135.84291195954276
+      }
+    },
+    "Model IIa (Bare H0 FGR doorway, M_eff=10)": {
+      "rows": [
+        {
+          "a": 0.6,
+          "T_22": 0.4803,
+          "kappa_rad": 0.1622,
+          "Gamma_abs_over_Gamma_rad": 2828.292982709614,
+          "R_echo_HF": 3.2926256608389325e-05,
+          "R_echo_BR": 0.013029187444476,
+          "sigma_phi_rad": 1.8112831946478436,
+          "V_BM": 6.585251314538542e-05,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.7,
+          "T_22": 0.4778,
+          "kappa_rad": 0.161,
+          "Gamma_abs_over_Gamma_rad": 2843.091501874064,
+          "R_echo_HF": 3.279097226424429e-05,
+          "R_echo_BR": 0.012961381402031399,
+          "sigma_phi_rad": 1.8112776304479958,
+          "V_BM": 6.558194445797173e-05,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.8,
+          "T_22": 0.466,
+          "kappa_rad": 0.1556,
+          "Gamma_abs_over_Gamma_rad": 2915.083947629673,
+          "R_echo_HF": 3.2126919190006916e-05,
+          "R_echo_BR": 0.012641335197890295,
+          "sigma_phi_rad": 1.8112545326260525,
+          "V_BM": 6.425383831369493e-05,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.9,
+          "T_22": 0.4207,
+          "kappa_rad": 0.1356,
+          "Gamma_abs_over_Gamma_rad": 3228.973424281977,
+          "R_echo_HF": 2.9519655328522553e-05,
+          "R_echo_BR": 0.011412657432700531,
+          "sigma_phi_rad": 1.8111629722951612,
+          "V_BM": 5.903931060559766e-05,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.95,
+          "T_22": 0.3461,
+          "kappa_rad": 0.1058,
+          "Gamma_abs_over_Gamma_rad": 3924.961339484044,
+          "R_echo_HF": 2.4935829608862728e-05,
+          "R_echo_BR": 0.009389182709778015,
+          "sigma_phi_rad": 1.811019415142369,
+          "V_BM": 4.9871659186715484e-05,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        },
+        {
+          "a": 0.99,
+          "T_22": 0.1191,
+          "kappa_rad": 0.0317,
+          "Gamma_abs_over_Gamma_rad": 11405.786058735748,
+          "R_echo_HF": 9.19509088469542e-06,
+          "R_echo_BR": 0.0032312773222784234,
+          "sigma_phi_rad": 1.8106060202509873,
+          "V_BM": 1.8390181767835956e-05,
+          "status_HF": "FAIL",
+          "status_BR": "FAIL"
+        }
+      ],
+      "extra": {
+        "M_eff": 10,
+        "Gamma_down_per_mode_over_Delta": 135.84291195954276
+      }
+    },
+    "Model IIb (2-body Haar gate FGR, M_eff=1)": {
+      "rows": [
+        {
+          "a": 0.6,
+          "T_22": 0.4803,
+          "kappa_rad": 0.1622,
+          "Gamma_abs_over_Gamma_rad": 0.2700112789632883,
+          "R_echo_HF": 0.5926602852242902,
+          "R_echo_BR": 0.6149679810231605,
+          "sigma_phi_rad": 0.23458212199633777,
+          "V_BM": 0.8772054703624956,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.7,
+          "T_22": 0.4778,
+          "kappa_rad": 0.161,
+          "Gamma_abs_over_Gamma_rad": 0.27142406296790994,
+          "R_echo_HF": 0.5907708685313383,
+          "R_echo_BR": 0.6130245389746977,
+          "sigma_phi_rad": 0.2331455652262225,
+          "V_BM": 0.8758582554299194,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.8,
+          "T_22": 0.466,
+          "kappa_rad": 0.1556,
+          "Gamma_abs_over_Gamma_rad": 0.27829703280271967,
+          "R_echo_HF": 0.5820158983680688,
+          "R_echo_BR": 0.6037776989317161,
+          "sigma_phi_rad": 0.22671453600290872,
+          "V_BM": 0.8694964054400754,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.9,
+          "T_22": 0.4207,
+          "kappa_rad": 0.1356,
+          "Gamma_abs_over_Gamma_rad": 0.30826341166167665,
+          "R_echo_HF": 0.5468749363924854,
+          "R_echo_BR": 0.5670725932059771,
+          "sigma_phi_rad": 0.20273527743145678,
+          "V_BM": 0.8419469496053056,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.95,
+          "T_22": 0.3461,
+          "kappa_rad": 0.1058,
+          "Gamma_abs_over_Gamma_rad": 0.37470793783896955,
+          "R_echo_HF": 0.4843883727532866,
+          "R_echo_BR": 0.5017594717642252,
+          "sigma_phi_rad": 0.1667749566199487,
+          "V_BM": 0.7846683630801033,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.99,
+          "T_22": 0.1191,
+          "kappa_rad": 0.0317,
+          "Gamma_abs_over_Gamma_rad": 1.08888679501316,
+          "R_echo_HF": 0.23107676664685114,
+          "R_echo_BR": 0.2387802642576191,
+          "sigma_phi_rad": 0.07635016416433771,
+          "V_BM": 0.4387270562805391,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        }
+      ],
+      "extra": {
+        "M_eff": 1,
+        "g_2body": 0.14366709561676203,
+        "Gamma_down_per_mode_over_Delta": 0.12968641728606736
+      }
+    },
+    "Model IIb (2-body Haar gate FGR, M_eff=3)": {
+      "rows": [
+        {
+          "a": 0.6,
+          "T_22": 0.4803,
+          "kappa_rad": 0.1622,
+          "Gamma_abs_over_Gamma_rad": 0.8100338368898649,
+          "R_echo_HF": 0.46282442192766143,
+          "R_echo_BR": 0.5151253783124893,
+          "sigma_phi_rad": 0.32974023838565303,
+          "V_BM": 0.7623488141254591,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.7,
+          "T_22": 0.4778,
+          "kappa_rad": 0.161,
+          "Gamma_abs_over_Gamma_rad": 0.8142721889037299,
+          "R_echo_HF": 0.461101269027678,
+          "R_echo_BR": 0.513182515302989,
+          "sigma_phi_rad": 0.3281559813788907,
+          "V_BM": 0.7605076708953539,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.8,
+          "T_22": 0.466,
+          "kappa_rad": 0.1556,
+          "Gamma_abs_over_Gamma_rad": 0.834891098408159,
+          "R_echo_HF": 0.45305873183372075,
+          "R_echo_BR": 0.5039504199611393,
+          "sigma_phi_rad": 0.32113365938275645,
+          "V_BM": 0.7518011041690826,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.9,
+          "T_22": 0.4207,
+          "kappa_rad": 0.1356,
+          "Gamma_abs_over_Gamma_rad": 0.92479023498503,
+          "R_echo_HF": 0.4209713253297643,
+          "R_echo_BR": 0.46751392683558657,
+          "sigma_phi_rad": 0.29480193784581077,
+          "V_BM": 0.7151975830383482,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.95,
+          "T_22": 0.3461,
+          "kappa_rad": 0.1058,
+          "Gamma_abs_over_Gamma_rad": 1.1241238135169087,
+          "R_echo_HF": 0.36445318010104105,
+          "R_echo_BR": 0.40365551059564486,
+          "sigma_phi_rad": 0.255257669763959,
+          "V_BM": 0.6434406366702801,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.99,
+          "T_22": 0.1191,
+          "kappa_rad": 0.0317,
+          "Gamma_abs_over_Gamma_rad": 3.2666603850394806,
+          "R_echo_HF": 0.15185282628919147,
+          "R_echo_BR": 0.16707514356335856,
+          "sigma_phi_rad": 0.1552348492610478,
+          "V_BM": 0.2968602682783479,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        }
+      ],
+      "extra": {
+        "M_eff": 3,
+        "g_2body": 0.14366709561676203,
+        "Gamma_down_per_mode_over_Delta": 0.12968641728606736
+      }
+    },
+    "Model IIb (2-body Haar gate FGR, M_eff=5)": {
+      "rows": [
+        {
+          "a": 0.6,
+          "T_22": 0.4803,
+          "kappa_rad": 0.1622,
+          "Gamma_abs_over_Gamma_rad": 1.3500563948164412,
+          "R_echo_HF": 0.38042256163667637,
+          "R_echo_BR": 0.45208193295069515,
+          "sigma_phi_rad": 0.4205153423523791,
+          "V_BM": 0.6646553238675982,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.7,
+          "T_22": 0.4778,
+          "kappa_rad": 0.161,
+          "Gamma_abs_over_Gamma_rad": 1.3571203148395496,
+          "R_echo_HF": 0.37890601187724043,
+          "R_echo_BR": 0.4502276855681066,
+          "sigma_phi_rad": 0.41881780054618406,
+          "V_BM": 0.6626723147057082,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.8,
+          "T_22": 0.466,
+          "kappa_rad": 0.1556,
+          "Gamma_abs_over_Gamma_rad": 1.3914851640135981,
+          "R_echo_HF": 0.3718008732324666,
+          "R_echo_BR": 0.44142722307559396,
+          "sigma_phi_rad": 0.4113494109154772,
+          "V_BM": 0.6532931823986348,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.9,
+          "T_22": 0.4207,
+          "kappa_rad": 0.1356,
+          "Gamma_abs_over_Gamma_rad": 1.541317058308383,
+          "R_echo_HF": 0.3435867996026228,
+          "R_echo_BR": 0.4068710879396981,
+          "sigma_phi_rad": 0.38319703908371805,
+          "V_BM": 0.6146169118368808,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.95,
+          "T_22": 0.3461,
+          "kappa_rad": 0.1058,
+          "Gamma_abs_over_Gamma_rad": 1.8735396891948475,
+          "R_echo_HF": 0.2942929178893871,
+          "R_echo_BR": 0.3470501206065426,
+          "sigma_phi_rad": 0.340799739532195,
+          "V_BM": 0.5416724905580638,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.99,
+          "T_22": 0.1191,
+          "kappa_rad": 0.0317,
+          "Gamma_abs_over_Gamma_rad": 5.4444339750658,
+          "R_echo_HF": 0.11647606167479704,
+          "R_echo_BR": 0.13594507900742037,
+          "sigma_phi_rad": 0.23269034618383305,
+          "V_BM": 0.2298340400963759,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        }
+      ],
+      "extra": {
+        "M_eff": 5,
+        "g_2body": 0.14366709561676203,
+        "Gamma_down_per_mode_over_Delta": 0.12968641728606736
+      }
+    },
+    "Model IIb (2-body Haar gate FGR, M_eff=10)": {
+      "rows": [
+        {
+          "a": 0.6,
+          "T_22": 0.4803,
+          "kappa_rad": 0.1622,
+          "Gamma_abs_over_Gamma_rad": 2.7001127896328825,
+          "R_echo_HF": 0.26168871352001033,
+          "R_echo_BR": 0.360287182424833,
+          "sigma_phi_rad": 0.6241570775857233,
+          "V_BM": 0.48983317014818895,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.7,
+          "T_22": 0.4778,
+          "kappa_rad": 0.161,
+          "Gamma_abs_over_Gamma_rad": 2.7142406296790993,
+          "R_echo_HF": 0.260575220065045,
+          "R_echo_BR": 0.3586642203957206,
+          "sigma_phi_rad": 0.6223169266869928,
+          "V_BM": 0.48801452460522216,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.8,
+          "T_22": 0.466,
+          "kappa_rad": 0.1556,
+          "Gamma_abs_over_Gamma_rad": 2.7829703280271962,
+          "R_echo_HF": 0.25532627831082266,
+          "R_echo_BR": 0.3509752490650878,
+          "sigma_phi_rad": 0.6143207686135087,
+          "V_BM": 0.47939976295020964,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.9,
+          "T_22": 0.4207,
+          "kappa_rad": 0.1356,
+          "Gamma_abs_over_Gamma_rad": 3.082634116616766,
+          "R_echo_HF": 0.23461131183735812,
+          "R_echo_BR": 0.321008125640934,
+          "sigma_phi_rad": 0.5838245525838092,
+          "V_BM": 0.44474287819276076,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.95,
+          "T_22": 0.3461,
+          "kappa_rad": 0.1058,
+          "Gamma_abs_over_Gamma_rad": 3.747079378389695,
+          "R_echo_HF": 0.19875587386257001,
+          "R_echo_BR": 0.27001478970854326,
+          "sigma_phi_rad": 0.5374424329980216,
+          "V_BM": 0.3824052499671757,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.99,
+          "T_22": 0.1191,
+          "kappa_rad": 0.0317,
+          "Gamma_abs_over_Gamma_rad": 10.8888679501316,
+          "R_echo_HF": 0.07500568709421744,
+          "R_echo_BR": 0.10008883380622148,
+          "sigma_phi_rad": 0.4161717903799994,
+          "V_BM": 0.1491721535663855,
+          "status_HF": "PASS (uni only)",
+          "status_BR": "PASS (hier+uni)"
+        }
+      ],
+      "extra": {
+        "M_eff": 10,
+        "g_2body": 0.14366709561676203,
+        "Gamma_down_per_mode_over_Delta": 0.12968641728606736
+      }
+    },
+    "Model III (Hawking thermal detailed-balance, k=omega_22-2*Omega_H)": {
+      "rows": [
+        {
+          "a": 0.6,
+          "T_22": 0.4803,
+          "kappa_rad": 0.1622,
+          "Gamma_abs_over_Gamma_rad": 0.04484294344279763,
+          "R_echo_HF": 0.6738132067882943,
+          "R_echo_BR": 0.6780017055134174,
+          "sigma_phi_rad": 0.19384930871586725,
+          "V_BM": 0.9268252747710326,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.7,
+          "T_22": 0.4778,
+          "kappa_rad": 0.161,
+          "Gamma_abs_over_Gamma_rad": 0.10334054013660089,
+          "R_echo_HF": 0.648748547601783,
+          "R_echo_BR": 0.6580642300796797,
+          "sigma_phi_rad": 0.2030009260976141,
+          "V_BM": 0.9131678643297508,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.8,
+          "T_22": 0.466,
+          "kappa_rad": 0.1556,
+          "Gamma_abs_over_Gamma_rad": 0.278099780764406,
+          "R_echo_HF": 0.5820757099331375,
+          "R_echo_BR": 0.6038242883251443,
+          "sigma_phi_rad": 0.22668044400576529,
+          "V_BM": 0.869540536688529,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.9,
+          "T_22": 0.4207,
+          "kappa_rad": 0.1356,
+          "Gamma_abs_over_Gamma_rad": 1.1321481504764594,
+          "R_echo_HF": 0.3912533279301643,
+          "R_echo_BR": 0.4441989902906078,
+          "sigma_phi_rad": 0.3249845103880702,
+          "V_BM": 0.6786235312502434,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.95,
+          "T_22": 0.3461,
+          "kappa_rad": 0.1058,
+          "Gamma_abs_over_Gamma_rad": 3.5896854094027497,
+          "R_echo_HF": 0.2044008879246976,
+          "R_echo_BR": 0.2746055688742489,
+          "sigma_phi_rad": 0.5219849847603807,
+          "V_BM": 0.3924071152760523,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.99,
+          "T_22": 0.1191,
+          "kappa_rad": 0.0317,
+          "Gamma_abs_over_Gamma_rad": 0.7406125965685146,
+          "R_echo_HF": 0.2557897143522513,
+          "R_echo_BR": 0.2615801711992723,
+          "sigma_phi_rad": 0.06364885415534367,
+          "V_BM": 0.4801631337058986,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        }
+      ],
+      "extra": {
+        "k_corot": [
+          0.16411854959788358,
+          0.12657954507654923,
+          0.08548194040131651,
+          0.03918218955757913,
+          0.015618133173550652,
+          0.019436032071380893
+        ],
+        "T_H": [
+          0.0353677651315323,
+          0.03315341075213415,
+          0.029841551829730372,
+          0.024157155643699843,
+          0.018935461551659323,
+          0.00983796768341621
+        ],
+        "omega_H": [
+          0.16666666666666666,
+          0.2041836836755107,
+          0.25000000000000006,
+          0.3133945031366293,
+          0.36197373688425266,
+          0.4338043637390611
+        ],
+        "omega_22": [
+          0.4974518829312169,
+          0.5349469124275706,
+          0.5854819404013166,
+          0.6659711958308377,
+          0.739565606942056,
+          0.8870447595495031
+        ],
+        "k_over_T_H": [
+          4.640342667610708,
+          3.8179946559013107,
+          2.8645273171133496,
+          1.6219703236377414,
+          0.8248086866507898,
+          1.9756145473159126
+        ],
+        "bose_factor": [
+          0.009748504668740896,
+          0.02246542400315303,
+          0.06045671410075699,
+          0.24612014027814189,
+          0.7803694915235162,
+          0.16100337759019448
+        ]
+      }
+    },
+    "Model III-bound (Hawking thermal peak k=T_H)": {
+      "rows": [
+        {
+          "a": 0.6,
+          "T_22": 0.4803,
+          "kappa_rad": 0.1622,
+          "Gamma_abs_over_Gamma_rad": 2.6770822231690588,
+          "R_echo_HF": 0.2631212026519412,
+          "R_echo_BR": 0.3614137095688864,
+          "sigma_phi_rad": 0.6209806380984599,
+          "V_BM": 0.492168236332784,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.7,
+          "T_22": 0.4778,
+          "kappa_rad": 0.161,
+          "Gamma_abs_over_Gamma_rad": 2.6770822231690588,
+          "R_echo_HF": 0.2628726521378623,
+          "R_echo_BR": 0.3604718887424141,
+          "sigma_phi_rad": 0.6172151068490784,
+          "V_BM": 0.49176345092615487,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.8,
+          "T_22": 0.466,
+          "kappa_rad": 0.1556,
+          "Gamma_abs_over_Gamma_rad": 2.6770822231690588,
+          "R_echo_HF": 0.2616905488464266,
+          "R_echo_BR": 0.3559928601093747,
+          "sigma_phi_rad": 0.6000895563181016,
+          "V_BM": 0.48983616517578804,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.9,
+          "T_22": 0.4207,
+          "kappa_rad": 0.1356,
+          "Gamma_abs_over_Gamma_rad": 2.6770822231690588,
+          "R_echo_HF": 0.2562824474031445,
+          "R_echo_BR": 0.3382474922112416,
+          "sigma_phi_rad": 0.5340915756972484,
+          "V_BM": 0.4809741775812619,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.95,
+          "T_22": 0.3461,
+          "kappa_rad": 0.1058,
+          "Gamma_abs_over_Gamma_rad": 2.6770822231690588,
+          "R_echo_HF": 0.2442349864667874,
+          "R_echo_BR": 0.3067956016065491,
+          "sigma_phi_rad": 0.4284152147222273,
+          "V_BM": 0.4609726202635502,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        },
+        {
+          "a": 0.99,
+          "T_22": 0.1191,
+          "kappa_rad": 0.0317,
+          "Gamma_abs_over_Gamma_rad": 2.6770822231690588,
+          "R_echo_HF": 0.16631236018771178,
+          "R_echo_BR": 0.17997169632657808,
+          "sigma_phi_rad": 0.13399127813383588,
+          "V_BM": 0.32367201675380314,
+          "status_HF": "PASS (hier+uni)",
+          "status_BR": "PASS (hier+uni)"
+        }
+      ],
+      "extra": {
+        "k_over_T_H": 1.0,
+        "note": "Upper bound assuming resonant thermal quanta at k=T_H"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+INIT minkowski N=3000 M=40 tau=2.40 H0=0.35 T_eta=1.2000 a_range=[1.0000,1.0000] vol_ratio=1.00 already_done=0
+  [minkowski N=3000] m=10/40 (ran 10, 28.5s, 2.85s/real, ETA 85.5s)
+  [minkowski N=3000] m=20/40 (ran 20, 68.6s, 3.43s/real, ETA 68.6s)
+  [minkowski N=3000] m=30/40 (ran 30, 109.6s, 3.65s/real, ETA 36.5s)
+  [minkowski N=3000] m=40/40 (ran 40, 154.7s, 3.87s/real, ETA 0.0s)
+DONE minkowski N=3000: 40 realizations in /working_dir/c_88a3853206309dcd/ckpt_minkowski_N3000.jsonl
+INIT ds4 N=3000 M=40 tau=2.40 H0=0.35 T_eta=1.1341 a_range=[0.7159,1.6582] vol_ratio=28.79 already_done=0
+  [ds4 N=3000] m=10/40 (ran 10, 55.3s, 5.53s/real, ETA 166.0s)
+  [ds4 N=3000] m=20/40 (ran 20, 99.2s, 4.96s/real, ETA 99.2s)
+  [ds4 N=3000] m=30/40 (ran 30, 145.0s, 4.83s/real, ETA 48.3s)
+  [ds4 N=3000] m=40/40 (ran 40, 185.2s, 4.63s/real, ETA 0.0s)
+DONE ds4 N=3000: 40 realizations in /working_dir/c_88a3853206309dcd/ckpt_ds4_N3000.jsonl
+INIT rad_flrw N=3000 M=40 tau=2.40 H0=0.35 T_eta=1.2000 a_range=[0.5800,1.4200] vol_ratio=35.93 already_done=0
+  [rad_flrw N=3000] m=10/40 (ran 10, 36.9s, 3.69s/real, ETA 110.7s)
+  [rad_flrw N=3000] m=20/40 (ran 20, 70.7s, 3.53s/real, ETA 70.7s)
+  [rad_flrw N=3000] m=30/40 (ran 30, 105.0s, 3.50s/real, ETA 35.0s)
+  [rad_flrw N=3000] m=40/40 (ran 40, 140.3s, 3.51s/real, ETA 0.0s)
+DONE rad_flrw N=3000: 40 realizations in /working_dir/c_88a3853206309dcd/ckpt_rad_flrw_N3000.jsonl
+INIT mat_flrw N=3000 M=40 tau=2.40 H0=0.35 T_eta=1.1831 a_range=[0.6288,1.4569] vol_ratio=28.83 already_done=0
+  [mat_flrw N=3000] m=10/40 (ran 10, 32.5s, 3.25s/real, ETA 97.5s)
+  [mat_flrw N=3000] m=20/40 (ran 20, 67.2s, 3.36s/real, ETA 67.2s)
+  [mat_flrw N=3000] m=30/40 (ran 30, 102.2s, 3.41s/real, ETA 34.1s)
+  [mat_flrw N=3000] m=40/40 (ran 40, 137.3s, 3.43s/real, ETA 0.0s)
+DONE mat_flrw N=3000: 40 realizations in /working_dir/c_88a3853206309dcd/ckpt_mat_flrw_N3000.jsonl

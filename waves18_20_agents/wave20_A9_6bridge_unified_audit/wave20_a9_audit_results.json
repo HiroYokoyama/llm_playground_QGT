@@ -1,0 +1,257 @@
+{
+  "bridge_1": {
+    "name": "UV FRG <-> M=6 ASS Discrete Propagator",
+    "g_W_star": [
+      8.35,
+      8.58
+    ],
+    "m2_MPl": [
+      8.02,
+      8.15
+    ],
+    "l_bar_lP": [
+      0.1227,
+      0.12469
+    ],
+    "lambda_C_2pi_over_m2_lP": [
+      0.77094,
+      0.78344
+    ],
+    "ratio_lambda_C_to_1lP": 0.7772,
+    "ratio_lbar_to_1lP": 0.1237,
+    "alpha_W_loop_param": [
+      0.4415,
+      0.4662
+    ],
+    "kl_digits": 14.8,
+    "kl_implied_rel_error": "1.58e-15",
+    "sunrise_2loop_suppression": [
+      19.0,
+      30.0
+    ],
+    "sqrt_sunrise_scale": [
+      4.359,
+      5.477
+    ],
+    "chi2_stat": null,
+    "status": "PARTIAL",
+    "note": "Compton scale 2*pi/m_2 = 0.777 l_P is O(1) l_P and KL=14.8 digits with 19-30x 2-loop sunrise suppression; exact pole-to-l_0 match and c_R remain unverified."
+  },
+  "bridge_2": {
+    "name": "4D Causal-Set BD4 <-> Continuum GR / Kruskal MM",
+    "z_matter_flrw_shallow": 3.06,
+    "z_matter_flrw_deep": 6.03,
+    "z_schwarzschild_weyl": -4.68,
+    "chi2_matter_shallow": 9.3636,
+    "chi2_matter_deep": 36.3609,
+    "chi2_schw_weyl": 21.9024,
+    "chi2_combined_2dof_indep": 58.2633,
+    "p_value_2dof_indep": "2.230e-13",
+    "z_eff_2dof_indep": 7.334,
+    "magnitude_ratio_deep_to_weyl": 1.2885,
+    "opposite_sign_conflict": true,
+    "status": "TENSION",
+    "note": "Deep-bulk Matter-FLRW (+6.03 sigma) and null-geodesic Schwarzschild Weyl (-4.68 sigma) have opposite signs; combined independent chi2=58.26 (2 dof, p=2.2e-13). A single multiplicative calibration factor cannot close both simultaneously."
+  },
+  "bridge_3": {
+    "name": "Kruskal MM Remnant <-> chi=4 HTN Petz / Page Curve",
+    "r_min_w18_lP": 1.21723,
+    "K_core_w18": 5.2003,
+    "r_min_w16_range_lP": [
+      1.217,
+      1.31
+    ],
+    "r_c_w16_lP": 1.286,
+    "r_c_w18_range_lP": [
+      1.2815,
+      1.2837
+    ],
+    "r_c_w18_mid_lP": 1.2826,
+    "r_c_w18_halfwidth_lP": 0.0011,
+    "r_c_shift_w16_to_w18_lP": -0.0034,
+    "r_c_shift_w16_to_w18_pct": -0.264,
+    "ratio_rc_w18_to_rmin_w18": 1.0537,
+    "pct_diff_rc_w18_to_rmin_w18": 5.37,
+    "delta_r_w18_lP": 0.06537,
+    "ratio_rc_w18_to_rmin_w16mid": 1.01512,
+    "pct_diff_w16mid": 1.512,
+    "rc_inside_w16_rmin_band": true,
+    "z_vs_w16_band_gaussian": 0.4106,
+    "chi2_vs_w16_band_gaussian": 0.1686,
+    "z_vs_w16_band_uniform": 0.7108,
+    "z_w18_point_vs_w16_envelope": 1.4054,
+    "chi2_w18_point_vs_w16_envelope": 1.9752,
+    "z_w18_raw_no_theory_err": 59.43,
+    "bekenstein_violations": "0/16329",
+    "bekenstein_upper_95cl": "1.834e-04",
+    "status": "UNIFIED",
+    "note": "r_c (1.2815-1.2837 l_P) lies inside W16 MM band [1.217, 1.31] l_P (z=0.41 sigma) and is within +5.37% (+0.0654 l_P) of exact Bianchi-closed W18/19 r_min=1.21723 l_P. 0/16,329 Bekenstein violations (95% CL upper bound 1.84e-4)."
+  },
+  "bridge_4": {
+    "name": "4D Causal-Set Link Topology <-> Haar-RTN Spectrum",
+    "ordering_preserved": "Mink > Mat > Rad (qualitative match)",
+    "z_rad_flrw_R0": -3.55,
+    "chi2_rad_flrw": 12.6025,
+    "p_value_rad_flrw": "3.852e-04",
+    "status": "TENSION",
+    "note": "FLRW deceleration ordering Mink > Mat > Rad holds qualitatively, but Radiation-FLRW (where GR Ricci scalar R=0 identically) shows -3.55 sigma deviation (chi2=12.60, p=3.85e-4)."
+  },
+  "bridge_5": {
+    "name": "chi=4 Horizon S-Matrix <-> Macroscopic OWA Echoes",
+    "kappa_rad_opt": [
+      0.0317,
+      0.1622
+    ],
+    "sigma_phi_rad": [
+      0.052,
+      0.114
+    ],
+    "R_eff_1_minus_kappa": [
+      0.8378,
+      0.9683
+    ],
+    "R_eff_exp_minus_kappa": [
+      0.8503,
+      0.9688
+    ],
+    "ergoregion_margin_1_minus_R": [
+      0.0317,
+      0.1622
+    ],
+    "C1_single_bounce_coherence": [
+      0.99352,
+      0.99865
+    ],
+    "C10_incoherent_coherence": [
+      0.9371,
+      0.9866
+    ],
+    "C10_coherent_coherence": [
+      0.5222,
+      0.8735
+    ],
+    "N_bounces_to_1_over_e_incoherent": [
+      153.9,
+      739.6
+    ],
+    "qnm_degeneracy_pct": 100.0,
+    "owa_vs_qnm_ratio": 1.009,
+    "status": "PARTIAL",
+    "note": "R_eff < 1 < R_0,crit is consistent with 100% OWA ergoregion quenching (T_eff=T_H), and sigma_phi in [0.052, 0.114] rad yields >99.35% single-bounce coherence. However, Gamma_abs/Gamma_rad tension and OWA 1.009x vs single-mode QNM degeneracy remain open."
+  },
+  "bridge_6": {
+    "name": "UV FRG / Inflation (xi* No-Go) <-> CMB-S4 / LiteBIRD",
+    "models_tested": [
+      "SM",
+      "2-scalar",
+      "composite",
+      "Palatini"
+    ],
+    "models_passing_naturalness": "0/4",
+    "pass_rate_pct": 0.0,
+    "chi2_stat": null,
+    "status": "BROKEN",
+    "note": "Universal xi* Naturalness No-Go closed across all 4/4 tested model classes (SM, 2-scalar, composite, Palatini). Structural bridge to CMB-S4/LiteBIRD is broken under minimal xi* inflationary embeddings."
+  },
+  "covariance_sweep_4dof": {
+    "z_vector_labels": [
+      "B2_MatFLRW_deep",
+      "B2_SchwWeyl",
+      "B3_r_c_vs_W16",
+      "B4_RadFLRW_R0"
+    ],
+    "z_vector_values": [
+      6.03,
+      -4.68,
+      0.4106,
+      -3.55
+    ],
+    "rho_sweep": [
+      {
+        "rho_causal_set": 0.0,
+        "mahalanobis_chi2_4dof": 71.0344,
+        "p_value_4dof": "1.373e-14",
+        "effective_sigma": 7.699,
+        "condition_number": 1.0
+      },
+      {
+        "rho_causal_set": 0.3,
+        "mahalanobis_chi2_4dof": 100.1091,
+        "p_value_4dof": "9.325e-21",
+        "effective_sigma": 9.343,
+        "condition_number": 2.286
+      },
+      {
+        "rho_causal_set": 0.5,
+        "mahalanobis_chi2_4dof": 139.4802,
+        "p_value_4dof": "3.647e-29",
+        "effective_sigma": 11.21,
+        "condition_number": 4.0
+      },
+      {
+        "rho_causal_set": 0.7,
+        "mahalanobis_chi2_4dof": 231.6824,
+        "p_value_4dof": "5.733e-49",
+        "effective_sigma": 14.708,
+        "condition_number": 8.0
+      },
+      {
+        "rho_causal_set": 0.9,
+        "mahalanobis_chi2_4dof": 693.2695,
+        "p_value_4dof": "9.990e-149",
+        "effective_sigma": 25.973,
+        "condition_number": 28.0
+      }
+    ],
+    "anti_correlated_test_rho_minus_0p5": {
+      "chi2_4dof": 40.2264,
+      "note": "Sign-opposed errors amplify tension if the observable covariance is positive/opposite."
+    }
+  },
+  "closure_gap_analysis": {
+    "B2_MatFLRW_deep": {
+      "current_abs_z": 6.03,
+      "sigma_mult_for_2sig": 3.015,
+      "quad_sys_in_sigma_for_2sig": 2.844,
+      "sigma_mult_for_3sig": 2.01,
+      "quad_sys_in_sigma_for_3sig": 1.744
+    },
+    "B2_SchwWeyl": {
+      "current_abs_z": 4.68,
+      "sigma_mult_for_2sig": 2.34,
+      "quad_sys_in_sigma_for_2sig": 2.116,
+      "sigma_mult_for_3sig": 1.56,
+      "quad_sys_in_sigma_for_3sig": 1.197
+    },
+    "B3_r_c_vs_W16": {
+      "current_abs_z": 0.411,
+      "sigma_mult_for_2sig": 0.205,
+      "quad_sys_in_sigma_for_2sig": 0.0,
+      "sigma_mult_for_3sig": 0.137,
+      "quad_sys_in_sigma_for_3sig": 0.0
+    },
+    "B4_RadFLRW_R0": {
+      "current_abs_z": 3.55,
+      "sigma_mult_for_2sig": 1.775,
+      "quad_sys_in_sigma_for_2sig": 1.467,
+      "sigma_mult_for_3sig": 1.183,
+      "quad_sys_in_sigma_for_3sig": 0.633
+    },
+    "B3_r_min_shift_to_match_rc": {
+      "r_min_w18": 1.21723,
+      "r_c_w18_mid": 1.2826,
+      "required_delta_r_lP": 0.06537,
+      "required_pct_shift": 5.37
+    }
+  },
+  "scorecard_summary": {
+    "counts": {
+      "UNIFIED": 1,
+      "PARTIAL": 2,
+      "TENSION": 2,
+      "BROKEN": 1
+    },
+    "unified_fraction": "1/6",
+    "overall_verdict": "PARTIAL"
+  }
+}

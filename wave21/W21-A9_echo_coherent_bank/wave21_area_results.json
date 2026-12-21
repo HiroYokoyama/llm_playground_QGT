@@ -1,0 +1,174 @@
+{
+  "high_spin_2d_bank": [
+    {
+      "model": "III",
+      "a": 0.95,
+      "N_eff_2d": 14.088067586973931,
+      "frac_2d_raw": 0.8792158086990544,
+      "frac_2d_eff": 0.8579328901967811,
+      "eps_2d_eff": 0.30027651156887336
+    },
+    {
+      "model": "III",
+      "a": 0.98,
+      "N_eff_2d": 23.679108884444656,
+      "frac_2d_raw": 0.6721728177255342,
+      "frac_2d_eff": 0.6263244501933798,
+      "eps_2d_eff": 0.2192135575676829
+    },
+    {
+      "model": "III",
+      "a": 0.99,
+      "N_eff_2d": 23.871593554958114,
+      "frac_2d_raw": 0.5347148355387813,
+      "frac_2d_eff": 0.47712797908994914,
+      "eps_2d_eff": 0.16699479268148218
+    },
+    {
+      "model": "IIb",
+      "a": 0.95,
+      "N_eff_2d": 12.540689820656706,
+      "frac_2d_raw": 0.8502124980314152,
+      "frac_2d_eff": 0.828165780789296,
+      "eps_2d_eff": 0.2898580232762536
+    },
+    {
+      "model": "IIb",
+      "a": 0.98,
+      "N_eff_2d": 15.852997396830958,
+      "frac_2d_raw": 0.5478769320729903,
+      "frac_2d_eff": 0.5033918937755927,
+      "eps_2d_eff": 0.17618716282145744
+    },
+    {
+      "model": "IIb",
+      "a": 0.99,
+      "N_eff_2d": 14.031090389959063,
+      "frac_2d_raw": 0.3207652196559889,
+      "frac_2d_eff": 0.2902676260607412,
+      "eps_2d_eff": 0.10159366912125942
+    }
+  ],
+  "discoverable_area": [
+    {
+      "model": "III",
+      "regime": "W20 Realistic",
+      "a_rep": 0.9,
+      "eps_OWA": 0.12,
+      "area_5sigma_pct": 0.0,
+      "area_3sigma_pct": 41.75462962962963,
+      "max_snr": 4.10101795315677,
+      "gain_vs_w20": Infinity
+    },
+    {
+      "model": "III",
+      "regime": "W21 1D Bank (a=0.90)",
+      "a_rep": 0.9,
+      "eps_OWA": 0.29713032064502204,
+      "area_5sigma_pct": 62.583333333333336,
+      "area_3sigma_pct": 75.17592592592592,
+      "max_snr": 10.154473161603859,
+      "gain_vs_w20": Infinity
+    },
+    {
+      "model": "III",
+      "regime": "W21 1D Bank (a=0.95)",
+      "a_rep": 0.95,
+      "eps_OWA": 0.2241611251832524,
+      "area_5sigma_pct": 74.5324074074074,
+      "area_3sigma_pct": 85.56018518518519,
+      "max_snr": 9.34708257666287,
+      "gain_vs_w20": Infinity
+    },
+    {
+      "model": "III",
+      "regime": "W21 2D Bank (a=0.95)",
+      "a_rep": 0.95,
+      "eps_OWA": 0.30027651156887336,
+      "area_5sigma_pct": 82.17129629629629,
+      "area_3sigma_pct": 89.3425925925926,
+      "max_snr": 12.520946025641289,
+      "gain_vs_w20": Infinity
+    },
+    {
+      "model": "III",
+      "regime": "W21 2D Bank (a=0.98)",
+      "a_rep": 0.98,
+      "eps_OWA": 0.2192135575676829,
+      "area_5sigma_pct": 76.49537037037038,
+      "area_3sigma_pct": 87.49074074074073,
+      "max_snr": 9.304349877321185,
+      "gain_vs_w20": Infinity
+    },
+    {
+      "model": "III",
+      "regime": "W21 Idealized Ceiling",
+      "a_rep": 0.9,
+      "eps_OWA": 0.35,
+      "area_5sigma_pct": 67.77777777777779,
+      "area_3sigma_pct": 77.93518518518519,
+      "max_snr": 11.961302363373912,
+      "gain_vs_w20": Infinity
+    },
+    {
+      "model": "IIb",
+      "regime": "W20 Realistic",
+      "a_rep": 0.9,
+      "eps_OWA": 0.12,
+      "area_5sigma_pct": 0.0,
+      "area_3sigma_pct": 45.03240740740741,
+      "max_snr": 3.7203095866446465,
+      "gain_vs_w20": Infinity
+    },
+    {
+      "model": "IIb",
+      "regime": "W21 1D Bank (a=0.90)",
+      "a_rep": 0.9,
+      "eps_OWA": 0.328550211028578,
+      "area_5sigma_pct": 93.90277777777779,
+      "area_3sigma_pct": 96.4212962962963,
+      "max_snr": 10.185904164864505,
+      "gain_vs_w20": Infinity
+    },
+    {
+      "model": "IIb",
+      "regime": "W21 1D Bank (a=0.95)",
+      "a_rep": 0.95,
+      "eps_OWA": 0.27241963489913057,
+      "area_5sigma_pct": 89.53703703703704,
+      "area_3sigma_pct": 96.9861111111111,
+      "max_snr": 9.728562623712689,
+      "gain_vs_w20": Infinity
+    },
+    {
+      "model": "IIb",
+      "regime": "W21 2D Bank (a=0.95)",
+      "a_rep": 0.95,
+      "eps_OWA": 0.2898580232762536,
+      "area_5sigma_pct": 94.76388888888889,
+      "area_3sigma_pct": 97.19444444444446,
+      "max_snr": 10.351316756124186,
+      "gain_vs_w20": Infinity
+    },
+    {
+      "model": "IIb",
+      "regime": "W21 2D Bank (a=0.98)",
+      "a_rep": 0.98,
+      "eps_OWA": 0.17618716282145744,
+      "area_5sigma_pct": 62.560185185185176,
+      "area_3sigma_pct": 95.69907407407408,
+      "max_snr": 6.375519228919391,
+      "gain_vs_w20": Infinity
+    },
+    {
+      "model": "IIb",
+      "regime": "W21 Idealized Ceiling",
+      "a_rep": 0.9,
+      "eps_OWA": 0.35,
+      "area_5sigma_pct": 94.31481481481482,
+      "area_3sigma_pct": 96.63425925925925,
+      "max_snr": 10.850902961046886,
+      "gain_vs_w20": Infinity
+    }
+  ]
+}

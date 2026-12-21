@@ -1,0 +1,432 @@
+{
+  "params": {
+    "M_f": 1.0,
+    "kappa0_sq_over_4": 1.0,
+    "g_star": 0.7,
+    "g_W_star": 8.47,
+    "r1": 1.0,
+    "theta1": 0.65,
+    "r2": 1.85,
+    "theta2": 0.95,
+    "w21_g3_ratio": 0.4456,
+    "w21_hankel": 0.2984,
+    "w21_max_a_spin2": 0.735,
+    "w21_max_a0": 2.954,
+    "w21_g4_pppp": -0.002255,
+    "g2_ref": 0.65,
+    "c_pppp": -0.002255,
+    "c_spin0_enh": 2.954
+  },
+  "unitarity_scan": {
+    "Tree (No FRG)": {
+      "J=0": {
+        "max_sigma_coupled": 0.56968,
+        "s_at_max": 45.3841,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      },
+      "J=2": {
+        "max_sigma_coupled": 0.526921,
+        "s_at_max": 48.55036,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      },
+      "J=4": {
+        "max_sigma_coupled": 0.441692,
+        "s_at_max": 55.56098,
+        "max_abs_pmpm": 0.000921,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      },
+      "J=6": {
+        "max_sigma_coupled": 0.333876,
+        "s_at_max": 63.58392,
+        "max_abs_pmpm": 0.003002,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      }
+    },
+    "FRG Lorentzian (M_Pl=M_f)": {
+      "J=0": {
+        "max_sigma_coupled": 0.11157,
+        "s_at_max": 1.1118,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      },
+      "J=2": {
+        "max_sigma_coupled": 0.024771,
+        "s_at_max": 3.05742,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      },
+      "J=4": {
+        "max_sigma_coupled": 0.014918,
+        "s_at_max": 5.60989,
+        "max_abs_pmpm": 0.000206,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      },
+      "J=6": {
+        "max_sigma_coupled": 0.008275,
+        "s_at_max": 9.62196,
+        "max_abs_pmpm": 0.001246,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      }
+    },
+    "FRG Weyl-Anchored (L^2=5.929)": {
+      "J=0": {
+        "max_sigma_coupled": 0.246906,
+        "s_at_max": 1.18936,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      },
+      "J=2": {
+        "max_sigma_coupled": 0.115858,
+        "s_at_max": 8.99446,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      },
+      "J=4": {
+        "max_sigma_coupled": 0.081713,
+        "s_at_max": 12.60139,
+        "max_abs_pmpm": 0.000458,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      },
+      "J=6": {
+        "max_sigma_coupled": 0.050872,
+        "s_at_max": 16.50339,
+        "max_abs_pmpm": 0.002554,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      }
+    },
+    "FRG Holomorphic (L^2=5.929)": {
+      "J=0": {
+        "max_sigma_coupled": 0.293171,
+        "s_at_max": 1.27234,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      },
+      "J=2": {
+        "max_sigma_coupled": 0.161332,
+        "s_at_max": 7.85955,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      },
+      "J=4": {
+        "max_sigma_coupled": 0.110485,
+        "s_at_max": 10.29324,
+        "max_abs_pmpm": 0.000641,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      },
+      "J=6": {
+        "max_sigma_coupled": 0.066079,
+        "s_at_max": 13.48053,
+        "max_abs_pmpm": 0.002956,
+        "unitarity_pass": true,
+        "optical_theorem_err": 0.0
+      }
+    },
+    "FRG Weyl + K-matrix": {
+      "J=0": {
+        "max_sigma_coupled": 0.239707,
+        "s_at_max": 1.18936,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 1.963e-17
+      },
+      "J=2": {
+        "max_sigma_coupled": 0.115088,
+        "s_at_max": 8.99446,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 7.153e-18
+      },
+      "J=4": {
+        "max_sigma_coupled": 0.081442,
+        "s_at_max": 12.60139,
+        "max_abs_pmpm": 0.000458,
+        "unitarity_pass": true,
+        "optical_theorem_err": 3.128e-18
+      },
+      "J=6": {
+        "max_sigma_coupled": 0.050807,
+        "s_at_max": 16.50339,
+        "max_abs_pmpm": 0.002554,
+        "unitarity_pass": true,
+        "optical_theorem_err": 1.788e-18
+      }
+    },
+    "FRG Planck + K-matrix": {
+      "J=0": {
+        "max_sigma_coupled": 0.110882,
+        "s_at_max": 1.1118,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 5.487e-18
+      },
+      "J=2": {
+        "max_sigma_coupled": 0.024764,
+        "s_at_max": 3.05742,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 7.666e-19
+      },
+      "J=4": {
+        "max_sigma_coupled": 0.014917,
+        "s_at_max": 5.60989,
+        "max_abs_pmpm": 0.000206,
+        "unitarity_pass": true,
+        "optical_theorem_err": 4.998e-19
+      },
+      "J=6": {
+        "max_sigma_coupled": 0.008275,
+        "s_at_max": 9.62196,
+        "max_abs_pmpm": 0.001246,
+        "unitarity_pass": true,
+        "optical_theorem_err": 2.781e-19
+      }
+    },
+    "FRG Holomorphic + K-matrix": {
+      "J=0": {
+        "max_sigma_coupled": 0.28133,
+        "s_at_max": 1.27234,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 5.005e-17
+      },
+      "J=2": {
+        "max_sigma_coupled": 0.159272,
+        "s_at_max": 7.85955,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 1.431e-17
+      },
+      "J=4": {
+        "max_sigma_coupled": 0.109817,
+        "s_at_max": 10.29324,
+        "max_abs_pmpm": 0.000641,
+        "unitarity_pass": true,
+        "optical_theorem_err": 5.487e-18
+      },
+      "J=6": {
+        "max_sigma_coupled": 0.065935,
+        "s_at_max": 13.48053,
+        "max_abs_pmpm": 0.002956,
+        "unitarity_pass": true,
+        "optical_theorem_err": 3.127e-18
+      }
+    },
+    "FRG Weyl + IAM (c_R=0)": {
+      "J=0": {
+        "max_sigma_coupled": 0.239707,
+        "s_at_max": 1.18936,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 2.082e-17
+      },
+      "J=2": {
+        "max_sigma_coupled": 0.115088,
+        "s_at_max": 8.99446,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 8.674e-18
+      },
+      "J=4": {
+        "max_sigma_coupled": 0.081442,
+        "s_at_max": 12.60139,
+        "max_abs_pmpm": 0.000458,
+        "unitarity_pass": true,
+        "optical_theorem_err": 5.276e-18
+      },
+      "J=6": {
+        "max_sigma_coupled": 0.050807,
+        "s_at_max": 16.50339,
+        "max_abs_pmpm": 0.002554,
+        "unitarity_pass": true,
+        "optical_theorem_err": 1.84e-18
+      }
+    },
+    "FRG Weyl + IAM (c_R=0.3)": {
+      "J=0": {
+        "max_sigma_coupled": 0.257654,
+        "s_at_max": 1.18936,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 3.108e-17
+      },
+      "J=2": {
+        "max_sigma_coupled": 0.119174,
+        "s_at_max": 8.99446,
+        "max_abs_pmpm": 0.0,
+        "unitarity_pass": true,
+        "optical_theorem_err": 9.342e-18
+      },
+      "J=4": {
+        "max_sigma_coupled": 0.083474,
+        "s_at_max": 12.60139,
+        "max_abs_pmpm": 0.000458,
+        "unitarity_pass": true,
+        "optical_theorem_err": 4.337e-18
+      },
+      "J=6": {
+        "max_sigma_coupled": 0.051592,
+        "s_at_max": 16.50339,
+        "max_abs_pmpm": 0.002556,
+        "unitarity_pass": true,
+        "optical_theorem_err": 3.879e-18
+      }
+    }
+  },
+  "eft_and_cauchy_schwarz": {
+    "bare": {
+      "g2": 0.65,
+      "g3": 0.28964,
+      "g4": 0.5881405070769231,
+      "g3_ratio": 0.4456,
+      "hankel": 0.29840000000000005,
+      "g4_pppp": -0.002255,
+      "g4_ppmm": 0.5881405070769231,
+      "g4_pmpm": 0.5881405070769231,
+      "cauchy_schwarz_bound": 0.5881405070769231,
+      "cs_ratio": 0.003834117821959622,
+      "cs_satisfied": true
+    },
+    "frg_lorentzian_taylor_shifts": {
+      "No FRG (a=0)": {
+        "Lambda_AS_sq": null,
+        "g2": 0.65,
+        "g3": 0.28964,
+        "g4": 0.5881405070769231,
+        "g3_ratio": 0.4456,
+        "in_efthedron_m1_2": true,
+        "hankel": 0.29840000000000005,
+        "hankel_pos": true
+      },
+      "Weyl-anchored (L^2 = g_* g_W^* M_f^2 = 5.929 M_f^2)": {
+        "Lambda_AS_sq": 5.929,
+        "g2": 0.65,
+        "g3": 0.18000937088885144,
+        "g4": 0.557779675420851,
+        "g3_ratio": 0.2769374936751561,
+        "in_efthedron_m1_2": true,
+        "hankel": 0.33015341541575316,
+        "hankel_pos": true
+      },
+      "Planck-anchored (L^2 = g_* M_Pl^2 = 0.70 M_f^2, M_Pl=M_f)": {
+        "Lambda_AS_sq": 0.7,
+        "g2": 0.65,
+        "g3": -0.6389314285714286,
+        "g4": 1.5008996907503926,
+        "g3_ratio": -0.9829714285714286,
+        "in_efthedron_m1_2": true,
+        "hankel": 0.5673514285714287,
+        "hankel_pos": true
+      },
+      "Intermediate (M_Pl = 2 M_f, L^2 = 2.80 M_f^2)": {
+        "Lambda_AS_sq": 2.8,
+        "g2": 0.65,
+        "g3": 0.05749714285714286,
+        "g4": 0.5676058131993721,
+        "g3_ratio": 0.08845714285714286,
+        "in_efthedron_m1_2": true,
+        "hankel": 0.3656378571428572,
+        "hankel_pos": true
+      },
+      "Decoupled (M_Pl = 10 M_f, L^2 = 70.0 M_f^2)": {
+        "Lambda_AS_sq": 70.0,
+        "g2": 0.65,
+        "g3": 0.2803542857142857,
+        "g4": 0.5841354458524333,
+        "g3_ratio": 0.4313142857142857,
+        "in_efthedron_m1_2": true,
+        "hankel": 0.3010895142857143,
+        "hankel_pos": true
+      }
+    },
+    "frg_holomorphic_s2_taylor_shifts": {
+      "weyl_anchored": {
+        "Lambda_AS_sq": 5.929,
+        "g3_ratio": 0.4456,
+        "g4": 0.5788952187389953,
+        "hankel": 0.29239056258034696,
+        "hankel_pos": true,
+        "in_efthedron_m1_2": true
+      },
+      "planck_anchored": {
+        "Lambda_AS_sq": 0.7,
+        "g3_ratio": 0.4456,
+        "g4": -0.07512479904552594,
+        "hankel": -0.13272244897959187,
+        "hankel_pos": false,
+        "in_efthedron_m1_2": true
+      }
+    }
+  },
+  "complex_poles": {
+    "ass_form_factor_poles": [
+      "+0.796084+0.605186j",
+      "+0.796084-0.605186j",
+      "+1.076114+1.504819j",
+      "+1.076114-1.504819j"
+    ],
+    "ass_n_conjugate_fakeon_pairs": 2,
+    "ass_n_real_poles": 0,
+    "frg_lorentzian_planck_pole": "-0.700000 + 0.0j (TACHYONIC REAL POLE on 1st sheet!)",
+    "frg_lorentzian_weyl_pole": "-5.929000 + 0.0j (TACHYONIC REAL POLE on 1st sheet!)",
+    "frg_holomorphic_planck_poles": "0.0 +/- 0.700000j (off real axis, zero real tachyons/ghosts)",
+    "frg_holomorphic_weyl_poles": "0.0 +/- 5.929000j (off real axis, zero real tachyons/ghosts)",
+    "kmatrix_min_abs_det_real_axis": {
+      "0": 1.000000000006039,
+      "2": 1.0000000000028073,
+      "4": 1.0000000000011537,
+      "6": 1.000000000000391
+    },
+    "iam_cR0_min_abs_det_real_axis": {
+      "0": 1.000000000006039,
+      "2": 1.0000000000028073,
+      "4": 1.0000000000011537,
+      "6": 1.000000000000391
+    },
+    "iam_cR03_min_abs_det_real_axis": {
+      "0": 0.9182860951392839,
+      "2": 0.9451406045764784,
+      "4": 0.9582650625115341,
+      "6": 0.9722966997131168
+    }
+  },
+  "mpmath_check": [
+    {
+      "k": 2.954,
+      "abs_T_K": "0.947197991568",
+      "re_T_K": "0.303718359929",
+      "im_T_K": "0.897184035231",
+      "opt_thm_residual": "0.0"
+    },
+    {
+      "k": 10.0,
+      "abs_T_K": "0.99503719021",
+      "re_T_K": "0.0990099009901",
+      "im_T_K": "0.990099009901",
+      "opt_thm_residual": "1.3364e-51"
+    },
+    {
+      "k": 1000000.0,
+      "abs_T_K": "0.999999999999",
+      "re_T_K": "9.99999999999e-7",
+      "im_T_K": "0.999999999999",
+      "opt_thm_residual": "1.3364e-51"
+    }
+  ]
+}

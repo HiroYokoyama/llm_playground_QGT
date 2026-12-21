@@ -1,0 +1,4 @@
+=== Running chi=2, N=12 (dim=4,096, 24 seeds) ===
+[eta=0.00 tau=0 p=0.0] t_page=6.562 peakS=3.874 F_R=0.5843 bek=0/264 (34.23s)
+[eta=0.15 tau=0 p=0.0] dt_page=+0.001 F_R=0.5798 F_RC=0.5798 SA_post=38.0 bek=0/264 (28.85s)
+[eta=0.15 tau=1 p=0.0] dt_page=-0.012 F_R=0.5867 F_RC=0.8967 SA_post=30.6 bek=0/264 (33.15s)

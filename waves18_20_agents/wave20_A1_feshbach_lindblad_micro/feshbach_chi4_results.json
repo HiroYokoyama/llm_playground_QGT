@@ -1,0 +1,37 @@
+{
+  "chi4_brickwork_stats": {
+    "chi": 4,
+    "L_sites": 4,
+    "D_hilbert": 256,
+    "depth_d": 6,
+    "n_realizations": 12,
+    "mean_level_spacing_Delta_rad": 0.02454369260617026,
+    "mean_r_ratio": 0.5944160642122992,
+    "CUE_r_ratio_ref": 0.5996,
+    "Poisson_r_ratio_ref": 0.3863,
+    "H0_offdiag_rms_Vdw_rad": 0.11471069933646845,
+    "H0_offdiag_rms_over_Delta": 4.6737343551813515,
+    "H0_single_mode_Vdw_theory_rad": 0.11336246026463861,
+    "H0_single_mode_Vdw_over_Delta_theory": 4.618802153517006,
+    "H0_FGR_per_mode_Gamma_down_over_Delta": 137.39070709555435,
+    "layer_generator_rms_rad": 1.814166976925361,
+    "H2_gate_rms_theory_rad": 1.8137993642342178,
+    "H2_offdiag_rms_rad": 0.4525090568342718,
+    "H2_diag_rms_rad": 0.46753367992291106,
+    "H2_coupling_norm_over_pi": 0.14403810637805153
+  },
+  "feshbach_lindblad_check": {
+    "kappa_rad": 0.1622,
+    "kappa_abs": 0.05,
+    "N_int": 4,
+    "Gamma_rad_rad": 0.002534375,
+    "Gamma_abs_total_rad": 0.00078125,
+    "lindblad_feshbach_gen_error": 0.0,
+    "survival_prob_t_1_over_Delta": 0.6662445663670964,
+    "S_matrix_mean_abs_S_rad": 0.6755308678056985,
+    "S_matrix_mean_abs_S_rad_sq": 0.8812678908057003,
+    "S_matrix_coherent_refl_sq": 0.45634195335832006,
+    "S_matrix_incoherent_echo_power": 0.4249259374473803,
+    "S_matrix_mean_unitarity_deficit": 0.1187321091942996
+  }
+}

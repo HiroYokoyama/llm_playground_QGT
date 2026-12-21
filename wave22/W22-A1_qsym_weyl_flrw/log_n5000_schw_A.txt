@@ -1,0 +1,4 @@
+INIT schwarzschild N=5000 M=40 tau=2.40 M/rho0=0.40 already_done=0
+  [schwarzschild N=5000] m=10/20 (ran 10, 202.7s, 20.27s/real, ETA 202.7s)
+  [schwarzschild N=5000] m=20/20 (ran 20, 386.3s, 19.31s/real, ETA 0.0s)
+DONE schwarzschild N=5000: 20 realizations in /working_dir/c_88a3853206309dcd/n5000_partA/ckpt_schwarzschild_N5000.jsonl

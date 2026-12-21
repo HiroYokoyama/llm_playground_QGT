@@ -1,0 +1,10 @@
+START tau=2.40, N=5000, M=40, sqrtK*tau^2=5.3458, rho=[0.4362,2.0523]
+  [tau=2.40] 5/40 done (152.6s elapsed, 30.51s/pair, ETA 1068.0s)
+  [tau=2.40] 10/40 done (331.7s elapsed, 33.17s/pair, ETA 995.1s)
+  [tau=2.40] 15/40 done (484.7s elapsed, 32.31s/pair, ETA 807.9s)
+  [tau=2.40] 20/40 done (632.1s elapsed, 31.61s/pair, ETA 632.1s)
+  [tau=2.40] 25/40 done (860.7s elapsed, 34.43s/pair, ETA 516.4s)
+  [tau=2.40] 30/40 done (1073.0s elapsed, 35.77s/pair, ETA 357.7s)
+  [tau=2.40] 35/40 done (1235.3s elapsed, 35.29s/pair, ETA 176.5s)
+  [tau=2.40] 40/40 done (1392.3s elapsed, 34.81s/pair, ETA 0.0s)
+DONE tau=2.40 in 1392.3s | sym raw_t=-7.279 (p=2.35e-10) joint_t=-5.093 (p=2.55e-06) | past raw_t=-6.550 (p=5.71e-09) joint_t=-4.440 (p=3.17e-05)

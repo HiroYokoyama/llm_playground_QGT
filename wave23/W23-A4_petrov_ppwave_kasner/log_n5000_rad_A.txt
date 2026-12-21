@@ -1,0 +1,4 @@
+INIT rad_flrw_H035 N=5000 M=40 H0=0.35 a=[0.580,1.420] vol_ratio=35.9 already_done=0
+  [rad_flrw_H035 N=5000] m=10/20 (ran 10, 123.9s, 12.39s/real, ETA 123.9s)
+  [rad_flrw_H035 N=5000] m=20/20 (ran 20, 238.4s, 11.92s/real, ETA 0.0s)
+DONE rad_flrw_H035 N=5000: 20 realizations in /working_dir/c_b3a441263f5dc059/ckpt_rad_flrw_H035_N5000.jsonl

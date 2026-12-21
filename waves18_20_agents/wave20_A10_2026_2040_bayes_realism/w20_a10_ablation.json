@@ -1,0 +1,143 @@
+{
+  "Idealized (coherent, eps=0.35)": {
+    "H1_mod": {
+      "o5_lnL": 18.06,
+      "lisa_lnL": 4672.789,
+      "etce_lnL": 10966.205,
+      "cmb_lnL": 2.88,
+      "tot_lnB": 15657.434,
+      "P_5sig": 1.0,
+      "P_dec": 1.0
+    },
+    "H1_fid": {
+      "o5_lnL": 2.11,
+      "lisa_lnL": 545.872,
+      "etce_lnL": 1281.065,
+      "cmb_lnL": 2.88,
+      "tot_lnB": 1829.427,
+      "P_5sig": 1.0,
+      "P_dec": 1.0
+    },
+    "H1_abs": {
+      "o5_lnL": 0.152,
+      "lisa_lnL": 39.229,
+      "etce_lnL": 92.064,
+      "cmb_lnL": 2.88,
+      "tot_lnB": 131.825,
+      "P_5sig": 1.0,
+      "P_dec": 1.0
+    },
+    "H2(MSS)": {
+      "o5_lnL": 0.177,
+      "lisa_lnL": 45.87,
+      "etce_lnL": 107.648,
+      "cmb_lnL": 0.72,
+      "tot_lnB": 153.215,
+      "P_5sig": 1.0,
+      "P_dec": 1.0
+    },
+    "H3(noCh)": {
+      "o5_lnL": 2.072,
+      "lisa_lnL": 536.178,
+      "etce_lnL": 1258.314,
+      "cmb_lnL": 1.62,
+      "tot_lnB": 1795.184,
+      "P_5sig": 1.0,
+      "P_dec": 1.0
+    }
+  },
+  "Realistic (greybody, eps=0.12, marg)": {
+    "H1_mod": {
+      "o5_lnL": 0.095,
+      "lisa_lnL": 427.721,
+      "etce_lnL": 402.269,
+      "cmb_lnL": 2.88,
+      "tot_lnB": 830.466,
+      "P_5sig": 1.0,
+      "P_dec": 1.0
+    },
+    "H1_fid": {
+      "o5_lnL": 0.001,
+      "lisa_lnL": 24.682,
+      "etce_lnL": 9.249,
+      "cmb_lnL": 2.88,
+      "tot_lnB": 34.313,
+      "P_5sig": 0.999,
+      "P_dec": 1.0
+    },
+    "H1_abs": {
+      "o5_lnL": 0.0,
+      "lisa_lnL": 0.275,
+      "etce_lnL": 0.054,
+      "cmb_lnL": 2.88,
+      "tot_lnB": 0.709,
+      "P_5sig": 0.0016,
+      "P_dec": 0.0902
+    },
+    "H2(MSS)": {
+      "o5_lnL": 0.0,
+      "lisa_lnL": 0.369,
+      "etce_lnL": 0.073,
+      "cmb_lnL": 0.72,
+      "tot_lnB": -0.038,
+      "P_5sig": 0.0001,
+      "P_dec": 0.0229
+    },
+    "H3(noCh)": {
+      "o5_lnL": 0.001,
+      "lisa_lnL": 24.029,
+      "etce_lnL": 8.942,
+      "cmb_lnL": 1.62,
+      "tot_lnB": 31.592,
+      "P_5sig": 0.997,
+      "P_dec": 1.0
+    }
+  },
+  "Pessimistic (eps=0.06, marg)": {
+    "H1_mod": {
+      "o5_lnL": 0.006,
+      "lisa_lnL": 73.391,
+      "etce_lnL": 37.796,
+      "cmb_lnL": 2.88,
+      "tot_lnB": 111.574,
+      "P_5sig": 1.0,
+      "P_dec": 1.0
+    },
+    "H1_fid": {
+      "o5_lnL": 0.0,
+      "lisa_lnL": 2.635,
+      "etce_lnL": 0.635,
+      "cmb_lnL": 2.88,
+      "tot_lnB": 3.649,
+      "P_5sig": 0.0244,
+      "P_dec": 0.3572
+    },
+    "H1_abs": {
+      "o5_lnL": 0.0,
+      "lisa_lnL": 0.019,
+      "etce_lnL": 0.003,
+      "cmb_lnL": 2.88,
+      "tot_lnB": 0.402,
+      "P_5sig": 0.0011,
+      "P_dec": 0.0716
+    },
+    "H2(MSS)": {
+      "o5_lnL": 0.0,
+      "lisa_lnL": 0.026,
+      "etce_lnL": 0.005,
+      "cmb_lnL": 0.72,
+      "tot_lnB": -0.45,
+      "P_5sig": 0.0,
+      "P_dec": 0.0108
+    },
+    "H3(noCh)": {
+      "o5_lnL": 0.0,
+      "lisa_lnL": 2.554,
+      "etce_lnL": 0.613,
+      "cmb_lnL": 1.62,
+      "tot_lnB": 1.787,
+      "P_5sig": 0.0067,
+      "P_dec": 0.1825
+    }
+  }
+}
