@@ -1,0 +1,897 @@
+{
+  "runtime_seconds": 169.43,
+  "sanity_checks": {
+    "unitarity_chi2_eta0.0": 0.0,
+    "unitarity_chi2_eta0.05": 1.1102230246251565e-16,
+    "unitarity_chi2_eta0.15": 2.2992640157267924e-17,
+    "unitarity_chi2_eta0.3": 1.795819508129106e-17,
+    "unitarity_chi4_eta0.0": 0.0,
+    "unitarity_chi4_eta0.05": 1.1102230246251565e-16,
+    "unitarity_chi4_eta0.15": 2.2992640157267924e-17,
+    "unitarity_chi4_eta0.3": 2.2992640157267924e-17,
+    "petz_identity_chi4": 1.0,
+    "petz_decoupled_chi4": 0.0625
+  },
+  "page_chi2_N12": {
+    "0.0": {
+      "eta_back": 0.0,
+      "mean_mode_eta": 0.0,
+      "n_seeds": 24,
+      "mean_S_rad_bits": [
+        0.0,
+        0.724205,
+        1.360472,
+        2.176784,
+        2.808095,
+        3.571714,
+        4.03685,
+        4.221512,
+        3.732564,
+        2.929412,
+        1.982048,
+        0.996871,
+        0.0
+      ],
+      "std_S_rad_bits": [
+        0.0,
+        0.177672,
+        0.153813,
+        0.161933,
+        0.147778,
+        0.148416,
+        0.164497,
+        0.110523,
+        0.062506,
+        0.019592,
+        0.007138,
+        0.002692,
+        0.0
+      ],
+      "S_BH_bits": [
+        0.0,
+        11.0,
+        10.0,
+        9.0,
+        8.0,
+        7.0,
+        6.0,
+        5.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0,
+        0.0
+      ],
+      "peak_S_rad_bits": 4.221512,
+      "t_page_peak": 7.0,
+      "t_page_centroid": 6.4393,
+      "t_page_centroid_std": 0.0845,
+      "early_entropy_flux_bits_per_step": 0.672808,
+      "max_purity_err": 5.329e-15,
+      "max_schmidt_sym_err": 2.665e-15,
+      "bekenstein_total_checks": 1152,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_violations_all": 0,
+      "delta_t_page_centroid": 0.0,
+      "delta_t_page_peak": 0.0,
+      "flux_ratio_vs_eta0": 1.0
+    },
+    "0.05": {
+      "eta_back": 0.05,
+      "mean_mode_eta": 0.05,
+      "n_seeds": 24,
+      "mean_S_rad_bits": [
+        0.0,
+        0.735724,
+        1.378473,
+        2.182587,
+        2.814837,
+        3.568976,
+        4.035411,
+        4.214019,
+        3.733126,
+        2.927302,
+        1.983653,
+        0.996613,
+        0.0
+      ],
+      "std_S_rad_bits": [
+        0.0,
+        0.157215,
+        0.167145,
+        0.161826,
+        0.144759,
+        0.143239,
+        0.164248,
+        0.116295,
+        0.062026,
+        0.01984,
+        0.006559,
+        0.002566,
+        0.0
+      ],
+      "S_BH_bits": [
+        0.0,
+        11.0,
+        10.0,
+        9.0,
+        8.0,
+        7.0,
+        6.0,
+        5.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0,
+        0.0
+      ],
+      "peak_S_rad_bits": 4.214019,
+      "t_page_peak": 6.9583,
+      "t_page_centroid": 6.4338,
+      "t_page_centroid_std": 0.0849,
+      "early_entropy_flux_bits_per_step": 0.672568,
+      "max_purity_err": 5.995e-15,
+      "max_schmidt_sym_err": 1.776e-15,
+      "bekenstein_total_checks": 1152,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_violations_all": 0,
+      "delta_t_page_centroid": -0.0055,
+      "delta_t_page_peak": -0.0417,
+      "flux_ratio_vs_eta0": 0.9996
+    },
+    "0.15": {
+      "eta_back": 0.15,
+      "mean_mode_eta": 0.15,
+      "n_seeds": 24,
+      "mean_S_rad_bits": [
+        0.0,
+        0.72986,
+        1.381023,
+        2.162657,
+        2.802425,
+        3.541309,
+        4.018163,
+        4.193632,
+        3.729656,
+        2.924648,
+        1.98365,
+        0.996206,
+        0.0
+      ],
+      "std_S_rad_bits": [
+        0.0,
+        0.141679,
+        0.16918,
+        0.160686,
+        0.144886,
+        0.146878,
+        0.166281,
+        0.123614,
+        0.062554,
+        0.021103,
+        0.007465,
+        0.002991,
+        0.0
+      ],
+      "S_BH_bits": [
+        0.0,
+        11.0,
+        10.0,
+        9.0,
+        8.0,
+        7.0,
+        6.0,
+        5.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0,
+        0.0
+      ],
+      "peak_S_rad_bits": 4.193632,
+      "t_page_peak": 7.0,
+      "t_page_centroid": 6.4413,
+      "t_page_centroid_std": 0.0851,
+      "early_entropy_flux_bits_per_step": 0.669694,
+      "max_purity_err": 5.107e-15,
+      "max_schmidt_sym_err": 1.776e-15,
+      "bekenstein_total_checks": 1152,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_violations_all": 0,
+      "delta_t_page_centroid": 0.002,
+      "delta_t_page_peak": 0.0,
+      "flux_ratio_vs_eta0": 0.9954
+    },
+    "0.3": {
+      "eta_back": 0.3,
+      "mean_mode_eta": 0.3,
+      "n_seeds": 24,
+      "mean_S_rad_bits": [
+        0.0,
+        0.704334,
+        1.360376,
+        2.108615,
+        2.765335,
+        3.482804,
+        3.98075,
+        4.158378,
+        3.722135,
+        2.921244,
+        1.982512,
+        0.995471,
+        0.0
+      ],
+      "std_S_rad_bits": [
+        0.0,
+        0.135333,
+        0.166629,
+        0.159783,
+        0.145037,
+        0.15494,
+        0.169483,
+        0.132476,
+        0.064363,
+        0.022816,
+        0.007785,
+        0.003296,
+        0.0
+      ],
+      "S_BH_bits": [
+        0.0,
+        11.0,
+        10.0,
+        9.0,
+        8.0,
+        7.0,
+        6.0,
+        5.0,
+        4.0,
+        3.0,
+        2.0,
+        1.0,
+        0.0
+      ],
+      "peak_S_rad_bits": 4.158378,
+      "t_page_peak": 7.0,
+      "t_page_centroid": 6.4661,
+      "t_page_centroid_std": 0.0831,
+      "early_entropy_flux_bits_per_step": 0.663458,
+      "max_purity_err": 5.773e-15,
+      "max_schmidt_sym_err": 2.665e-15,
+      "bekenstein_total_checks": 1152,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_violations_all": 0,
+      "delta_t_page_centroid": 0.0268,
+      "delta_t_page_peak": 0.0,
+      "flux_ratio_vs_eta0": 0.9861
+    }
+  },
+  "bu_petz_chi2_N12": {
+    "0.0": {
+      "eta_back": 0.0,
+      "mean_mode_eta": 0.0,
+      "n_seeds": 24,
+      "n_rad_max": 5,
+      "bu_groups": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "mean_F_petz_curve": [
+        0.25,
+        0.358957,
+        0.38638,
+        0.403495,
+        0.422049,
+        0.490951
+      ],
+      "std_F_petz_curve": [
+        0.0,
+        0.056326,
+        0.053671,
+        0.051481,
+        0.05176,
+        0.04775
+      ],
+      "F_petz_final_R": 0.490951,
+      "F_petz_final_R_plus_BU": 1.0,
+      "m_crit_F05": 5.0045,
+      "I_R_Ball_mean_bits": 7.832632,
+      "sum_I_R_Bi_mean_bits": 5.901386,
+      "super_additivity_ratio_mean": 1.329738,
+      "super_additivity_ratio_std": 0.058665,
+      "super_additivity_ratio_max": 1.486391,
+      "max_purity_err": 3.997e-15,
+      "bekenstein_checks": 288,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_gen_violations": 0
+    },
+    "0.05": {
+      "eta_back": 0.05,
+      "mean_mode_eta": 0.05,
+      "n_seeds": 24,
+      "n_rad_max": 5,
+      "bu_groups": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "mean_F_petz_curve": [
+        0.25,
+        0.35049,
+        0.377275,
+        0.393881,
+        0.413644,
+        0.482766
+      ],
+      "std_F_petz_curve": [
+        0.0,
+        0.050669,
+        0.048065,
+        0.046138,
+        0.046388,
+        0.043406
+      ],
+      "F_petz_final_R": 0.482766,
+      "F_petz_final_R_plus_BU": 1.0,
+      "m_crit_F05": 5.0086,
+      "I_R_Ball_mean_bits": 7.825512,
+      "sum_I_R_Bi_mean_bits": 5.899064,
+      "super_additivity_ratio_mean": 1.328885,
+      "super_additivity_ratio_std": 0.057112,
+      "super_additivity_ratio_max": 1.485877,
+      "max_purity_err": 4.441e-15,
+      "bekenstein_checks": 288,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_gen_violations": 0
+    },
+    "0.15": {
+      "eta_back": 0.15,
+      "mean_mode_eta": 0.15,
+      "n_seeds": 24,
+      "n_rad_max": 5,
+      "bu_groups": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "mean_F_petz_curve": [
+        0.25,
+        0.334664,
+        0.358698,
+        0.374542,
+        0.396087,
+        0.466221
+      ],
+      "std_F_petz_curve": [
+        0.0,
+        0.041754,
+        0.039426,
+        0.037944,
+        0.038417,
+        0.03649
+      ],
+      "F_petz_final_R": 0.466221,
+      "F_petz_final_R_plus_BU": 1.0,
+      "m_crit_F05": 5.0169,
+      "I_R_Ball_mean_bits": 7.791977,
+      "sum_I_R_Bi_mean_bits": 5.875112,
+      "super_additivity_ratio_mean": 1.328405,
+      "super_additivity_ratio_std": 0.055599,
+      "super_additivity_ratio_max": 1.484618,
+      "max_purity_err": 3.997e-15,
+      "bekenstein_checks": 288,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_gen_violations": 0
+    },
+    "0.3": {
+      "eta_back": 0.3,
+      "mean_mode_eta": 0.3,
+      "n_seeds": 24,
+      "n_rad_max": 5,
+      "bu_groups": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "mean_F_petz_curve": [
+        0.25,
+        0.313603,
+        0.333542,
+        0.348292,
+        0.371899,
+        0.442454
+      ],
+      "std_F_petz_curve": [
+        0.0,
+        0.030991,
+        0.029498,
+        0.028547,
+        0.029664,
+        0.027942
+      ],
+      "F_petz_final_R": 0.442454,
+      "F_petz_final_R_plus_BU": 1.0,
+      "m_crit_F05": 5.0288,
+      "I_R_Ball_mean_bits": 7.699976,
+      "sum_I_R_Bi_mean_bits": 5.815818,
+      "super_additivity_ratio_mean": 1.325884,
+      "super_additivity_ratio_std": 0.054118,
+      "super_additivity_ratio_max": 1.481406,
+      "max_purity_err": 4.108e-15,
+      "bekenstein_checks": 288,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_gen_violations": 0
+    }
+  },
+  "page_chi4_N8": {
+    "0.0": {
+      "eta_back": 0.0,
+      "mean_mode_eta": 0.0,
+      "n_seeds": 6,
+      "mean_S_rad_bits": [
+        0.0,
+        1.71053,
+        3.531653,
+        5.38852,
+        6.830891,
+        5.906173,
+        3.994082,
+        1.999517,
+        0.0
+      ],
+      "std_S_rad_bits": [
+        0.0,
+        0.065379,
+        0.083538,
+        0.081069,
+        0.059965,
+        0.006819,
+        0.000874,
+        0.000153,
+        0.0
+      ],
+      "S_BH_bits": [
+        0.0,
+        14.0,
+        12.0,
+        10.0,
+        8.0,
+        6.0,
+        4.0,
+        2.0,
+        0.0
+      ],
+      "peak_S_rad_bits": 6.830891,
+      "t_page_peak": 4.0,
+      "t_page_centroid": 4.1099,
+      "t_page_centroid_std": 0.0199,
+      "early_entropy_flux_bits_per_step": 1.707723,
+      "max_purity_err": 2.998e-15,
+      "max_schmidt_sym_err": 2.665e-15,
+      "bekenstein_total_checks": 144,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_violations_all": 0,
+      "delta_t_page_centroid": 0.0,
+      "delta_t_page_peak": 0.0,
+      "flux_ratio_vs_eta0": 1.0
+    },
+    "0.05": {
+      "eta_back": 0.05,
+      "mean_mode_eta": 0.05000000000000001,
+      "n_seeds": 6,
+      "mean_S_rad_bits": [
+        0.0,
+        1.695213,
+        3.514594,
+        5.365259,
+        6.814385,
+        5.903708,
+        3.993793,
+        1.999503,
+        0.0
+      ],
+      "std_S_rad_bits": [
+        0.0,
+        0.064133,
+        0.082881,
+        0.080905,
+        0.060257,
+        0.006975,
+        0.000666,
+        0.000131,
+        0.0
+      ],
+      "S_BH_bits": [
+        0.0,
+        14.0,
+        12.0,
+        10.0,
+        8.0,
+        6.0,
+        4.0,
+        2.0,
+        0.0
+      ],
+      "peak_S_rad_bits": 6.814385,
+      "t_page_peak": 4.0,
+      "t_page_centroid": 4.1146,
+      "t_page_centroid_std": 0.0196,
+      "early_entropy_flux_bits_per_step": 1.703596,
+      "max_purity_err": 2.665e-15,
+      "max_schmidt_sym_err": 3.553e-15,
+      "bekenstein_total_checks": 144,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_violations_all": 0,
+      "delta_t_page_centroid": 0.0047,
+      "delta_t_page_peak": 0.0,
+      "flux_ratio_vs_eta0": 0.9976
+    },
+    "0.15": {
+      "eta_back": 0.15,
+      "mean_mode_eta": 0.15,
+      "n_seeds": 6,
+      "mean_S_rad_bits": [
+        0.0,
+        1.66071,
+        3.481132,
+        5.319987,
+        6.782718,
+        5.899552,
+        3.99352,
+        1.999513,
+        0.0
+      ],
+      "std_S_rad_bits": [
+        0.0,
+        0.071797,
+        0.090286,
+        0.087197,
+        0.065255,
+        0.007876,
+        0.000512,
+        0.000115,
+        0.0
+      ],
+      "S_BH_bits": [
+        0.0,
+        14.0,
+        12.0,
+        10.0,
+        8.0,
+        6.0,
+        4.0,
+        2.0,
+        0.0
+      ],
+      "peak_S_rad_bits": 6.782718,
+      "t_page_peak": 4.0,
+      "t_page_centroid": 4.1244,
+      "t_page_centroid_std": 0.0216,
+      "early_entropy_flux_bits_per_step": 1.69568,
+      "max_purity_err": 2.998e-15,
+      "max_schmidt_sym_err": 2.665e-15,
+      "bekenstein_total_checks": 144,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_violations_all": 0,
+      "delta_t_page_centroid": 0.0145,
+      "delta_t_page_peak": 0.0,
+      "flux_ratio_vs_eta0": 0.9929
+    },
+    "0.3": {
+      "eta_back": 0.3,
+      "mean_mode_eta": 0.3,
+      "n_seeds": 6,
+      "mean_S_rad_bits": [
+        0.0,
+        1.605942,
+        3.430695,
+        5.252061,
+        6.735204,
+        5.893615,
+        3.993178,
+        1.999557,
+        0.0
+      ],
+      "std_S_rad_bits": [
+        0.0,
+        0.089243,
+        0.106163,
+        0.100259,
+        0.075046,
+        0.009322,
+        0.000579,
+        0.000113,
+        0.0
+      ],
+      "S_BH_bits": [
+        0.0,
+        14.0,
+        12.0,
+        10.0,
+        8.0,
+        6.0,
+        4.0,
+        2.0,
+        0.0
+      ],
+      "peak_S_rad_bits": 6.735204,
+      "t_page_peak": 4.0,
+      "t_page_centroid": 4.1393,
+      "t_page_centroid_std": 0.0257,
+      "early_entropy_flux_bits_per_step": 1.683801,
+      "max_purity_err": 2.776e-15,
+      "max_schmidt_sym_err": 4.441e-15,
+      "bekenstein_total_checks": 144,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_violations_all": 0,
+      "delta_t_page_centroid": 0.0294,
+      "delta_t_page_peak": 0.0,
+      "flux_ratio_vs_eta0": 0.986
+    }
+  },
+  "bu_petz_chi4_N8": {
+    "0.0": {
+      "eta_back": 0.0,
+      "mean_mode_eta": 0.0,
+      "n_seeds": 6,
+      "n_rad_max": 4,
+      "bu_groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "mean_F_petz_curve": [
+        0.0625,
+        0.085261,
+        0.091687,
+        0.144119,
+        0.682988
+      ],
+      "std_F_petz_curve": [
+        0.0,
+        0.003048,
+        0.003253,
+        0.003357,
+        0.004262
+      ],
+      "F_petz_final_R": 0.682988,
+      "F_petz_final_R_plus_BU": 1.0,
+      "m_crit_F05": 3.6604,
+      "I_R_Ball_mean_bits": 10.9603,
+      "sum_I_R_Bi_mean_bits": 9.727323,
+      "super_additivity_ratio_mean": 1.12676,
+      "super_additivity_ratio_std": 0.002176,
+      "super_additivity_ratio_max": 1.130636,
+      "max_purity_err": 1.887e-15,
+      "bekenstein_checks": 54,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_gen_violations": 0
+    },
+    "0.05": {
+      "eta_back": 0.05,
+      "mean_mode_eta": 0.05000000000000001,
+      "n_seeds": 6,
+      "n_rad_max": 4,
+      "bu_groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "mean_F_petz_curve": [
+        0.0625,
+        0.083012,
+        0.089252,
+        0.141756,
+        0.67796
+      ],
+      "std_F_petz_curve": [
+        0.0,
+        0.002805,
+        0.003026,
+        0.003107,
+        0.004116
+      ],
+      "F_petz_final_R": 0.67796,
+      "F_petz_final_R_plus_BU": 1.0,
+      "m_crit_F05": 3.6681,
+      "I_R_Ball_mean_bits": 10.943069,
+      "sum_I_R_Bi_mean_bits": 9.708992,
+      "super_additivity_ratio_mean": 1.127112,
+      "super_additivity_ratio_std": 0.002101,
+      "super_additivity_ratio_max": 1.130901,
+      "max_purity_err": 1.776e-15,
+      "bekenstein_checks": 54,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_gen_violations": 0
+    },
+    "0.15": {
+      "eta_back": 0.15,
+      "mean_mode_eta": 0.15,
+      "n_seeds": 6,
+      "n_rad_max": 4,
+      "bu_groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "mean_F_petz_curve": [
+        0.0625,
+        0.079067,
+        0.084896,
+        0.137533,
+        0.667348
+      ],
+      "std_F_petz_curve": [
+        0.0,
+        0.00231,
+        0.002537,
+        0.002668,
+        0.004479
+      ],
+      "F_petz_final_R": 0.667348,
+      "F_petz_final_R_plus_BU": 1.0,
+      "m_crit_F05": 3.6841,
+      "I_R_Ball_mean_bits": 10.905463,
+      "sum_I_R_Bi_mean_bits": 9.669041,
+      "super_additivity_ratio_mean": 1.127879,
+      "super_additivity_ratio_std": 0.002075,
+      "super_additivity_ratio_max": 1.131457,
+      "max_purity_err": 1.554e-15,
+      "bekenstein_checks": 54,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_gen_violations": 0
+    },
+    "0.3": {
+      "eta_back": 0.3,
+      "mean_mode_eta": 0.3,
+      "n_seeds": 6,
+      "n_rad_max": 4,
+      "bu_groups": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "mean_F_petz_curve": [
+        0.0625,
+        0.073969,
+        0.079223,
+        0.131936,
+        0.650074
+      ],
+      "std_F_petz_curve": [
+        0.0,
+        0.001641,
+        0.001869,
+        0.002141,
+        0.005347
+      ],
+      "F_petz_final_R": 0.650074,
+      "F_petz_final_R_plus_BU": 1.0,
+      "m_crit_F05": 3.7104,
+      "I_R_Ball_mean_bits": 10.841615,
+      "sum_I_R_Bi_mean_bits": 9.601265,
+      "super_additivity_ratio_mean": 1.129189,
+      "super_additivity_ratio_std": 0.002081,
+      "super_additivity_ratio_max": 1.132494,
+      "max_purity_err": 2.109e-15,
+      "bekenstein_checks": 54,
+      "bekenstein_violations_hor": 0,
+      "bekenstein_gen_violations": 0
+    }
+  },
+  "planck_scale_test_chi4": {
+    "0.0": {
+      "eta_back": 0.0,
+      "flux_ratio_vs_eta0": 1.0,
+      "r_c_from_tpage_lP": 1.286,
+      "r_c_from_smax_lP": 1.286,
+      "r_c_from_flux_lP": 1.286,
+      "in_remnant_band_tpage": true,
+      "in_remnant_band_smax": true,
+      "in_remnant_band_flux": true,
+      "pct_diff_mid_tpage": 0.86,
+      "pct_diff_mid_smax": 0.86,
+      "pct_diff_mid_flux": 0.86
+    },
+    "0.05": {
+      "eta_back": 0.05,
+      "flux_ratio_vs_eta0": 0.9976,
+      "r_c_from_tpage_lP": 1.2853,
+      "r_c_from_smax_lP": 1.2844,
+      "r_c_from_flux_lP": 1.2845,
+      "in_remnant_band_tpage": true,
+      "in_remnant_band_smax": true,
+      "in_remnant_band_flux": true,
+      "pct_diff_mid_tpage": 0.81,
+      "pct_diff_mid_smax": 0.74,
+      "pct_diff_mid_flux": 0.74
+    },
+    "0.15": {
+      "eta_back": 0.15,
+      "flux_ratio_vs_eta0": 0.9929,
+      "r_c_from_tpage_lP": 1.2837,
+      "r_c_from_smax_lP": 1.2815,
+      "r_c_from_flux_lP": 1.2814,
+      "in_remnant_band_tpage": true,
+      "in_remnant_band_smax": true,
+      "in_remnant_band_flux": true,
+      "pct_diff_mid_tpage": 0.69,
+      "pct_diff_mid_smax": 0.51,
+      "pct_diff_mid_flux": 0.5
+    },
+    "0.3": {
+      "eta_back": 0.3,
+      "flux_ratio_vs_eta0": 0.986,
+      "r_c_from_tpage_lP": 1.2814,
+      "r_c_from_smax_lP": 1.277,
+      "r_c_from_flux_lP": 1.277,
+      "in_remnant_band_tpage": true,
+      "in_remnant_band_smax": true,
+      "in_remnant_band_flux": true,
+      "pct_diff_mid_tpage": 0.5,
+      "pct_diff_mid_smax": 0.15,
+      "pct_diff_mid_flux": 0.15
+    }
+  }
+}
