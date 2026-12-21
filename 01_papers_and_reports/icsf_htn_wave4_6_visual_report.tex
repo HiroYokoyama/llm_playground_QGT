@@ -1,0 +1,152 @@
+\documentclass[10.5pt,a4paper]{article}
+\usepackage[a4paper,margin=18mm]{geometry}
+\usepackage{fontspec}
+\usepackage{babel}
+\babelprovide[import, main]{japanese}
+\babelfont{rm}{Noto Serif CJK JP}
+\babelfont{sf}{Noto Sans CJK JP}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+
+\definecolor{primary}{RGB}{24,62,112}
+\definecolor{passcol}{RGB}{20,120,60}
+\definecolor{partcol}{RGB}{185,110,10}
+\definecolor{failcol}{RGB}{175,35,35}
+
+\hypersetup{colorlinks=true,linkcolor=primary,citecolor=primary,urlcolor=primary}
+\setlength{\parskip}{5pt plus 2pt minus 1pt}
+\setlength{\parindent}{0pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\footnotesize\color{gray}ICSF-HTN 量子重力枠組み：Wave 4--6 数値・記号検証レポート}
+\rhead{\footnotesize\color{gray}2026年12月21日}
+\cfoot{\footnotesize\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\takeaway}[2]{%
+  \vspace{4pt}\noindent\colorbox{primary!7}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+      \vspace{3pt}\textbf{\color{primary}#1：}\hspace{0.3em}#2\vspace{3pt}%
+    }%
+  }\vspace{4pt}%
+}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries\color{primary} ICSF-HTN 量子重力枠組み：破綻点再構築と最前線検証レポート（Wave 4--6）}\\[4pt]
+  {\small 並列数値・記号計算による定量検証および図版統合版 \quad / \quad 2026年12月21日}
+\end{center}
+
+\takeaway{総括}{Wave 3 で露呈した2つの破綻点（ローレンツ経路積分の逆ガウス不安定性およびブラックホール外側の $r^{-12}$ 特異点壁）は、Wave 4--6 の再構築により数学的に回避された。特に Wave 6 では、(1) 遠方 $r^{-2}$ 歪み完全ゼロ（$c_2=0$）かつ $\kappa_-=0$ の $n=5$ 内側極値バウンス計量による指数関数的質量インフレーションの完全抑制、(2) 4D 湾曲因果集合 BDG 作用での単一標本 $\mathrm{SNR}_1 > 1$ 到達、(3) 1+5 HaPPY 双曲リングの厳密パウリ符号距離（$d_{\mathrm{full}}=2, d_0=3$）と非連結2区間での1ビット sub-RT 偏差を定量確定した。}
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Wave 4--6 全検証トラックの最終スコアカード}
+  \small
+  \begin{tabularx}{\linewidth}{l l X}
+    \toprule
+    トラック & 判定 & 確定した主要定量結果と残存トレードオフ \\
+    \midrule
+    \textbf{W4/5: Neumann 経路積分 + 逆反応} & \textbf{\color{passcol}PASS (条件付き)} & $p_0=-3i$ で全テンソル摂動が厳密ガウス抑制・$\varepsilon\in[0.01,1]$ で Stokes 交差なし。実 Robin ($0<\beta<2/3$) は FAIL。複素運動量境界と全実軸 $(-\infty,\infty)$ が必須。 \\
+    \textbf{W5/6: $n=5$ 内側極値 BH + Ori 殻} & \textbf{\color{passcol}PASS (条件付き)} & $F_5(r)$ で $c_2=0$・$\mathcal{K}(0)=0$・$\kappa_-=0$・バウンスを両立。$p=12$ Price 則下で $m_+(v)=10.0$ 有界・$\rho_{\mathrm{blue}}\propto v^{-9}$ 減衰。三重根分裂 PDE と $c_3<0$ が残存課題。 \\
+    \textbf{W5: 4D $R^3$ \& Goroff--Sagnotti FRG} & \textbf{\color{passcol}PASS} & $R+R^2+R^3$ で $\theta_4=-4.2313<0$（3次元 UV 臨界面保持、$R^7$ まで収束）；$C^3$ 反項も $\theta_\sigma=-83.229/-3.136<0$ で厳密 UV 非関連。 \\
+    \textbf{W5/6: 多層 HaPPY QEC + 非連結 MI} & \textbf{\color{partcol}PASS / PARTIAL} & 連続区間 RT 100/100 一致、EWR 閾値 $|A|_c=5$、QES ページ転移 $S_{\mathrm{bulk}}^*=2.0$ bits（PASS）。全840非連結2区間のうち140組に $-1$ bit 偏差；厳密距離 $d_{\mathrm{full}}=2, d_0=3$（PARTIAL）。 \\
+    \textbf{W5/6: 高 $N$ 4D 因果集合 BDG} & \textbf{\color{partcol}PARTIAL} & \texttt{float32} BLAS $C@C$ で54倍高速化（誤差 $0.0$）。$\epsilon=0.04$ で $N=2000\text{--}5000$ 全域で単一標本 $\mathrm{SNR}_1 > 1$ 到達（最大 $\mathrm{SNR}_{1,\mathrm{diff}}=1.88, t_{\mathrm{Welch}}=+7.28$）。振幅は連続体期待値の $7\text{--}13\%$。 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\section{ローレンツ経路積分：Neumann 境界条件と有限振幅逆反応}
+
+Dirichlet 境界 $q(0)=0$ で発生した逆ガウス不安定性は、初期運動量を固定する Neumann 境界条件 $p_0=-3i$ により $1/N$ 極が消滅し、全実軸 $(-\infty,+\infty)=\mathcal{J}_1+\mathcal{J}_2$ で絶対収束かつ全テンソルモード $l\ge 2$ が厳密ガウス抑制へ反転する（図~\ref{fig:neumann}）。さらに有限振幅摂動 $\varepsilon\in[0.01,1.0]$ の逆反応を加えても双子鞍点との衝突や Stokes 線交差は生じない一方、実 Robin 境界 $q(0)+\beta p(0)=0$（$0<\beta<2/3$）は $(0,+\infty)$・収束側 $\mathcal{C}_{\mathbb{R}}^+$ ともに不安定鞍点のみを選択し、複素境界条件 $p_0=-3i$ の必要性が確定した。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.96\linewidth]{fig_w5_1_neumann_backreaction.png}
+  \caption{Neumann 境界条件（$p_0=-3i, \Lambda=3, q_1=10$）の複素 $N$ 平面モース高さ・Lefschetz シンブル・逆反応鞍点移動（左）と、Dirichlet 不安定鞍点 vs. Neumann 安定鞍点のテンソル摂動実部および $h_{\mathrm{tot}}=0$ 交差（右）。}
+  \label{fig:neumann}
+\end{figure}
+
+\section{$n=5$ 内側極値バウンス計量と Ori 型動的質量インフレーション検証}
+
+Wave 5 の $n=4$ 計量 $F_{\mathrm{IE\text{-}hyb}}$ は $\kappa_-=0$ を達成したが、遠方で大きな負の $c_{2,\mathrm{eff}}/r^2$ 歪み（$M=100$ で $-2924$）を残した。Wave 6 では次数を $n=5$ へ拡張し、厳密に $c_2 = 0$ を満たすパラメータフリー最小解（$d=0$）を構築した：
+\begin{equation}
+  F_5(r) = \frac{(r - r_-)^3 (r - 2M)(r + 3r_- - r_{\min})}{(r - r_-)^3 (r - 2M)(r + 3r_- - r_{\min}) + 2M r^3 (r - r_{\min})}.
+\end{equation}
+表~\ref{tab:n5_ori} の通り、$F_5$ は $c_2=0$・中心平坦正則コア $\mathcal{K}(0)=0$・$\kappa_+/\kappa_{\mathrm{Schw}}=0.9963$（$M=100$）・三重根 $\kappa_-=0$・バウンス $F_5(r_{\min})=1$ を同時達成した。さらに重力四重極 Price 則降着放射 $L_{\mathrm{in}}(v)\propto v^{-12}$ に対する Ori 型ヌル殻 ODE（$v\in[10,10^4], M_0=10$）では、非極値 $F_{\mathrm{hyb},2}$ の指数爆発（$m_+>10^{30}, \ln\rho_{\mathrm{blue}}\to +17854.9$）に対し、$F_5$ は $m_+(v)=10.000000$ 有界・$\Psi_2\le 0.4900$・$\rho_{\mathrm{blue}}\propto v^{-9}$ 減衰へと完全に転じた（図~\ref{fig:bh}）。
+
+\begin{table}[!htbp]
+  \centering
+  \caption{$n=4$ vs. $n=5$ 内側極値計量の幾何量（$M=100, \ell=1$）および Ori ヌル殻動力学（$M_0=10, p=12, v=10^4$）}
+  \label{tab:n5_ori}
+  \small
+  \begin{tabularx}{\linewidth}{l r r r r r X}
+    \toprule
+    計量モデル & $c_2$ & $\kappa_-$ & $\kappa_+/\kappa_{\mathrm{Schw}}$ & $\mathcal{K}(0)$ & $\max\mathcal{K}$ & Ori 殻応答（$v=10^4, p=12$） \\
+    \midrule
+    Wave 4 $F_{\mathrm{hyb},2}$（非極値） & $0$ & $2.175$ & $1.0000$ & $24.000$ & $24.000$ & 指数爆発：$m_+>10^{30},\; \ln\rho_{\mathrm{blue}}=+17854.9$ \\
+    Wave 5 $F_{\mathrm{IE\text{-}hyb}}$（$n=4$） & $-2924$ & $3.4\times 10^{-17}$ & $0.9284$ & $0.0051$ & $1.1761$ & 冪乗減衰：$m_+=10.000,\; \Psi_2=0.4820,\; \rho_{\mathrm{blue}}\propto v^{-9}$ \\
+    \textbf{Wave 6 $F_5$（$n=5, d=0$）} & $\mathbf{0}$ & $\mathbf{5.3\times 10^{-16}}$ & $\mathbf{0.9963}$ & $\mathbf{0}$ & $\mathbf{1.0989}$ & \textbf{冪乗減衰}：$m_+=10.000,\; \Psi_2=0.4900,\; \rho_{\mathrm{blue}}\propto v^{-9}$ \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.96\linewidth]{fig_w5_2_inner_extremal_bh.png}
+  \caption{$M=100, \ell=1$ における計量関数 $F(r)$（左）とクレッチマン不変量 $\log_{10}(\mathcal{K}\ell^4)$（右）。LMYZ の $r^{-12}$ 特異点壁が解消され、内側極値計量では $r_-=5.848$ で三重根接線（$\kappa_-=0$）を形成する。}
+  \label{fig:bh}
+\end{figure}
+
+\section{4次元 $R^3$・Goroff--Sagnotti $C^3$ FRG の3次元 UV 臨界面}
+
+Landau--DeWitt ゲージ・Litim 最適化カットオフによる 4D 多項式 $f(R)$ FRG 方程式を $R^3$（および $R^7$ まで）解いた結果、$R+R^2+R^3$ で $g_*=1.0152, \lambda_*=0.1323, \lambda_{2*}=+0.0353, \lambda_{3*}=-0.4867$ へ収束し、第4臨界指数が $\theta_4 = -4.2313 < 0$ と厳密に UV 非関連となった（図~\ref{fig:frg}）。2ループ反項 $C^3$ も同固定点で $\theta_\sigma = -3.136$（sGFP）／$-83.229$（NGFP）と厳密に UV 非関連であり、予測的な3次元 UV 臨界面が保持される。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.96\linewidth]{fig_w5_3_frg_r3_exponents.png}
+  \caption{4D 多項式 $f(R)$ 臨界指数の切断収束（EH〜$R^7$, 左）と、$R+R^2+R^3$ 固定点における Goroff--Sagnotti $C^3$ 反項を含む UV 関連・非関連スペクトル（右）。}
+  \label{fig:frg}
+\end{figure}
+
+\section{多層双曲 HaPPY 符号：RT・QES ページ転移・非連結 MI・厳密符号距離}
+
+1+5 閉双曲五角形リング（$N_{\mathrm{bdy}}=10$, バルク6量子ビット、等長誤差 $0.000\times 10^0$）では、全100通りの連続区間で厳密 RT 公式、$|A|_c=5$ で鋭い EWR 相転移、3量子ビットバルク物質で $S_{\mathrm{bulk}}^*=2.0$ bits の QES ページ転移が成立する（図~\ref{fig:happy}）。さらに Wave 6 の全数検証で、(i) 対称・大型非連結2区間 14/14 組は厳密 RT と一致（$I=0\to 2$ の鋭い転移）する一方、全840組のうち非対称140組（$(1,3),(1,4),(2,3),(2,4)$）に厳密な $-1.000$ bit の sub-RT 偏差が存在すること、(ii) Knill--Laflamme 条件による厳密パウリ符号距離は全体符号で $d_{\mathrm{full}}=2$（Singleton 上界 3）、中央バルク部分符号で $d_0=3$（Singleton 上界 5、非連結3量子ビット支持 \texttt{XXIIXIIIII} により連続消失閾値 $|A|_c=5$ より低下）であることを確定した。
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.96\linewidth]{fig_w5_4_happy_qes_page.png}
+  \caption{1+5 双曲 HaPPY リングにおける厳密 RT エントロピー $S(A)$・EWR 相互情報量 $I(R:A)$（左）と、3量子ビットバルク物質結合時の QES ページ曲線転移（$S_{\mathrm{bulk}}^*=2.0$ bits, 右）。}
+  \label{fig:happy}
+\end{figure}
+
+\section{高 $N$ 領域における 4次元湾曲因果集合 BDG 作用の SNR スケーリング}
+
+\texttt{float32} BLAS 行列積 \texttt{C @ C} による介在要素数計算（$N=1027$ で厳密整数値と誤差 $0.0$、54倍高速化）を用いて、体積一致（$V_4=2\pi/3$）の 4D ミンコフスキー vs. 4D ド・ジッター（$H=1.0, R=12$）を $N_{\mathrm{exp}}=2000, 3500, 5000$ へ拡張した（表~\ref{tab:bdg4d}）。$\epsilon=0.04$ の平滑化により全 $N$ で単一標本 $\mathrm{SNR}_1 > 1.0$ を突破（$N=3500$ で $\mathrm{SNR}_{1,\mathrm{diff}}=1.88, \mathrm{SNR}_{1,\mathrm{pool}}=2.66, t_{\mathrm{Welch}}=+7.28, p=6.38\times 10^{-8}$）した一方、$\epsilon$ を固定したまま $N$ を増やすと物理非局所スケール $\ell_\epsilon=\epsilon^{-1/4}(V_4/N)^{1/4}$ が縮んで揺らぎが再増大するため、連続体極限では $\epsilon \propto 1/N$（固定 $\ell_\epsilon$）のスケーリングが不可欠であることが明確になった。
+
+\begin{table}[!htbp]
+  \centering
+  \caption{高 $N$ 4D 湾曲因果集合（$H=1.0, R=12$ vs. 平坦）の平滑 BDG 作用スケーリング}
+  \label{tab:bdg4d}
+  \small
+  \begin{tabularx}{\linewidth}{r r r c c r r r r}
+    \toprule
+    $N_{\mathrm{exp}}$ & $M$ & $\epsilon$ & 平坦 $\langle\tilde{S}_\epsilon\rangle\pm\sigma$ & dS $\langle\tilde{S}_\epsilon\rangle\pm\sigma$ & $\Delta\langle\tilde{S}_\epsilon\rangle$ & $\mathrm{SNR}_{1,\mathrm{pool}}$ & $\mathrm{SNR}_{1,\mathrm{diff}}$ & $t_{\mathrm{Welch}}$ \\
+    \midrule
+    2000 & 15 & 0.08 & $9.614\pm 0.880$ & $10.847\pm 0.856$ & $+1.233$ & $+1.421$ & $+1.004$ & $+3.891$ \\
+    2000 & 15 & 0.04 & $8.615\pm 0.361$ & $9.269\pm 0.346$ & $+0.653$ & $+1.849$ & $+1.308$ & $+5.063$ \\
+    3500 & 15 & 0.08 & $9.955\pm 1.397$ & $11.928\pm 1.295$ & $+1.973$ & $+1.465$ & $+1.036$ & $+4.012$ \\
+    \textbf{3500} & \textbf{15} & \textbf{0.04} & $\mathbf{9.215\pm 0.407}$ & $\mathbf{10.316\pm 0.421}$ & $\mathbf{+1.101}$ & $\mathbf{+2.658}$ & $\mathbf{+1.880}$ & $\mathbf{+7.280}$ \\
+    5000 & 10 & 0.08 & $10.428\pm 0.941$ & $11.560\pm 1.470$ & $+1.132$ & $+0.917$ & $+0.649$ & $+2.050$ \\
+    5000 & 10 & 0.04 & $9.653\pm 0.426$ & $10.717\pm 0.497$ & $+1.064$ & $+2.300$ & $+1.625$ & $+5.142$ \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\end{document}

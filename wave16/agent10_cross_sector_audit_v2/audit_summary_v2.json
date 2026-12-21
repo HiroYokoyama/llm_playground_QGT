@@ -1,0 +1,42 @@
+{
+  "unit_conversions": {
+    "sqrt_8pi": 5.0132565492620005,
+    "M_Pl_GeV": 2.4353630978245663e+18,
+    "M_P_GeV": 1.22091e+19,
+    "ell_Pl_m": 8.102700964027455e-35,
+    "ell_P_m": 1.616255e-35
+  },
+  "bridge_3_SM_FRG": {
+    "ell_eps_ellPl_range": [
+      0.2,
+      0.2125
+    ],
+    "ell_eps_ellP_range": [
+      1.0026513098524001,
+      1.0653170167181751
+    ],
+    "ell_eps_ellP_mid": 1.0335973379342644,
+    "zeta4_for_MLW_eq_m2": [
+      2.6895999999999995,
+      2.8899999999999997
+    ]
+  },
+  "MM_to_F5PF": {
+    "ell_BH_over_ell_MM": 1.5583112575955609,
+    "two_m_over_r_MM": 1.0076335877862594
+  },
+  "TN_capacity": {
+    "ln_chi": 1.3862943611198906,
+    "S_Petz_effective": 5.1957607782229465,
+    "N_bonds_Petz": 3.747949154193813,
+    "r_crit_for_Petz_ellP": 1.2860256692439502
+  },
+  "starobinsky_gap": {
+    "c_R_Starobinsky": 549477510.0778296,
+    "c_R_kinf": 0.012,
+    "gap_factor": 45789792506.4858,
+    "gap_decades": 10.660768675554506
+  },
+  "echo_tension_decades_power_law_p1": 37.34200091935693,
+  "echo_tension_decades_power_law_p2": 38.19040289064669
+}

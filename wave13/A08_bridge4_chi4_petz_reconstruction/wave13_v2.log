@@ -1,0 +1,184 @@
+[UNIT TEST PASS] Exact Petz fidelity (both branches + limits) verified (max err < 1e-10).
+
+Sprinkling 4D causal sets (N_bdy=8, N_bulk=6, M=60/geom, peak_legs<=11)...
+  minkowski : links=22.57+/-2.23, c_frac=0.368+/-0.073, max_peak=11
+  ds4       : links=16.23+/-2.91, c_frac=0.250+/-0.052, max_peak=11
+  kasner    : links=20.67+/-2.86, c_frac=0.315+/-0.058, max_peak=11
+
+==============================================================================
+PART 1 (N_bdy=8, N_bulk=6, M=60): chis=[2, 3]
+==============================================================================
+  Page baseline (N_bdy=8, chi=2): <I(1:1)>/log(chi)=0.02631, <I_3(1:1:1)>/log(chi)=-0.07683, neg%=100.0%
+  Page baseline (N_bdy=8, chi=3): <I(1:1)>/log(chi)=0.00448, <I_3(1:1:1)>/log(chi)=-0.03553, neg%=100.0%
+
+--- chi = 2 (elapsed 9.0s) ---
+  Pooled RT fit S/log(chi) vs cut_RT: slope=0.3397, intercept=0.4092, R^2=0.2603
+  minkowski : RT slope=0.3564, R^2=0.3357 | S1=0.6651, S2=1.2440, I(1:1)=0.08617, I(2:2)=0.64910, I3=-0.06743, neg%=99.3%
+  ds4       : RT slope=0.2745, R^2=0.1960 | S1=0.4950, S2=0.8991, I(1:1)=0.09097, I(2:2)=0.53804, I3=-0.03799, neg%=96.4%
+  kasner    : RT slope=0.3563, R^2=0.3222 | S1=0.6515, S2=1.2111, I(1:1)=0.09191, I(2:2)=0.65625, I3=-0.06310, neg%=98.7%
+  RAW MWU >3-sigma (p < 0.0027):
+    S1      : ds4_vs_minkowski p=6.35e-08 (d=-0.57); ds4_vs_kasner p=6.07e-07 (d=-0.53)
+    S2      : ds4_vs_minkowski p=2.45e-08 (d=-0.59); ds4_vs_kasner p=6.24e-07 (d=-0.53)
+    IAB_11  : none
+    IAB_22  : ds4_vs_minkowski p=2.00e-04 (d=-0.39); ds4_vs_kasner p=1.34e-04 (d=-0.40)
+    I3_111  : ds4_vs_minkowski p=6.40e-10 (d=+0.65); ds4_vs_kasner p=5.45e-07 (d=+0.53)
+  LINK-RESIDUALIZED MWU (p < 0.05; *** = >3-sigma):
+    S1       (R2_links=0.522): minkowski_vs_kasner p=2.08e-02
+    S2       (R2_links=0.544): minkowski_vs_kasner p=2.55e-02
+    IAB_11   (R2_links=0.024): none
+    IAB_22   (R2_links=0.347): ds4_vs_minkowski p=4.87e-02; minkowski_vs_kasner p=5.36e-03
+    I3_111   (R2_links=0.616): none
+
+--- chi = 3 (elapsed 64.4s) ---
+  Pooled RT fit S/log(chi) vs cut_RT: slope=0.5498, intercept=0.4182, R^2=0.5803
+  minkowski : RT slope=0.5963, R^2=0.7328 | S1=0.8549, S2=1.6761, I(1:1)=0.03373, I(2:2)=0.62312, I3=-0.07367, neg%=100.0%
+  ds4       : RT slope=0.4639, R^2=0.5319 | S1=0.7034, S2=1.3368, I(1:1)=0.06993, I(2:2)=0.66070, I3=-0.07257, neg%=99.9%
+  kasner    : RT slope=0.5554, R^2=0.6523 | S1=0.8121, S2=1.5788, I(1:1)=0.04541, I(2:2)=0.64187, I3=-0.07644, neg%=100.0%
+  RAW MWU >3-sigma (p < 0.0027):
+    S1      : ds4_vs_minkowski p=3.41e-13 (d=-0.77); ds4_vs_kasner p=4.87e-08 (d=-0.58); minkowski_vs_kasner p=1.48e-03 (d=+0.34)
+    S2      : ds4_vs_minkowski p=2.22e-13 (d=-0.78); ds4_vs_kasner p=3.51e-08 (d=-0.58); minkowski_vs_kasner p=1.28e-03 (d=+0.34)
+    IAB_11  : ds4_vs_minkowski p=5.64e-13 (d=+0.76); ds4_vs_kasner p=6.24e-07 (d=+0.53)
+    IAB_22  : ds4_vs_minkowski p=1.91e-03 (d=+0.33)
+    I3_111  : none
+  LINK-RESIDUALIZED MWU (p < 0.05; *** = >3-sigma):
+    S1       (R2_links=0.792): none
+    S2       (R2_links=0.826): none
+    IAB_11   (R2_links=0.806): ds4_vs_minkowski p=2.08e-02; ds4_vs_kasner p=4.20e-02
+    IAB_22   (R2_links=0.128): none
+    I3_111   (R2_links=0.009): none
+
+Sprinkling 4D causal sets (N_bdy=6, N_bulk=4, M=60/geom, peak_legs<=10)...
+  minkowski : links=14.75+/-2.26, c_frac=0.440+/-0.087, max_peak=10
+  ds4       : links=10.95+/-2.16, c_frac=0.305+/-0.059, max_peak=9
+  kasner    : links=13.88+/-2.42, c_frac=0.386+/-0.072, max_peak=10
+
+==============================================================================
+PART 1 (N_bdy=6, N_bulk=4, M=60): chis=[2, 3, 4]
+==============================================================================
+  Page baseline (N_bdy=6, chi=2): <I(1:1)>/log(chi)=0.10483, <I_3(1:1:1)>/log(chi)=-0.30128, neg%=100.0%
+  Page baseline (N_bdy=6, chi=3): <I(1:1)>/log(chi)=0.03984, <I_3(1:1:1)>/log(chi)=-0.31885, neg%=100.0%
+  Page baseline (N_bdy=6, chi=4): <I(1:1)>/log(chi)=0.01972, <I_3(1:1:1)>/log(chi)=-0.29686, neg%=100.0%
+
+--- chi = 2 (elapsed 3.6s) ---
+  Pooled RT fit S/log(chi) vs cut_RT: slope=0.2820, intercept=0.3432, R^2=0.2211
+  minkowski : RT slope=0.3129, R^2=0.2781 | S1=0.6335, S2=1.1115, I(1:1)=0.15543, I(2:2)=1.10569, I3=-0.12771, neg%=99.8%
+  ds4       : RT slope=0.2329, R^2=0.1642 | S1=0.4693, S2=0.8011, I(1:1)=0.13746, I(2:2)=0.81786, I3=-0.06950, neg%=93.7%
+  kasner    : RT slope=0.2730, R^2=0.2524 | S1=0.5837, S2=1.0069, I(1:1)=0.16043, I(2:2)=1.02423, I3=-0.09751, neg%=98.1%
+  RAW MWU >3-sigma (p < 0.0027):
+    S1      : ds4_vs_minkowski p=1.67e-06 (d=-0.51); ds4_vs_kasner p=3.27e-04 (d=-0.38)
+    S2      : ds4_vs_minkowski p=1.01e-06 (d=-0.52); ds4_vs_kasner p=2.51e-04 (d=-0.39)
+    IAB_11  : none
+    IAB_22  : ds4_vs_minkowski p=8.25e-06 (d=-0.47); ds4_vs_kasner p=3.92e-04 (d=-0.38)
+    I3_111  : ds4_vs_minkowski p=2.41e-06 (d=+0.50); ds4_vs_kasner p=2.44e-03 (d=+0.32)
+  LINK-RESIDUALIZED MWU (p < 0.05; *** = >3-sigma):
+    S1       (R2_links=0.306): none
+    S2       (R2_links=0.336): none
+    IAB_11   (R2_links=0.014): none
+    IAB_22   (R2_links=0.312): none
+    I3_111   (R2_links=0.415): minkowski_vs_kasner p=4.09e-02
+
+--- chi = 3 (elapsed 5.7s) ---
+  Pooled RT fit S/log(chi) vs cut_RT: slope=0.4838, intercept=0.3733, R^2=0.5374
+  minkowski : RT slope=0.5171, R^2=0.6471 | S1=0.8364, S2=1.5706, I(1:1)=0.10211, I(2:2)=1.57360, I3=-0.26099, neg%=100.0%
+  ds4       : RT slope=0.4129, R^2=0.5063 | S1=0.6835, S2=1.2348, I(1:1)=0.13227, I(2:2)=1.25932, I3=-0.17836, neg%=99.8%
+  kasner    : RT slope=0.4899, R^2=0.5790 | S1=0.7960, S2=1.4802, I(1:1)=0.11173, I(2:2)=1.49351, I3=-0.23969, neg%=100.0%
+  RAW MWU >3-sigma (p < 0.0027):
+    S1      : ds4_vs_minkowski p=3.44e-11 (d=-0.70); ds4_vs_kasner p=7.96e-07 (d=-0.52)
+    S2      : ds4_vs_minkowski p=5.08e-11 (d=-0.70); ds4_vs_kasner p=1.32e-06 (d=-0.51)
+    IAB_11  : ds4_vs_minkowski p=2.51e-07 (d=+0.55); ds4_vs_kasner p=7.49e-05 (d=+0.42)
+    IAB_22  : ds4_vs_minkowski p=7.55e-10 (d=-0.65); ds4_vs_kasner p=4.90e-06 (d=-0.48)
+    I3_111  : ds4_vs_minkowski p=4.90e-10 (d=+0.66); ds4_vs_kasner p=3.62e-06 (d=+0.49)
+  LINK-RESIDUALIZED MWU (p < 0.05; *** = >3-sigma):
+    S1       (R2_links=0.739): none
+    S2       (R2_links=0.778): none
+    IAB_11   (R2_links=0.712): ds4_vs_minkowski p=3.69e-02; ds4_vs_kasner p=1.54e-02
+    IAB_22   (R2_links=0.773): none
+    I3_111   (R2_links=0.775): none
+
+--- chi = 4 (elapsed 35.8s) ---
+  Pooled RT fit S/log(chi) vs cut_RT: slope=0.5908, intercept=0.3369, R^2=0.6632
+  minkowski : RT slope=0.6297, R^2=0.7687 | S1=0.8998, S2=1.7403, I(1:1)=0.05933, I(2:2)=1.73784, I3=-0.29686, neg%=100.0%
+  ds4       : RT slope=0.4988, R^2=0.6245 | S1=0.7488, S2=1.3948, I(1:1)=0.10285, I(2:2)=1.42167, I3=-0.23182, neg%=100.0%
+  kasner    : RT slope=0.6088, R^2=0.7582 | S1=0.8765, S2=1.6818, I(1:1)=0.07130, I(2:2)=1.69626, I3=-0.28761, neg%=100.0%
+  RAW MWU >3-sigma (p < 0.0027):
+    S1      : ds4_vs_minkowski p=1.17e-12 (d=-0.75); ds4_vs_kasner p=3.06e-10 (d=-0.67)
+    S2      : ds4_vs_minkowski p=2.22e-12 (d=-0.74); ds4_vs_kasner p=1.02e-09 (d=-0.65)
+    IAB_11  : ds4_vs_minkowski p=6.40e-10 (d=+0.65); ds4_vs_kasner p=3.36e-06 (d=+0.49)
+    IAB_22  : ds4_vs_minkowski p=3.96e-11 (d=-0.70); ds4_vs_kasner p=3.48e-09 (d=-0.63)
+    I3_111  : ds4_vs_minkowski p=5.09e-09 (d=+0.62); ds4_vs_kasner p=2.18e-07 (d=+0.55)
+  LINK-RESIDUALIZED MWU (p < 0.05; *** = >3-sigma):
+    S1       (R2_links=0.805): ds4_vs_minkowski p=3.51e-02; ds4_vs_kasner p=3.43e-03
+    S2       (R2_links=0.837): ds4_vs_kasner p=1.37e-02
+    IAB_11   (R2_links=0.741): none
+    IAB_22   (R2_links=0.813): ds4_vs_kasner p=2.55e-02
+    I3_111   (R2_links=0.628): none
+
+==============================================================================
+PART 2: Bulk-to-Boundary Reconstruction (Hayden-Preskill / Petz, d_bulk=2)
+==============================================================================
+
+--- Bulk Reconstruction at chi = 2, d_bulk = 2 ---
+
+  Subset placement = CLOSEST (30x3 = 90 graphs):
+  |A| | Near I_c Near F_P Near EW% Near D_dec | Deep I_c Deep F_P Deep EW% Deep D_dec
+  --------------------------------------------------------------------------------------
+    1 |  -0.6641   0.3613     0.0%     0.5709 |  -0.4033   0.4297     0.0%     0.3943
+    2 |  -0.4131   0.4565     0.0%     0.5013 |  -0.2534   0.4855     1.1%     0.3517
+    3 |  -0.1035   0.5794     5.6%     0.4151 |  -0.0483   0.5680     8.9%     0.2909
+    4 |  +0.2675   0.7279    16.7%     0.3031 |  +0.1791   0.6672    20.0%     0.2198
+    5 |  +0.5155   0.8243    98.9%     0.2136 |  +0.3523   0.7434    97.8%     0.1562
+    6 |  +0.6658   0.8785   100.0%     0.1366 |  +0.4545   0.7851   100.0%     0.1027
+    7 |  +0.7472   0.9077   100.0%     0.0714 |  +0.5120   0.8086   100.0%     0.0529
+
+  Subset placement = RANDOM (30x3 = 90 graphs):
+  |A| | Near I_c Near F_P Near EW% Near D_dec | Deep I_c Deep F_P Deep EW% Deep D_dec
+  --------------------------------------------------------------------------------------
+    1 |  -0.6812   0.3552     0.0%     0.5758 |  -0.4886   0.4009     0.0%     0.4217
+    2 |  -0.5552   0.4023     0.0%     0.5431 |  -0.3724   0.4403     0.0%     0.3874
+    3 |  -0.2771   0.5107     0.0%     0.4673 |  -0.2158   0.5011     0.0%     0.3447
+    4 |  -0.0129   0.6199     3.3%     0.3986 |  +0.0002   0.5885     4.4%     0.2860
+    5 |  +0.2817   0.7363    94.4%     0.3069 |  +0.2141   0.6831    87.8%     0.2175
+    6 |  +0.4995   0.8172    98.9%     0.2207 |  +0.3647   0.7470    96.7%     0.1495
+    7 |  +0.7046   0.8927   100.0%     0.1036 |  +0.4809   0.7965   100.0%     0.0772
+
+  Min-cut EW alignment (chi=2):
+    Spearman(c_out - c_in, I_c)    = +0.8431 (p=0.00e+00)
+    Spearman(c_out - c_in, F_petz) = +0.8468 (p=0.00e+00)
+    Non-tie acc: EW vs (I_c>0) = 95.2%, EW vs (F>=0.5) = 90.8% (n=3223/3780)
+    By graph wedge: IN(n=1605) I_c=+0.4462, F_P=0.7879 | TIE(n=557) I_c=+0.0019, F_P=0.6048 | OUT(n=1618) I_c=-0.4465, F_P=0.4299
+  Radial hierarchy (closest, |A|_rec F_Petz>=0.5): near=2.944 vs deep=2.733 (MWU p=1.7295e-01)
+  Part 2 chi=2 elapsed 91.0s
+
+--- Bulk Reconstruction at chi = 3, d_bulk = 2 ---
+
+  Subset placement = CLOSEST (30x3 = 90 graphs):
+  |A| | Near I_c Near F_P Near EW% Near D_dec | Deep I_c Deep F_P Deep EW% Deep D_dec
+  --------------------------------------------------------------------------------------
+    1 |  -0.9184   0.2781     0.0%        n/a |  -0.6410   0.3605     0.0%        n/a
+    2 |  -0.7460   0.3429     0.0%        n/a |  -0.5101   0.4070     1.1%        n/a
+    3 |  -0.3603   0.4920     5.6%        n/a |  -0.2199   0.5182     8.9%        n/a
+    4 |  +0.3212   0.7553    16.7%     0.3731 |  +0.2519   0.7082    20.0%     0.2852
+    5 |  +0.7601   0.9182    98.9%     0.2065 |  +0.5873   0.8431    97.8%     0.1522
+    6 |  +0.9063   0.9678   100.0%     0.1065 |  +0.6878   0.8809   100.0%     0.0767
+    7 |  +0.9511   0.9830   100.0%     0.0473 |  +0.7158   0.8916   100.0%     0.0338
+
+  Subset placement = RANDOM (30x3 = 90 graphs):
+  |A| | Near I_c Near F_P Near EW% Near D_dec | Deep I_c Deep F_P Deep EW% Deep D_dec
+  --------------------------------------------------------------------------------------
+    1 |  -0.9325   0.2735     0.0%        n/a |  -0.7032   0.3398     0.0%        n/a
+    2 |  -0.8407   0.3084     0.0%        n/a |  -0.6354   0.3626     0.0%        n/a
+    3 |  -0.5643   0.4145     1.1%        n/a |  -0.4562   0.4274     0.0%        n/a
+    4 |  +0.0036   0.6357     6.7%     0.4745 |  -0.0081   0.6030     4.4%     0.3706
+    5 |  +0.6119   0.8659    98.9%     0.2778 |  +0.4458   0.7854    92.2%     0.2227
+    6 |  +0.8535   0.9495   100.0%     0.1491 |  +0.6174   0.8516    93.3%     0.1253
+    7 |  +0.9268   0.9745   100.0%     0.0776 |  +0.6901   0.8810    98.9%     0.0602
+
+  Min-cut EW alignment (chi=3):
+    Spearman(c_out - c_in, I_c)    = +0.8960 (p=0.00e+00)
+    Spearman(c_out - c_in, F_petz) = +0.8981 (p=0.00e+00)
+    Non-tie acc: EW vs (I_c>0) = 99.3%, EW vs (F>=0.5) = 97.4% (n=3234/3780)
+    By graph wedge: IN(n=1614) I_c=+0.6952, F_P=0.8875 | TIE(n=546) I_c=+0.0003, F_P=0.6176 | OUT(n=1620) I_c=-0.6922, F_P=0.3529
+  Radial hierarchy (closest, |A|_rec F_Petz>=0.5): near=3.578 vs deep=3.289 (MWU p=4.9695e-02)
+  Part 2 chi=3 elapsed 88.6s
+
+[DONE] Saved exact results to wave13_agent8_results.json (total runtime: 384.7s)

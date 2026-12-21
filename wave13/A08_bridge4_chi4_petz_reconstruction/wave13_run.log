@@ -1,0 +1,49 @@
+[UNIT TEST PASS] Exact Petz fidelity (both branches + limits) verified (max err < 1e-10).
+
+Sprinkling 4D causal sets (N_bdy=8, N_bulk=6, M=60 per geometry)...
+  minkowski : links=27.08+/-3.66, c_frac=0.427+/-0.071
+  ds4       : links=16.40+/-3.01, c_frac=0.255+/-0.058
+  kasner    : links=23.17+/-3.84, c_frac=0.342+/-0.076
+
+==============================================================================
+PART 1 (N_bdy=8, N_bulk=6, M=60): chis=[2, 3]
+==============================================================================
+  Page baseline (N_bdy=8, chi=2): <I(1:1)>/log(chi)=0.02631, <I_3(1:1:1)>/log(chi)=-0.07683, neg%=100.0%
+  Page baseline (N_bdy=8, chi=3): <I(1:1)>/log(chi)=0.00448, <I_3(1:1:1)>/log(chi)=-0.03553, neg%=100.0%
+
+--- chi = 2 (elapsed 10.0s) ---
+  Pooled RT fit S/log(chi) vs cut_RT: slope=0.3894, intercept=0.4237, R^2=0.2858
+  minkowski : RT slop  Page baseline (N_bdy=8, chi=4): <I(1:1)>/log(chi)=0.00124, <I_3(1:1:1)>/log(chi)=-0.01856
+
+--- chi = 2 (elapsed 16.5s) ---
+  Pooled RT fit S/log(chi) vs cut_RT: slope=0.4115, intercept=0.3803, R^2=0.2920
+  minkowski : RT slope=0.4886, R^2=0.5319 | S1=0.7730, I(1:1)=0.07075, I(2:2)=0.68801, I3(1:1:1)=-0.08063, neg%=99.8%
+  ds4       : RT slope=0.2883, R^2=0.1966 | S1=0.5031, I(1:1)=0.09027, I(2:2)=0.54823, I3(1:1:1)=-0.04030, neg%=95.8%
+  kasner    : RT slope=0.4160, R^2=0.4057 | S1=0.6940, I(1:1)=0.08713, I(2:2)=0.67379, I3(1:1:1)=-0.06832, neg%=99.3%
+  MWU curvature separation (p < 0.05; *** = >3-sigma p < 0.0027):
+    S1               ds4_vs_minkowski      : p=2.9012e-14, delta=-0.805 *** >3sigma
+    S1               ds4_vs_kasner         : p=4.7742e-09, delta=-0.620 *** >3sigma
+    S1               minkowski_vs_kasner   : p=4.5924e-04, delta=+0.371 *** >3sigma
+    S2               ds4_vs_minkowski      : p=1.0872e-14, delta=-0.818 *** >3sigma
+    S2               ds4_vs_kasner         : p=2.8705e-09, delta=-0.629 *** >3sigma
+    S2               minkowski_vs_kasner   : p=1.7306e-04, delta=+0.398 *** >3sigma
+    S3               ds4_vs_minkowski      : p=4.5472e-15, delta=-0.830 *** >3sigma
+    S3               ds4_vs_kasner         : p=1.1977e-09, delta=-0.644 *** >3sigma
+    S3               minkowski_vs_kasner   : p=9.1209e-05, delta=+0.414 *** >3sigma
+    S4               ds4_vs_minkowski      : p=2.5263e-15, delta=-0.838 *** >3sigma
+    S4               ds4_vs_kasner         : p=1.5052e-09, delta=-0.640 *** >3sigma
+    S4               minkowski_vs_kasner   : p=6.5632e-05, delta=+0.423 *** >3sigma
+    IAB_11           ds4_vs_minkowski      : p=8.3995e-07, delta=+0.522 *** >3sigma
+    IAB_11           minkowski_vs_kasner   : p=1.0972e-06, delta=-0.516 *** >3sigma
+    IAB_11_max       ds4_vs_minkowski      : p=1.0905e-13, delta=+0.787 *** >3sigma
+    IAB_11_max       ds4_vs_kasner         : p=5.3722e-04, delta=+0.367 *** >3sigma
+    IAB_11_max       minkowski_vs_kasner   : p=5.0194e-07, delta=-0.532 *** >3sigma
+    IAB_22           ds4_vs_minkowski      : p=1.6297e-06, delta=-0.508 *** >3sigma
+    IAB_22           ds4_vs_kasner         : p=4.0073e-05, delta=-0.435 *** >3sigma
+    I3_111           ds4_vs_minkowski      : p=5.9956e-14, delta=+0.795 *** >3sigma
+    I3_111           ds4_vs_kasner         : p=1.5548e-08, delta=+0.599 *** >3sigma
+    I3_111           minkowski_vs_kasner   : p=6.5204e-04, delta=-0.361 *** >3sigma
+    I3_111_min       ds4_vs_minkowski      : p=9.4467e-03, delta=+0.275
+    I3_111_min       ds4_vs_kasner         : p=2.3526e-02, delta=+0.240
+    I3_111_neg_frac  ds4_vs_minkowski      : p=8.1559e-08, delta=-0.442 *** >3sigma
+    I3_111_neg_frac  ds4_vs_kasner         : p=4.9643e-05, delta=-0.354 *** >3sigma

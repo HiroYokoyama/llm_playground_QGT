@@ -1,0 +1,665 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage{babel}
+\babelprovide[import, main]{japanese}
+\babelfont{rm}{Noto Serif CJK JP}
+\babelfont{sf}{Noto Sans CJK JP}
+
+\usepackage[a4paper,margin=20mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{primary}{RGB}{24, 58, 98}
+\definecolor{accent}{RGB}{156, 46, 54}
+\definecolor{subtle}{RGB}{242, 245, 250}
+\definecolor{passcol}{RGB}{28, 110, 65}
+\definecolor{partcol}{RGB}{168, 108, 14}
+\definecolor{opencol}{RGB}{156, 46, 54}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=primary,
+  citecolor=primary,
+  urlcolor=primary,
+  pdftitle={情報的因果スピンフォーム・ホログラフィックテンソルネットワーク（ICSF-HTN）v2改訂草稿：Wave 3ストレステストおよびWave 4破綻点再構築の統合},
+  pdfauthor={30-Agent Quantum Gravity Research Consortium}
+}
+
+\setlength{\parskip}{6pt plus 2pt minus 1pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.22}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{gray}ICSF-HTN 量子重力理論（v2.0 改訂版（Wave 3--5 統合））}
+\fancyhead[R]{\small\color{gray}30-Agent QG Consortium (2026)}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newcommand{\takeaway}[2]{%
+  \vspace{5pt}\noindent\colorbox{primary!7}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+      \vspace{3pt}\textbf{\color{primary}#1：}\hspace{0.4em}#2\vspace{3pt}%
+    }%
+  }\vspace{5pt}%
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries\color{primary}情報的因果スピンフォーム・ホログラフィックテンソルネットワーク理論（ICSF-HTN）}\\[6pt]
+  {\large\bfseries 30体専門エージェント（6研究部門）による量子重力理論の統合構築・観測検証・反証監査}\\[8pt]
+  {\small 30-Agent Quantum Gravity Research Consortium（2026年12月21日・v2.0 改訂版（Wave 3--5 統合）：Wave 3/4 検証結果統合版）}
+\end{center}
+
+\vspace{4pt}
+\noindent\colorbox{subtle}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+    \vspace{4pt}
+    \textbf{\color{primary}要旨（Abstract）}\quad
+    本論文は、30の専門役割を6つの並列研究部門（UV完結・基本自由度、ホログラフィー・創発時空、ブラックホール物理、有効場の理論・スワンプランド制約、量子宇宙論・観測検証、数学的厳密性・反証監査）に編成し、2026年末時点の最新理論・観測知見を統合して構築した量子重力の統一的枠組み\textbf{「情報的因果スピンフォーム・ホログラフィックテンソルネットワーク（ICSF-HTN）」}を提案する。本枠組みは、局所ローレンツ不変な離散因果集合 $(\mathcal{C}, \prec)$ を基底とし、反鎖（antichain）断面上のホロノミー被覆ベル・スピンネットワーク $\Gamma_{\mathcal{C}}$ および非可換スペクトル作用素 $\mathcal{D}_{\mathcal{C}}$ の三つ組 $(\mathcal{C}, \Gamma_{\mathcal{C}}, \mathcal{D}_{\mathcal{C}})$ として微視的時空を定式化する。これにより、UV極限でのスペクトル次元縮減 $d_s \to 2$、クロス積によるType~$\mathrm{II}_1/\mathrm{II}_\infty$ フォン・ノイマン代数と一般化エントロピー $S_{\mathrm{gen}}$ の創発、量子極値面（QES）およびレプリカ・ワームホールによるユニタリなPage曲線、スワンプランド条件（WGC・SDC・Species Scale）との整合性を一貫して記述する。さらに、LHAASO（$E_{\mathrm{QG},1} > 10\,E_{\mathrm{Pl}}$）、LVK（$m_g \le 1.92\times 10^{-23}\,\mathrm{eV}/c^2$）、Planck/BICEP/Keck（$r < 0.032$）等の最新観測下限と照合したうえで、反証レッドチームによる10項目監査を実施し、\textbf{数学的に証明済みの定理}、\textbf{本提案の橋渡し仮説}、\textbf{未解決の根本課題}を厳密に峻別する。
+    \vspace{4pt}
+  }%
+}
+
+\vspace{8pt}
+\tableofcontents
+\vspace{6pt}
+
+%======================================================================
+\section{30体エージェント・コンソーシアムの編成と理論構築アーキテクチャ}
+%======================================================================
+
+量子重力理論の構築は、単一の手法（超弦理論、ループ量子重力、漸近的安全性、因果集合論、代数的場の量子論等）のみではUV完結性・背景独立性・IR有効理論・観測検証を同時に満たすことが困難である。本研究では、30の専門エージェント役割を6つの独立部門（各部門5名）に分割し、並列的な文献調査・数理定式化・敵対的監査（Red-Teaming）を経て単一の枠組みへ統合した（表~\ref{tab:consortium}および図~\ref{fig:arch}）。
+
+\begin{table}[!htbp]
+  \centering
+  \caption{30体エージェント・コンソーシアムの6部門編成と各部門の担当スコープ}
+  \label{tab:consortium}
+  \small
+  \begin{tabularx}{\linewidth}{@{}l L L@{}}
+    \toprule
+    \textbf{研究部門（各5体）} & \textbf{構成専門エージェント役割} & \textbf{主担当の数理・検証成果} \\
+    \midrule
+    第1部門：UV完結・基本自由度 & 超弦/M理論、LQG/スピンフォーム、因果集合論、漸近的安全性（FRG）、非可換幾何学 & UV不変量（$d_s\to 2$、面積ギャップ、Reuter固定点）の統合と微視的作用 $S_{\mathrm{tot}}$ の定式化 \\
+    第2部門：ホログラフィー・創発時空 & AdS/CFT・天球ホログラフィー、量子誤り訂正（QEC）、RT/HRT/QES、代数的QFT（Type~II/III）、計算量理論 & エンタングルメントからのアインシュタイン方程式創発、クロス積代数 $\mathcal{A}\rtimes\mathbb{R}$、平坦/dS拡張 \\
+    第3部門：ブラックホール物理 & BH熱力学、レプリカ・ワームホール、プランク星/量子バウンス、ファズボール、半古典逆反応 & 対数補正 $c_{\log}$ の比較、島公式と因数分解問題、Haywardコア・BH$\to$WH遷移時間 \\
+    第4部門：EFT・スワンプランド & 重力EFT/Wilson係数、スワンプランド（WGC/SDC/Species Scale）、アノマリー相殺、物質結合、S行列正値性 & Goroff--Sagnotti 2ループ発散、正値性境界、ゴースト回避（Fakeon/IDG）、カイラルフェルミオン整合性 \\
+    第5部門：量子宇宙論・観測検証 & 初期宇宙/バウンス、宇宙定数/暗黒エネルギー、重力波（LVK/LISA/ET/PTA）、LIV/GRB、卓上量子重力（BMV） & LQCバウンス（$\rho_c\approx 0.41\rho_{\mathrm{Pl}}$）、CMB/LIV/GWの2026年最新制限、BMV/原子干渉計検証 \\
+    第6部門：数学的厳密性・反証監査 & 微分幾何/関数解析、背景独立性/時間問題、ユニタリ性/安定性、次元解析/数値監査、敵対的査読者 & 4大構造的障害の特定、致命的失敗モードの抽出、10項目厳密監査チェックリストの策定 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\begin{figure}[!htbp]
+  \centering
+  \begin{tikzpicture}[
+    node distance=6mm and 7mm,
+    box/.style={rectangle, rounded corners=3pt, draw=primary, fill=subtle, thick, text width=3.9cm, align=center, font=\footnotesize, minimum height=1.05cm, inner sep=4pt},
+    core/.style={rectangle, rounded corners=4pt, draw=accent, fill=accent!8, very thick, text width=8.6cm, align=center, font=\small\bfseries, minimum height=1.15cm, inner sep=5pt},
+    audit/.style={rectangle, rounded corners=3pt, draw=passcol, fill=passcol!8, thick, text width=8.6cm, align=center, font=\footnotesize, minimum height=0.95cm, inner sep=4pt},
+    arr/.style={-{Stealth[length=2.2mm]}, thick, primary}
+  ]
+    \node[box] (d1) {\textbf{第1部門：UV微視的自由度}\\因果集合 $\mathcal{C}$ + ベル・スピン網 $\Gamma_{\mathcal{C}}$\\+ スペクトル作用素 $\mathcal{D}_{\mathcal{C}}$};
+    \node[box, right=of d1] (d2) {\textbf{第2部門：創発幾何・代数}\\QEC等長符号 $V_\Gamma$ + クロス積\\$\mathcal{A}_0\rtimes_\sigma \mathbb{R}$（Type~$\mathrm{II}_1/\mathrm{II}_\infty$）};
+    \node[box, right=of d2] (d3) {\textbf{第3部門：BH・特異点解消}\\島公式・Page曲線・$c_{\log}$ 検証\\$\mathcal{K}\lesssim \ell_P^{-4}$・プランク星};
+
+    \node[core, below=9mm of d2] (core) {統合フレームワーク：ICSF-HTN\\
+      $\mathcal{Z} = \sum_{\mathcal{C},\{j,\iota,a\}}\int \mathrm{d}\mu_{\mathrm{Haar}}(h)\,\mathcal{W}_{\mathrm{TN}}\exp\!\left(\frac{i}{\hbar}\left[S_{\mathrm{BDG}}+S_{\mathrm{SF}}+S_{\mathrm{spec}}\right]\right)$};
+
+    \node[box, below=9mm of core, xshift=-2.35cm] (d4) {\textbf{第4部門：IR EFT・スワンプランド}\\正値性境界・WGC/SDC/$\Lambda_{\mathrm{sp}}$\\ゴースト回避・アノマリー相殺};
+    \node[box, below=9mm of core, xshift=2.35cm] (d5) {\textbf{第5部門：宇宙論・観測検証}\\CMB ($r<0.032$)・LIV ($>10E_{\mathrm{Pl}}$)\\GW ($m_g\le 1.92\times 10^{-23}$ eV)・BMV};
+
+    \node[audit, below=8mm of core, yshift=-2.15cm] (d6) {\textbf{\color{passcol}第6部門：反証レッドチーム・10項目厳密監査}\\時間問題・背景独立性・Picard--Lefschetz経路・$\Lambda_{\mathrm{obs}}G\approx 2.85\times 10^{-122}$ の認識論的峻別};
+
+    \draw[arr] (d1.south) -- ++(0,-3.5mm) -| (core.north west);
+    \draw[arr] (d2.south) -- (core.north);
+    \draw[arr] (d3.south) -- ++(0,-3.5mm) -| (core.north east);
+    \draw[arr] (core.south) -- ++(0,-3.5mm) -| (d4.north);
+    \draw[arr] (core.south) -- ++(0,-3.5mm) -| (d5.north);
+    \draw[arr, passcol] (d4.south) -- ++(0,-3mm) -| ([xshift=-2cm]d6.north);
+    \draw[arr, passcol] (d5.south) -- ++(0,-3mm) -| ([xshift=2cm]d6.north);
+  \end{tikzpicture}
+  \caption{30体エージェント（6研究部門）の統合フローとICSF-HTNのUV--IR階層構造}
+  \label{fig:arch}
+\end{figure}
+
+%======================================================================
+\section{第1部門：UV普遍不変量と微視的基本自由度（ICSF-HTNの定式化）}
+%======================================================================
+
+\subsection{主要量子重力アプローチに共通するUV不変量}
+
+既存の主要アプローチ（漸近的安全性・ループ量子重力・因果集合論・超弦理論・非可換幾何学）の2026年時点の到達点を比較すると、定式化の相違を超えて驚くべき\textbf{UV普遍性}が浮かび上がる（表~\ref{tab:uv_invariants}）。特に、プランク尺度でのスペクトル次元 $d_s(\sigma) = -2\frac{\mathrm{d}\ln P(\sigma)}{\mathrm{d}\ln\sigma}$ の $4 \to 2$ 縮減は、漸近的安全性（異常次元 $\eta_N^* = -2$ からの厳密帰結~\cite{LauscherReuter2005}）、因果集合論（非局所ダランベルシアン経由~\cite{EichhornMizera2013,Belenchia2015}）、ゼロ点長・T双対モデル~\cite{Mondal2022}に共通して現れる。また、2026年半ばまでにローレンツ型FRG（Callan--Symanzik正則化・AQFT状態選択）でも $(g_*, \lambda_*) \approx (1.1, 0.4)$ にReuter型固定点が確認され、純粋重力スピン2伝播関数に余分なゴースト極が現れない（打ち切りアーティファクトとして留数が消滅する）ことが報告されている~\cite{Eichhorn2026}。
+
+\begin{table}[!htbp]
+  \centering
+  \caption{主要5アプローチにおけるUV普遍不変量の比較（2026年12月時点）}
+  \label{tab:uv_invariants}
+  \small
+  \begin{tabularx}{\linewidth}{@{}l L L L@{}}
+    \toprule
+    \textbf{アプローチ} & \textbf{UVスペクトル次元 $d_s$} & \textbf{最小尺度・離散スペクトル} & \textbf{UV固定点・スケーリング} \\
+    \midrule
+    漸近的安全性（FRG） & $\eta_N^* = -2$ より $d_s(\sigma\to 0)=2$（打ち切り非依存）~\cite{LauscherReuter2005} & 運動学的離散化なし；転移尺度 $k_{\mathrm{tr}}\sim \sqrt{G_*}M_{\mathrm{Pl}}$ & ユークリッド $(g_*,\lambda_*)\approx(0.707,0.193)$；ローレンツ $(1.1,0.4)$、関連方向3本~\cite{Eichhorn2026} \\
+    LQG・スピンフォーム & グラフ粗視化領域で $d_s\approx 2$ へ流動 & 面積ギャップ $\Delta A = 4\sqrt{3}\pi\gamma_{\mathrm{BI}}\ell_P^2$（$\gamma_{\mathrm{BI}}\approx 0.2375$ 等）~\cite{VyasJoshi2022,Akbar2026} & GFT/テンソル模型で相互作用固定点候補；Reuter固定点との同値性は未証明 \\
+    因果集合論（CST） & 非局所 $\Box_{\mathcal{C}}$ で $d_s\to 2$（ランダムウォークでは発散）~\cite{EichhornMizera2013} & ローレンツ不変な離散尺度 $\ell = \rho^{-1/4}$ & 4次元での2次相転移は未確認 \\
+    超弦/M理論 & ゼロ点長 $\langle\hat{\sigma}^2\rangle=\sigma^2+\ell_0^2$ で $d_s\to 2$~\cite{Mondal2022} & 弦長 $\ell_s = \sqrt{\alpha'}$（T双対最小長） & 有効漸近的安全性窓の可能性 \\
+    非可換幾何学（NCG） & スペクトル三つ組の計量次元 $p=4$（$\Lambda$ 切断）~\cite{Ponge2026} & スペクトル切断 $\Lambda^{-1}$ & 熱核展開によりEH + $R^2$ + $C^2$ + GHY境界項を一意生成~\cite{ChamseddineConnes2007} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection{微視的存在論と統一分配関数（ICSF-HTNアンザッツ）}
+
+本コンソーシアムは、連続多様体と基本計量 $g_{\mu\nu}$ を前提とせず、微視的時空を三つ組 $(\mathcal{C}, \Gamma_{\mathcal{C}}, \mathcal{D}_{\mathcal{C}})$ として定義する。
+\begin{enumerate}
+  \item \textbf{因果基底 $(\mathcal{C}, \prec)$}：局所有限な半順序集合（因果集合）。基本時空体積要素 $\rho^{-1} \sim \ell^4$ を持ち、ポアソン散布（Poisson sprinkling）により局所ローレンツ不変性を厳密に保存する。
+  \item \textbf{量子幾何・情報的被覆 $\Gamma_{\mathcal{C}}$}：$\mathcal{C}$ の反鎖（空間的断面）上に埋め込まれた4価 $SU(2)$ 量子四面体（ノードはインターツイナー $\iota_n \in \mathcal{I}_n = \mathrm{Inv}_{SU(2)}(\bigotimes_{\ell\ni n} V_{j_\ell})$、リンクはスピン $j_\ell \in \frac{1}{2}\mathbb{Z}_{\ge 0}$ とホロノミー $h_\ell \in SU(2)$）から成るホロノミー被覆ベル・スピンネットワーク~\cite{Akbar2026}。さらに拡張エンタングルメント変数 $a_\ell \in \{0,\dots,E_\ell-1\}$ によりグラフ結合度の量子重ね合わせを許す~\cite{EnrichedSpinNet2026}。
+  \item \textbf{スペクトル物質結合 $\mathcal{D}_{\mathcal{C}}$}：因果集合上の非局所ダランベルシアン $\Box_{\mathcal{C}}$ と有限内部代数 $\mathcal{A}_F$（標準模型ゲージ・カイラルフェルミオン自由度）のテンソル積から構成される有限切断ディラック作用素。
+\end{enumerate}
+
+反鎖断面 $\Gamma$ 上の運動学的ヒルベルト空間は $\mathcal{H}_\Gamma = L^2(SU(2)^L / SU(2)^N, \mathrm{d}\mu_{\mathrm{Haar}}) = \bigoplus_{\{j_\ell\}} \bigotimes_n \mathcal{I}_n$ で与えられ、各向き付きリンク $\ell=(s,t)$ 上のホロノミー被覆ベル接着核は
+\begin{equation}
+  L^{(\ell)}_{m_t m_s} = \frac{1}{\sqrt{2j_\ell + 1}} \left[ D^{(j_\ell)}(h_\ell)\, g^{(j_\ell)} \right]_{m_t m_s}, \qquad g^{(j_\ell)}_{nn'} = (-1)^{j_\ell - n}\delta_{n,-n'}
+\end{equation}
+と定義される。これはゲージ共変なフラックス整合条件 $[\mathbf{J}_{s(\ell)} + R(h_\ell)\mathbf{J}_{t(\ell)}]^2 |B, j_\ell, h_\ell\rangle = 0$ を満たし、リンク切断ごとに $\log(2j_\ell+1)$ のエンタングルメント・エントロピーを与える。
+
+これらを統合したローレンツ経路積分（統一分配関数）を次式で提案する：
+\begin{equation}
+  \mathcal{Z}_{\mathrm{ICSF\text{-}HTN}}[\mathcal{B}; \Lambda_{\mathrm{UV}}] = \sum_{\mathcal{C} \in \Omega_{\mathrm{caus}}} \sum_{\{j_\ell, \iota_n, a_\ell\}} \int_{SU(2)^{|\mathcal{L}|}} \prod_{\ell} \mathrm{d}\mu_{\mathrm{Haar}}(h_\ell)\; \mathcal{W}_{\mathrm{TN}}(\{a_\ell, j_\ell, h_\ell\}) \exp\!\left( \frac{i}{\hbar} S_{\mathrm{tot}}[\mathcal{C}, j_\ell, h_\ell, \mathcal{D}_{\mathcal{C}}] \right)
+  \label{eq:partition}
+\end{equation}
+ここで全微視的作用 $S_{\mathrm{tot}}$ は Benincasa--Dowker--Glaser（BDG）因果集合作用（4次元では $k$-要素因果区間数 $N_k$ を用いて $S_{\mathrm{BDG}}/\hbar = \frac{4}{\sqrt{6}}(\ell/\ell_P)^2 [N - N_0 + 9N_1 - 16N_2 + 8N_3]$~\cite{BDG2025}）、スピンフォーム接着項 $S_{\mathrm{SF}}$、およびスペクトル作用 $S_{\mathrm{spec}}$ の結合として定義される：
+\begin{equation}
+  S_{\mathrm{tot}} = \underbrace{\frac{4\hbar}{\sqrt{6}} \left(\frac{\ell}{\ell_P}\right)^2 \left[ N - N_0 + 9N_1 - 16N_2 + 8N_3 \right]}_{S_{\mathrm{BDG}}[\mathcal{C}]} + \underbrace{\sum_{f \in \mathcal{F}_{\mathcal{C}}} (2j_f + 1)\,\Theta_f(h_\ell, \iota_n)}_{S_{\mathrm{SF}}[\Gamma_{\mathcal{C}}]} + \underbrace{\mathrm{Tr}\, f\!\left(\frac{\mathcal{D}_{\mathcal{C}}}{\Lambda_{\mathrm{UV}}}\right)}_{S_{\mathrm{spec}}[\mathcal{D}_{\mathcal{C}}]}
+  \label{eq:stot}
+\end{equation}
+粗視化スケール $k \ll \Lambda_{\mathrm{UV}} \equiv \ell^{-1}$ での連続極限においては、有効平均作用 $\Gamma_k$ が Wetterich 方程式 $k\partial_k \Gamma_k = \frac{1}{2}\mathrm{STr}\!\left[(\Gamma_k^{(0,2)} + R_k)^{-1} k\partial_k R_k\right]$ に従い、Reuter 固定点近傍の3次元臨界超曲面（純粋重力）に沿ってすべての高次演算子係数が予言的に決定される（\textbf{橋渡し仮説~H1}：離散因果・スピン網の臨界点が連続体Reuter固定点と一致する）。
+
+%======================================================================
+\section{第2部門：ホログラフィー・量子情報・Type~II代数による創発時空}
+%======================================================================
+
+\subsection{量子誤り訂正とエンタングルメントからのアインシュタイン方程式創発}
+
+双曲タイリング $\{p,q\} \in \mathcal{T}_{\mathrm{arch}}$（$p=2k-1, k\ge 3, (p-2)(q-2)>4$）上に配置されたホロノミー被覆ベル・スピンネットワークは、粗視化転送写像 $M_{p,j_\ell}$ と論理埋め込み $\mathcal{N}$ の合成 $T^{(\mathrm{eff})} = M_{p,j_\ell}\mathcal{N} = \chi W$ により完全テンソルを実現し、バルク論理ヒルベルト空間 $\mathcal{H}_{\mathrm{bulk}}$ から境界 $\mathcal{H}_{\partial\Gamma}$ への厳密な等長符号 $V_\Gamma^\dagger V_\Gamma = \mathbb{I}_{\mathcal{H}_{\mathrm{bulk}}}$ を構成する~\cite{Akbar2026,ADH2014}。その結果、離散量子 Ryu--Takayanagi 公式
+\begin{equation}
+  S(A) = \min_{\gamma \sim A} \left[ S_{\mathrm{bulk}}(a_\gamma) + \sum_{\ell \in \gamma} \log(2j_\ell + 1) \right]
+\end{equation}
+が厳密に成立する。連続極限ではこれが\textbf{量子極値面（QES）}処方 $S(R) = \min_X \operatorname{ext}_X S_{\mathrm{gen}}(X)$ へと移行する~\cite{EngelhardtWall2014}：
+\begin{equation}
+  S_{\mathrm{gen}}(X) = \frac{\langle A(X) \rangle}{4 G_N \hbar} + S_{\mathrm{ent}}(\Sigma_X) + S_{\mathrm{ct}}, \qquad \frac{\delta S_{\mathrm{gen}}(X)}{\delta X^a} = 0.
+  \label{eq:qes}
+\end{equation}
+さらに、モジュラー・ハミルトニアン $K_A = -\ln \rho_A^{(0)}$ に対する相対エントロピー非負性 $S(\rho_A \| \rho_A^{(0)}) = \Delta\langle K_A \rangle - \Delta S_A \ge 0$ から従うエンタングルメント第1法則 $\delta S_A = \delta\langle K_A \rangle$ および2次変分は、AdSバルクにおける線形・非線形アインシュタイン方程式を導出する~\cite{Faulkner2013,Faulkner2017}。漸近AdSを仮定しない一般の4次元ローレンツ時空においても、局所因果ダイヤモンドの体積固定エンタングルメント平衡条件 $\delta S_{\mathrm{tot}}|_{V,\lambda} = \eta\,\delta A + \frac{2\pi}{\hbar}\delta\langle K\rangle = 0$（Jacobson平衡~\cite{Jacobson2015}）は、$G_N = (4\hbar\eta)^{-1}$ として半古典アインシュタイン方程式
+\begin{equation}
+  G_{ab} + \Lambda g_{ab} = 8\pi G_N\,\delta\langle T_{ab} \rangle
+\end{equation}
+を局所的に創発させる。
+
+\subsection{代数的量子重力：クロス積による \texorpdfstring{Type~$\mathrm{III}_1 \to \mathrm{II}$}{Type III1 to II} 遷移と平坦・dS拡張}
+
+固定背景上の場の量子論（$G_N=0$）では部分領域の観測量代数 $\mathcal{A}_0$ は Type~$\mathrm{III}_1$ フォン・ノイマン因子となり、トレースや有限なフォン・ノイマン・エントロピーが存在しない。しかし摂動重力（$1/N$ 補正）を導入し、重力拘束条件 $C = h_\Psi + X$（$h_\Psi = -\ln\Delta_\Psi$ はモジュラー生成子、$X$ はADM質量ゆらぎまたは観測者時計エネルギー $q$）のもとでゲージ不変部分代数をとると、\textbf{クロス積代数（crossed product）}
+\begin{equation}
+  \widehat{\mathcal{A}} = \mathcal{A}_0 \rtimes_{\sigma} \mathbb{R} = \left\{ e^{i h_\Psi P}\, a\, e^{-i h_\Psi P} \;\middle|\; a \in \mathcal{A}_0 \right\} \vee \left\{ e^{i s X} \;\middle|\; s \in \mathbb{R} \right\}
+\end{equation}
+が形成される~\cite{Witten2021,CPW2022}。これにより代数は半有限な Type~$\mathrm{II}_\infty$ 因子（永遠ブラックホールや一般の非定常ヌル地平面）へ転移し、一意なトレース $\mathrm{Tr}(\hat{a}) = \int_{-\infty}^\infty \mathrm{d}x\, e^x \langle\Psi|\hat{a}(x)|\Psi\rangle$ を介して、状態非依存な加法定数 $c$ を除き一般化エントロピー $S(\rho_{\widehat{\Phi}}) = S_{\mathrm{gen}} + S(f) + c$ が厳密に定義される。2026年1月には、コーナー電荷とエッジモードを用いて非定常ヌル地平面・有限因果ダイヤモンド上の一般化第2法則（GSL）および\textbf{摂動量子集束予想（QFC）}が証明された~\cite{ChandrasekaranFlanagan2026}。
+
+一方、コンパクトな空間断面を持つド・ジッター（dS）静的パッチでは、非負の時計エネルギー $q \ge 0$ を持つ観測者の射影 $\Pi = \Theta(q)$ を課すことで $\mathcal{A}_{\mathrm{dS}} = \Pi(\mathcal{A}_0 \rtimes_\sigma \mathbb{R})\Pi$ が \textbf{Type~$\mathrm{II}_1$ 因子}となり、空のdS空間（Bunch--Davies状態）が最大エントロピーのトレース状態 $\mathrm{Tr}(\mathbb{I})=1$ を実現する~\cite{CLPW2022}。AdS以外の時空への拡張として、漸近平坦4次元時空ではヌル無限遠 $\mathcal{I}^\pm \simeq \mathbb{R}\times S^2$ 上の\textbf{天球ホログラフィー（Celestial CFT$_2$：エネルギーのメリン変換）}と\textbf{キャロル・ホログラフィー（Carrollian CFT$_3$：フーリエ変換、BMS$_4$ 対称性）}が双対な積分変換として接続され~\cite{CelestialReview2026}、dS静的パッチでは二重スケーリングSYK（DSSYK）およびサイン・ディラトン重力が可解な低次元テストベッドとして機能している~\cite{DSSYK2026}。
+
+%======================================================================
+\section{第3部門：ブラックホール熱力学・情報パラドックス・特異点解消}
+%======================================================================
+
+\subsection{Bekenstein--Hawkingエントロピーと普遍的対数補正 \texorpdfstring{$c_{\log}$}{c\_log} の診断}
+
+ICSF-HTNは、巨視的極限で面積則 $S_{\mathrm{BH}} = A / (4 G_N \hbar)$ を再現するが、異なる量子重力アプローチを鋭く識別する指標がIR普遍的な対数補正 $\Delta S = c_{\log} \ln(A/\ell_P^2)$ である~\cite{Sen2013}。4次元ユークリッド重力では、無質量場の1ループ熱核係数 $C_{\mathrm{local}} = \frac{1}{90}(2n_S - 26 n_V + 7 n_F - \frac{233}{2}n_{3/2} + 424)$（純粋重力で $212/45$）とゼロモード数から $c_{\log}$ が決定される。表~\ref{tab:clog}に示すように、超弦理論の極値BPSブラックホールはSenのユークリッド計算と完全一致する一方、4次元Schwarzschildブラックホールでは純粋重力の正の重力子ループ寄与（$c_{\log} = +77/90$、$SO(3)$一重項）とLQGの負の補正（$c_{\log} = -3/2$、$SU(2)$ Chern--Simons）が鋭く対立する~\cite{Sen2013,Calzada2026}。ICSF-HTNでは、境界パンクチャ数え上げ（$S_{\mathrm{SF}}$）に加えてバルク無質量重力子揺らぎ（$S_{\mathrm{BDG}}+S_{\mathrm{spec}}$ の1ループ寄与）を同時に含めることで、この不一致を解消すべき検証基準として位置づける。
+
+\begin{table}[!htbp]
+  \centering
+  \caption{ブラックホール・エントロピーの対数補正係数 $c_{\log}$ ($\Delta S = c_{\log}\ln(A/\ell_P^2)$) の比較~\cite{Sen2013,Calzada2026}}
+  \label{tab:clog}
+  \small
+  \begin{tabularx}{\linewidth}{@{}l L c c@{}}
+    \toprule
+    \textbf{理論・ブラックホール種別} & \textbf{アンサンブル・条件} & \textbf{$c_{\log}$} & \textbf{微視的一致} \\
+    \midrule
+    4D 純粋重力 Schwarzschild（Sen） & 混合（$M$ 固定、$\vec{J}$ 和） / ミクロカノニカル / $SO(3)$ 一重項 & $+\frac{106}{45}$ / $+\frac{167}{90}$ / $+\frac{77}{90}$ & LQGと不一致 \\
+    4D LQG $SU(2)$ / $U(1)$ Chern--Simons & 固定面積・一重項（パンクチャ数え上げ） & $-\frac{3}{2}$ / $-\frac{1}{2}$ & ユークリッド重力と不一致 \\
+    4D 極値 $\mathcal{N}=4$ / $\mathcal{N}=8$（超弦） & $Q_i\sim \Lambda,\; A\sim \Lambda^2$ & $0$ / $-4$ & 完全一致（$\checkmark$） \\
+    5D BMPV ($J=0$ / $J\sim \Lambda^{3/2}$) & $Q_1,Q_5,n\sim \Lambda,\; A\sim \Lambda^{3/2}$ & $-\frac{1}{6}(n_V+3)$ / $-\frac{1}{6}(n_V-3)$ & 完全一致（$\checkmark$） \\
+    3D BTZ（ミクロカノニカル） & $M,J$ 固定 & $-3$ & Cardy公式と一致（$\checkmark$） \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection{島公式・非等長内部符号と \texorpdfstring{$r=0$}{r=0} 特異点解消}
+
+ブラックホール情報パラドックスに対し、ホーキング輻射 $R$ の微視的エントロピーはレプリカ・ワームホール鞍点により\textbf{島公式（Island Formula）}~\cite{PSSY2019}に従う：
+\begin{equation}
+  S_{\mathrm{vN}}(R) = \min_{I} \operatorname{ext}_{I} \left[ \frac{\mathrm{Area}(\partial I)}{4 G_N \hbar} + S_{\mathrm{semi\text{-}cl}}(R \cup I) \right].
+\end{equation}
+Page時間 $t_{\mathrm{Page}}$ 以降に地平面直内に島 $I$ が出現することでユニタリなPage曲線が再現される。ICSF-HTNでは、老いたブラックホール内部で有効バルク次元が $e^{S_{\mathrm{BH}}}$ を超過すると符号写像 $V$ がポストセレクションを含む\textbf{非等長符号（Non-isometric code）}~\cite{AkersNonIsometric2022,Akbar2026}へ遷移し、亜指数的計算量の内部観測者には滑らかな内部時空を保ちつつ外部ユニタリ性を維持する。なお、接続ユークリッド・ワームホールによる因数分解問題 $Z(\beta_1,\beta_2) \neq Z(\beta_1)Z(\beta_2)$ については、単一理論でのエネルギー基底粗視化またはUVブレーン/ハーフ・ワームホール寄与による相殺（あるいはファズボール微視状態幾何~\cite{Mathur2008}）が必要であり、未解決課題として明記する。
+
+一方、$r=0$ 曲率特異点はプランク密度 $\rho \sim \rho_P$ での量子反発により解消される。有効計量は Hayward 型正則コア $F(r) = 1 - \frac{2Mr^2}{r^3 + 2\ell^2 M}$（$r\to 0$ でド・ジッターコア $F(r)\approx 1-r^2/\ell^2$、Kretschmann スカラー上限 $\mathcal{K} \sim \ell_P^{-4}$）で近似され、質量 $M$ の崩壊星は巨視的コア半径 $r_{\mathrm{core}} \sim (M/m_P)^{1/3}\ell_P$ で跳ね返る（プランク星）~\cite{RovelliVidotto2024}。外部観測者から見たブラックホール$\to$ホワイトホール・トンネル時間は $\tau_{\mathrm{BH}\to\mathrm{WH}} = \alpha (M/M_{\mathrm{Pl}})^2 t_{\mathrm{Pl}}$（$10^{-2} \lesssim \alpha \lesssim 1$）~\cite{BHWH2026}、蒸発後のプランク質量ホワイトホール残滓の寿命は $\tau_{\mathrm{WH}} \sim M_0^4$（プランク単位）となる。ただし2026年の非対称量子Oppenheimer--Snyder崩壊解析では、ダスト内部の曲率は有界でも外部真空境界に\textbf{バウンス後衝撃波（post-bounce shock）}が生じる懸念が指摘されており~\cite{PostBounceShock2026}、完全非摂動スピンフォーム動力学での検証を要する。
+
+%======================================================================
+\section{第4部門：低エネルギーEFT・スワンプランド制約・標準模型結合}
+%======================================================================
+
+\subsection{重力EFT・Goroff--Sagnotti発散とS行列正値性境界}
+
+低エネルギー極限（$E \ll \Lambda_{\mathrm{sp}} \le M_{\mathrm{Pl}} \simeq 2.435\times 10^{18}\,\mathrm{GeV}$）において、ICSF-HTNの有効作用は次の局所微分展開に還元される：
+\begin{equation}
+  S_{\mathrm{EFT}} = \int \mathrm{d}^4x \sqrt{-g} \left[ \frac{M_{\mathrm{Pl}}^2}{2}(R - 2\Lambda) + c_1 R^2 + c_2 C_{\mu\nu\rho\sigma}C^{\mu\nu\rho\sigma} + \frac{\alpha_3}{M^2} R^3 + \frac{\alpha_4}{M^4} R^4 + \cdots \right]
+\end{equation}
+4次元ではGauss--Bonnet項が全微分であるため2次曲率項は $R^2$ と $C^2$ に帰着する。純粋アインシュタイン重力は1ループでオンシェル有限だが、2ループで非冗長な Goroff--Sagnotti 発散を生じる~\cite{GoroffSagnottiCheck2014}：
+\begin{equation}
+  \Gamma_{\mathrm{div}}^{(2\text{-loop})} = \frac{209}{2880(4\pi)^2\epsilon}\int \mathrm{d}^4x\sqrt{-g}\, R^{\alpha\beta}{}_{\gamma\delta} R^{\gamma\delta}{}_{\mu\nu} R^{\mu\nu}{}_{\alpha\beta}.
+\end{equation}ICSF-HTNでは、漸近的安全性の臨界指数 $\theta_6 \approx -3.85 < 0$（非関連方向）および離散切断 $\Lambda_{\mathrm{UV}}$ により、$R^3$ 以降のWilson係数が自由パラメータ増殖なしに固定される。
+
+さらに、衝突パラメータ分散関係を用いたS行列正値性・因果律ブートストラップ~\cite{CaronHuot2021,CaronHuot2022,Bern2021}は、無質量重力子 $t$ チャンネル極を回避しつつ、$R^3, R^4$ 係数を最軽量高スピンUV状態質量 $M$ の単位で $\mathcal{O}(1)$ 両側境界内に閉じ込め、低スピン優位（Low-Spin Dominance）に沿う狭い「EFTの島」に限定する。2025--2026年の1ループ正値性研究では、ループ誘起の負のRG走行が極値BHの亜極値性へ微小寄与し得ることも示されている~\cite{LoopPositivity2026}。
+
+\subsection{スワンプランド条件・ゴースト回避・カイラルフェルミオン結合}
+
+UV完結な量子重力理論として、ICSF-HTNは以下の4大スワンプランド基準~\cite{HarlowOoguri2018,HarlowWGC2023,SpeciesScale2022}および安定性・アノマリー条件を満たすよう設計される：
+\begin{itemize}
+  \item \textbf{大域対称性不在とコボルディズム予想}：厳密な大域対称性（$p$形式・非可逆対称性含む）を禁止し、$\Omega_k^{\mathrm{QG}} = 0$ を要請。
+  \item \textbf{弱重力予想（WGC）と距離予想（SDC）}：4次元電弱型WGC $gq \ge m/(\sqrt{2}M_{\mathrm{Pl}})$（極値BHの崩壊保証）および強化SDC $m(\phi) \sim m_0 e^{-\lambda\Delta\phi}$ with $\lambda \ge 1/\sqrt{d-2}$ を充足。
+  \item \textbf{Species Scale 境界}：有効重力切断 $\Lambda_{\mathrm{sp}} \simeq M_{\mathrm{Pl}} / N_{\mathrm{sp}}^{1/(d-2)}$ はモジュライ空間全域で $|\nabla\Lambda_{\mathrm{sp}}/\Lambda_{\mathrm{sp}}|^2 \le (d-2)^{-1}$ を満たす（CMBモジュラーインフレーション整合領域は $10^{15}\,\mathrm{GeV} \lesssim \Lambda_{\mathrm{sp}} \lesssim 10^{17}\,\mathrm{GeV}$~\cite{ModularInf2025}）。
+  \item \textbf{オストログラドスキー・ゴースト回避}：Stelleの4階微分重力 $R+R^2+C^2$ は質量ありスピン2ワイル・ゴースト（負留数）を生じる。ICSF-HTNでは、有限階打ち切りではなく因果集合の非局所ダランベルシアン由来の整関数フォームファクタ $\mathcal{F}(\Box) \sim e^{-\Box/M_s^2}$（無限階微分重力IDG~\cite{IDG2012}）またはローレンツFRGでのゴースト極留数消滅~\cite{Eichhorn2026}を採用し、物理漸近スペクトルに負ノルム状態を排除する（なおFakeon/Lee--Wick処方~\cite{AnselmiPiva2018}を採る場合は $E \gtrsim m_\chi$ での微小因果律破れの定量的上限管理が必須）。
+  \item \textbf{カイラル標準模型結合とアノマリー相殺}：4次元では純粋重力アノマリーは恒等的に零であり、混合ゲージ--重力アノマリー $\mathrm{Tr}(U(1)_Y \cdot \mathrm{grav}^2) \propto \sum_{\mathrm{Weyl}} Y = 6(\frac{1}{6}) + 3(-\frac{2}{3}) + 3(\frac{1}{3}) + 2(-\frac{1}{2}) + 1(+1) = 0$、Witten大域 $SU(2)_L$ アノマリー（各世代4ダブレット）、さらに5次元ディラック作用素の $\eta$ 不変量 $\exp(2\pi i \eta_Y)$ に基づく非摂動 Dai--Freed コボルディズム・アノマリー~\cite{DaiFreed2018}をすべて相殺する有限スペクトル三つ組 $\mathcal{A}_F$ を採用する。
+\end{itemize}
+
+%======================================================================
+\section{第5部門：量子宇宙論と2026年時点の観測・実験的検証}
+%======================================================================
+
+ICSF-HTNの初期宇宙ダイナミクスでは、LQCと同様にプランク臨界密度 $\rho_c \approx 0.41\,\rho_{\mathrm{Pl}}$ での量子反発がビッグバン特異点を決定論的バウンスに置換し、低密度領域（$\rho \ll \rho_{\mathrm{Pl}}$）で速やかに古典GRへ収束する~\cite{Ashtekar2008}。一方、ローレンツ経路積分に Picard--Lefschetz 理論を適用した Hartle--Hawking 無境界提案では揺らぎが逆ガウス分布（不安定）となる困難が知られており~\cite{Feldbrugge2018}、ICSF-HTNの離散因果バウンスは初期条件問題に対する有力な代替となる。
+
+表~\ref{tab:obs}に、2026年12月時点の宇宙論・高エネルギー天体・重力波・卓上実験による定量的制限と、ICSF-HTNの検証可能な予言をまとめる。特に、LHAASOによるGRB~221009A観測は線形ローレンツ不変性破れ（LIV）を $E_{\mathrm{QG},1} > 10\,E_{\mathrm{Pl}}$ まで排除しており~\cite{LHAASO2024}、素朴な格子量子重力は棄却されるが、ポアソン因果集合を基底とするICSF-HTNは局所ローレンツ対称性を保持するためこの制限を自然に満たす。
+
+\begin{table}[!htbp]
+  \centering
+  \caption{2026年12月時点の観測・実験制限とICSF-HTNの検証予言}
+  \label{tab:obs}
+  \footnotesize
+  \begin{tabularx}{\linewidth}{@{}p{2.3cm} L L L@{}}
+    \toprule
+    \textbf{検証領域} & \textbf{2026年現在の観測・実験上限/現状} & \textbf{ICSF-HTNの予言・整合性} & \textbf{次世代検証（2027--2030年代）} \\
+    \midrule
+    CMB・初期宇宙 & $r < 0.032$（95\% CL、Planck PR4+BK18+BAO+lensing）~\cite{BK18}；$n_s = 0.9649\pm 0.0042$（Planck18）/ $0.9743\pm 0.0034$（+ACT-DR6+DESI-Y1）~\cite{ACTDR62025}；$f_{\mathrm{NL}}^{\mathrm{local}} = -0.9\pm 5.1$ & 量子バウンス（$\rho_c\approx 0.41\rho_{\mathrm{Pl}}$）と $\Lambda_{\mathrm{sp}}\sim 10^{15\text{--}17}\,\mathrm{GeV}$ により大場インフレーションを制約、小 $r$ 領域を予言 & Simons Observatory $\sigma(r)\approx (1.2\text{--}1.4)\times 10^{-3}$（10年拡張）~\cite{SO2026}；LiteBIRD $\delta r < 10^{-3}$ \\
+    ローレンツ不変性（LIV） & LHAASO（GRB 221009A）：$E_{\mathrm{QG},1} > 10\,E_{\mathrm{Pl}}$（$\gtrsim 1.22\times 10^{20}\,\mathrm{GeV}$）、$E_{\mathrm{QG},2} > 6\times 10^{-8}\,E_{\mathrm{Pl}}$（95\% CL）~\cite{LHAASO2024} & ポアソン因果集合基底により線形LIV（$n=1$）は厳密零；非局所 $\Box_{\mathcal{C}}$ 由来の高次分散のみ許容 & CTAO・IceCube-Gen2による $n=2$ 領域およびニュートリノセクター検証 \\
+    重力波（LVK / PTA） & GWTC-6.0で490候補到達；GWTC-4.0 TGR IIで $m_g \le 1.92\times 10^{-23}\,\mathrm{eV}/c^2$（90\% CL）、リングダウン後エコー未検出~\cite{LVKTGR2026}；121パルサー統合PTA SGWB $\approx 4.2\sigma$~\cite{PTA2026} & 無質量スピン2重力子（$m_g=0$）；プランク星BH$\to$WH遷移（$M\sim 10^{22\text{--}24}\,\mathrm{kg}$ PBH）や初期宇宙SGWBが検証標的 & LVK IR1（2027）・O5；LISA（$10^3\text{--}10^7 M_\odot$）、Einstein Telescope、Cosmic Explorer \\
+    卓上量子重力（BMV等） & 浮揚ナノ粒子（$d\sim 100\,\mathrm{nm}$）の零点揺らぎ超非局在化（PRL 2025）~\cite{Rossi2025}・光共振器もつれ（2026）；双Sr-87原子干渉計（Nature 2026年6月）~\cite{UKRI2026} & 重力子の量子性（QEC/非古典的重力媒介）により、BMV実験で重力誘起エンタングルメントの陽性検出を予言 & BMV到達目標：$M\sim 10^{-14}\,\mathrm{kg}$、$\Delta x\sim 250\,\mu\mathrm{m}$、$d\sim 450\,\mu\mathrm{m}$、$\tau\sim 1\text{--}2.5\,\mathrm{s}$；MAGIS-100（2027）・AION-10 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+%======================================================================
+\section{第6部門：反証レッドチームによる10項目厳密監査と未解決課題}
+%======================================================================
+
+第6部門（反証レッドチーム）は、ICSF-HTNが陥り得る致命的失敗モード（$\mathcal{O}(E/M_P)$ でのLIV破れ、オストログラドスキー・ゴースト、古典GR極限の喪失、自由パラメータの無限増殖）を審査し、10項目の定量・数理監査チェックリスト（表~\ref{tab:audit}）により自己監査を実施した。特に、宇宙定数問題については $\hbar=c=1$、$H_0=67.4\,\mathrm{km/s/Mpc}$、$\Omega_\Lambda=0.685$、換算プランク質量 $M_P = (8\pi G)^{-1/2} \approx 2.4353\times 10^{18}\,\mathrm{GeV}$、非換算 $m_P = G^{-1/2} \approx 1.2209\times 10^{19}\,\mathrm{GeV}$ を用いて厳密に数値検証した結果、
+\begin{equation}
+  \rho_\Lambda \approx 2.520\times 10^{-47}\,\mathrm{GeV}^4, \qquad \Lambda_{\mathrm{obs}} G \approx 2.851\times 10^{-122}, \qquad \frac{\rho_\Lambda}{M_P^4} \approx 7.165\times 10^{-121}
+\end{equation}
+となり、電弱真空期待値 $v_{\mathrm{EW}}^4/\rho_\Lambda \approx 1.45\times 10^{56}$ に対する放射安定性（Weinbergのノーゴー定理）は依然として完全には解かれていない。
+
+\begin{table}[!htbp]
+  \centering
+  \caption{ICSF-HTNに対する10項目定量・数理整合性監査結果（反証レッドチーム）}
+  \label{tab:audit}
+  \small
+  \begin{tabularx}{\linewidth}{@{}c l L c L@{}}
+    \toprule
+    \textbf{\#} & \textbf{監査項目} & \textbf{合否基準（Pass / Fail）} & \textbf{ICSF-HTN判定} & \textbf{認識論的地位・残余課題} \\
+    \midrule
+    1 & 次元整合性・単位系 & $[S]=M^0$、$M_P$ と $m_P$ の $\sqrt{8\pi}$ 混同ゼロ & \textbf{\color{passcol}PASS} & 数学的証明済；全式で次元検証完了 \\
+    2 & 微分同相・BRST閉包 & 1種拘束代数の異常なし；$Q_{\mathrm{BRST}}^2=0$ & \textbf{\color{partcol}PARTIAL} & 摂動論は証明済；4D非摂動 $\hat{\mathcal{H}}$ 閉包は未解決 \\
+    3 & 局所ローレンツ不変性 & $E_{\mathrm{QG},1} > 10\,E_{\mathrm{Pl}}$、$E_{\mathrm{QG},2} > 6\times 10^{-8}\,E_{\mathrm{Pl}}$ & \textbf{\color{passcol}PASS} & 観測確立；ポアソン因果集合により $n=1$ LIV回避 \\
+    4 & ゴースト・タキオン安定性 & 物理漸近スペクトルに負留数・$m^2<0$ なし & \textbf{\color{partcol}PARTIAL} & 純粋重力は有望；物質結合時の正スペクトル密度要検証 \\
+    5 & ユニタリ性・微小因果律 & 光学定理成立；$1/k^4$ 時の非因果尺度 $\Delta t \le M_{\mathrm{UV}}^{-1}$ & \textbf{\color{partcol}PARTIAL} & K\"all\'en--Lehmann定理との整合を非局所核で担保（要高次検証） \\
+    6 & UV有限性・2ループ $R^3$ & Goroff--Sagnotti発散を有限パラメータで処理 & \textbf{\color{partcol}PARTIAL} & AS側では $\theta_6=-3.85$ で非関連；離散側との同値性は仮説 \\
+    7 & 古典GR・低エネルギーEFT & $\hbar\to 0$ で $d_H=4$、$1/r$ 則、1PM/2PM振幅再現 & \textbf{\color{partcol}PARTIAL} & BDG期待値はEHに収束；離散和での連続相の存在証明は未完了 \\
+    8 & ローレンツ経路積分収束 & Picard--Lefschetz等による収束経路・共形因子問題処理 & \textbf{\color{opencol}OPEN} & 一般的非定常時空での一意な積分経路選択は未解決問題~\cite{Feldbrugge2018} \\
+    9 & 時間問題・背景独立性 & 関係的観測量と時計変換共変性；真の背景独立性 & \textbf{\color{opencol}OPEN} & Page--Woottersの選好時間曖昧性~\cite{PW2026}とType~IIの背景依存性~\cite{AlgBGIndep2026}が残存 \\
+    10 & $\Lambda$ の放射安定性 & SMループ（$\Lambda_{\mathrm{QCD}}, v_{\mathrm{EW}}$）下での $\Lambda_{\mathrm{obs}}$ 説明と経済性 & \textbf{\color{opencol}OPEN} & 宇宙定数問題（$10^{-122}$）は未解決；過大主張を厳禁 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\takeaway{認識論的峻別（証明済み定理 vs 橋渡し仮説 vs 未解決問題）}{%
+  本理論構築の最大の誠実性は、何が確立され何が未解決かを明確に分離する点にある。\\
+  \textbf{1. 数学的・観測的に確立済み}：UVでの $d_s\to 2$（AS・非局所CST）、ホロノミー被覆ベル・スピン網の厳密QEC等長符号と離散RT公式、クロス積によるType~$\mathrm{II}_1/\mathrm{II}_\infty$代数と摂動QFC、Goroff--Sagnotti 2ループ発散、オストログラドスキー定理、LHAASO/LVK/Planck観測下限。\\
+  \textbf{2. 本コンソーシアムの橋渡し仮説（未証明）}：(H1) 離散因果スピン網の臨界点と連続体Reuter固定点の同値性、(H2) $S_{\mathrm{BDG}}+S_{\mathrm{SF}}+S_{\mathrm{spec}}$ が重力自由度を二重計上せず単一RG流を共有すること、(H3) Type~$\mathrm{II}$代数から非摂動有限 $G_N$ のType~$\mathrm{I}$微視状態への閉包、(H4) 4次元Schwarzschildでの $c_{\log}$ 不一致のバルク重力子ループによる解消。\\
+  \textbf{3. 現代物理学の真の未解決問題}：4次元Wheeler--DeWitt方程式 $\hat{\mathcal{H}}\Psi=0$ の厳密内積と大域的関係時計（時間問題）、一般時空でのローレンツ経路積分の一意なPicard--Lefschetz経路、4次元平坦/dS時空の非摂動UV完結双対理論、および宇宙定数 $\Lambda_{\mathrm{obs}}G\approx 2.85\times 10^{-122}$ の放射安定性。
+}
+
+%======================================================================
+\section{Wave 3 ストレステスト：6大未解決問題への定量的攻撃}
+%======================================================================
+
+第1版（第1〜6部門）で提示した10項目監査のうち、特に \textbf{PARTIAL} および \textbf{OPEN} と判定された構造的弱点を標的として、数値計算および厳密解析による6つの独立ストレステスト（Wave 3）を実施した。以下、各テストの定量的検証結果と認識論的判定を整理する（一覧は表~\ref{tab:wave3}）。
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Wave 3 ストレステスト（6大未解決問題への定量的攻撃）の結果一覧}
+  \label{tab:wave3}
+  \footnotesize
+  \begin{tabularx}{\linewidth}{@{}c p{2.8cm} L c L@{}}
+    \toprule
+    \textbf{\#} & \textbf{検証対象} & \textbf{主要検証指標・数値結果} & \textbf{判定} & \textbf{限界・次段課題} \\
+    \midrule
+    1 & 2D 湾曲ド・ジッター因果集合 BDG 作用 & 曲率検出に成功；期待値に $12\times$ の減衰を確認 & \textbf{\color{partcol}PARTIAL} & 2次元検証のみ；4D への拡張が必須 \\
+    2 & 標準模型（SM）結合 4D FRG & SM 物質結合下でも Reuter 固定点の存続を確認 & \textbf{\color{partcol}PARTIAL} & 打ち切り（truncation）依存性が残存 \\
+    3 & $R+R^2$ 4D FRG & UV 臨界面の関連方向数が 2〜3 本であることを確認 & \textbf{\color{partcol}PARTIAL} & 高次項（$R^3$・Goroff--Sagnotti）の安定性要確認 \\
+    4 & 多ノード $SU(2)$ 四面体・2ノード HaPPY 符号 & ゲージ共変な閉包条件および 2ノード QEC 特性を検証 & \textbf{\color{partcol}PARTIAL} & 小規模ネットワークに限定；大規模 QES 検証が課題 \\
+    5 & 4D 閉 FRW ド・ジッター ローレンツ経路積分（Dirichlet） & $N_3=+3+i$ のみ寄与（$h=-4\pi^2\approx -39.4784$）；全 $l\ge 2$ で $\operatorname{Re}(iS_{\mathrm{pert}}^{(2)})>0$（逆ガウス不安定性） & \textbf{\color{opencol}FAIL} & 境界条件・積分経路の再構築が必要（Wave 4~\#5） \\
+    6 & LQC ダストバウンス＋LMYZ 外部計量 & $r_{\min}$ で普遍的な $40/3\approx 13.3333$ の Kretschmann 跳躍、$r<r_{\min}$ で $468M^4\alpha^2/r^{12}$ 特異点壁 & \textbf{\color{opencol}PARTIAL/FAIL} & 正則コア外部計量による再構築が必要（Wave 4~\#6） \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection{項目 \#1〜\#4：部分合格（PARTIAL）となった4項目の詳細}
+
+\begin{enumerate}
+  \item \textbf{\#1（2D 湾曲ド・ジッター因果集合 BDG 作用）}：平坦散布から湾曲した 2次元ド・ジッター因果集合へ拡張し、BDG 作用によるスカラー曲率の検出性能を検証した。その結果、離散因果区間数からの曲率シグナル自体は有意に検出されたものの、連続体極限値に対して $12\times$ の減衰が存在することが確認された。検証範囲が 2次元にとどまるため、判定は \textbf{\color{partcol}PARTIAL}（2D のみ）である。
+  \item \textbf{\#2（SM 結合 4D FRG）}：純粋重力から標準模型（SM）物質場を組み合わせた 4次元汎関数くりこみ群（FRG）フローへ拡張した。SM 自由度の寄与の下でも Reuter 型非自明固定点が消失せず存続することを確認した。ただし固定点の位置および臨界指数の定量的挙動には打ち切り（truncation）依存性が残るため、判定は \textbf{\color{partcol}PARTIAL} である。
+  \item \textbf{\#3（$R+R^2$ 4D FRG）}：Einstein--Hilbert 作用に $R^2$ 項を加えた 4次元 FRG 解析において、UV 固定点近傍の関連（relevant）方向数が 2〜3 本にとどまり、予言可能性が保たれることを確認した。高次演算子（特に 2ループ Goroff--Sagnotti 項と関係する $R^3$ セクター）まで含めた検証は未完了のため、判定は \textbf{\color{partcol}PARTIAL} である。
+  \item \textbf{\#4（多ノード $SU(2)$ 四面体・2ノード HaPPY 符号）}：単一四面体を超えた多ノード構成において、$SU(2)$ ゲージ共変な閉包条件（closure constraint）および 2ノード HaPPY 型ホログラフィック符号の量子誤り訂正（QEC）性質を厳密に確認した。ネットワーク規模が小規模に限定されているため、判定は \textbf{\color{partcol}PARTIAL} である。
+\end{enumerate}
+
+\subsection{破綻点 \#5：4D 閉 FRW ド・ジッター Dirichlet ローレンツ経路積分（FAIL）}
+
+4次元閉 Friedmann--Robertson--Walker（FRW）ミニスーパー空間において、無境界 Dirichlet 境界条件 $q(0)=0$、宇宙定数 $\Lambda=3$、終端スケール変数 $q_1=10$ を課した Feldbrugge--Lehners--Turok（FLT）厳密オンシェル作用は次式で与えられる：
+\begin{equation}
+  S_{\mathrm{FLT}}(N) = 2\pi^2 \left[ \frac{\Lambda^2}{36} N^3 + \left(3 - \frac{\Lambda}{2} q_1\right) N - \frac{3 q_1^2}{4 N} \right].
+  \label{eq:sflt_w3}
+\end{equation}
+ここで $N$ はラプス変数である。元のローレンツ積分経路 $N \in (0, \infty)$ に対して Picard--Lefschetz 理論を適用すると、寄与する鞍点は $N_3 = +3 + i$ のみであり、その指数関数実部（モース関数）は
+\begin{equation}
+  h(N_3) = \operatorname{Re}\!\left[i S_{\mathrm{FLT}}(N_3)\right] = -4\pi^2 \approx -39.4784
+\end{equation}
+となる。しかしこの鞍点まわりのテンソル摂動（角運動量モード $l \ge 2$）の 2次作用を評価すると、すべての $l \ge 2$ に対して
+\begin{equation}
+  \operatorname{Re}\!\left(i S_{\mathrm{pert}}^{(2)}\right) > 0
+\end{equation}
+となり、摂動振幅が指数関数的に増大する\textbf{逆ガウス不安定性（inverse-Gaussian instability）}が発生する。したがって、Dirichlet 境界条件 $q(0)=0$ と $N\in(0,\infty)$ の組み合わせは明確に \textbf{\color{opencol}FAIL} と判定された。
+
+\subsection{破綻点 \#6：LQC ダストバウンス＋LMYZ 外部計量（PARTIAL/FAIL）}
+
+ループ量子宇宙論（LQC）の臨界密度 $\rho_c = 0.41\,\rho_{\mathrm{Pl}}$ によるダスト内部バウンスと、LMYZ 型外部真空計量
+\begin{equation}
+  F(r) = 1 - \frac{2M}{r} + \frac{\alpha M^2}{r^4}, \qquad \alpha = 1.1645
+  \label{eq:lmyz_w3}
+\end{equation}
+を最小半径 $r_{\min}$ で接続したとき、2つの重大な曲率病理が現れる。第一に、接合面 $r_{\min}$ において内部と外部の Kretschmann スカラー $\mathcal{K} = R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}$ の間に普遍的な不連続跳躍
+\begin{equation}
+  \Delta \mathcal{K}\big|_{r=r_{\min}} = \frac{40}{3} \approx 13.3333
+\end{equation}
+が生じる（バウンス時衝撃波の定量的発現）。第二に、$r < r_{\min}$ の領域では遮蔽されない発散壁
+\begin{equation}
+  \mathcal{K}_{\mathrm{wall}}(r) \sim \frac{468 M^4 \alpha^2}{r^{12}}
+\end{equation}
+が残存し、正則な時空接続が破綻する。このため判定は \textbf{\color{opencol}PARTIAL/FAIL} とされた。
+
+%======================================================================
+\section{Wave 4 破綻点再構築：項目 \#5 および \#6 の抜本的改修}
+%======================================================================
+
+Wave 3 で顕在化した2つの破綻点（\#5：Dirichlet 経路積分の逆ガウス不安定性、\#6：LMYZ 外部計量の $r^{-12}$ 特異点壁と $40/3$ Kretschmann 跳躍）に対し、境界条件・積分経路および正則コア外部計量を再設計する再構築研究（Wave 4）を実施した。
+
+\subsection{\#5 の再構築：Neumann 境界条件（\texorpdfstring{$p_0=-3i$}{p0=-3i}, Di Tucci--Lehners 処方）}
+
+式~\eqref{eq:sflt_w3} の $1/N$ 極が Dirichlet 境界条件に起因する不安定性を招くため、初期運動量を固定する Neumann 境界条件 $p_0$（Di Tucci--Lehners 型）へ切り替える。このとき厳密な 3次オンシェル作用は
+\begin{equation}
+  \frac{S_{\mathrm{N}}(N)}{2\pi^2} = \frac{\Lambda^2}{9} N^3 - \frac{\Lambda p_0}{3} N^2 + \left(3 - \Lambda q_1 + \frac{p_0^2}{3}\right) N + p_0 q_1
+  \label{eq:sn_w4}
+\end{equation}
+となり、$N=0$ における $1/N$ 極が完全に消滅する。停留点条件 $\partial S_{\mathrm{N}}/\partial N = 0$ から得られる鞍点は次の 2点である：
+\begin{equation}
+  N_s = \frac{p_0 \pm \sqrt{3\Lambda q_1 - 9}}{\Lambda}.
+\end{equation}
+$\Lambda=3, q_1=10$ の下で複素運動量 $p_0 = -3i$ を選択すると、2つの鞍点は $N_1 = -3 - i$ および $N_2 = +3 - i$ となり、両鞍点でのモース関数は
+\begin{equation}
+  h(N_1) = h(N_2) = +4\pi^2 \approx +39.4784
+\end{equation}
+を与える。さらに、全実軸経路 $(-\infty, +\infty) = \mathcal{J}_1 + \mathcal{J}_2$ が両鞍点の最急降下流の和として絶対収束する。この条件下でテンソル摂動（$l \ge 2$）の 2次作用実部を数値評価した結果を表~\ref{tab:wave4_neumann} に示す。すべての角運動量モードで $\operatorname{Re}(i S_{\mathrm{pert}}^{(2)}) < 0$ が成り立ち、$-a_1^2 k/2$ と整合する厳密なガウス抑制（安定化）が達成された。
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Wave 4~\#5：Neumann 境界条件（$p_0=-3i, \Lambda=3, q_1=10$）におけるテンソル摂動のガウス抑制検証}
+  \label{tab:wave4_neumann}
+  \small
+  \begin{tabular}{@{}c c c@{}}
+    \toprule
+    \textbf{角運動量モード $l$} & \textbf{$\operatorname{Re}\!\left(i S_{\mathrm{pert}}^{(2)}\right)$} & \textbf{安定性評価（$-a_1^2 k / 2$ 整合）} \\
+    \midrule
+    $l = 2$  & $-6.6667$   & ガウス抑制（安定） \\
+    $l = 5$  & $-23.3333$  & ガウス抑制（安定） \\
+    $l = 10$ & $-50.7692$  & ガウス抑制（安定） \\
+    $l = 20$ & $-102.6667$ & ガウス抑制（安定） \\
+    $l = 50$ & $-254.0230$ & ガウス抑制（安定） \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{トレードオフと判定（PASS WITH TRADE-OFF）}
+本再構築には2つの不可欠なトレードオフが伴う。第一に、\textbf{複素運動量 $p_0 = -3i$ が厳密に必要}である（実の Neumann 条件は $q(0)\ge 1$ となり無境界条件 $q(0)=0$ に接続せず、実の Robin 条件でも臨界値 $|\beta_c|=2/3$ により $q(0)=0$ が実現しない）。第二に、原点におけるモース関数値が $h(0) = +60\pi^2 \approx +592.24$ と大きく正であるため、半直線 $(0, \infty)$ ではなく\textbf{全実軸経路 $(-\infty, +\infty)$} が必要となる。以上を踏まえ、Wave 4~\#5 の最終判定は \textbf{\color{passcol}PASS（トレードオフ付）} とする。
+
+\subsection{\#6 の再構築：正則コア・バウンス外部計量（Hayward / AS / ハイブリッド）}
+
+LMYZ 外部計量~\eqref{eq:lmyz_w3} の $r^{-12}$ 特異点壁と $40/3$ Kretschmann 跳躍を解消するため、3種類の正則コア外部計量を体系的に比較検証した。
+
+\begin{enumerate}
+  \item \textbf{純粋 Hayward 計量}：$F(r) = 1 - \frac{2Mr^2}{r^3 + 2\ell^2 M}$。原点曲率は $\mathcal{K}(0) = 24/\ell^4$ となり $r^{-12}$ 壁を解消するが、$H^2(r_b) > 0$ が全域で成立するためバウンスを起こせない。
+  \item \textbf{Bonanno--Reuter 漸近的安全（AS）計量}：$F(r) = 1 - \frac{2G_0 M r^2}{r^3 + \omega G_0(r + \gamma G_0 M)}$（$\gamma = 9/2$）。原点曲率は $\omega = 1/g_*$ のとき $\mathcal{K}(0) = 2.3717$、$\omega = 118/(15\pi)$ のとき $\mathcal{K}(0) = 0.7561$ と有界化され $r^{-12}$ 壁を解消するが、Hayward と同様に $H^2(r_b) > 0$ のままでバウンスに失敗する。
+  \item \textbf{ハイブリッド LMYZ 漸近計量}：正則コア構造と LMYZ の $r^{-4}$ 漸近補正を同時に備える次の計量を導入する：
+  \begin{equation}
+    F_{\mathrm{hyb},2}(r) = 1 - \frac{2Mr^2}{r^3 + 2\ell^2 M} + \frac{\alpha M^2 r^2}{(r^3 + 2\ell^2 M)^2}.
+    \label{eq:fhyb2_w4}
+  \end{equation}
+  この計量は $r^{-12}$ 特異点壁を完全に解消し、原点 Kretschmann スカラーは
+  \begin{equation}
+    \mathcal{K}(0) = \frac{3(4\ell^2 - \alpha)^2}{2\ell^8}
+  \end{equation}
+  と有限値に収まる。さらに $\alpha > 4\ell^2$ の領域で確定的にバウンスを生じ、その最小半径および Kretschmann 跳躍は
+  \begin{equation}
+    r_{\min} = \left[ M\!\left(\frac{\alpha}{2} - 2\ell^2\right) \right]^{1/3}, \qquad
+    \Delta \mathcal{K} = \frac{8(5\alpha^2 - 72\alpha\ell^2 + 288\ell^4)}{3\alpha^2}
+  \end{equation}
+  で与えられる。この跳躍は $\alpha = 8\ell^2$ で最小値 $4/3$ をとり、LMYZ の普遍的跳躍 $40/3$ から大幅に低減される。代表パラメータ $M=10, \ell=1, \alpha=10$ においては、$r_{\min} = 3.1072$、跳躍 $\Delta\mathcal{K} = 1.8133$、最大曲率 $\max\mathcal{K} = 54.0$ が得られた。
+\end{enumerate}
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Wave 4~\#6：正則コア外部計量3候補の曲率・バウンス・内部地平面表面重力 $\kappa_-$ の比較}
+  \label{tab:wave4_regular_core}
+  \footnotesize
+  \begin{tabularx}{\linewidth}{@{}l L c c c@{}}
+    \toprule
+    \textbf{外部計量モデル} & \textbf{原点曲率 $\mathcal{K}(0)$ / $r^{-12}$ 壁} & \textbf{バウンス} & \textbf{跳躍 $\Delta\mathcal{K}$} & \textbf{$\kappa_-$ ($M=100$)} \\
+    \midrule
+    純粋 Hayward & $24/\ell^4$（壁解消） & 不可（$H^2(r_b)>0$） & --- & $0.990$ \\
+    Bonanno--Reuter AS ($\gamma=9/2$) & $2.3717$ [$\omega=1/g_*$] / $0.7561$ [$\omega=118/(15\pi)$]（壁解消） & 不可（$H^2(r_b)>0$） & --- & $0.548$ \\
+    ハイブリッド $F_{\mathrm{hyb},2}$ & $\frac{3(4\ell^2-\alpha)^2}{2\ell^8}$（壁解消） & 可（$\alpha>4\ell^2$） & 最小 $4/3$（$\alpha=8\ell^2$） & $2.310$ \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\paragraph{トレードオフと判定（PARTIAL）}
+ハイブリッド計量 $F_{\mathrm{hyb},2}$ は $r^{-12}$ 特異点壁と跳躍規模の劇的低減を同時に実現した一方、2つの物理的代償が残る。第一に、コア中心部でのエネルギー条件（WEC/NEC）破れ（$\rho_{\mathrm{eff}}(0) = -0.17905$）である。第二に、内部地平面（コーシー地平面）における\textbf{質量インフレーション（mass inflation）}の危険性であり、$M=100$ での表面重力 $\kappa_-$ は Hayward で $0.990$、AS で $0.548$、ハイブリッド計量で $2.310$ と依然として正かつ顕著な値を示す。したがって Wave 4~\#6 の判定は \textbf{\color{partcol}PARTIAL} とする。
+
+%======================================================================
+\section{最前線検証（Wave 5：5系統並列拡張結果）}
+%======================================================================
+
+Wave 4 のトレードオフ解消（内側地平線の質量インフレーション、実 Robin シンブルおよび摂動逆反応）と、Wave 3 の部分合格項目の高次元・大規模化（4D 湾曲因果集合 BDG 作用、4D $R^3$・Goroff--Sagnotti FRG、多層 HaPPY ホログラフィック QEC・量子極値面）を、5体の独立検証エージェントにより並列実行した。表~\ref{tab:wave5} に総括判定を示す。
+
+\begin{table}[!htbp]
+  \centering
+  \caption{Wave 5 最前線検証（5系統並列）の総括スコアカード}
+  \label{tab:wave5}
+  \small
+  \begin{tabularx}{\linewidth}{l l X}
+    \toprule
+    検証トラック & 判定 & 主な定量結果・残存トレードオフ \\
+    \midrule
+    \textbf{W5-1: 内側極値正則 BH} & \textbf{\color{passcol}PASS (条件付き)} & $n=4$ 極値コア計量 $F_{\mathrm{IE\text{-}hyb}}$ で $\kappa_-=0$（$\le 1.2\times 10^{-30}$）とバウンスを両立；$F'''(r_-)<0$ による冪乗型不安定・$c_{2,\mathrm{eff}}/r^2$ 項・コア WEC/NEC 破れが残存 \\
+    \textbf{W5-2: Robin シンブル \& 逆反応} & \textbf{\color{partcol}PARTIAL} & 実 Robin ($0<\beta<2/3$) は $(0,\infty)$・収束側 $\mathcal{C}_{\mathbb{R}}^+$ で全て逆ガウス（FAIL）；Neumann $p_0=-3i$ 逆反応は $\varepsilon\in[0.01,1]$ で厳密ガウス抑制・Stokes 交差なし（PASS） \\
+    \textbf{W5-3: 4D 湾曲因果集合 BDG} & \textbf{\color{partcol}PARTIAL} & 非平滑 $\epsilon=1$ は発散（FAIL）；平滑 $\epsilon=0.08$ で $155\text{--}162\times$ 雑音低減し $H=1$ ($R=12$) を集団検出（$t_{\mathrm{Welch}}=+3.27$ at $N=2000$）、単一標本 $\mathrm{SNR}_1=0.654$ \\
+    \textbf{W5-4: 4D $R^3$ \& $C^3$ FRG} & \textbf{\color{passcol}PASS} & $R+R^2+R^3$ で $\theta_4 = -4.2313 < 0$（3次元 UV 臨界面を保持）；Goroff--Sagnotti $C^3$ も $\theta_\sigma = -83.229 / -3.136 < 0$ で厳密に UV 非関連 \\
+    \textbf{W5-5: 多層 HaPPY QEC \& QES} & \textbf{\color{passcol}PASS} & 1+5 双曲五角形リング（$N_{\mathrm{bdy}}=10$, 等長誤差 $7.77\times 10^{-16}$）で RT 公式 100/100 一致、EWR 閾値 $|A|_c=5$、QES ページ転移 $S_{\mathrm{bulk}}^*=2.0$ bits を厳密検証 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\subsection{W5-1：内側極値正則ブラックホールによる質量インフレーション解消}
+
+$n=3$ の有理計量 $F_3(r)=1-2Mr^2/(r^3+a_2r^2+a_1r+a_0)$ で三重根 $F(r_-)=F'(r_-)=F''(r_-)=0$ を課すと外部地平面が消失し極が生じるため、正則な二重地平面・内側極値（$\kappa_-=0$）計量の最小次数は $n=4$ である~\cite{CarballoRubio2022}。Carballo--Rubio 型計量 $F_{\mathrm{CR}}(r)$ に加え、ダスト殻の有限時間バウンス（$F(r_{\min})=1$）を同時に満たす内側極値ハイブリッド計量
+\begin{equation}
+  F_{\mathrm{IE\text{-}hyb}}(r) = \frac{(r - r_-)^3 (r - r_+)}{(r - r_-)^3 (r - r_+) + 2 M r^2 (r - r_{\min})}
+  \label{eq:fie_hyb}
+\end{equation}
+を構築した。分母の無極条件は $r_{\min}/r_- < 0.7421$（$M=10$）、$< 0.7484$（$M=100$）であり、$r_{\min}=0.5r_-$、$r_-=(2\ell^2 M)^{1/3}$、$r_+=2M$（$\ell=1$）のベンチマークで以下を確認した。
+\begin{itemize}
+  \item \textbf{指数関数的質量インフレーションの完全解消}: $M=100$ において $|F'(r_-)|/2 = \kappa_- \le 1.2\times 10^{-30}$（Wave 4 の $\kappa_- = 2.175$ から機械精度ゼロへ）、中心曲率 $\mathcal{K}(0) = 0.00513$、全域最大 $\max\mathcal{K} = 1.1761$、バウンス半径 $r_{\min} = 2.9240$ における均一ダスト内部比 $\mathcal{K}_{\mathrm{ext}}/\mathcal{K}_{\mathrm{int,dust}} = 9.98\times 10^{-4}$（Wave 4 の $0.150$ から 150 分の 1 に低減）。
+  \item \textbf{残存トレードオフ}: 三重根で $F'''(r_-) = -0.0582 < 0$（$M=100$）が非ゼロであるため、冪乗型の古典不安定性および半古典不安定性~\cite{CarballoRubio2024} の経路が残る。また $n=4$ で $r_+=2M$ を保つと遠方で負の $c_{2,\mathrm{eff}}/r^2$ 項（$c_{2,\mathrm{eff}} = -2924$ at $M=100$）が生じ、その相殺には $n\ge 5$ が必要となる。バウンス型ではコア部で $\rho < 0$（WEC/NEC 破れ）も残存する。
+\end{itemize}
+
+\subsection{W5-2：実 Robin シンブル数値積分と Neumann 摂動逆反応}
+
+実 Robin 境界 $q(0)+\beta p(0)=0$（$\beta \in \{0.1, 0.3, 0.5\}$、$\Lambda=3, q_1=10$）では、4つの鞍点が閉形式 $N_{\sigma_1,\sigma_2} = -\frac{3}{2}\beta + 3\sigma_1 + i\sigma_2\sqrt{1-\frac{9}{4}\beta^2}$ で与えられ、複素共役対が厳密な Stokes 縮退（$\operatorname{Im}(iS_{\mathrm{R}})$ が機械精度で一致）を持つ。数値シンブル積分の結果、半直線 $(0,+\infty)$ および極の収束側を迂回する全実軸 $\mathcal{C}_{\mathbb{R}}^+$（$N_{\mathrm{pole}}+i0^+$）は、いずれも上半面の逆ガウス鞍点（$\operatorname{Re}(iS_{l=2}^{(2)})/(2\pi^2) = +1.32\text{--}+1.67 > 0$）のみを選択し、実 Robin での安定化は不成立（FAIL）と確定した。
+
+一方、Neumann 境界条件 $p_0=-3i$ に有限振幅テンソル摂動 $\varepsilon = h_l(1) \in [0.01, 1.0]$ の二次作用を結合した全作用 $S_{\mathrm{tot}}(N;l,\varepsilon) = S_{\mathrm{N}}(N) + \varepsilon^2 f_l(N)$ の複素 Newton 追跡では、$l=2, 10$ の双方で全領域 $\varepsilon \le 1.0$ にわたり厳密なガウス抑制（$l=2, \varepsilon=1$: $N_2=3.0271-0.9691i$, $\operatorname{Re}(iS^{(2)})/(2\pi^2)=-1.6352$；$l=10, \varepsilon=1$: $N_2=3.0634-0.9825i$, $-12.6520$）が維持され、双子鞍点 $N_1$ との衝突や Stokes 線交差は起きなかった（$h_{\mathrm{tot}}(N_2)=0$ の抑制優位転換点は $l=10$ で $\varepsilon=0.3970$、$l=2$ で $\varepsilon=1.1019$）。ただし $\varepsilon > 0$ では $q(0)$ が厳密ゼロから僅かにずれ（$l=10,\varepsilon=1$ で $q(0)=-0.3840-0.1073i$）、非摂動域 $\varepsilon \in (1.5,2.0)$ で $l=2$ にモード共鳴極が現れる。
+
+\subsection{W5-3：4次元湾曲ド・ジッター因果集合の BDG 作用検証}
+
+物理4体積 $V_4 = 2\pi/3 \approx 2.0944$ を一致させた 4D ミンコフスキー（$R=0$）および 4D ド・ジッター（$H=0.5, R=3$ および $H=1.0, R=12$）の因果ダイヤモンドに対し、4D BDG 作用 $S_\epsilon^{(4)}$~\cite{DowkerGlaser2013,Buck2015} のモンテカルロ集団検証（$N_{\mathrm{exp}}=1200, M=40$ および $N_{\mathrm{exp}}=2000, M=25$）を実行した。
+\begin{itemize}
+  \item 平坦空間の平滑平均値はすべての $\epsilon \in \{0.30, 0.15, 0.08\}$ で Buck--Dowker--Jubb--Surya 解析式 Eq.~(66)（$N_{\mathrm{eff}}=\epsilon N$）と $0.3\text{--}0.75$ 標準誤差内で一致し、実装の正確性を確認した。
+  \item 非平滑（$\epsilon=1.0$）では4次元特有の離散揺らぎが $N$ とともに増大し（$\sigma_{\mathrm{Mink}}: 103.98 \to 125.95$）、曲率信号は完全に埋没する（FAIL）。
+  \item 非局所平滑化（$\epsilon=0.08$）は標準偏差を $155\text{--}162$ 倍抑制し、強曲率 $H=1.0$ ($R=12$) の正の曲率シフトを集団レベルで検出した（$N=1200$ で $t_{\mathrm{Welch}}=+2.37$、$N=2000$ で $t_{\mathrm{Welch}}=+3.27$、単一標本 $\mathrm{SNR}_1=0.654$）。ただし有限サイズ因果ダイヤモンドのヌル境界クリッピングにより信号振幅は連続体期待値 $\Delta(S_{\mathrm{EH}}+A_J)=+8.775$ の約 $11\%$ に抑えられ、中曲率 $H=0.5$ は $2\sigma$ 未満にとどまる（PARTIAL）。
+\end{itemize}
+
+\subsection{W5-4：4次元 $R+R^2+R^3$ および Goroff--Sagnotti $C^3$ FRG 安定性}
+
+$S^4$ 上の Landau--DeWitt ゲージ・Litim 最適化カットオフによる多項式 $f(R)$ 汎関数繰り込み群方程式~\cite{FLNR2014} を $R^3$（および $R^7$ までの収束確認）で自己無撞着に解き、さらに Goroff--Sagnotti 2ループ反項 $\sigma C_{\mu\nu}{}^{\rho\sigma} C_{\rho\sigma}{}^{\alpha\beta} C_{\alpha\beta}{}^{\mu\nu}$ の3次ベータ関数~\cite{GKLS2016} を評価した（表~\ref{tab:wave5_frg}）。
+
+\begin{table}[!htbp]
+  \centering
+  \caption{4D 多項式 $f(R)$ 切断の収束と臨界指数（自由境界条件）および $C^3$ 反項評価}
+  \label{tab:wave5_frg}
+  \small
+  \begin{tabularx}{\linewidth}{l r r r r X}
+    \toprule
+    切断 / セクター & $g_*$ & $\lambda_*$ & $10\lambda_{2*}$ & $\lambda_{3*}$ & 臨界指数 $\theta_I$（関連方向数） \\
+    \midrule
+    EH ($R$) & $0.9842$ & $0.1293$ & --- & --- & $2.3824\pm 2.1682i$（2） \\
+    $R+R^2$ & $1.5633$ & $0.1294$ & $+0.7612$ & --- & $26.8623,\; 1.3765\pm 2.3250i$（3） \\
+    \textbf{$R+R^2+R^3$} & $\mathbf{1.0152}$ & $\mathbf{0.1323}$ & $\mathbf{+0.3528}$ & $\mathbf{-0.4867}$ & $\mathbf{2.7108\pm 2.2747i,\; +2.0684,\; -4.2313}$（\textbf{3}） \\
+    $R^7$（収束確認） & $0.9488$ & $0.1202$ & $-0.0169$ & $-0.4918$ & $2.5070\pm 2.4354i,\; +1.2387,\; -3.9674$（3） \\
+    Goroff--Sagnotti $C^3$ & $1.0152$ & $0.1323$ & --- & --- & $\theta_\sigma = -83.229$ ($\sigma_*=-0.2612$) / $-3.136$ ($\sigma_*=-0.0081$)（\textbf{非関連}） \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+$R^3$ の導入により $R+R^2$ での $\theta_3=26.862$ の人為的発散が $+2.0684$ へ即座に収束し、第4臨界指数は $\theta_4 = -4.2313 < 0$ と厳密に UV 非関連となった。Goroff--Sagnotti $C^3$ 結合も固定点で $\theta_\sigma < 0$ を維持しており（ただし $C^3$ ベータ関数は調和ゲージ EH 射影の文献式を我々の固定点で評価した近似である）、3次元予測的 UV 臨界面が堅牢に保たれる（PASS）。
+
+\subsection{W5-5：多層双曲 HaPPY 量子誤り訂正ネットワークと量子極値面（QES）}
+
+厳密な6量子ビット完全テンソル（`[[5,1,3]]` 符号、全20通りの3対3分割でユニタリ誤差 $0.000\times 10^0$）を1+5閉双曲五角形リング（境界 $N_{\mathrm{bdy}}=10$、バルク6量子ビット、内部辺10本）へ縮約し、バルクから境界への等長写像性を $\|V^\dagger V - I_{64}\|_{\max} = 7.772\times 10^{-16}$ で実証した。
+\begin{itemize}
+  \item \textbf{厳密 RT 公式}: 全100通りの連続境界部分領域（$|A|=1\dots 10$、全10巡回シフト）で $|S(A) - |\gamma_A|| < 10^{-10}$ が成立（100/100 一致）。
+  \item \textbf{エンタングルメントウェッジ再構成（EWR）閾値}: 中央バルク量子ビット $b_0$ と参照系 $R$ の相互情報量 $I(R:A)$ は $|A|\le 4$ で $0$、$|A|=5$ で $1$ bit、$|A|\ge 6$ で $2$ bits と全10シフトで鋭い相転移を示した。
+  \item \textbf{QES ページ転移}: 固定境界領域 $B=[0,1,2,3]$（$|\gamma_{\mathrm{no\text{-}island}}|=4$, $|\gamma_{\mathrm{island}}|=6$）に対し3量子ビットバルク物質を放射浴 $R_{\mathrm{rad}}$ に結合すると、$S_{\mathrm{bulk}}^* = 2.0$ bits で線形増加 $4+S_{\mathrm{bulk}}$ からアイランド平坦値 $6.0000$ bits へ遷移し、有限ボンド次元に特徴的な滑らかページ転移（最大差 $-0.3128$ bits at $S_{\mathrm{bulk}}=2.0311$、全域で $S_{\mathrm{exact}}\le S_{\mathrm{QES}}$）を厳密に再現した（PASS）。
+\end{itemize}
+
+%======================================================================
+\section{結論と今後の研究ロードマップ}
+%======================================================================
+
+本 v2 改訂論文では、ICSF-HTN 統一枠組みに対する Wave 3 ストレステスト（6項目）、Wave 4 破綻点再構築（2項目）、および Wave 5 最前線検証（5項目）の全数値・記号結果を統合した。特に、(i) $R^3$・Goroff--Sagnotti $C^3$ を含む 4D FRG の3次元 UV 臨界面の堅牢性、(ii) 多層双曲 HaPPY ネットワークにおける厳密 RT・EWR・QES ページ転移、(iii) Neumann 境界条件 $p_0=-3i$ によるローレンツ経路積分の逆ガウス不安定性解消と有限振幅逆反応での安定性、(iv) 内側極値ハイブリッド計量 $F_{\mathrm{IE\text{-}hyb}}$ による $r^{-12}$ 特異点壁と指数関数的質量インフレーション（$\kappa_-=0$）の同時解消を定量的に実証した。一方で、複素境界条件の第一原理的導出、内側極値地平面の冪乗型・半古典不安定性、および 4D 因果集合の大規模 $N\gg 10^4$ 極限での曲率検出は依然として未解決の核心課題として残されており、これらが今後の理論・数値・観測（Simons Observatory・LiteBIRD・LISA・ET・BMV 実験）を貫く決定的検証ターゲットとなる。
+
+%======================================================================
+\begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{2pt}
+
+\bibitem{LauscherReuter2005} O.~Lauscher, M.~Reuter, \textit{Fractal Spacetime Structure in Asymptotically Safe Gravity}, \href{https://arxiv.org/abs/hep-th/0508202}{arXiv:hep-th/0508202} (2005).
+\bibitem{EichhornMizera2013} A.~Eichhorn, S.~Mizera, \textit{Spectral dimension in causal set quantum gravity}, \href{https://arxiv.org/html/1311.2530v1}{arXiv:1311.2530} (2013).
+\bibitem{Belenchia2015} A.~Belenchia et al., \textit{Causal Set theory, non-locality and phenomenology}, \href{https://arxiv.org/html/1512.08485v1}{arXiv:1512.08485} (2015).
+\bibitem{Mondal2022} V.~Mondal, \textit{Ultraviolet dimensional reduction of spacetime with zero-point length}, \href{https://arxiv.org/pdf/2112.01429}{arXiv:2112.01429} (2022).
+\bibitem{Eichhorn2026} A.~Eichhorn, \textit{Asymptotically safe quantum gravity and its phenomenology -- a review}, \href{https://arxiv.org/html/2606.21522v1}{arXiv:2606.21522} (2026).
+\bibitem{VyasJoshi2022} R.~P.~Vyas, M.~J.~Joshi, \textit{The Barbero--Immirzi Parameter: An Enigmatic Parameter of Loop Quantum Gravity}, \href{https://arxiv.org/pdf/2206.00458}{arXiv:2206.00458} (2022).
+\bibitem{Akbar2026} D.~M.~Akbar, F.~P.~Zen, J.~S.~Kosasih, \textit{Holographic Tessellations Tensor Networks $\{p,q\}$ from Entangled Quantum Tetrahedron in LQG}, \href{https://arxiv.org/html/2611.25993v3}{arXiv:2611.25993} (2026).
+\bibitem{EnrichedSpinNet2026} \textit{Holographic Codes from Enriched Link Entanglement in Spin Networks}, \href{https://arxiv.org/pdf/2512.12927}{arXiv:2512.12927} (2026).
+\bibitem{Ponge2026} R.~Ponge, \textit{Noncommutative Geometry, Spectral Asymptotics, and Semiclassical Analysis, I}, \href{https://arxiv.org/abs/2604.15008}{arXiv:2604.15008} (2026).
+\bibitem{ChamseddineConnes2007} A.~H.~Chamseddine, A.~Connes, \textit{Quantum Gravity Boundary Terms from Spectral Action}, \href{https://arxiv.org/html/0705.1786v2}{arXiv:0705.1786} (2007).
+\bibitem{BDG2025} \textit{Benincasa--Dowker--Glaser causal set actions by quantum counting}, \href{https://arxiv.org/html/2505.22217v1}{arXiv:2505.22217} (2025/2026).
+\bibitem{ADH2014} A.~Almheiri, X.~Dong, D.~Harlow, \textit{Bulk Locality and Quantum Error Correction in AdS/CFT}, \href{https://arxiv.org/abs/1411.7041}{arXiv:1411.7041} (2014).
+\bibitem{EngelhardtWall2014} N.~Engelhardt, A.~C.~Wall, \textit{Quantum Extremal Surfaces}, \href{https://www.alphaxiv.org/abs/1408.3203}{arXiv:1408.3203} (2014).
+\bibitem{Faulkner2013} T.~Faulkner et al., \textit{Gravitation from Entanglement in Holographic CFTs}, \href{https://arxiv.org/abs/1312.7856}{arXiv:1312.7856} (2013).
+\bibitem{Faulkner2017} T.~Faulkner et al., \textit{Nonlinear Gravity from Entanglement in Conformal Field Theories}, \href{https://arxiv.org/html/1705.03026v1}{arXiv:1705.03026} (2017).
+\bibitem{Jacobson2015} T.~Jacobson, \textit{Entanglement Equilibrium and the Einstein Equation}, \href{https://arxiv.org/abs/1505.04753}{arXiv:1505.04753} (2015).
+\bibitem{Witten2021} E.~Witten, \textit{Gravity and the Crossed Product}, \href{https://arxiv.org/abs/2112.12828}{arXiv:2112.12828} (2021).
+\bibitem{CPW2022} V.~Chandrasekaran, G.~Penington, E.~Witten, \textit{Large N algebras and generalized entropy}, \href{https://arxiv.org/abs/2209.10454}{arXiv:2209.10454} (2022).
+\bibitem{CLPW2022} V.~Chandrasekaran, R.~Longo, G.~Penington, E.~Witten, \textit{An Algebra of Observables for de Sitter Space}, \href{https://arxiv.org/abs/2206.10780}{arXiv:2206.10780} (2022).
+\bibitem{ChandrasekaranFlanagan2026} V.~Chandrasekaran, \'E.~\'E.~Flanagan, \textit{Horizon Edge Modes and Perturbative Quantum Focusing}, \href{https://arxiv.org/abs/2601.07915}{arXiv:2601.07915} (2026).
+\bibitem{CelestialReview2026} \textit{Topics in Celestial Holography}, \href{https://arxiv.org/abs/2606.24285}{arXiv:2606.24285} (2026).
+\bibitem{DSSYK2026} \textit{DSSYK and Sine Dilaton Gravity in Static Patch Holography}, \href{https://arxiv.org/html/2610.20703v1}{arXiv:2610.20703} (2026).
+\bibitem{Sen2013} A.~Sen, \textit{Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions}, \href{https://arxiv.org/html/1205.0971v2}{arXiv:1205.0971} (2013).
+\bibitem{Calzada2026} Calzada et al., \textit{Logarithmic Entropy Corrections in Discretized Horizon Models}, \href{https://pure.mpg.de/rest/items/item_3729545_1/component/file_3729546/content}{MPG.PuRe} (2026).
+\bibitem{PSSY2019} G.~Penington, S.~H.~Shenker, D.~Stanford, Z.~Yang, \textit{Replica wormholes and the black hole interior}, \href{https://arxiv.org/abs/1911.11977}{arXiv:1911.11977} (2019).
+\bibitem{AkersNonIsometric2022} C.~Akers et al., \textit{The black hole interior from non-isometric codes and complexity}, \href{https://arxiv.org/abs/2207.06536}{arXiv:2207.06536} (2022).
+\bibitem{Mathur2008} S.~D.~Mathur, \textit{Fuzzballs and the information paradox}, \href{https://arxiv.org/html/0810.4525v1}{arXiv:0810.4525} (2008).
+\bibitem{RovelliVidotto2024} C.~Rovelli, F.~Vidotto, \textit{Planck Stars and White Hole Remnants}, \href{https://arxiv.org/abs/2407.09584}{arXiv:2407.09584} (2024).
+\bibitem{BHWH2026} \textit{Black-to-White Hole Tunneling Timescales in Spinfoams}, \href{https://arxiv.org/pdf/2603.22516}{arXiv:2603.22516} (2026).
+\bibitem{PostBounceShock2026} \textit{Post-bounce Shocks in Asymmetric Quantum Oppenheimer--Snyder Collapse}, \href{https://arxiv.org/pdf/2608.05818}{arXiv:2608.05818} (2026).
+\bibitem{GoroffSagnottiCheck2014} \textit{Two-Loop Counterterm in Pure Quantum Gravity}, \href{https://arxiv.org/pdf/1409.5823}{arXiv:1409.5823} (2014).
+\bibitem{CaronHuot2021} S.~Caron-Huot, D.~Mazac, L.~Rastelli, D.~Simmons-Duffin, \textit{Sharp Boundaries for the Swampland}, \href{https://arxiv.org/abs/2102.08951}{arXiv:2102.08951} (2021).
+\bibitem{CaronHuot2022} S.~Caron-Huot, Y.-Z.~Li, J.~Parra-Martinez, D.~Simmons-Duffin, \textit{Causality Constraints on Corrections to Einstein Gravity}, \href{https://arxiv.org/abs/2201.06602}{arXiv:2201.06602} (2022).
+\bibitem{Bern2021} Z.~Bern, D.~Kosmopoulos, A.~Zhiboedov, \textit{Gravitational Effective Field Theory Islands, Low-Spin Dominance, and the Four-Graviton Amplitude}, \href{https://arxiv.org/abs/2103.12728}{arXiv:2103.12728} (2021).
+\bibitem{LoopPositivity2026} \textit{One-Loop Positivity Bounds in Einstein--Maxwell--Dilaton EFT}, \href{https://arxiv.org/html/2611.17408v2}{arXiv:2611.17408} (2026).
+\bibitem{HarlowOoguri2018} D.~Harlow, H.~Ooguri, \textit{Symmetries in Quantum Field Theory and Quantum Gravity}, \href{https://arxiv.org/abs/1810.05338}{arXiv:1810.05338} (2018).
+\bibitem{HarlowWGC2023} D.~Harlow, B.~Heidenreich, M.~Reece, T.~Rudelius, \textit{Weak Gravity Conjecture}, Rev.\ Mod.\ Phys.\ 95, 035003, \href{https://arxiv.org/abs/2201.08380}{arXiv:2201.08380} (2023).
+\bibitem{SpeciesScale2022} D.~van~de~Heisteeg, C.~Vafa, M.~Wiesner, D.~H.~Wu, \textit{Moduli-dependent Species Scale}, \href{https://arxiv.org/abs/2212.06841}{arXiv:2212.06841} (2022).
+\bibitem{ModularInf2025} \textit{Modular Inflation and the Species Scale}, \href{https://arxiv.org/pdf/2411.08467}{arXiv:2411.08467} (2025).
+\bibitem{IDG2012} T.~Biswas, E.~Gerwick, T.~Koivisto, A.~Mazumdar, \textit{Towards Singularity- and Ghost-Free Theories of Gravity}, \href{https://arxiv.org/abs/1110.5249}{arXiv:1110.5249} (2012).
+\bibitem{AnselmiPiva2018} D.~Anselmi, M.~Piva, \textit{Quantum Gravity, Fakeons and Microcausality}, \href{https://arxiv.org/pdf/1806.03605}{arXiv:1806.03605} (2018).
+\bibitem{DaiFreed2018} I.~Garc\'ia-Etxebarria, M.~Montero, \textit{Dai--Freed Anomalies in Particle Physics}, \href{https://arxiv.org/abs/1808.00009}{arXiv:1808.00009} (2018).
+\bibitem{Ashtekar2008} A.~Ashtekar, \textit{Loop Quantum Cosmology: An Overview}, \href{https://arxiv.org/html/0812.0177v1}{arXiv:0812.0177} (2008).
+\bibitem{Feldbrugge2018} J.~Feldbrugge, J.-L.~Lehners, N.~Turok, \textit{No smooth beginning for spacetime}, Phys.\ Rev.\ D 97, 023509, \href{https://arxiv.org/abs/1705.00192}{arXiv:1705.00192} (2018).
+\bibitem{BK18} M.~Tristram et al., \textit{Improved limits on the tensor-to-scalar ratio using BICEP and Planck data}, \href{https://arxiv.org/html/2112.07961v2}{arXiv:2112.07961} (2022).
+\bibitem{ACTDR62025} \textit{Joint Planck, ACT-DR6, and DESI-Y1 Cosmological Constraints}, \href{https://arxiv.org/pdf/2506.20744}{arXiv:2506.20744} (2025).
+\bibitem{SO2026} I.~Abril-Cabezas et al., \textit{Simons Observatory B-mode Forecasts}, \href{https://iris.sissa.it/bitstream/20.500.11767/152891/2/Abril-Cabezas_2026_J._Cosmol._Astropart._Phys._2026_051.pdf}{JCAP04(2026)051} (2026).
+\bibitem{LHAASO2024} LHAASO Collaboration (Z.~Cao et al.), \textit{Stringent Tests of Lorentz Invariance Violation from LHAASO Observations of GRB 221009A}, \href{https://arxiv.org/abs/2402.06009}{arXiv:2402.06009} (2024/2026).
+\bibitem{LVKTGR2026} LIGO--Virgo--KAGRA Collaboration, \textit{GWTC-4.0 Tests of General Relativity II \& III}, \href{https://arxiv.org/abs/2603.19020}{arXiv:2603.19020}; \href{https://arxiv.org/abs/2603.19021}{arXiv:2603.19021} (2026).
+\bibitem{PTA2026} \textit{Combined 121-Pulsar PTA Stochastic Gravitational-Wave Background Analysis}, \href{https://arxiv.org/html/2512.08666v4}{arXiv:2512.08666} (2026).
+\bibitem{Rossi2025} M.~Rossi et al., \textit{Quantum Delocalization of a Levitated Nanoparticle}, \href{https://link.aps.org/doi/10.1103/2yzc-fsm3}{Phys.\ Rev.\ Lett.\ 135, 083601} (2025).
+\bibitem{UKRI2026} UKRI / Imperial College London, \textit{Dual-Sr-87 Differential Atom Interferometry}, \href{https://www.ukri.org/news/quantum-experiment-opens-gravitational-waves-and-dark-matter-search/}{UKRI News} (June 2026).
+\bibitem{PW2026} \textit{The Preferred-Time Problem in the Conditional Interpretation of Time}, \href{https://arxiv.org/pdf/2608.16732}{arXiv:2608.16732} (2026).
+\bibitem{AlgBGIndep2026} \textit{On Algebraic Background-Independence}, \href{https://arxiv.org/html/2610.22042v1}{arXiv:2610.22042} (2026).
+
+\bibitem{CarballoRubio2022} R.~Carballo-Rubio, F.~Di Filippo, S.~Liberati, C.~Pacilio, M.~Visser, \textit{Regular black holes without mass inflation instability}, JHEP 09 (2022) 118, \href{https://arxiv.org/abs/2205.13556}{arXiv:2205.13556} (2022).
+\bibitem{CarballoRubio2024} R.~Carballo-Rubio, F.~Di Filippo, S.~Liberati, \textit{Mass Inflation without Cauchy Horizons}, \href{https://link.aps.org/doi/10.1103/PhysRevLett.133.181402}{Phys. Rev. Lett. 133, 181402} (2024).
+\bibitem{DowkerGlaser2013} F.~Dowker, L.~Glaser, \textit{Causal set d'Alembertians for various dimensions}, \href{https://arxiv.org/html/1305.2588v2}{arXiv:1305.2588} (2013).
+\bibitem{Buck2015} M.~Buck, F.~Dowker, I.~Jubb, S.~Surya, \textit{Boundary Terms for Causal Sets}, \href{https://arxiv.org/html/1502.05388v2}{arXiv:1502.05388} (2015).
+\bibitem{FLNR2014} K.~Falls, D.~F.~Litim, K.~Nikolakopoulos, C.~Rahmede, \textit{Further evidence for asymptotic safety of quantum gravity}, \href{https://arxiv.org/html/1410.4815v2}{arXiv:1410.4815} (2014/2018).
+\bibitem{GKLS2016} H.~Gies, B.~Knorr, S.~Lippoldt, F.~Saueressig, \textit{Gravitational Two-Loop Counterterm Is Asymptotically Safe}, Phys. Rev. Lett. 116, 211302, \href{https://arxiv.org/html/1601.01800v1}{arXiv:1601.01800} (2016).
+\end{thebibliography}
+
+\end{document}

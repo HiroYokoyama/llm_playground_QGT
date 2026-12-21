@@ -1,0 +1,433 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+% Epistemic status badges
+\newcommand{\statusPASS}{\textcolor{green!45!black}{\textbf{PASS}}}
+\newcommand{\statusTRADEOFF}{\textcolor{orange!75!black}{\textbf{PARTIAL / TRADE-OFF}}}
+\newcommand{\statusFAIL}{\textcolor{red!70!black}{\textbf{FAIL}}}
+\newcommand{\statusUNOBS}{\textcolor{gray!55!black}{\textbf{UNOBSERVABLE}}}
+
+% Optional figure hook (compiles cleanly with or without external figures)
+\newcommand{\optionalfig}[3]{%
+  \begin{figure}[htbp]
+    \centering
+    \IfFileExists{#1}{%
+      \includegraphics[width=0.92\linewidth]{#1}%
+    }{%
+      \fbox{\parbox{0.88\linewidth}{\centering\small\textcolor{gray!70!black}{%
+        \vspace{1.0em}
+        [Optional figure placeholder: \texttt{\detokenize{#1}} not present in standalone build.]\\
+        All quantitative values referenced by this figure are tabulated in the surrounding text.
+        \vspace{1.0em}}}}%
+    }%
+    \caption{#2}
+    \label{#3}
+  \end{figure}
+}
+
+\title{\textbf{ICSF-HTN Framework v3}\\[0.4em]
+\large\textit{A Stress-Tested Architecture for Asymptotically Safe Causal-Set Holographic Quantum Gravity: Verified Sectors, Structural Trade-Offs, and Falsified Bridges}}
+\author{ICSF-HTN Collaboration --- Wave 8 Monograph Synthesis (Agent 6)}
+\date{December 21, 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We present the standalone v3 monograph of the Integrated Causal-Set Functional Holographic Tensor Network (\textbf{ICSF-HTN}) framework for four-dimensional quantum gravity, consolidating all verified analytical and numerical results from Waves~1--7 under strict epistemic auditing. Each sector is explicitly tagged as \statusPASS{}, \statusTRADEOFF{}, or \statusFAIL{}, separating established results from falsified conjectures without post-hoc rationalization. In the ultraviolet (UV) continuum sector, the four-dimensional Functional Renormalization Group (FRG) truncation $R+R^2+R^3$ exhibits a non-Gaussian fixed point at $(g_*,\lambda_*,\lambda_{2*},\lambda_{3*}) = (1.0152, 0.1323, +0.0353, -0.4867)$ with three relevant directions ($\theta_{1,2} = +2.7108 \pm 2.2747i$, $\theta_3 = +2.0684$, $\theta_4 = -4.2313 < 0$), while the cubic Weyl invariant $C^3$ is irrelevant ($\theta_\sigma = -83.229 / -3.136 < 0$). In the discrete causal-set sector, exact \texttt{float32} BLAS \texttt{C @ C} contraction ($0$ error, $54\times$ speedup) and fixed-physical-scale $\ell_\epsilon$ scaling inversion drive the Benincasa--Dowker--Glaser (BDG) signal-to-noise ratio $\mathrm{SNR1}_{\mathrm{pool}} \propto N^{+0.5116 \pm 0.1226}$ to $2.708$ at $N=5000$ ($t_{\mathrm{Welch}}=6.06$, $p=1.57\times 10^{-5}$), despite finite-diamond boundary suppression ($\Delta\langle\tilde{S}\rangle \approx 1.0$ vs.\ $4\pi \approx 12.566$). Crucially, \textbf{Bridge Conjecture~1 is honestly falsified}: kinematic Hasse-graph diffusion ($N=3000$, $\langle\deg\rangle = 72.88$) reproduces the Eichhorn--Mizera (2013) UV overshoot ($d_S^{\mathrm{CS,HK}} = 9.9033$, $d_S^{\mathrm{CS,RW}} = 7.0829$) rather than the FRG flow $d_S : 4 \to 2$. In Lorentzian quantum cosmology, Kontsevich--Segal--Witten (KSW) allowability fails as a saddle selector due to exact conjugation symmetry ($\Sigma_{\mathrm{KSW}}(0^+)=4.996183=1.5903\pi > \pi$), whereas a real Gaussian Neumann wavepacket $\Psi_0(q_0) = \exp(-q_0^2/(2\sigma^2) + 6\pi^2 q_0)$ restores real-axis convergence if and only if $\sigma < \sigma_{\mathrm{crit}} = \sqrt{10/(3\pi^2)} \approx 0.581152$. For regular black holes, the $n=5$ inner-extremal metric $F_5(r)$ removes the perturbative mass-inflation singularity ($\kappa_- = 0$, $m_+ = 10.0$, $\rho_{\mathrm{blue}} \propto v^{-9}$), yet 2D double-null PDE evolution ($N=200\times 200$) exposes finite-amplitude catastrophe splitting at $A_\phi = 5\times 10^{-2}$ ($\kappa_{\mathrm{eff}} = 6.27240$, $4.16\times$ above Hayward's $1.50923$). In the holographic tensor network sector, upgrading the $1+5$ ring ($N_{\mathrm{bdy}}=10$) from HaPPY codes to Haar random tensor networks (RTNs) at bond dimension $\chi = 2 \to 3$ ($3^{10} = 59049$-dim) cuts non-contiguous Ryu--Takayanagi deficits by $41.8\%$--$48.1\%$ and reduces 3-site leakage by $3.15\times$. Finally, observational tests confirm that Planck-scale black-hole shadow shifts and UV Bose--Marletto--Vedral (BMV) corrections are unobservable, whereas the CMB $(n_s, r)$ plane constrains the FRG-sign $R^3$ coupling to $|\gamma_3| \le 3.075 \times 10^{-6}$ ($2\sigma$, Planck~2018), placing $r \in [0.00350, 0.00444]$ squarely within LiteBIRD's $3.5\sigma$--$4.4\sigma$ reach.
+\end{abstract}
+
+\tableofcontents
+\clearpage
+
+%==============================================================================
+\section{UV Completion: 4D FRG Truncations up to $R^3$ and $C^3$}
+\label{sec:frg}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} \statusPASS{} (Non-Gaussian fixed point confirmed in $R+R^2+R^3$; $C^3$ confirmed irrelevant; higher-order $R^7$ consistency confirmed).
+
+\medskip
+The continuum ultraviolet anchor of the ICSF-HTN architecture rests on the four-dimensional Functional Renormalization Group (FRG) flow of metric gravity in polynomial $f(R)$ truncations supplemented by cubic curvature invariants. Across Waves~1--6, the Wetterich equation was evaluated in the $R+R^2+R^3$ truncation in dimensionless couplings $(g, \lambda, \lambda_2, \lambda_3)$, yielding an interacting non-Gaussian fixed point (NGFP):
+\begin{align}
+  g_* &= 1.0152, & \lambda_* &= 0.1323, & \lambda_{2*} &= +0.0353, & \lambda_{3*} &= -0.4867.
+\end{align}
+Notably, the cubic Ricci coupling converges to a \emph{negative} fixed-point value, $\lambda_{3*} = -0.4867 < 0$, which becomes a decisive sign constraint when mapped to inflationary CMB observables in Section~\ref{sec:obs}.
+
+Linearizing the RG beta functions around the NGFP yields four stability (critical) exponents $\theta_i = -\mathrm{eig}(\partial \beta_a / \partial u_b)|_{u_*}$:
+\begin{align}
+  \theta_{1,2} &= +2.7108 \pm 2.2747i, \\
+  \theta_3     &= +2.0684, \\
+  \theta_4     &= -4.2313 < 0.
+\end{align}
+Because $\mathrm{Re}(\theta_i) > 0$ for exactly three directions ($\theta_1, \theta_2, \theta_3$) and $\theta_4 < 0$, the $R+R^2+R^3$ fixed point possesses \textbf{3 relevant (UV-attractive) directions} and 1 irrelevant direction. This matches the canonical dimensionality counting verified in the extended $R^7$ truncation check, supporting a finite-dimensional UV critical surface.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Summary of the 4D FRG non-Gaussian fixed point in the $R+R^2+R^3$ truncation and irrelevance of the cubic Weyl invariant $C^3$.}
+  \label{tab:frg_summary}
+  \begin{tabular}{@{}lrl@{}}
+    \toprule
+    Quantity & Verified Value & Classification \\
+    \midrule
+    $g_*$ & $1.0152$ & Dimensionless Newton coupling \\
+    $\lambda_*$ & $0.1323$ & Dimensionless cosmological constant \\
+    $\lambda_{2*}$ & $+0.0353$ & $R^2$ coupling \\
+    $\lambda_{3*}$ & $-0.4867$ & $R^3$ coupling (negative sign) \\
+    $\theta_{1,2}$ & $+2.7108 \pm 2.2747i$ & Relevant (complex conjugate pair) \\
+    $\theta_3$ & $+2.0684$ & Relevant (real) \\
+    $\theta_4$ & $-4.2313$ & Irrelevant ($<0$; 3-rel.\ surface, $R^7$ confirmed) \\
+    $\theta_\sigma$ ($C^3$ sector) & $-83.229 / -3.136$ & Irrelevant ($<0$) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+To test whether anisotropic Weyl-cubed operators destabilize the finite-dimensional critical surface, the $C^3$ sector was evaluated independently. Both reported stability exponents are strictly negative:
+\begin{equation}
+  \theta_\sigma = -83.229 \quad / \quad -3.136 < 0,
+\end{equation}
+confirming that the $C^3$ deformation is strongly irrelevant in the UV and does not introduce additional free parameters into the asymptotic safety hypothesis.
+
+%==============================================================================
+\section{4D Causal Set BDG Action and Honest Falsification of Bridge Conjecture 1}
+\label{sec:causal_sets}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} BDG computational scaling: \statusPASS{} (boundary-suppressed magnitude); Bridge Conjecture~1 (kinematic Hasse spectral dimension $\leftrightarrow$ FRG $d_S: 4 \to 2$): \statusFAIL{}.
+
+\subsection{Wave 6 Exact \texttt{float32} BLAS Acceleration}
+Computing the 4D Benincasa--Dowker--Glaser (BDG) causal-set action requires evaluating order-interval counts $N_k$ via matrix multiplication of the causal adjacency matrix $C$. In Wave~6, casting the interval contraction \texttt{C @ C} to \texttt{float32} BLAS achieved \textbf{exact agreement (\texttt{0} error)} relative to higher-precision reference arithmetic across the tested causal diamonds while delivering a \textbf{$54\times$ speedup}, enabling large-$N$ ensembles up to $N=5000$ in Wave~7.
+
+\subsection{Wave 7 Fixed-Physical-Scale $\ell_\epsilon$ Scaling Inversion}
+Under non-locality (smearing) scale $\epsilon(N)$ tied to a fixed physical scale $\ell_\epsilon$ in a 4D causal diamond of volume $V_4$,
+\begin{equation}
+  \epsilon(N) = \frac{V_4}{N\,\ell_\epsilon^4},
+\end{equation}
+the pooled statistical fluctuations $\sigma_{\mathrm{pool}}$ of the smeared BDG estimator decay as clean power laws with sprinkling size $N$:
+\begin{align}
+  \sigma_{\mathrm{pool}}(N) &\propto N^{-0.8366 \pm 0.0323} \qquad (\ell_\epsilon = 0.35), \\
+  \sigma_{\mathrm{pool}}(N) &\propto N^{-0.7101 \pm 0.0907} \qquad (\ell_\epsilon = 0.40).
+\end{align}
+This inverted scaling drives a monotonic growth in curvature-detection significance. The pooled signal-to-noise ratio obeys
+\begin{equation}
+  \mathrm{SNR1}_{\mathrm{pool}}(N) \propto N^{+0.5116 \pm 0.1226},
+\end{equation}
+reaching \textbf{$\mathrm{SNR1}_{\mathrm{pool}} = 2.708$} at $N = 5000$ with Welch test statistics
+\begin{equation}
+  t_{\mathrm{Welch}} = 6.06, \qquad p = 1.57 \times 10^{-5},
+\end{equation}
+and a projected $3.0$ threshold crossing at $N \approx 6200$.
+
+\paragraph{Boundary-suppression caveat.} Despite the decisive statistical separation ($p = 1.57 \times 10^{-5}$), the absolute mean shift of the smeared BDG action remains strongly suppressed by finite-diamond boundary effects:
+\begin{equation}
+  \Delta\langle \tilde{S} \rangle \approx 1.0 \quad \text{vs.\ continuum target } 4\pi \approx 12.566.
+\end{equation}
+Thus, while the scaling exponent validates statistical convergence under fixed physical $\ell_\epsilon$, eliminating the boundary deficit requires larger volumes or explicit boundary-term compensation.
+
+\subsection{Honest Falsification of Bridge Conjecture 1}
+Bridge Conjecture~1 hypothesized that the UV spectral dimension $d_S$ computed from diffusion on the kinematic causal-set Hasse graph would match the asymptotically safe FRG dimensional reduction $d_S : 4 \to 2$. Wave~7 explicitly \textbf{falsifies} this conjecture.
+
+At $N = 3000$ with mean Hasse degree $\langle\deg\rangle = 72.88$, kinematic graph diffusion reproduces the well-known Eichhorn--Mizera (2013) UV overshoot rather than dimensional reduction:
+\begin{align}
+  d_S^{\mathrm{CS,HK}} &= 9.9033 \quad (\sigma = 6.31,\ \text{residual } +7.9033 \text{ vs.\ FRG } d_S: 4 \to 2), \\
+  d_S^{\mathrm{CS,RW}} &= 7.0829, \\
+  d_{\mathrm{MM}}      &\in [3.86, 4.04].
+\end{align}
+While the Myrheim--Meyer dimension $d_{\mathrm{MM}}$ accurately recovers the macroscopic four-dimensional geometry ($[3.86, 4.04]$), both the heat-kernel ($d_S^{\mathrm{CS,HK}}$) and random-walk ($d_S^{\mathrm{CS,RW}}$) spectral dimensions diverge dramatically above $4$ in the UV.
+
+\medskip
+\noindent\textbf{Structural conclusion (\statusFAIL{}):} Kinematic Hasse-graph diffusion cannot serve as a bridge between causal sets and FRG asymptotic safety. \emph{Any viable continuum--discrete spectral bridge must be constructed using the dynamical (non-local) causal-set d'Alembertian $B_\rho$}, not the raw Hasse adjacency Laplacian.
+
+\optionalfig{fig6_wave7_bdg_fixed_scale.png}{Wave~7 fixed-physical-scale $\ell_\epsilon$ scaling of $\sigma_{\mathrm{pool}}$ and $\mathrm{SNR1}_{\mathrm{pool}}$ up to $N=5000$, demonstrating monotonic variance suppression and positive SNR scaling.}{fig:causal_set}
+
+\optionalfig{fig7_wave7_frg_vs_cs_anomaly.png}{Honest falsification of Bridge Conjecture~1: 4D EH FRG spectral dimension flow ($4 \to 2$) versus 4D causal-set Hasse-graph diffusion reproducing the Eichhorn--Mizera UV overshoot ($d_S^{\mathrm{CS,HK}} = 9.903$, residual $+7.90$).}{fig:frg_cs_anomaly}
+
+%==============================================================================
+\section{Lorentzian Quantum Cosmology: KSW Failure and Real-Wavepacket Derivation}
+\label{sec:cosmology}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} Neumann saddle perturbation stability: \statusPASS{}; KSW allowability as saddle selector: \statusFAIL{}; Real Gaussian Neumann wavepacket: \statusTRADEOFF{} (\statusPASS{} with width bound $\sigma < \sigma_{\mathrm{crit}}$).
+
+\subsection{Boundary-Condition Evolution and the Neumann Saddle}
+In Lorentzian minisuperspace quantum cosmology (Feldbrugge--Lehners--Turok, FLT), imposing Dirichlet boundary conditions triggers an inverse-Gaussian instability of tensor perturbations. Attempting to cure this via real Robin boundary conditions fails across the parameter interval $0 < \beta < 2/3$. By contrast, imposing the Neumann initial momentum condition $p_0 = -3i$ selects the saddle pair
+\begin{equation}
+  N_{1,2} = \pm 3 - i, \qquad h = +4\pi^2,
+\end{equation}
+which suppresses all $l \ge 2$ tensor perturbation modes and remains stable under finite backreaction $\varepsilon \in [0.01, 1]$.
+
+\subsection{Wave 7 KSW Allowability Criterion: Failure as a Selector}
+A natural question is whether the Kontsevich--Segal--Witten (KSW) complex-metric allowability criterion ($\Sigma_{\mathrm{KSW}} < \pi$) uniquely selects the Hartle--Hawking (HH) saddle $N_2$ over the anti-HH saddle $N_3$. Wave~7 proves analytically and numerically that \textbf{KSW fails as a selector}.
+
+By exact complex-conjugation symmetry of the background trajectories,
+\begin{equation}
+  q_{\mathrm{anti\text{-}HH}}(t; N_3) = \bigl[q_{\mathrm{HH}}(t; N_2)\bigr]^*,
+\end{equation}
+the KSW diagnostic is strictly identical on both saddles for all $t$:
+\begin{equation}
+  \Sigma_{\mathrm{KSW}}(t; N_2) \equiv \Sigma_{\mathrm{KSW}}(t; N_3).
+\end{equation}
+Furthermore, \emph{both} saddles violate the KSW bound as $t \to 0^+$:
+\begin{equation}
+  \Sigma_{\mathrm{KSW}}(0^+) = 4.996183 = 1.5903\pi > \pi.
+\end{equation}
+Consequently, KSW cannot distinguish HH from anti-HH and does not admit either saddle unmodified at the initial hypersurface $t \to 0^+$.
+
+\subsection{Wave 7 Real Gaussian Wavepacket Derivation}
+To achieve convergence strictly on the real $q_0$ integration axis without invoking unverified contour deformations, Wave~7 introduces a real Gaussian Neumann wavepacket:
+\begin{equation}
+  \Psi_0(q_0) = \exp\!\left(-\frac{q_0^2}{2\sigma^2} + 6\pi^2 q_0\right).
+\end{equation}
+This initial state exhibits two exact, $\sigma$-independent properties:
+\begin{enumerate}
+  \item It preserves the Neumann saddle location $N_2 = 3 - i$ together with initial data $q(0) = 0$ and $p(0) = -3i$.
+  \item It maintains the suppressed quadratic tensor-perturbation exponent
+  \begin{equation}
+    \operatorname{Re}\!\left(\frac{i S_{\mathrm{pert}}^{(2)}}{\phi_1^2}\right) = -50.769231 \qquad \forall\, \sigma > 0.
+  \end{equation}
+\end{enumerate}
+Crucially, convergence strictly along the real $q_0$ axis imposes a sharp upper bound on the wavepacket width:
+\begin{equation}
+  \sigma < \sigma_{\mathrm{crit}} = \sqrt{\frac{10}{3\pi^2}} \approx 0.581152.
+\end{equation}
+This yields a verified \statusPASS{} with an explicit structural trade-off: the framework recovers real-axis convergence and universal perturbation suppression at the cost of enforcing a sub-critical initial state width $\sigma < 0.581152$.
+
+% (KSW and real-wavepacket results tabulated in Section 3 and extended in Section 8.4)
+
+%==============================================================================
+\section{Regular Black Holes: $n=5$ Inner-Extremal Metric and 2D Double-Null Unfolding}
+\label{sec:rbh}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} Static $F_5(r)$ geometry and perturbative Ori ODE: \statusPASS{}; Nonlinear 2D double-null PDE stability: \statusTRADEOFF{} (finite-amplitude catastrophe splitting).
+
+\subsection{The $n=5$ Inner-Extremal Metric $F_5(r)$}
+To eliminate both the central curvature singularity and the perturbative inner-horizon mass-inflation instability, the ICSF-HTN framework introduces the $n=5$ rational metric function:
+\begin{equation}
+  F_5(r) = \frac{(r - r_-)^3 (r - 2M) (r + 3r_- - r_{\min})}{(r - r_-)^3 (r - 2M) (r + 3r_- - r_{\min}) + 2M r^3 (r - r_{\min})}.
+  \label{eq:f5_metric}
+\end{equation}
+By construction, $F_5(r)$ satisfies three key regularity conditions:
+\begin{align}
+  c_2 &= 0, & \mathcal{K}(0) &= 0, & \kappa_- &= 0,
+\end{align}
+where $\mathcal{K}$ is the Kretschmann scalar and $\kappa_-$ is the inner-horizon surface gravity (triple zero at $r = r_-$). Within the perturbative Ori ODE analysis ($p = 12$), the internal mass function remains bounded at $m_+ = 10.0$ and the blueshifted energy density decays cleanly as $\rho_{\mathrm{blue}} \propto v^{-9}$.
+
+\subsection{Wave 7 2D Double-Null PDE Evolution and Catastrophe Unfolding}
+Perturbative ODE stability does not guarantee nonlinear stability under finite-amplitude scalar infall. In Wave~7, the fully coupled 2D double-null PDE system was solved using a 2nd-order finite-difference scheme on an $N = 200 \times 200$ grid, directly comparing $F_5$ against the standard Hayward regular black hole.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Wave~7 2D double-null PDE evolution ($N = 200 \times 200$, 2nd-order solver): comparison of effective inner-horizon surface gravity $\kappa_{\mathrm{eff}}$ and $\Psi_{2,\max}$ amplification between $F_5$ and Hayward.}
+  \label{tab:rbh_pde}
+  \begin{tabular}{@{}lccc@{}}
+    \toprule
+    Scalar Amplitude $A_\phi$ & $F_5$ $\kappa_{\mathrm{eff}}$ & Hayward $\kappa_{\mathrm{eff}}$ & Ratio ($F_5$ / Hayward) \\
+    \midrule
+    $A_\phi = 10^{-3}$ (weak) & $0.00601$ & $1.25035$ & $\approx 1/200$ ($200\times$ below) \\
+    $A_\phi = 5 \times 10^{-2}$ (finite) & $6.27240$ & $1.50923$ & $4.16\times$ \textbf{above} \\
+    \midrule
+    \multicolumn{4}{@{}l}{\small Finite-amplitude $\Psi_{2,\max}$ amplification ($A_\phi = 5 \times 10^{-2}$): $F_5$ = $2.18\times$ vs.\ Hayward = $1.45\times$.} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+In the weak-field regime ($A_\phi = 10^{-3}$), $F_5$ dramatically outperforms Hayward, suppressing $\kappa_{\mathrm{eff}}$ by more than two orders of magnitude ($0.00601$ vs.\ $1.25035$). However, at finite amplitude ($A_\phi = 5 \times 10^{-2}$), the triple root $(r - r_-)^3$ splits abruptly under mass perturbation $\delta m$, driving $\kappa_{\mathrm{eff}}$ to $6.27240$---$4.16\times$ \emph{above} Hayward's $1.50923$---and amplifying $\Psi_{2,\max}$ by $2.18\times$ versus Hayward's $1.45\times$.
+
+The numerical scaling exponents confirm that this reversal is governed by exact cubic catastrophe unfolding:
+\begin{align}
+  \frac{d \log |\delta r_-|}{d \log \delta m} &= 0.3005 \approx \frac{1}{3}, \\
+  \frac{d \log \kappa_{\mathrm{eff}}}{d \log \delta m} &= 0.7296 \approx \frac{2}{3}, \\
+  \frac{d \log \kappa_{\mathrm{eff}}}{d \log A_\phi} &= 1.4754 \approx \frac{4}{3}.
+\end{align}
+Thus, fine-tuning $\kappa_- = 0$ via a triple root produces exceptional linear suppression but introduces extreme finite-amplitude sensitivity (\statusTRADEOFF{}).
+
+\optionalfig{fig5_wave7_double_null_unfolding.png}{Wave~7 2D double-null PDE comparison of $F_5$ vs.\ Hayward at $A_\phi = 10^{-3}$--$5 \times 10^{-2}$, showing the $4.16\times$ crossover and exact catastrophe unfolding exponents ($1/3$, $2/3$, $4/3$).}{fig:rbh}
+
+%==============================================================================
+\section{Holographic Tensor Networks: HaPPY Disjoint Deficit and Haar RTN $\chi = 2 \to 3$ Repair}
+\label{sec:htn}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} Contiguous RT and QES: \statusPASS{}; Disjoint RT and HaPPY error leakage: \statusTRADEOFF{} (substantially repaired by Haar RTN $\chi = 2 \to 3$).
+
+\subsection{Baseline $1+5$ Ring HaPPY Code ($N_{\mathrm{bdy}} = 10$)}
+On the $1+5$ hyperbolic ring with $N_{\mathrm{bdy}} = 10$ boundary qubits, the stabilizer HaPPY pentagon code achieves exact Ryu--Takayanagi (RT) entropy on all $100/100$ contiguous boundary intervals and yields a quantum extremal surface (QES) bulk entropy $S_{\mathrm{bulk}}^* = 2.0\text{ bits}$. However, systematic probing exposes two structural deficits:
+\begin{itemize}
+  \item \textbf{Disjoint RT deficit:} $140/840$ disjoint boundary pairs exhibit a $-1.000\text{ bit}$ deficit relative to the minimal-cut RT prediction.
+  \item \textbf{Code-distance limitation:} The full code distance is $d_{\mathrm{full}} = 2$ (with $d_0 = 3$), permitting a worst-case 3-site erasure/leakage rate of $0.5000$.
+\end{itemize}
+
+\subsection{Wave 7 Haar RTN Upgrade ($\chi = 2 \to 3$)}
+Replacing rigid stabilizer tensors with Haar-random tensor networks (RTNs) and increasing the bond dimension from $\chi = 2$ to $\chi = 3$ (boundary Hilbert-space dimension $3^{10} = 59049$) yields substantial, uniform improvements across every non-contiguous and leakage metric:
+
+\begin{table}[htbp]
+  \centering
+  \caption{Wave~7 holographic tensor network repair on the $1+5$ ring ($N_{\mathrm{bdy}} = 10$): Haar RTN $\chi = 2 \to 3$ ($3^{10} = 59049$-dim) versus HaPPY baseline.}
+  \label{tab:htn_repair}
+  \begin{tabular}{@{}p{0.34\linewidth}ccc@{}}
+    \toprule
+    Metric & Haar RTN ($\chi = 2$) & Haar RTN ($\chi = 3$) & Improvement \\
+    \midrule
+    Non-contiguous deficit \texttt{(1,4)} & $2.300$ & $1.338$ & $-41.8\%$ \\
+    Non-contiguous deficit \texttt{(2,3)} & $2.133$ & $1.177$ & $-44.8\%$ \\
+    Overall deficit range & --- & --- & $-41.8\%$ to $-48.1\%$ \\
+    Sample-to-sample SD & $0.26$ & $0.02$ & $10\times$ reduction \\
+    3-site leakage & $0.1055$ & $0.0335$ & $3.15\times$ reduction \\
+    \midrule
+    \multicolumn{4}{@{}l}{\small vs.\ HaPPY worst-case 3-site leakage ($0.5000$): Haar RTN $\chi=3$ is $14.9\times$ better.} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The $10\times$ collapse in sample-to-sample standard deviation ($0.26 \to 0.02$) demonstrates strong concentration of measure already at $\chi = 3$, while the $3.15\times$ drop in 3-site leakage confirms that increasing bond dimension directly repairs the multi-interval entanglement deficit identified in the HaPPY baseline.
+
+% (Haar RTN chi=2->3 repair tabulated in Table tab:htn_repair)
+
+%==============================================================================
+\section{Observational Falsifiability: Black Holes, BMV, and CMB $(n_s, r)$}
+\label{sec:obs}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} Planckian BH shadows/QNMs and UV BMV terms: \statusUNOBS{}; IR BMV entanglement: \statusPASS{} (observable); CMB $(n_s, r)$ from $R+R^2+R^3$: \statusPASS{} (falsifiable with LiteBIRD).
+
+\subsection{Black-Hole Shadows and Quasinormal Modes ($F_5$)}
+The $F_5$ inner-extremal geometry shifts the critical impact parameter (shadow radius) and eikonal QNM frequency according to
+\begin{equation}
+  \frac{\delta b}{b_{\mathrm{Schw}}} \simeq +0.2646 \left(\frac{\ell}{M}\right)^{4/3}.
+\end{equation}
+For Planckian regularization scales ($\ell \sim \ell_{\mathrm{P}}$), these shifts are catastrophically unobservable:
+\begin{align}
+  \frac{\delta b}{b_{\mathrm{Schw}}} &\approx 2.98 \times 10^{-53} \qquad (10\,M_\odot\text{ black hole}), \\
+  \frac{\delta b}{b_{\mathrm{Schw}}} &\approx 9.20 \times 10^{-61} \qquad (\text{Sgr A*}).
+\end{align}
+For macroscopic/phenomenological values of $\ell/M$, current and next-generation observatories impose the following upper bounds:
+\begin{itemize}
+  \item Event Horizon Telescope (EHT): $\ell/M \le 0.5607$.
+  \item LISA / Einstein Telescope (ET): $\ell/M \le 0.0155$.
+\end{itemize}
+
+\subsection{Tabletop BMV Entanglement Tests}
+In Bose--Marletto--Vedral (BMV) gravitational-entanglement interferometry, the infrared Newtonian phase shift is firmly observable, whereas all ultraviolet quantum-gravity corrections lie far below experimental sensitivity:
+\begin{align}
+  \Delta\phi_N &= 0.6329\text{ rad} && \text{(IR Newtonian --- observable)}, \\
+  \text{UV } c_3/r^3\text{ term} &\sim 2.78 \times 10^{-66} && \text{(\statusUNOBS{})}, \\
+  R^2\text{ Yukawa term} &\sim 10^{-1.32 \times 10^{25}} && \text{(\statusUNOBS{})}.
+\end{align}
+
+\subsection{CMB $(n_s, r)$ Constraints on $R + R^2 + R^3$ Inflation ($N_e = 55$)}
+Unlike black-hole shadows and BMV UV corrections, inflationary cosmology directly probes the sign and magnitude of the cubic Ricci operator $\gamma_3 R^3$ identified in the FRG sector (Section~\ref{sec:frg}, $\lambda_{3*} = -0.4867 < 0$). Evaluating slow-roll predictions at $N_e = 55$ e-folds gives:
+
+\begin{table}[htbp]
+  \centering
+  \caption{CMB $(n_s, r)$ predictions for $R+R^2+R^3$ inflation at $N_e = 55$ e-folds and Planck~2018 / LiteBIRD sensitivity.}
+  \label{tab:cmb_bounds}
+  \begin{tabular}{@{}p{0.40\linewidth}ccp{0.29\linewidth}@{}}
+    \toprule
+    Regime / Coupling $\gamma_3$ & $n_s$ & $r$ & Observational Status \\
+    \midrule
+    Pure Starobinsky ($\gamma_3 = 0$) & $0.96498$ & $0.00350$ & LiteBIRD $3.5\sigma$ \\
+    FRG-sign bound ($\gamma_3 < 0$, $|\gamma_3| \le 3.075 \times 10^{-6}$) & --- & $0.00444$ & Planck~2018 $2\sigma$; LiteBIRD $4.4\sigma$ \\
+    Strong negative ($|\gamma_3| \ge 10^{-4}$) & --- & --- & $f''(R) = 0$ breakdown \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Thus, the CMB $(n_s, r)$ plane provides the \emph{primary near-term falsifiability channel} of the ICSF-HTN framework: the FRG-preferred sign $\gamma_3 < 0$ is tightly bounded by Planck~2018 to $|\gamma_3| \le 3.075 \times 10^{-6}$ ($2\sigma$), elevating the tensor-to-scalar ratio up to $r = 0.00444$ (LiteBIRD $4.4\sigma$ detection threshold), while $|\gamma_3| \ge 10^{-4}$ triggers a tachyonic/singular breakdown at $f''(R) = 0$.
+
+\optionalfig{fig8_wave7_cmb_falsifiability.png}{Observational falsifiability window for $R+R^2+R^3$ inflation ($N_e=55$, FRG sign $\gamma_3 \le 0$) in the $(n_s, r)$ plane, showing the Planck~2018 $2\sigma$ bound $|\gamma_3| \le 3.075 \times 10^{-6}$ and LiteBIRD $3.5\sigma$--$4.4\sigma$ reach.}{fig:cmb}
+
+%==============================================================================
+\section{Master Epistemic Scorecard and Open Problems (Waves 1--7)}
+\label{sec:scorecard}
+%==============================================================================
+
+Table~\ref{tab:scorecard} consolidates the verified epistemic standing of every major sector in the ICSF-HTN v3 architecture across Waves~1--7.
+
+\begin{table}[htbp]
+  \centering
+  \small
+  \caption{Master Epistemic Scorecard of the ICSF-HTN v3 framework across Waves~1--7.}
+  \label{tab:scorecard}
+  \begin{tabular}{@{}p{0.23\linewidth}p{0.18\linewidth}p{0.31\linewidth}p{0.20\linewidth}@{}}
+    \toprule
+    Sector & Status & Key Verified Metric(s) & Primary Open Problem \\
+    \midrule
+    1. FRG UV Completion ($R+R^2+R^3$, $C^3$) & \statusPASS{} & $g_*=1.0152, \lambda_*=0.1323$, $\lambda_{2*}=+0.0353, \lambda_{3*}=-0.4867$; $\theta_4=-4.2313$; $C^3$ $\theta_\sigma=-83.229/-3.136$ & Verify scheme stability beyond $R^7$ and full Lorentzian flow \\
+    \addlinespace
+    2a. Causal Set BDG Scaling (Waves 6--7) & \statusPASS{} (boundary-suppressed) & \texttt{float32} BLAS \texttt{C @ C}: $0$ error, $54\times$; $\mathrm{SNR1}_{\mathrm{pool}} = 2.708$ at $N=5000$ ($p=1.57\times 10^{-5}$) & Close finite-diamond boundary gap ($\Delta\langle\tilde{S}\rangle \approx 1.0$ vs.\ $4\pi \approx 12.566$); reach $3.0$ at $N\approx 6200$ \\
+    \addlinespace
+    2b. Bridge Conjecture 1 (Hasse $d_S$ vs.\ FRG) & \statusFAIL{} & $d_S^{\mathrm{CS,HK}}=9.9033$ ($\sigma=6.31$, $+7.9033$ residual), $d_S^{\mathrm{CS,RW}}=7.0829$, $d_{\mathrm{MM}}\in[3.86,4.04]$ & Replace kinematic Hasse diffusion with dynamical d'Alembertian $B_\rho$ \\
+    \addlinespace
+    3a. Cosmology: KSW Allowability Selector & \statusFAIL{} & $q_{\mathrm{anti\text{-}HH}} = q_{\mathrm{HH}}^*$; $\Sigma_{\mathrm{KSW}}(0^+)=4.996183=1.5903\pi > \pi$ & KSW cannot select $N_2$ vs.\ $N_3$ or admit either at $t\to 0^+$ \\
+    \addlinespace
+    3b. Cosmology: Real Gaussian Wavepacket & \statusTRADEOFF{} & $N_2=3-i$, $\operatorname{Re}(iS_{\mathrm{pert}}^{(2)}/\phi_1^2)=-50.769231$; real-axis conv.\ iff $\sigma < 0.581152$ & Justify initial state width bound $\sigma < \sigma_{\mathrm{crit}}$ from UV dynamics \\
+    \addlinespace
+    4. Regular BH: $F_5(r)$ and 2D Double-Null PDE & \statusTRADEOFF{} & $c_2=0, \mathcal{K}(0)=0, \kappa_-=0$, $m_+=10.0$; $A_\phi=5\times 10^{-2} \Rightarrow \kappa_{\mathrm{eff}}=6.27240$ ($4.16\times$ Hayward) & Mitigate cubic catastrophe unfolding ($1/3, 2/3, 4/3$) at finite $A_\phi$ \\
+    \addlinespace
+    5. HTN: HaPPY vs.\ Haar RTN ($\chi=2\to 3$) & \statusTRADEOFF{} (repaired) & Disjoint deficit $-41.8\%$ to $-48.1\%$; SD $0.26\to 0.02$; 3-site leakage $0.1055\to 0.0335$ & Extend Haar RTN scaling to $\chi \ge 4$ and dynamical time evolution \\
+    \addlinespace
+    6a. Observables: BH Shadow \& UV BMV & \statusUNOBS{} & $\delta b/b_{\mathrm{Schw}} \sim 10^{-53}$ ($10M_\odot$), $10^{-61}$ (Sgr A*); BMV UV $2.78\times 10^{-66}$, $10^{-1.32\times 10^{25}}$ & Only IR BMV ($\Delta\phi_N=0.6329\text{ rad}$) and macro $\ell/M$ bounds testable \\
+    \addlinespace
+    6b. Observables: CMB $(n_s, r)$ ($N_e=55$) & \statusPASS{} (falsifiable) & $\gamma_3=0$: $n_s=0.96498, r=0.00350$; $|\gamma_3|\le 3.075\times 10^{-6}$ ($r=0.00444$) & Match FRG running $\lambda_3(k)$ rigorously to inflationary $\gamma_3$ for LiteBIRD \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\paragraph{Concluding assessment.} The v3 stress-test confirms that the ICSF-HTN architecture is strongest in its \emph{continuum UV truncation} ($R+R^2+R^3$, $C^3$), \emph{accelerated BDG scaling}, \emph{real-wavepacket Neumann cosmology}, \emph{Haar RTN multi-interval repair}, and \emph{LiteBIRD-testable CMB $(n_s, r)$ predictions}. Two high-profile naive bridges---kinematic Hasse spectral-dimension matching (Bridge Conjecture~1) and KSW saddle selection---have been rigorously falsified, and the $F_5$ regular black hole exhibits finite-amplitude catastrophe splitting. Future work (Wave~9+) must therefore focus squarely on the dynamical causal-set d'Alembertian $B_\rho$, non-fine-tuned regular black-hole interiors, and connecting the FRG trajectory of $\lambda_3$ directly to inflationary CMB measurements.
+
+
+%==============================================================================
+\section{Wave 8 Frontier Verification Addendum}
+\label{sec:wave8}
+%==============================================================================
+
+Following the Wave~7 stress tests documented in Sections~\ref{sec:frg}--\ref{sec:obs}, four targeted Wave~8 verification campaigns attacked the deepest remaining obstructions.
+
+\subsection{Dynamical Benincasa--Dowker d'Alembertian $B_\epsilon$: Definitive Refutation of Bridge Conjecture 1 (\statusFAIL{})}
+Replacing kinematic Hasse-graph diffusion with the dynamical 4D Benincasa--Dowker--Sorkin (BD) d'Alembertian $B_\epsilon$ does \emph{not} rescue Bridge Conjecture~1. Evaluating the exact continuum-averaged Euclideanized 4D BD dispersion function $F_{\mathrm{BD}}(k^2 \ell_\epsilon^2)$ verifies all four IR moment cancellations to $10^{-12}$ ($F_{\mathrm{BD}} \to k^2$ as $k\ell_\epsilon \to 0$) and establishes the exact UV saturation law:
+\begin{equation}
+  F_{\mathrm{BD}}(k^2\ell_\epsilon^2) = \frac{4}{\sqrt{6}\,\ell_\epsilon^2} - \frac{32\pi}{\sqrt{6}\,\ell_\epsilon^2}(k\ell_\epsilon)^{-4} + \mathcal{O}\!\left((k\ell_\epsilon)^{-8}\right)
+\end{equation}
+(numerical fit exponent $-3.9995$, coefficient $-41.041491$ vs.\ exact $-32\pi/\sqrt{6} = -41.041496$). Because $F_{\mathrm{BD}}$ saturates to a finite plateau rather than growing as $k^4$ (as required by 4D AS FRG for $d_S: 4 \to 2$), the heat-kernel trace diverges without a UV cutoff, displays cutoff-dependent intermediate overshoots ($d_S^{\mathrm{peak}} = 16.09$--$36.29$ for $\Lambda\ell_\epsilon = 10$--$100$), and collapses to $d_S^{\mathrm{BD}} \to 0$ as $\sigma \to 0^+$. Discrete retarded matrix checks on 2D ($N=800$) and 4D ($N=1500$, median singular value $13.3264$ vs.\ plateau $13.3306$) causal diamonds confirm this structural obstruction.
+
+\subsection{$N=6500$ Fixed-Scale 4D BDG ($>3\sigma$) and Bulk-Core Intensive Estimator (\statusPASS{})}
+Direct fixed-scale ($\ell_\epsilon = 0.35$, $V_4 = 2\pi/3$) simulation at $N_{\mathrm{exp}} = 6500$ ($M=10$ matched pairs; \texttt{float32} \texttt{C @ C} verified \texttt{0} error against \texttt{int64} with $\max(C^2) = 5084$) achieves:
+\begin{equation}
+  \mathrm{SNR1}_{\mathrm{pool}} = \mathbf{5.299}, \qquad t_{\mathrm{Welch}} = 11.85, \qquad p = 4.63 \times 10^{-9},
+\end{equation}
+decisively clearing the $3.0$ threshold. Moreover, applying a volume-unbiased intensive bulk-core estimator $\hat{R}_{\mathrm{core}} = 2\langle\hat{s}_{\mathrm{elem}}\rangle/(V_4/N_{\mathrm{exp}})$ ($M=6$ pairs) eliminates the finite-diamond boundary clipping artifact:
+\begin{itemize}
+  \item In \texttt{subdiam\_f0.55}, the Minkowski boundary artifact drops from $+8.847$ (\texttt{full}) to \textbf{$-0.043$}, raising de Sitter curvature recovery $10\times$ from $7.93\%$ to \textbf{$79.54\%$} ($\Delta\langle\hat{R}\rangle = +9.544$ vs.\ $R=12$, $\mathrm{SNR1}_{\mathrm{pool}} = 10.379$, $p = 7.77\times 10^{-9}$).
+  \item In \texttt{subdiam\_f0.70}, curvature recovery reaches \textbf{$72.28\%$} with \textbf{$\mathrm{SNR1}_{\mathrm{pool}} = 13.224$} ($t_{\mathrm{Welch}} = 22.90$, $p = 1.39 \times 10^{-9}$).
+\end{itemize}
+
+\subsection{2D Double-Null Dynamical Cures: RG-Locking vs.\ Semiclassical Flux (\statusTRADEOFF{})}
+Testing two dynamical regularizations of the $n=5$ triple-root black hole in the 2nd-order 2D double-null PDE solver ($N=150$--$200$, $A_\phi \le 0.05$) clarifies the physical cost of stabilization:
+\begin{itemize}
+  \item \textbf{Cure A (Dynamical RG-locked scale $r_-(M_{\mathrm{loc}})/M_{\mathrm{loc}} = 0.5$):} Suppresses triple-root splitting identically ($\kappa_{\mathrm{eff}} = 0.00000$, $\max|\Psi_2| = 0.6251$ vs.\ Hayward $1.7965$), but requires nonlocal scale fine-tuning and violates effective core mass monotonicity / NEC ($\partial m_{\mathrm{eff}}/\partial M_{\mathrm{loc}} = -0.1607$ at $r=0.25$).
+  \item \textbf{Cure B (Semiclassical negative-energy flux $\langle T_{vv}\rangle_q < 0$):} Triggers a direct PDE bounce ($\partial_v r > 0$, $r_{\min} > 0$) for $\hbar_{\mathrm{eff}} \ge 0.020$ in $n=5$ (and $\hbar_{\mathrm{eff}} = 0.050$ in Hayward), dissolving the trapped region at $\hbar_{\mathrm{eff}} = 0.050$ ($\kappa_{\mathrm{eff}} = 0$), but exhibits a non-monotonic opposite-branch splitting peak ($\kappa_{\mathrm{eff}} = 0.10074$ at $\hbar_{\mathrm{eff}} = 0.015$) below the bounce threshold.
+\end{itemize}
+
+\subsection{Real-Wavepacket 3-Threshold Structure and Starobinsky $R+R^2$ Matching (\statusTRADEOFF{})}
+Exact Gaussian integration of $q_0$ in the real-wavepacket minisuperspace action reveals a shifted second saddle $N_3^*(\sigma) = 3 + i(1 - 6\pi^2\sigma^2)$ and \textbf{three exact width thresholds}:
+\begin{align}
+  \sigma_{\mathrm{cross}} &= \frac{1}{\sqrt{6}\pi} \approx 0.129949, &
+  \sigma_{\mathrm{coal}}  &= \frac{1}{\sqrt{3}\pi} \approx 0.183776, &
+  \sigma_{\mathrm{crit}}  &= \sqrt{\frac{10}{3\pi^2}} \approx 0.581152.
+\end{align}
+For $0 < \sigma < \sigma_{\mathrm{cross}}$, the anti-HH saddle is exponentially suppressed relative to $N_2$ (by $e^{-27.54} \approx 1.1\times 10^{-12}$ at $\sigma=0.10$), whereas for $\sigma \in (\sigma_{\mathrm{coal}}, \sigma_{\mathrm{crit}})$ a Stokes-connected $q_0^* < 0$ saddle dominates if picked up. Extending to the $R+R^2$ Starobinsky plateau ($M_{\mathrm{St}} = 1.2391 \times 10^{-5}\,M_{\mathrm{Pl}}$, $\varphi_* = 5.3340\,M_{\mathrm{Pl}}$, $N_e = 55$) obeys exact $1/H_{\mathrm{eff}}^2$ scaling: the linear wavepacket term $+6\pi^2 q_0$ is strictly $H_{\mathrm{eff}}$-independent, $\sigma_{\mathrm{crit}}(\varphi_0) \propto V(\varphi_0)^{-1/2}$, tensor perturbation suppression is amplified to $\operatorname{Re}(iS_{\mathrm{pert}}^{(2)}/\phi_1^2) \approx -1.357 \times 10^{12}$, and classical exit smoothly yields $n_s = 0.9644$, $r = 0.0036$.
+
+\end{document}

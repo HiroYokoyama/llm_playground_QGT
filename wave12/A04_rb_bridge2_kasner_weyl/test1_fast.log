@@ -1,0 +1,63 @@
+=== Test 1: Rao-Blackwellized Past-Buffered Bridge 2 (N_exp=3500, M=25, K=15) ===
+  [Minkowski_4D]  1/25 |   7.7s | ncore=1122 | eps=1.0 RB=    -4259 | eps=0.25 RB=  -76.1 | eps=0.15 RB=  -7.0 (Rf15=+1.60)
+  [Minkowski_4D]  5/25 |  34.5s | ncore=1116 | eps=1.0 RB=   -23387 | eps=0.25 RB=  -20.6 | eps=0.15 RB=  +6.0 (Rf15=-3.79)
+  [Minkowski_4D] 10/25 |  66.8s | ncore=1159 | eps=1.0 RB=   -35304 | eps=0.25 RB=  -62.5 | eps=0.15 RB= -16.3 (Rf15=-2.50)
+  [Minkowski_4D] 15/25 |  99.4s | ncore=1125 | eps=1.0 RB=    -3639 | eps=0.25 RB=  -46.4 | eps=0.15 RB= -12.7 (Rf15=+3.88)
+  [Minkowski_4D] 20/25 | 132.8s | ncore=1101 | eps=1.0 RB=   +17758 | eps=0.25 RB=  -10.1 | eps=0.15 RB= +14.4 (Rf15=+0.17)
+  [Minkowski_4D] 25/25 | 162.8s | ncore=1065 | eps=1.0 RB=   -60914 | eps=0.25 RB=  -13.3 | eps=0.15 RB=  -3.1 (Rf15=-2.85)
+  [dS4_H1_R12]  1/25 |   6.0s | ncore=1162 | eps=1.0 RB=    -2320 | eps=0.25 RB= +555.5 | eps=0.15 RB=+389.1 (Rf15=+28.96)
+  [dS4_H1_R12]  5/25 |  30.0s | ncore=1232 | eps=1.0 RB=   -93626 | eps=0.25 RB= -145.0 | eps=0.15 RB= +52.0 (Rf15=+1.83)
+  [dS4_H1_R12] 10/25 |  59.7s | ncore=1159 | eps=1.0 RB=   +27815 | eps=0.25 RB=  +47.4 | eps=0.15 RB= +36.7 (Rf15=+12.43)
+  [dS4_H1_R12] 15/25 |  92.9s | ncore=1194 | eps=1.0 RB=    -5852 | eps=0.25 RB= +455.8 | eps=0.15 RB=+138.4 (Rf15=+27.11)
+  [dS4_H1_R12] 20/25 | 127.7s | ncore=1178 | eps=1.0 RB=   +41663 | eps=0.25 RB=  +44.2 | eps=0.15 RB=  +6.6 (Rf15=+15.79)
+  [dS4_H1_R12] 25/25 | 166.4s | ncore=1179 | eps=1.0 RB=  -133336 | eps=0.25 RB=  -27.6 | eps=0.15 RB= +41.9 (Rf15=+5.84)
+  [Kasner_4D_R0]  1/25 |   5.5s | ncore= 324 | eps=1.0 RB=    +9104 | eps=0.25 RB=   -0.3 | eps=0.15 RB= +26.3 (Rf15=-2.47)
+  [Kasner_4D_R0]  5/25 |  28.7s | ncore= 334 | eps=1.0 RB=    -9932 | eps=0.25 RB=  +15.6 | eps=0.15 RB= +38.5 (Rf15=-1.05)
+  [Kasner_4D_R0] 10/25 |  55.6s | ncore= 321 | eps=1.0 RB=     -704 | eps=0.25 RB=  +29.7 | eps=0.15 RB= +47.9 (Rf15=-4.98)
+  [Kasner_4D_R0] 15/25 |  82.9s | ncore= 337 | eps=1.0 RB=    +3432 | eps=0.25 RB=  +24.3 | eps=0.15 RB= +26.4 (Rf15=-5.24)
+  [Kasner_4D_R0] 20/25 | 109.0s | ncore= 303 | eps=1.0 RB=    -4200 | eps=0.25 RB=  +91.7 | eps=0.15 RB= +91.8 (Rf15=-8.04)
+  [Kasner_4D_R0] 25/25 | 137.0s | ncore= 308 | eps=1.0 RB=   +14498 | eps=0.25 RB=  +14.7 | eps=0.15 RB= +52.2 (Rf15=-4.05)
+
+Total Test 1 runtime: 466.2 s
+
+--- Results for eps = 1.00 ---
+  Minkowski_4D  | R_full= -18.88+/-88.08 (p0=0.8321) | RB=  -381.61+/-7768.15 (p0=0.9612) | Single_SE=27400.89 | VR=12.44x
+  dS4_H1_R12    | R_full= +71.63+/-158.58 (p0=0.6556) | RB= -1415.70+/-12558.09 (p0=0.9112) | Single_SE=60082.77 | VR=22.89x
+  Kasner_4D_R0  | R_full=  -1.00+/-36.25 (p0=0.9782) | RB= +1874.52+/-1160.11 (p0=0.1192) | Single_SE=4376.20 | VR=14.23x
+  [RB Welch]     dS4 vs Mink:   diff= -1034.09+/-14766.51 | SNR=-0.07 | p=0.94452
+  [RB Welch]     dS4 vs Kasner: diff= -3290.22+/-12611.56 | SNR=-0.26 | p=0.79637
+  [RB Welch]     Kas vs Mink:   diff= +2256.13+/-7854.30 | SNR=+0.29 | p=0.77628
+  [R_full Welch] dS4 vs Mink:   diff= +90.50+/-181.40 | SNR=+0.50 | p=0.62075
+  [R_full Welch] dS4 vs Kasner: diff= +72.63+/-162.67 | SNR=+0.45 | p=0.65889
+
+--- Results for eps = 0.50 ---
+  Minkowski_4D  | R_full=  -7.92+/-10.57 (p0=0.4606) | RB=  -181.30+/-118.85 (p0=0.1402) | Single_SE= 332.14 | VR=7.81x
+  dS4_H1_R12    | R_full= +19.13+/-13.93 (p0=0.1824) | RB=   -26.09+/-224.78 (p0=0.9086) | Single_SE= 838.12 | VR=13.90x
+  Kasner_4D_R0  | R_full= +18.60+/- 4.92 (p0=0.0009) | RB=    -5.68+/- 23.96 (p0=0.8145) | Single_SE=  97.09 | VR=16.42x
+  [RB Welch]     dS4 vs Mink:   diff=  +155.21+/-254.26 | SNR=+0.61 | p=0.54538
+  [RB Welch]     dS4 vs Kasner: diff=   -20.41+/-226.05 | SNR=-0.09 | p=0.9288
+  [RB Welch]     Kas vs Mink:   diff=  +175.61+/-121.24 | SNR=+1.45 | p=0.15946
+  [R_full Welch] dS4 vs Mink:   diff= +27.06+/-17.49 | SNR=+1.55 | p=0.12883
+  [R_full Welch] dS4 vs Kasner: diff=  +0.53+/-14.78 | SNR=+0.04 | p=0.97152
+
+--- Results for eps = 0.25 ---
+  Minkowski_4D  | R_full=  -1.41+/- 2.64 (p0=0.5973) | RB=   -16.69+/- 11.43 (p0=0.1571) | Single_SE=  32.91 | VR=8.29x
+  dS4_H1_R12    | R_full= +12.28+/- 4.46 (p0=0.0111) | RB=   +86.64+/- 40.48 (p0=0.0427) | Single_SE= 115.68 | VR=8.17x
+  Kasner_4D_R0  | R_full=  +2.39+/- 1.41 (p0=0.1037) | RB=   +25.55+/-  5.70 (p0=0.0002) | Single_SE=  10.82 | VR=3.60x
+  [RB Welch]     dS4 vs Mink:   diff=  +103.34+/- 42.06 | SNR=+2.46 | p=0.020523
+  [RB Welch]     dS4 vs Kasner: diff=   +61.09+/- 40.88 | SNR=+1.49 | p=0.14757
+  [RB Welch]     Kas vs Mink:   diff=   +42.24+/- 12.77 | SNR=+3.31 | p=0.002172
+  [R_full Welch] dS4 vs Mink:   diff= +13.69+/- 5.18 | SNR=+2.64 | p=0.011793
+  [R_full Welch] dS4 vs Kasner: diff=  +9.90+/- 4.68 | SNR=+2.11 | p=0.043285
+
+--- Results for eps = 0.15 ---
+  Minkowski_4D  | R_full=  -1.51+/- 1.35 (p0=0.2745) | RB=    -1.03+/-  2.98 (p0=0.7330) | Single_SE=   7.31 | VR=6.04x
+  dS4_H1_R12    | R_full= +11.24+/- 2.22 (p0=0.0000) | RB=   +74.95+/- 15.40 (p0=0.0001) | Single_SE=  24.85 | VR=2.60x
+  Kasner_4D_R0  | R_full=  -3.70+/- 0.73 (p0=0.0000) | RB=   +43.50+/-  3.61 (p0=0.0000) | Single_SE=   4.90 | VR=1.84x
+  [RB Welch]     dS4 vs Mink:   diff=   +75.98+/- 15.69 | SNR=+4.84 | p=5.1911e-05
+  [RB Welch]     dS4 vs Kasner: diff=   +31.45+/- 15.82 | SNR=+1.99 | p=0.057208
+  [RB Welch]     Kas vs Mink:   diff=   +44.53+/-  4.68 | SNR=+9.51 | p=1.8101e-12
+  [R_full Welch] dS4 vs Mink:   diff= +12.76+/- 2.60 | SNR=+4.90 | p=1.6573e-05
+  [R_full Welch] dS4 vs Kasner: diff= +14.94+/- 2.34 | SNR=+6.38 | p=5.4975e-07
+
+Saved test1_bridge2_results.json

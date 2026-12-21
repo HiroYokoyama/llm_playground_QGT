@@ -1,0 +1,365 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=20mm]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=primary,citecolor=primary,urlcolor=primary]{hyperref}
+
+\definecolor{primary}{RGB}{24,62,118}
+\setlength{\parskip}{6pt plus 2pt minus 1pt}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+% Epistemic status badges
+\newcommand{\statusPASS}{\textcolor{green!45!black}{\textbf{PASS}}}
+\newcommand{\statusTRADEOFF}{\textcolor{orange!75!black}{\textbf{PARTIAL}}}
+\newcommand{\statusFAIL}{\textcolor{red!70!black}{\textbf{FAIL}}}
+\newcommand{\statusUNOBS}{\textcolor{gray!55!black}{\textbf{UNOBSERVABLE}}}
+\newcommand{\statusPENDING}{\textcolor{blue!65!black}{\textbf{PENDING}}}
+
+\newcommand{\takeaway}[2]{%
+  \vspace{4pt}\noindent\colorbox{primary!7}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+      \vspace{3pt}\textbf{\color{primary}#1:}\hspace{0.4em}#2\vspace{3pt}%
+    }%
+  }\vspace{4pt}%
+}
+
+\newcommand{\optionalfig}[3]{%
+  \begin{figure}[!htbp]
+    \centering
+    \IfFileExists{#1}{%
+      \includegraphics[width=0.92\linewidth]{#1}%
+    }{%
+      \fbox{\parbox{0.88\linewidth}{\centering\small\textcolor{gray!70!black}{%
+        \vspace{1.0em}
+        [External figure \texttt{\detokenize{#1}} omitted in standalone build.]\\
+        All quantitative values referenced by this figure are tabulated in the text.
+        \vspace{1.0em}}}}%
+    }%
+    \caption{#2}
+    \label{#3}
+  \end{figure}
+}
+
+\title{\textbf{ICSF-HTN Framework v6}\\[0.35em]
+\large\textit{A Stress-Tested Architecture for Asymptotically Safe Causal-Set Holographic Quantum Gravity: Complete Waves 1--14 Monograph (103 Specialist Agents)}}
+\author{ICSF-HTN Multi-Agent Collaboration --- Waves 1--14 Consolidated Synthesis (102/103 Completed)}
+\date{December 21, 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We present the v6 monograph of the Integrated Causal-Set Functional Holographic Tensor Network (\textbf{ICSF-HTN}) framework for four-dimensional quantum gravity, consolidating analytical derivations, high-precision numerical simulations, and adversarial falsification audits across \textbf{Waves~1--14 (103 specialist agents; 102 completed, 1 pending external approval)}. Every sector carries an explicit epistemic tag (\statusPASS{}, \statusTRADEOFF{}, \statusFAIL{}, or \statusUNOBS{}). Building on the Waves~1--10 baseline (v5), Waves~11--14 deliver seven major breakthroughs alongside five rigorous no-go theorems:
+(1)~In the \textbf{UV continuum sector}, non-polynomial $f(R)$ FDEs with self-consistent $\eta_h(r)$ and $R+R^2+C^2+\xi\phi^2 R$ flows fail to generate $\mathcal{O}(1)$ UV-natural Log-RG inflation (\statusFAIL{}), leaving Pad\'e~$[1/1]$ phenomenological resummation ($n_s = 0.964156, r = 0.003719$, \statusPASS{}) and Anselmi--Piva fakeon Lee--Wick (LW) spin-2 propagators where the \textbf{4D Benincasa--Dowker (BD) continuum cut dynamically restores $M=3$ causality} ($T_{\mathrm{poles}}=-0.7410 \to T_{\mathrm{total}}\ge +0.0388$) and $M=6$ achieves 1-loop perturbativity to $M_{\mathrm{Pl}}$ ($P_{\mathrm{raw}}=0.0797$, $18.45\times$ drop, \statusTRADEOFF{}).
+(2)~In \textbf{4D causal sets}, two universal \textbf{Bridge~3B theorems} prove that \emph{every} 4D retarded causal-set d'Alembertian satisfying $M(1/2)=M(1)=M(3/2)=0$ has $\ge 3$ sign changes and $N_{\mathrm{neg}}(\operatorname{Im}F)\equiv 0.50000 \implies N_{\mathrm{neg}}(\rho)>0$ strictly (ruling out ghost-free local kernels, while continuous \texttt{Gauss-tau} breaks the 128-kernel discrete floor $0.3032$ by $40.5\%$ to $0.18040$). Conversely, \textbf{optimal-$\epsilon$ Bridge~2} ($\epsilon = 0.040$, $N=5000, M=60$) resolves the Wave~13 variance bottleneck, achieving $+10.04\sigma$ ($dS_4$ vs.\ Mink), $+11.87\sigma$ ($dS_4$ vs.\ Kasner), and $-1.70\sigma$ null ($p=0.092$, \statusPASS{}).
+(3)~In \textbf{Lorentzian cosmology}, exact 2-field rolling Starobinsky 1-loop Mukhanov--Sasaki backreaction is suppressed to $10^{-13}$--$10^{-14}$ (\statusPASS{}), quantum decoherence completes by $N_{\mathrm{dec}}=11.25$ (purity $\le 10^{-25.4}$), 11-node Chebyshev \texttt{DOP853} locks $\beta_s = -2.2008\times 10^{-5}$ ($0.93\%$ vs.\ HF), and wavepacket non-Gaussianity satisfies $\delta f_{\mathrm{NL}}(\sigma)\le 2.76\times 10^{-6}$ (\statusPASS{}).
+(4)~In \textbf{regular black holes}, \textbf{Kruskal-compactified 4D Markov--Mukhanov PDEs} conquer the finite-$u$ wall ($\tilde{u}=79.84$, 3-res convergence $0.009\%$--$0.132\%$), revealing a \textbf{bounded oscillating regular dS core} ($T\to B\to A\to W\to T$, $r_{\min}\approx 1.15$, \statusPASS{}). For static metrics, we construct the exact \textbf{pole-free triple-root family $F_5^{\mathrm{PF}}, F_6^{\mathrm{PF}}, F_7^{\mathrm{PF}}$}, prove the \textbf{Even-Multiplicity IVT No-Go Theorem}, establish $F_5^{\mathrm{PF}}$ as the optimal Ori mass-inflation sweet spot ($>10^{38}\times$ $K_{\max}$ suppression vs.\ $F_5^{\mathrm{DR}}$, \statusPASS{}), and correct the late-time remnant evaporation law to the exact universal $\delta M(t)\sim C\,t^{-1/11}$ (\statusPASS{}).
+(5)~In \textbf{holographic tensor networks}, \textbf{link-matched Bridge~4} proves pure-topology curvature separation on 12/27 link-residualized pairs ($p=1.64\times 10^{-11}$ for $\mathrm{RT}_{R^2}$, $p=9.24\times 10^{-13}$ for $I_{22,\mathrm{adj}}$, \statusPASS{}), $d_{\mathrm{bulk}}=3$ qutrit Petz recovery matches min-cut at $94.80\%$, and \textbf{baby-universe pinch-off} restores the Bekenstein bound on 100\% of splits with total purity $\le 6.66\times 10^{-16}$ and full-spacetime $F_{\mathrm{Petz}}=1.000000$ (\statusPASS{}).
+(6)~For \textbf{2026--2040 falsifiability}, correlated CMB+LSS Fisher matrices yield $4.65\sigma$--$6.07\sigma$ on Log-RG ($\alpha_{\log}=0.010$), rotating $F_5^{\mathrm{PF}}/F_6^{\mathrm{PF}}$ horizon-existence bounds dominate EHT $1\sigma$ limits, and \textbf{high-spin ($a/M\approx 0.90$) Boltzmann-damped GW echoes} resonantly amplify to $5\sigma$ down to $R_0 = 0.030$ (LISA) and $0.197$ (ET+CE) even though $a=0$ is killed (\statusTRADEOFF{}).
+\end{abstract}
+
+\tableofcontents
+\clearpage
+
+%==============================================================================
+\section{UV Completion, Non-Polynomial $f(R)$ Flows, and Lee--Wick Spin-2 Causality}
+\label{sec:uv}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} Pure-gravity $R+R^2+R^3$ \& $C^3$ NGFP: \statusPASS{}; Pad\'e~$[1/1]$ phenomenological resummation: \statusPASS{}; Polynomial/FDE/coupled $O(1)$ UV-natural Log-RG emergence: \statusFAIL{}; $M=6$ LW spin-2 + BD continuum-cut causality: \statusTRADEOFF{} (Wave~14 Agent~2 two-pole 10-digit KL audit: \statusPENDING{}).
+
+\subsection{Waves 1--10 Anchor and Waves 11--14 Non-Polynomial $f(R)$ \& Coupled-Flow Audits}
+The pure-gravity 4D $R+R^2+R^3$ Wetterich truncation \cite{FLNR2014,GKLS2016} yields a unique interacting NGFP at $(g_*, \lambda_*, \lambda_{2*}, \lambda_{3*}) = (1.015238, 0.132272, +0.035283, -0.486689)$ with 3 relevant directions and irrelevant $C^3$. Integrating to Starobinsky inflation ($H_{\mathrm{inf}} = 6.116\times 10^{-6}\,M_{\mathrm{Pl}}$, $M_{\mathrm{St}} = 1.2391\times 10^{-5}\,M_{\mathrm{Pl}}$) locks $\gamma_3^{\mathrm{FRG}} = -2.8088\times 10^{-2}$ ($9.13\times 10^3\times$ Planck~2018 $2\sigma$, \statusFAIL{}), which minimally coupled SM/BSM matter cannot cancel \cite{Alkofer2018}. Across 10 FRG schemes \cite{OPV2015}, 8/10 survive with 100\% sign-invariant NGFP couplings while $\#\mathrm{rel}$ bifurcates ($2$ vs.\ $4$). Phenomenological \textbf{Pad\'e~$[1/1]$ resummation} ($\tilde{f}(x) = x + \frac{x^2}{6}\frac{1+a_1 x}{1+c_p x}$, $a_1=0.1, c_p=0.2686$) matches $\gamma_3^{\mathrm{FRG}}$ ghost-free with exact Klein--Gordon observables $n_s = 0.964156, r = 0.003719$ (\statusPASS{}; Figure~\ref{fig:fR_resummation}).
+
+Waves~11--14 systematically tested whether first-principles non-polynomial or matter-coupled FRG flows derive a small $|\gamma_3|$ or natural Log-RG inflation without tuning:
+\begin{itemize}
+  \item \textbf{Single-field $S^4$/$\mathbb{H}^4$ OPV FDE (Waves~11--12 Agent~1, \statusFAIL{}):} Constant anomalous dimension $\eta_h$ hits fixed singularities \cite{FO2016} and yields $\gamma_3^{\mathrm{eff}} > 0$; only a phenomenological feedback parameter $c_\eta \ge 0.5$ flips $g_3/g_1 = -1.592\times 10^{-2}$ ($\#\mathrm{rel}=2$).
+  \item \textbf{Self-consistent TT closure $\eta_h^{\mathrm{SC}}(r)$ (Wave~13 Agent~1, \statusFAIL{}):} Closing $\eta_h^{\mathrm{SC}}(r) = [\eta_0 + 2\rho\chi_{\mathrm{TT}}]/(1 + \chi_{\mathrm{TT}}/6)$ converges to $\le 1.5\times 10^{-18}$ ($N=6,8,10$) and is globally ghost-free ($f' \ge 1, f'' \ge 2$), but yields $\#\mathrm{rel} = 1$ and $\gamma_3^{\mathrm{St}} = g_1 g_3/g_2^2 \in [+0.71, +3.47]$ ($2.3\times 10^5$--$1.1\times 10^6\times$ Planck tension). The kinetic closure \texttt{SC\_kin} fails to converge.
+  \item \textbf{Coupled $R+R^2+C^2+\xi\phi^2 R$ FRG (Wave~14 Agent~1, \statusTRADEOFF{}/\statusFAIL{}):} Restoring the Weyl-squared and non-minimal scalar couplings recovers $\#\mathrm{rel} = 3$--$4$. In the Higgs--Starobinsky limit ($\xi \in [1.0, 1.5]\times 10^5, g_W \to \infty$), the flow hits $\alpha_{\log} \in [0.0049, 0.0109]$ globally ghost-free ($f', f'' > 0$). However, $\mathcal{O}(1)$ UV couplings fail catastrophically ($\gamma_3 \sim +6.87\times 10^7$ at $g_W \sim 0.25$ and $+8.18\times 10^{-13}$ only as $g_W \to \infty$), and the 1-loop Stelle $\beta_{g_W}$ admits no finite-$g_W^*$ zero ($\max|\beta| = 4.69\times 10^{-2}$).
+\end{itemize}
+
+\optionalfig{fig9_fR_resummation_cmb.png}{Wave~10A $(n_s, r)$ inflationary plane comparing pure Starobinsky, polynomial $R^3$ failure, Pad\'e~$[1/1]$ \statusPASS{} $(0.964156, 0.003719)$, and the Log-RG \statusTRADEOFF{} band whose first-principles UV naturalness was stress-tested in Waves~11--14.}{fig:fR_resummation}
+
+\subsection{Spin-2 Lee--Wick Graviton: Anselmi--Piva Fakeon and BD Continuum-Cut Causality}
+While perturbative $-c_W C^2$ violates forward positivity \cite{Blas2020}, additive Form~A $n=2$ propagators generate a Lee--Wick (LW) complex-conjugate pole pair for $0 < \alpha < 2$. Waves~11--13 audited unitarity, perturbativity, and eikonal causality:
+\begin{itemize}
+  \item \textbf{Anselmi--Piva fakeon optical theorem \& CEMZ shockwaves (Waves~11--12 Agent~2, \statusPASS{}):} The fakeon prescription \cite{AP2018} satisfies the 1-loop optical theorem for all $\alpha < 2$ (residual $1.51\times 10^{-49}$), passes CEMZ shockwave causality for $\alpha \in [0.5, 1.978014]$, and stays perturbative to $M_{\mathrm{Pl}}$ for $\alpha \in [0.5, 1.8]$ ($\mathcal{P} \le 0.144$).
+  \item \textbf{$M=6$ ASS propagator \& continuum-cut causality restoration (Wave~13 Agent~2, \statusTRADEOFF{}):} At the generalized $M=6$ causal-set pole ($\alpha_{\mathrm{BD}}^{(6)} = 1.798478$), 1-loop perturbativity to $M_{\mathrm{Pl}}$ passes with $P_{\mathrm{raw}} = 0.0797$---an \textbf{$18.45\times$ reduction} vs.\ $M=3$'s $1.4712$ ($P_{\mathrm{EH}} = 0.530$, CEMZ $\lambda_{2,\mathrm{crit}} = 17.817$). Forward positivity remains \statusTRADEOFF{} ($c_2 = -1.7985 < 0$, $c_2^{(s+u)} = -3.5970$, $c_4^{(s+u)} = -4.4405$). Crucially, Wave~13 uncovered a \textbf{continuum-cut causality mechanism}: for standard $M=3$ BD, complex poles alone violate causality ($T_{\mathrm{poles}}(0.05) = -0.7410$), and the \textbf{BD continuum cut restores causality} ($T_{\mathrm{total}} \ge +0.0388$); for $M=6$, both poles ($\ge +0.6502$) and total ($\ge +0.7592$) are strictly causal. \emph{Note:} Wave~14 Agent~2's dedicated two-pole $M=6$ 10-digit KL sum-rule audit remains \statusPENDING{} user UI approval and will be incorporated once cleared.
+\end{itemize}
+
+%==============================================================================
+\section{4D Causal Sets: Optimal-$\epsilon$ Bridge 2 and Universal Bridge 3B No-Go}
+\label{sec:causal_sets}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} Asymmetric past-buffered BDG \& Myrheim--Meyer ($93\%$--$98\%$): \statusPASS{}; Optimal-$\epsilon$ Bridge~2 BD curvature separation ($+10.04\sigma/+11.87\sigma$): \statusPASS{}; Bridge~3B ghost-free 4D kernel: \statusFAIL{} (Universal No-Go Theorems proved).
+
+\subsection{Waves 11--14 Optimal-$\epsilon$ Bridge 2 Breakthrough (\statusPASS{})}
+Waves~6--10 established exact \texttt{float32} BLAS \texttt{C @ C} ($54\times$ speedup), asymmetric past-buffered BDG ($R_0 = 11.17 \pm 1.50$, $93.1\%$), and exact Myrheim--Meyer extraction ($\hat{R} = 11.781 \pm 0.630$, $98.18\%$ \cite{RSS2013}), while diagnosing off-diagonal covariance in diagonal Bridge~2.
+
+Waves~11--14 resolved the remaining curvature-separation systematics in three steps:
+\begin{enumerate}
+  \item \textbf{Slab systematic elimination (Waves~12--13 Agent~4):} Wave~12's RB ThinSplit separated $dS_4$ vs.\ Mink at $+4.84\sigma$ ($p=5.19\times 10^{-5}$) but diagnosed Kasner's $-0.04$ shift as a slab boundary artifact. Switching to exact proper-time-matched 4D diamonds ($\tau=1.0$) eliminated slab bias completely ($a = -0.0006 \pm 0.0051, z = -0.12$). Ordering fraction $r(\tau)$ achieved $+20.83\sigma$ ($dS_4$ vs.\ Mink, $p=2.75\times 10^{-27}$), $+17.75\sigma$ ($dS_4$ vs.\ Kasner, $p=8.87\times 10^{-25}$), and $-1.11\sigma$ (Kasner vs.\ Mink), while constraining Kasner Weyl leakage to $|c_4| \le 2.676\times 10^{-4}$ (95\% CL). However, Dowker--Glaser BD at $\epsilon = 0.15, M=30$ remained noise-swamped ($\mathrm{SE} = 7.5$--$9.9$).
+  \item \textbf{Optimal-$\epsilon$ scaling law \& breakthrough (Wave~14 Agent~4, \statusPASS{}):} Measuring exact variance scaling across six smearing scales established $\mathrm{SD}_{\mathrm{BD}} \approx 3.3307\,N^{0.444}\epsilon^{1.055}$ ($R^2 \ge 0.980$). Lowering $\epsilon$ to \textbf{$\epsilon = 0.040$} ($N=5000, M=60$) passes all three separation benchmarks simultaneously (Figure~\ref{fig:bd_bridge4}a):
+  \begin{align}
+    z(dS_4\text{ vs.\ Mink}) &= \mathbf{+10.04\sigma}\ (p = 4.37\times 10^{-17}), &
+    z(dS_4\text{ vs.\ Kasner}) &= \mathbf{+11.87\sigma}\ (p = 1.23\times 10^{-20}), \nonumber \\
+    z(\text{Kasner vs.\ Mink}) &= \mathbf{-1.70\sigma}\ (p = 0.092).
+  \end{align}
+  At $\epsilon = 0.060$, separation remains $+7.01\sigma / +7.03\sigma / +0.58\sigma$; required ensemble size drops from $M_{3\sigma} = 154$--$5384$ (at $\epsilon=0.15$) to just \textbf{$M_{3\sigma} = 4$--$6$} (at $\epsilon=0.040$).
+\end{enumerate}
+
+\optionalfig{fig13_wave14_bd_opt_eps_and_bridge4.png}{Wave~14 causal-set and holographic breakthroughs: (a) Agent~4 optimal-$\epsilon$ 4D BD curvature separation ($N=5000, M=60$) achieving $+10.04\sigma / +11.87\sigma$ with null $-1.70\sigma$ at $\epsilon=0.040$ (\statusPASS{}); (b) Agent~8 link-matched Bridge~4 showing pure-topology curvature separation on 12/27 link-residualized pairs (\texttt{I22\_adj}, \texttt{RT\_R2}, $R^2_{\mathrm{link}} \approx 0$--$0.072$, \statusPASS{}).}{fig:bd_bridge4}
+
+\subsection{Bridge 3B: Exact Complex Poles and Universal Positivity No-Go Theorems (\statusFAIL{})}
+Having retired Bridge~1 \cite{EM2013} and established Bridge~3's $2.14\%$--$2.63\%$ RMS form-factor match ($c_{\log,2} = +\sqrt{6}/(2\pi), a_2 = -0.196409 < 0$ \cite{BBL2015}), Waves~11--14 exhaustively audited whether \emph{any} 4D retarded causal-set d'Alembertian can eliminate negative spectral weight ($N_{\mathrm{neg}}(\rho) = 0$):
+\begin{itemize}
+  \item \textbf{Exact 4D BD pole \& 10-digit KL sum rule (Waves~11--12 Agent~3):} The standard $M=3$ BD kernel has exact complex zero $\zeta_4 = -25.384041310113 + 3.795224816944i$ ($\alpha_{\mathrm{BD}} = 1.978014016229$) satisfying the K\"all\'en--Lehmann sum rule $1 + 2\operatorname{Re}R_{\mathrm{BD}} + I_{\mathrm{cut}} = -7.96\times 10^{-11}$. Generalized Aslanbeigi--Saravani--Sorkin (ASS) kernels \cite{ASS2014} ($M=3\to 6$) widen $|\arg(-\zeta_4)|$ from $8.50^\circ \to 25.94^\circ$ ($\alpha_{\mathrm{BD}}^{(6)} = 1.7985$).
+  \item \textbf{128-kernel Pareto no-go \& secondary pole discovery (Wave~13 Agent~3, \statusFAIL{}):} 0/128 discrete kernels satisfy all four unitarity/locality criteria, hitting a discrete floor $N_{\mathrm{neg}} \ge 0.3032$. Moreover, $M \ge 5$ ASS kernels spawn a \textbf{secondary complex pole pair} with $2.7$--$3.6\times$ larger residue ($M=6$: $\zeta_4^{(2)} = -91.784345 + 12.563455i$, $R_2 = -0.321218 + 1.262025i$, $\alpha_2 = 1.9815$), closing the $M=6$ KL sum rule to $9.0\times 10^{-5}$.
+  \item \textbf{Two Universal Bridge~3B No-Go Theorems (Wave~14 Agent~3, \statusTRADEOFF{} / Universal No-Go):} For \emph{any} 4D retarded causal-set kernel with continuum-limit moments $M(1/2) = M(1) = M(3/2) = 0$: (i)~the Chebyshev system forces $\ge 3$ sign changes in $f(u)$; (ii)~an exact Hankel-$J_1$ sum rule proves $M(1/2) = 0 \iff \int_0^\infty \operatorname{Im}F(s)\,ds = 0 \implies N_{\mathrm{neg}}(\operatorname{Im}F) \equiv 0.50000 \implies \mathbf{N_{\mathrm{neg}}(\rho) > 0}$ \textbf{strictly}. Continuous \texttt{Gauss-tau} ($K=5, c_4=+0.2$) breaks the discrete floor $0.3032$ by $40.5\%$ to \textbf{$0.18040$} (with a single LW pole), but 0/21 continuous families achieve zero negativity (Figure~\ref{fig:b3b_f5pf}a).
+\end{itemize}
+
+\takeaway{Universal Bridge 3B Theorem}{No 4D retarded causal-set d'Alembertian with the correct continuum limit can have a strictly positive spectral density ($N_{\mathrm{neg}}(\rho) > 0$ universally). Ghost-free UV completion therefore requires the Lee--Wick / Anselmi--Piva fakeon interpretation rather than a purely positive-definite local kernel.}
+
+%==============================================================================
+\section{Lorentzian Cosmology: 1-Loop Backreaction, Decoherence, and Precision $\beta_s$}
+\label{sec:cosmology}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} KSW allowability selector: \statusFAIL{}; Low-$\ell$ Planck anomaly explanation: \statusFAIL{}; Real Gaussian wavepacket + Stokes homology + 1-loop MS stability + decoherence + precision $\beta_s$ \& $f_{\mathrm{NL}}(\sigma)$: \statusPASS{}.
+
+Building on Waves~7--10's KSW refutation \cite{KS2021,Witten2021}, exact Stokes intersection numbers $(|n_2|,|n_3|)=(1,0)$, and 10--12 decade UV wavepacket window ($\sigma_{\mathrm{crit}}^{\mathrm{phys}} = 1.553655\times 10^{10}\,M_{\mathrm{Pl}}^{-2}$, Figure~\ref{fig:uv_scattering}), Waves~11--14 completed the inhomogeneous quantum perturbation audit:
+\begin{itemize}
+  \item \textbf{Exact 1-loop Mukhanov--Sasaki backreaction (Waves~11--12 Agent~5, \statusPASS{}):} On the rolling 2-field Starobinsky background, inhomogeneous 1-loop mode backreaction is negligibly small: $|\delta N_2/N_2| = 1.890\times 10^{-13}$, $|\delta n_s| = 2.022\times 10^{-14}$, and Stokes ratio $1.992\times 10^{-13}$.
+  \item \textbf{Quantum-to-classical decoherence vs.\ low-$\ell$ anomaly (Wave~13 Agent~5):} Mode squeezing reaches $r_k \approx 50$--$60$, completing decoherence by $N_{\mathrm{dec}} = 11.25$ with reduced-state purity $\le 10^{-25.4}$ (\statusPASS{}). However, the finite wavepacket IR cutoff yields at most $0.08\%$ quadrupole ($\ell=2$) suppression, ruling it out as an explanation of the Planck low-$\ell$ deficit (\statusFAIL{}).
+  \item \textbf{High-precision $\beta_s$ and bispectrum $f_{\mathrm{NL}}(\sigma)$ (Wave~14 Agent~5, \statusPASS{}):} Replacing finite-difference stencils with 11-node Chebyshev \texttt{DOP853} (\texttt{rtol}=$10^{-12}$, fit residual $\le 1.18\times 10^{-13}$, degree 5--7 spread $0.0000\%$) yields pure Starobinsky ($N_e=55$) running-of-running $\mathbf{\beta_s = -2.2008\times 10^{-5}}$ ($0.93\%$ vs.\ Hubble-flow) and consistency ratio $R_{\mathrm{cons}} = 0.96485$ ($0.049\%$). Wavepacket-induced non-Gaussianity is bounded by $\mathbf{\delta f_{\mathrm{NL}}(\sigma) \le 2.76\times 10^{-6}}$, $\ge 5$ orders of magnitude below SPHEREx and CMB-S4 \cite{Maldacena2002}.
+\end{itemize}
+
+\optionalfig{fig12_uv_window_and_scattering.png}{(a) Wave~10A physical Starobinsky UV wavepacket width window $[\sigma_{\min}, \sigma_{\mathrm{crit}}]$ ($10.04$--$12.11$ decades, confirmed stable at 1-loop in Waves~11--14); (b) Form~A ($n=2$) Lee--Wick graviton pole trajectories in complex $s/k_{\mathrm{UV}}^2$.}{fig:uv_scattering}
+
+%==============================================================================
+\section{Regular Black Holes: Kruskal 4D Bounce, Pole-Free $F_5^{\mathrm{PF}}$--$F_7^{\mathrm{PF}}$, and $t^{-1/11}$ Remnants}
+\label{sec:rbh}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} Kruskal-compactified 4D MM oscillating regular dS core: \statusPASS{}; Pole-free triple-root $F_5^{\mathrm{PF}}$--$F_7^{\mathrm{PF}}$ + Even-Multiplicity IVT No-Go + exact $t^{-1/11}$ evaporation: \statusPASS{}; Bounded-$\Lambda_{\mathrm{crit}}$ Model~A bounce \& Wave~13 $t^{-1}$ ansatz: \statusFAIL{}.
+
+\subsection{Kruskal-Compactified 4D Markov--Mukhanov Regular Bounce PDE (\statusPASS{})}
+After Wave~10's 4D Bianchi-consistent $G_{\mathrm{eff}}(K)+\Lambda_{\mathrm{eff}}$ closure halted RN Cauchy mass inflation ($341\times$) but failed to bounce pure collapse, Waves~11--14 achieved a convergent 4D regular bounce:
+\begin{itemize}
+  \item \textbf{Model~A vs.\ Markov--Mukhanov Model~B (Waves~12--13 Agent~6):} Bounded-$\Lambda_{\mathrm{crit}}$ Model~A failed 0/11 runs, whereas Markov--Mukhanov limiting-curvature Model~B produced the first 4D bounce horizon ($r_u > 0$). Smooth $p=2$ switching cut Bianchi residuals $\sim 300\times$ to $B_{\mathrm{norm,med}} = 3.76\times 10^{-5}$ ($N=600$), confirming anti-trapped re-expansion ($r_u, r_v > 0$) before hitting a finite-$u$ de Sitter coordinate wall ($u \approx 8$--$11$).
+  \item \textbf{Kruskal gauge compactification breakthrough (Wave~14 Agent~6, \statusPASS{}):} Introducing adaptive null reparametrization $d\tilde{u} = e^{2c_i}du$ conquered the finite-$u$ wall completely (\texttt{crash=False} to $\tilde{u} = 79.84$, $\tilde{\sigma}_{\max} \le 0.049$, $B_{\mathrm{norm,med}} = 4.40\times 10^{-4}$). Rather than exiting into an asymptotically flat white hole, the interior settles into a \textbf{bounded oscillating regular de Sitter core} ($T \to B \to A \to W \to T$, $r: 1.1511 \to 1.4149 \to 1.3435$, matching the static roots $r_1^* = 1.1586, r_2^* = 2.1597$). Three-resolution convergence ($N = 150, 300, 600$) achieves \textbf{$0.076\%$ in $r_{\min}$, $0.009\%$ in $m_{\max}$, and $0.132\%$ in $K_{\max}$}; across initial masses $M_0$, $r_{\min} \approx 1.15$ is universal while bounce duration saturates logarithmically ($R^2_{\log} = 0.776$; Figure~\ref{fig:bounce_remnant}a).
+\end{itemize}
+
+\optionalfig{fig14_wave14_kruskal_bounce_and_remnant.png}{Wave~14 black-hole interior and evaporation breakthroughs: (a) Agent~6 Kruskal-compactified 4D Markov--Mukhanov bounce mass scaling showing universal core radius $r_{\min}\approx 1.15$ and sub-percent 3-resolution convergence (\statusPASS{}); (b) Agent~9 exact Haar TN baby-universe pinch-off ($\chi=2,3$) restoring the remnant Bekenstein bound on 100\% of splits with total purity $\le 6.66\times 10^{-16}$ (\statusPASS{}).}{fig:bounce_remnant}
+
+\subsection{Pole-Free Triple-Root Family ($F_5^{\mathrm{PF}}$--$F_7^{\mathrm{PF}}$), IVT No-Go, and $t^{-1/11}$ Law}
+Wave~10's two no-go theorems on the naive $n=5$ metric (hidden inner pole and IR-divergent naive $S_{\mathrm{1st}}$) were completely resolved in Waves~11--14:
+\begin{itemize}
+  \item \textbf{Minimal pole-free triple-root metric $F_5^{\mathrm{PF}}$ (Waves~11--12 Agent~7, \statusPASS{}):}
+  \begin{equation}
+    f_5^{\mathrm{PF}}(r) = 1 - \frac{2Mr^4}{r^5 + (12M\ell^2 - 10\ell^3)r^2 + (15\ell^4 - 16M\ell^3)r + (6M\ell^4 - 6\ell^5)}, \qquad M_{\mathrm{crit}} = \frac{5}{4}\ell.
+  \end{equation}
+  Its denominator satisfies $D_5^{\mathrm{PF}}(r) \ge 0.277305\,\ell^5 > 0$ globally for all $r \ge 0$, obeys the exact Ma--Zhao modified first law, and carries an $\mathcal{O}((\ell/M)^2)$ exterior shift ($\delta f = +24M^2\ell^2/r^4$).
+  \item \textbf{Higher-order $F_6^{\mathrm{PF}}/F_7^{\mathrm{PF}}$ \& Even-Multiplicity IVT No-Go (Wave~13 Agent~7, \statusPASS{}):} Exact $F_6^{\mathrm{PF}}$ ($\mathcal{O}((\ell/M)^3), M_{\mathrm{crit}} = \ell$) and $F_7^{\mathrm{PF}}$ ($\mathcal{O}((\ell/M)^4), M_{\mathrm{crit}} = \frac{7}{8}\ell$) satisfy all five regularity theorems globally. By the intermediate value theorem, \textbf{even inner-horizon multiplicity $m$ inevitably forces a third horizon at large $M$}; the minimal valid higher-root metric is quintuple-root $F_7^{5R}$ ($M_{\mathrm{crit}} = \frac{7}{4}\ell$).
+  \item \textbf{2D PDE Ori stability sweet spot \& WKB-3 QNMs (Wave~14 Agent~7, \statusPASS{}):} Full 2D double-null PDE simulations confirm an Ori trade-off across $F_5^{\mathrm{PF}} \to F_6^{\mathrm{PF}} \to F_7^{\mathrm{PF}}$: $r_{\min}/r_-$ rises ($0.6819 \to 0.7408 \to 0.7637$) while $K_{\max}$ grows ($2.36\times 10^{18} \to 3.89\times 10^{25} \to 9.76\times 10^{28}$), all crushing double-root $F_5^{\mathrm{DR}}$ ($6.35\times 10^{56}$) by $>10^{27}\times$--$10^{38}\times$ and establishing \textbf{$F_5^{\mathrm{PF}}$ as the optimal interior sweet spot} (Figure~\ref{fig:b3b_f5pf}b). WKB-3 QNMs verify exact asymptotic scaling exponents $p = 2, 3, 4$ ($1.970, 2.967, 3.966$).
+  \item \textbf{Exact closed-form evaporation correction $\delta M(t) \sim C\,t^{-1/11}$ (Wave~14 Agent~9, \statusPASS{}):} Exact analysis \textbf{falsifies Wave~13's $t^{-1}$ ansatz}: quadruple-zero criticality at $M_{\mathrm{crit}}$ yields $T_H \propto (\delta M)^3 \implies dM/dt \propto -(\delta M)^{12} \implies \mathbf{\delta M(t) \sim C\,t^{-1/11}}$ ($\alpha = 1/11 = 0.090909$), verified numerically to $\tau = 10^{18}$ (ratio $1.0156$). Exact Page-time shifts ($M_0 = 5\ell$) are $0.8997$ ($1.58\times$ Schw.) for $F_5^{\mathrm{PF}}$ and $0.6348$ ($1.12\times$ Schw.) for $F_6^{\mathrm{PF}}$.
+\end{itemize}
+
+\optionalfig{fig15_wave14_bridge3b_and_f5pf_tradeoff.png}{(a) Waves~13--14 Bridge~3B spectral negativity $N_{\mathrm{neg}}(\rho)$: continuous \texttt{Gauss-tau K=5} breaks the 128-kernel discrete floor ($0.3032$) by $40.5\%$ to $0.18040$, while universal Hankel-$J_1$ no-go proves $N_{\mathrm{neg}}(\rho)>0$ strictly; (b) Wave~14 Agent~7 2D double-null Ori stability showing $>10^{38}\times$ $K_{\max}$ suppression and $F_5^{\mathrm{PF}}$ as the optimal sweet spot.}{fig:b3b_f5pf}
+
+%==============================================================================
+\section{Holographic Tensor Networks: Link-Matched Bridge 4 and Baby-Universe Pinch-Off}
+\label{sec:htn}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} Dynamical brickwork RTN \& 2-ring radial duality: \statusPASS{}; Exact 2-replica Ising $\chi_*=4.75$ \& $\chi=4$ Haar match: \statusPASS{}; Link-matched Bridge~4 pure topology \& $d_{\mathrm{bulk}}=3$ Petz: \statusPASS{}; Baby-universe pinch-off Bekenstein restoration: \statusPASS{}.
+
+Building on Wave~10's 1+1D brickwork RTN and 2-ring radial duality ($|A|_c(\mathrm{L1})=6 < |A|_c(\mathrm{L0})=7$, $I_3 = -0.7980 \pm 0.0254$), Waves~11--14 resolved the link-density confounder in Bridge~4 and the remnant information-capacity paradox:
+\begin{itemize}
+  \item \textbf{Exact 2-replica Ising turnover (Waves~11--12 Agent~9, \statusPASS{}):} Exact partition functions ($2^9 = 512$ states) prove a finite-$\chi$ turnover at $\chi_* = 4.75$, with $\chi=4$ Haar RTN matching the Ising prediction within $1\sigma$ ($42\times$ smaller quenched error).
+  \item \textbf{Bridge~4 scaling \& Petz alignment (Waves~12--13 Agent~8):} Increasing $\chi = 2 \to 3 \to 4$ on fixed 4D causal-set graphs raises RT scaling ($0.282 \to 0.484 \to 0.591$), $R^2$ ($0.221 \to 0.537 \to 0.663$), and $I_3 < 0$ incidence to $100\%$ at $\chi=4$. Petz bulk reconstruction agrees with min-cut on $95.2\%$ ($\chi=2$) and \textbf{$99.3\%$} ($\chi=3$, Spearman $+0.8981$) of subregions, though raw curvature separation was mediated by link density ($R^2 = 0.79$--$0.83$).
+  \item \textbf{Link-matched Bridge~4 pure-topology breakthrough (Wave~14 Agent~8, \statusPASS{}):} Matching mean link counts tightly across Minkowski ($20.20$), $dS_4$ ($19.69$), and Kasner ($20.41$, $p \ge 0.056$) eliminates $S_1, S_2$, and $\mathrm{RT}_{\mathrm{slope}}$, \textbf{while higher-order entanglement and $\mathrm{RT}_{R^2}$ exhibit massive pure-topology curvature separation} (\textbf{12/27 link-residualized pairs $>3\sigma$}: $\mathrm{RT}_{R^2}$ with $R^2_{\mathrm{link}} = 0.000, p = 1.64\times 10^{-11}$; $I_{22,\mathrm{adj}}$ with $R^2_{\mathrm{link}} = 0.072, p = 9.24\times 10^{-13}$; Figure~\ref{fig:bd_bridge4}b). Exact 1-qutrit ($d_{\mathrm{bulk}}=3$) Petz alignment reaches \textbf{$94.80\%$} ($4836/5101$), and strict 2-shell $F_{\mathrm{Petz}} \ge 0.80$ restores universal radial hierarchy ($+1.03$ to $+1.73$ sites, $p \le 2.18\times 10^{-4}$).
+  \item \textbf{Evaporating BH TN \& baby-universe pinch-off (Waves~13--14 Agent~9, \statusPASS{}):} Modeling eternal-remnant evaporation with an explicit baby-universe pinch-off register in exact Haar TNs ($\chi=2,3$) satisfies the \textbf{Bekenstein bound $S(R_{\mathrm{hor}}) \le S_{\mathrm{BH}}(M_{\mathrm{crit}})$ on 100\% of splits}, preserves global unitarity (total purity $\le 6.66\times 10^{-16}$, full-spacetime $F_{\mathrm{Petz}} = 1.000000$), and achieves post-Page exterior recovery $F_{\mathrm{Petz}} \ge 0.987$ ($\chi=2$) and $\ge 0.979$ ($\chi=3$; Figure~\ref{fig:bounce_remnant}b).
+\end{itemize}
+
+%==============================================================================
+\section{2026--2040 Observational Falsifiability Decision Tree}
+\label{sec:obs}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} Joint CMB-S4 + LiteBIRD + LSS ($r=0$ \& Log-RG): \statusPASS{}; High-spin ($a/M \approx 0.90$) Boltzmann-damped GW echoes: \statusTRADEOFF{}; Pad\'e~$[1/1]$ vs.\ Starobinsky CMB, Planck-scale $\ell = \ell_{\mathrm{Pl}}$ BH QNM/shadows, and $a=0$ Boltzmann echoes in ET+CE: \statusFAIL{} / \statusUNOBS{}.
+
+Waves~11--14 replaced single-experiment estimates with a correlated multi-messenger 2026--2040 decision tree \cite{CMBS42016,LiteBIRD2024,LiteBIRD2023,CMBS42017,Cardoso2019,EHT2023}:
+\begin{itemize}
+  \item \textbf{Correlated CMB + LSS Fisher matrix (Wave~14 Agent~10, \statusPASS{}):} Incorporating off-diagonal CMB-S4 + LiteBIRD + DESI/Euclid correlations shifts Log-RG ($\alpha_{\log}=0.010$) significance by up to $28\%$ to \textbf{$4.65\sigma$--$6.07\sigma$} (uncorrelated $r=0$: $7.51\sigma$), whereas Pad\'e~$[1/1]$ ($0.12\sigma$--$0.19\sigma$) and high-$k_{\mathrm{UV}}$ LW ($<0.37\sigma$) remain observationally degenerate with pure Starobinsky (Figure~\ref{fig:falsifiability}a).
+  \item \textbf{Rotating $F_5^{\mathrm{PF}}/F_6^{\mathrm{PF}}$ horizon-existence vs.\ EHT/GW bounds (Waves~13--14 Agents~7 \& 10):} For Newman--Janis rotating metrics, horizon existence $a \le a_{\max}(\ell/M)$ ($a/M = 0.99 \implies \ell/M \le 0.0302$ for $F_5^{\mathrm{PF}}$) is strictly tighter than EHT M87*/Sgr~A* $1\sigma$ shadow bounds everywhere \cite{EHT2023}. $F_6^{\mathrm{PF}}$ $5\sigma$ contours enter the physical horizon-existence region for ET+CE, LISA, and ngEHT at $a \ge 0.5$, while LIGO~O5 lies outside for $a \le 0.7$. Planck-scale $\ell = \ell_{\mathrm{Pl}}$ shifts ($10^{-79}$--$10^{-95}$) are strictly unobservable unless asteroid-mass PBHs ($M \sim 6.19\times 10^{22}\,\mathrm{kg}$) or GW echoes occur \cite{RV2014}.
+  \item \textbf{Boltzmann-damped GW echoes: spin-resonance rescue (Wave~14 Agent~10, \statusTRADEOFF{}):} Replacing constant reflectivity with physically motivated Boltzmann damping $|R(\omega)| = R_0 e^{-|\omega - m\Omega_H|/(2T_H)}$ kills non-rotating ($a=0$) echoes in ET+CE ($\mathrm{SNR} = 0.994$). However, \textbf{rapid rotation ($a/M \approx 0.90$) resonantly amplifies echoes} near the superradiant threshold $\omega \approx m\Omega_H$, restoring $5\sigma$ detectability down to \textbf{$R_0 = 0.030$ (LISA)} and \textbf{$R_0 = 0.197$ (ET+CE)} (Figure~\ref{fig:falsifiability}b).
+\end{itemize}
+
+\optionalfig{fig16_wave14_falsifiability_2026_2040.png}{Wave~14 Agent~10 2026--2040 falsifiability audit: (a) correlated vs.\ uncorrelated joint CMB-S4 + LiteBIRD + LSS Fisher significance ($Z$); (b) Boltzmann-damped GW echo $5\sigma$ minimum reflectivity $R_0^{\min}$ vs.\ spin $a/M$, showing $a=0$ suppression vs.\ $a/M=0.90$ resonant amplification in LISA and ET+CE.}{fig:falsifiability}
+
+%==============================================================================
+\section{Master Epistemic Scorecard (Waves 1--14, 102/103 Agents)}
+\label{sec:scorecard}
+%==============================================================================
+
+Table~\ref{tab:scorecard_v6} summarizes the consolidated epistemic standing of ICSF-HTN v6 after 14 waves (102 completed specialist agents + 1 pending external approval). Confirmed dead ends retired across Waves~1--14 include: minimally coupled SM/BSM $R^3$ cancellation; Pad\'e~$[2/1]$; constant-$\eta_h$ OPV FDEs; self-consistent pure-$f(R)$ \texttt{SC\_2pt} sign flip; $\mathcal{O}(1)$ UV-natural coupled Log-RG; strictly positive ($N_{\mathrm{neg}}=0$) 4D retarded causal-set d'Alembertians; Bridge~1; KSW saddle selection; 2D Polyakov and bounded-$\Lambda_{\mathrm{crit}}$ Model~A bounces; even-multiplicity pole-free inner horizons; Wave~13's $t^{-1}$ evaporation ansatz; CMB discrimination of Pad\'e~$[1/1]$; Planck-scale $\ell = \ell_{\mathrm{Pl}}$ QNM/shadow shifts; and $a=0$ Boltzmann-damped echoes in ET+CE.
+
+\begin{table}[!htbp]
+  \centering
+  \footnotesize
+  \caption{Master Epistemic Scorecard of the ICSF-HTN v6 Architecture (Waves~1--14, 102/103 Agents Completed).}
+  \label{tab:scorecard_v6}
+  \begin{tabularx}{\linewidth}{@{}p{0.20\linewidth}p{0.15\linewidth}LL@{}}
+    \toprule
+    Sector & v6 Status & Verified Quantitative Benchmark (Waves 1--14) & Open Frontier / Status \\
+    \midrule
+    1a. UV FRG \& Non-Poly $f(R)$ & \statusPASS{} (Pad\'e) / \statusFAIL{} (UV-nat.) & Pad\'e~$[1/1]$ matches $\gamma_3^{\mathrm{FRG}}$ ($n_s=0.9642, r=0.0037$); \texttt{SC\_2pt} \& $\mathcal{O}(1)$ $R+R^2+C^2+\xi\phi^2 R$ fail UV-natural Log-RG & Non-perturbative $g_W$ fixed point beyond 1-loop Stelle \\
+    1b. Spin-2 LW \& Causality & \statusTRADEOFF{} (W14-A2 \statusPENDING{}) & AP fakeon optical thm ($1.5\times 10^{-49}$); $M=6$ $P_{\mathrm{raw}}=0.0797$ ($18.5\times$ drop); BD cut restores $M=3$ causality ($T\ge +0.039$) & Complete Wave~14 Agent~2 two-pole $M=6$ 10-digit KL audit \\
+    2a. 4D Causal Set Curvature & \statusPASS{} & Myrheim--Meyer $98.18\%$; \textbf{Opt.-$\epsilon=0.040$ BD}: $+10.04\sigma$ ($dS_4$/Mink), $+11.87\sigma$ ($dS_4$/Kasner), $-1.70\sigma$ null & Scale optimal-$\epsilon$ BD to non-vacuum FRW / Schwarzschild \\
+    2b. Bridge~3B Spectral Kernel & \statusFAIL{} (Universal No-Go) & Proved $M(1/2)=0 \implies N_{\mathrm{neg}}(\operatorname{Im}F)\equiv 0.5 \implies N_{\mathrm{neg}}(\rho)>0$; cont.\ \texttt{Gauss-tau} hits $0.1804$ ($40.5\%$ below $0.3032$) & Map continuous \texttt{Gauss-tau} LW pole directly to AP fakeon \\
+    3. Lorentzian Cosmology & \statusPASS{} (low-$\ell$ \statusFAIL{}) & 1-loop MS $|\delta n_s|=2.0\times 10^{-14}$; $N_{\mathrm{dec}}=11.25$; $\beta_s=-2.2008\times 10^{-5}$; $\delta f_{\mathrm{NL}}(\sigma)\le 2.76\times 10^{-6}$ & Non-Gaussianities beyond single-field $c_s=1$ \\
+    4a. 4D Regular Bounce PDE & \statusPASS{} & Kruskal-compactified MM ($\tilde{u}=79.84$, conv.\ $0.009\%$--$0.132\%$): bounded oscillating regular dS core ($r_{\min}\approx 1.15$) & Couple oscillating core to Hawking backreaction / evaporation \\
+    4b. $F_5^{\mathrm{PF}}$--$F_7^{\mathrm{PF}}$ \& Remnants & \statusPASS{} & Even-mult.\ IVT No-Go proved; $F_5^{\mathrm{PF}}$ optimal ($>10^{38}\times$ $K_{\max}$ drop); exact universal $\delta M(t)\sim C\,t^{-1/11}$ ($\tau=10^{18}$) & Full rotating 3+1D dynamical stability of $F_5^{\mathrm{PF}}$ \\
+    5. HTN Bridge~4 \& Pinch-Off & \statusPASS{} & Link-matched Bridge~4: 12/27 pairs $>3\sigma$ ($p=9.2\times 10^{-13}$); $d_{\mathrm{bulk}}=3$ Petz $94.8\%$; baby-universe 100\% Bekenstein & Push baby-universe TN to dynamical Page curves at $\chi \ge 4$ \\
+    6. 2026--2040 Falsifiability & \statusPASS{} (CMB) / \statusTRADEOFF{} (Echo) & Corr.\ CMB+LSS Log-RG $4.65$--$6.07\sigma$; high-spin ($a=0.90$) Boltzmann echoes $5\sigma$ at $R_0=0.030$ (LISA), $0.197$ (ET+CE) & Await LiteBIRD, CMB-S4, LISA, and ET+CE datasets \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\begin{thebibliography}{20}
+\bibitem{FLNR2014}
+K.~Falls, D.~F.~Litim, K.~Nikolakopoulos, and C.~Rahmede,
+\emph{Further evidence for asymptotic safety of quantum gravity},
+Phys.\ Rev.\ D \textbf{93}, 104022 (2016),
+\href{https://arxiv.org/html/1410.4815v2}{arXiv:1410.4815v2}.
+
+\bibitem{GKLS2016}
+H.~Gies, B.~Knorr, S.~Lippoldt, and F.~Saueressig,
+\emph{Gravitational two-loop counterterm is asymptotically safe},
+Phys.\ Rev.\ Lett.\ \textbf{116}, 211302 (2016),
+\href{https://arxiv.org/html/1601.01800v1}{arXiv:1601.01800v1}.
+
+\bibitem{Alkofer2018}
+N.~Alkofer,
+\emph{Asymptotically safe $f(R)$-gravity coupled to matter II: Global solutions},
+Phys.\ Lett.\ B \textbf{789}, 480 (2019),
+\href{https://arxiv.org/abs/1809.06162}{arXiv:1809.06162}.
+
+\bibitem{OPV2015}
+N.~Ohta, R.~Percacci, and G.~P.~Vacca,
+\emph{Flow equation for $f(R)$ gravity and some of its exact solutions},
+Phys.\ Rev.\ D \textbf{92}, 061501 (2015),
+\href{https://arxiv.org/html/1507.00968v2}{arXiv:1507.00968v2}.
+
+\bibitem{FO2016}
+K.~Falls and N.~Ohta,
+\emph{Renormalization group equation for $f(R)$ gravity on hyperbolic spaces},
+Phys.\ Rev.\ D \textbf{94}, 084005 (2016),
+\href{https://arxiv.org/abs/1607.08460}{arXiv:1607.08460}.
+
+\bibitem{Blas2020}
+D.~Blas, J.~Martin Camalich, and J.~A.~Oller,
+\emph{Unitarization of infinite-range forces: graviton-graviton scattering},
+JHEP \textbf{08}, 266 (2020),
+\href{https://arxiv.org/pdf/2010.12459}{arXiv:2010.12459}.
+
+\bibitem{AP2018}
+D.~Anselmi and M.~Piva,
+\emph{The ultraviolet behavior of quantum gravity},
+JHEP \textbf{05}, 027 (2018),
+\href{https://arxiv.org/pdf/1809.05037}{arXiv:1809.05037}.
+
+\bibitem{EM2013}
+A.~Eichhorn and S.~Mizera,
+\emph{Spectral dimension in causal set quantum gravity},
+Class.\ Quant.\ Grav.\ \textbf{31}, 125007 (2014),
+\href{https://arxiv.org/html/1311.2530v1}{arXiv:1311.2530v1}.
+
+\bibitem{RSS2013}
+M.~Roy, D.~Sinha, and S.~Surya,
+\emph{Discrete geometry of a small causal diamond},
+Phys.\ Rev.\ D \textbf{87}, 044046 (2013),
+\href{https://arxiv.org/abs/1212.0631}{arXiv:1212.0631}.
+
+\bibitem{ASS2014}
+S.~Aslanbeigi, M.~Saravani, and R.~D.~Sorkin,
+\emph{Generalized causal set d'Alembertians},
+JHEP \textbf{06}, 024 (2014),
+\href{https://arxiv.org/abs/1403.1622}{arXiv:1403.1622}.
+
+\bibitem{BBL2015}
+A.~Belenchia, D.~M.~T.~Benincasa, and S.~Liberati,
+\emph{Nonlocal scalar quantum field theory from causal sets},
+JHEP \textbf{03}, 036 (2015),
+\href{https://arxiv.org/pdf/1411.6513}{arXiv:1411.6513}.
+
+\bibitem{KS2021}
+M.~Kontsevich and G.~Segal,
+\emph{Wick rotation and the positivity of energy in quantum field theory},
+Quart.\ J.\ Math.\ \textbf{72}, 673 (2021),
+\href{https://arxiv.org/pdf/2111.06514}{arXiv:2111.06514}.
+
+\bibitem{Witten2021}
+E.~Witten,
+\emph{A note on complex spacetime metrics},
+\href{https://arxiv.org/html/2111.07816v2}{arXiv:2111.07816v2} (2021).
+
+\bibitem{Maldacena2002}
+J.~Maldacena,
+\emph{Non-Gaussian features of primordial fluctuations in single field inflationary models},
+JHEP \textbf{05}, 013 (2003),
+\href{https://arxiv.org/abs/astro-ph/0210603}{arXiv:astro-ph/0210603}.
+
+\bibitem{CMBS42016}
+K.~N.~Abazajian et al.\ (CMB-S4 Collaboration),
+\emph{CMB-S4 Science Book, First Edition},
+\href{https://arxiv.org/abs/1610.02743}{arXiv:1610.02743} (2016).
+
+\bibitem{CMBS42017}
+K.~N.~Abazajian et al.,
+\emph{CMB-S4 Technology Book},
+\href{https://arxiv.org/html/1712.09639v2}{arXiv:1712.09639v2} (2017).
+
+\bibitem{LiteBIRD2023}
+LiteBIRD Collaboration,
+\emph{Probing cosmic inflation with the LiteBIRD cosmic microwave background polarization survey},
+PTEP \textbf{2023}, 042F01 (2023),
+\href{https://academic.oup.com/ptep/article/2023/4/042F01/6835420}{doi:10.1093/ptep/ptac150}.
+
+\bibitem{LiteBIRD2024}
+LiteBIRD Collaboration,
+\emph{LiteBIRD Science Goals and Forecasts},
+\href{https://arxiv.org/abs/2406.02724}{arXiv:2406.02724} (2024).
+
+\bibitem{Cardoso2019}
+V.~Cardoso and P.~Pani,
+\emph{Testing the nature of dark compact objects: a status report},
+Living Rev.\ Rel.\ \textbf{22}, 4 (2019),
+\href{https://arxiv.org/pdf/1902.10164}{arXiv:1902.10164}.
+
+\bibitem{EHT2023}
+S.~Vagnozzi et al.,
+\emph{Horizon-scale tests of gravity theories and fundamental physics from the Event Horizon Telescope image of Sagittarius A*},
+Class.\ Quant.\ Grav.\ \textbf{40}, 165007 (2023),
+\href{https://arxiv.org/abs/2311.09484}{arXiv:2311.09484}.
+
+\bibitem{RV2014}
+C.~Rovelli and F.~Vidotto,
+\emph{Planck stars},
+Int.\ J.\ Mod.\ Phys.\ D \textbf{23}, 1442026 (2014),
+\href{https://www.researchgate.net/publication/259914553_Planck_stars}{ResearchGate:259914553}.
+\end{thebibliography}
+
+\end{document}

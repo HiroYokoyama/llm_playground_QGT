@@ -1,0 +1,93 @@
+=== PART A: EVAPORATION STRENGTH SWEEP (N_v=200, v_max=50.0, u_tilde_end~80) ===
+aH_0                   | Nv=200 dM/M= 0.00% r_min=1.14978 m_max=3.00307 K_max=6.7261 | T= 73823 B= 1071 A=  915 W= 156 | Bu=2.68e-04 Bv=2.80e-04 Bn=4.40e-04 | seq=N->T->B->A fate=BOUNDED_OSCILLATING_CORE_W_CORRIDOR (12.5s)
+aH_1e-04               | Nv=200 dM/M= 0.21% r_min=1.14980 m_max=3.00241 K_max=6.7259 | T= 73741 B= 1072 A=  919 W= 155 | Bu=2.69e-04 Bv=2.81e-04 Bn=4.40e-04 | seq=N->T->B->A fate=BOUNDED_OSCILLATING_CORE_W_CORRIDOR (14.3s)
+aH_5e-04               | Nv=200 dM/M= 1.08% r_min=1.14990 m_max=3.00231 K_max=6.7249 | T= 74032 B= 1072 A=  927 W= 153 | Bu=2.71e-04 Bv=2.82e-04 Bn=4.37e-04 | seq=N->T->B->A fate=BOUNDED_OSCILLATING_CORE_W_CORRIDOR (13.1s)
+aH_2e-03               | Nv=200 dM/M= 4.47% r_min=1.15032 m_max=3.00195 K_max=6.7205 | T= 73953 B= 1081 A=  959 W= 140 | Bu=2.78e-04 Bv=2.64e-04 Bn=4.54e-04 | seq=N->T->B->A fate=BOUNDED_OSCILLATING_CORE_W_CORRIDOR (12.2s)
+aH_1e-02               | Nv=200 dM/M=28.26% r_min=1.15498 m_max=3.00030 K_max=6.6532 | T= 72833 B= 1338 A= 1162 W=  84 | Bu=3.28e-04 Bv=3.13e-04 Bn=5.74e-04 | seq=N->T->B->A fate=BOUNDED_OSCILLATING_CORE_W_CORRIDOR (11.4s)
+aH_2e-02               | Nv=200 dM/M=99.13% r_min=1.22640 m_max=2.99840 K_max=5.3217 | T= 66991 B= 1104 A=  915 W= 117 | Bu=2.56e-04 Bv=1.85e-03 Bn=2.48e-03 | seq=N->T->B->A fate=BOUNDED_OSCILLATING_CORE_W_CORRIDOR (11.0s)
+aH_3e-02               | Nv=200 dM/M=99.74% r_min=1.21856 m_max=2.99659 K_max=5.4173 | T= 57439 B= 1431 A= 1316 W=  51 | Bu=3.55e-04 Bv=7.55e-03 Bn=1.10e-02 | seq=N->T->B->A fate=BOUNDED_OSCILLATING_CORE_W_CORRIDOR (11.6s)
+aH_5e-02               | Nv=200 dM/M=100.00% r_min=1.20882 m_max=2.99297 K_max=5.5918 | T= 46176 B= 1288 A= 1180 W=  50 | Bu=7.00e-04 Bv=2.17e-02 Bn=4.10e-02 | seq=N->T->B->A fate=BOUNDED_OSCILLATING_CORE_W_CORRIDOR (11.2s)
+
+=== PART B: 3-RESOLUTION CONVERGENCE STUDY (N_v = 150, 300, 600) ===
+
+--- Convergence series: classical_aH_0 (alpha_H=0.0) ---
+classical_aH_0_150     | Nv=150 dM/M= 0.00% r_min=1.14838 m_max=3.00577 K_max=6.7918 | T= 27709 B=  395 A=  334 W= 104 | Bu=5.04e-04 Bv=5.53e-04 Bn=7.79e-04 | seq=N->T->B->A fate=BOUNDED_OSCILLATING_CORE_W_CORRIDOR (5.2s)
+classical_aH_0_300     | Nv=300 dM/M= 0.00% r_min=1.15189 m_max=3.00306 K_max=6.7532 | T=111259 B= 1644 A= 1444 W=  77 | Bu=2.05e-04 Bv=2.73e-04 Bn=4.21e-04 | seq=N->T->B->A fate=BOUNDED_OSCILLATING_CORE_W_CORRIDOR (20.1s)
+classical_aH_0_600     | Nv=600 dM/M= 0.00% r_min=1.15324 m_max=3.00254 K_max=6.7683 | T=445678 B= 6320 A= 5967 W= 215 | Bu=8.72e-05 Bv=2.09e-04 Bn=3.36e-04 | seq=N->T->B->A fate=BOUNDED_OSCILLATING_CORE_W_CORRIDOR (82.7s)
+  Convergence summary:
+    r_min         : 150=1.14838, 300=1.15189, 600=1.15324 | rel(300,600)=0.1170% | p_obs=1.38
+    m_max         : 150=3.00577, 300=3.00306, 600=3.00254 | rel(300,600)=0.0174% | p_obs=2.37
+    K_max         : 150=6.7918, 300=6.75324, 600=6.76826 | rel(300,600)=0.2219% | p_obs=1.36
+    M_init_final  : 150=3.00236, 300=3.00236, 600=3.00236 | rel(300,600)=0.0000% | p_obs=3.77
+    B_u_norm_med  : 150=0.000503985, 300=0.000205149, 600=8.71916e-05 | rel(300,600)=135.2848% | p_obs=1.34
+    B_v_norm_med  : 150=0.000552664, 300=0.00027326, 600=0.000209232 | rel(300,600)=30.6016% | p_obs=2.13
+    B_res_norm_med: 150=0.000778566, 300=0.000421346, 600=0.000335914 | rel(300,600)=25.4328% | p_obs=2.06
+
+--- Convergence series: evap_aH_1e-2 (alpha_H=0.01) ---
+evap_aH_1e-2_150       | Nv=150 dM/M=28.18% r_min=1.15332 m_max=3.00042 K_max=6.6962 | T= 27349 B=  508 A=  377 W=  76 | Bu=6.52e-04 Bv=4.96e-04 Bn=9.56e-04 | seq=N->T->B->A fate=BOUNDED_OSCILLATING_CORE_W_CORRIDOR (5.8s)
+evap_aH_1e-2_300       | Nv=300 dM/M=28.34% r_min=1.15636 m_max=3.00041 K_max=6.6704 | T=109542 B= 1911 A= 1799 W= 130 | Bu=2.35e-04 Bv=2.45e-04 Bn=5.38e-04 | seq=N->T->B->A fate=BOUNDED_OSCILLATING_CORE_W_CORRIDOR (21.0s)
+evap_aH_1e-2_600       | Nv=600 dM/M=28.42% r_min=1.15724 m_max=3.00043 K_max=6.6806 | T=439529 B= 7623 A= 7350 W= 311 | Bu=1.00e-04 Bv=1.83e-04 Bn=4.03e-04 | seq=N->T->B->A->W fate=BOUNDED_OSCILLATING_CORE_W_CORRIDOR (81.1s)
+  Convergence summary:
+    r_min         : 150=1.15332, 300=1.15636, 600=1.15724 | rel(300,600)=0.0763% | p_obs=1.78
+    m_max         : 150=3.00042, 300=3.00041, 600=3.00043 | rel(300,600)=0.0008% | p_obs=-0.40
+    K_max         : 150=6.69616, 300=6.67039, 600=6.68055 | rel(300,600)=0.1522% | p_obs=1.34
+    M_init_final  : 150=2.1548, 300=2.15001, 600=2.14757 | rel(300,600)=0.1135% | p_obs=0.98
+    B_u_norm_med  : 150=0.000652247, 300=0.000235032, 600=0.000100369 | rel(300,600)=134.1684% | p_obs=1.63
+    B_v_norm_med  : 150=0.00049637, 300=0.000244801, 600=0.000183049 | rel(300,600)=33.7350% | p_obs=2.03
+    B_res_norm_med: 150=0.000956342, 300=0.000537691, 600=0.000403122 | rel(300,600)=33.3818% | p_obs=1.64
+
+=== PART C: PHASE-SPACE TRAJECTORIES & FATE DIAGNOSTICS (N_v=200, v_max=50.0) ===
+
+[aH_0] dM/M=0.00% | M_0=3.0024 -> M_end=3.0024 | F_H_max=0.00000 F_H_end=0.00000
+  r_min=1.14978 m_max=3.00307 K_max=6.7261 | core_end=(r=1.2393, m=0.64947, K=5.5886) | n_extrema=1
+  extrema: [{'type': 'min', 'ut': 27.52, 'r': 1.14999, 'm': 0.57498, 'K': 6.8611}]
+  sample trajectory (ut, r, m, K, reg):
+    ut=  0.2 r=17.9520 m=3.0022 K= 0.0000 reg=N
+    ut= 10.7 r=8.3225 m=3.0026 K= 0.0013 reg=N
+    ut= 21.3 r=1.2534 m=0.7129 K= 6.2911 reg=T
+    ut= 31.8 r=1.1576 m=0.5837 K= 6.7961 reg=A
+    ut= 42.6 r=1.1874 m=0.6118 K= 6.4095 reg=A
+    ut= 53.1 r=1.2091 m=0.6290 K= 6.0785 reg=A
+    ut= 63.7 r=1.2241 m=0.6397 K= 5.8364 reg=A
+    ut= 74.2 r=1.2349 m=0.6467 K= 5.6604 reg=A
+
+[aH_1e-2] dM/M=28.26% | M_0=3.0002 -> M_end=2.1524 | F_H_max=0.01940 F_H_end=0.01940
+  r_min=1.15498 m_max=3.00030 K_max=6.6532 | core_end=(r=1.30116, m=0.678, K=4.5468) | n_extrema=1
+  extrema: [{'type': 'min', 'ut': 25.92, 'r': 1.15509, 'm': 0.57755, 'K': 6.7409}]
+  sample trajectory (ut, r, m, K, reg):
+    ut=  0.2 r=18.7343 m=2.1648 K= 0.0000 reg=N
+    ut= 10.7 r=9.4959 m=2.1653 K= 0.0003 reg=N
+    ut= 21.3 r=1.3402 m=0.8371 K= 5.8047 reg=T
+    ut= 31.8 r=1.1843 m=0.6064 K= 6.3988 reg=A
+    ut= 42.6 r=1.2363 m=0.6457 K= 5.6037 reg=A
+    ut= 53.1 r=1.2660 m=0.6623 K= 5.1146 reg=A
+    ut= 63.7 r=1.2843 m=0.6709 K= 4.8150 reg=A
+    ut= 74.2 r=1.2964 m=0.6761 K= 4.6209 reg=A
+
+[aH_3e-2] dM/M=99.74% | M_0=2.9965 -> M_end=0.0079 | F_H_max=0.54022 F_H_end=0.00027
+  r_min=1.21856 m_max=2.99659 K_max=5.4173 | core_end=(r=1.31384, m=0.66097, K=4.077) | n_extrema=1
+  extrema: [{'type': 'min', 'ut': 32.96, 'r': 1.21916, 'm': 0.60958, 'K': 5.4317}]
+  sample trajectory (ut, r, m, K, reg):
+    ut=  0.2 r=21.4684 m=0.0078 K= 0.0000 reg=N
+    ut= 10.7 r=13.3908 m=0.0083 K= 0.0000 reg=N
+    ut= 21.3 r=5.3896 m=0.7265 K= 0.0010 reg=N
+    ut= 31.8 r=1.2238 m=0.6134 K= 5.3773 reg=T
+    ut= 42.6 r=1.2647 m=0.6390 K= 4.7895 reg=A
+    ut= 53.1 r=1.2916 m=0.6519 K= 4.3946 reg=A
+    ut= 63.7 r=1.3043 m=0.6572 K= 4.2118 reg=A
+    ut= 74.2 r=1.3113 m=0.6600 K= 4.1119 reg=A
+
+[aH_5e-2] dM/M=100.00% | M_0=2.9929 -> M_end=0.0000 | F_H_max=0.87118 F_H_end=0.00000
+  r_min=1.20882 m_max=2.99297 K_max=5.5918 | core_end=(r=1.31605, m=0.6637, K=4.0695) | n_extrema=1
+  extrema: [{'type': 'min', 'ut': 37.6, 'r': 1.20917, 'm': 0.60459, 'K': 5.6136}]
+  sample trajectory (ut, r, m, K, reg):
+    ut=  0.2 r=23.1596 m=-0.0040 K= 0.0000 reg=N
+    ut= 10.7 r=15.6743 m=-0.0036 K= 0.0000 reg=N
+    ut= 21.3 r=8.2836 m=0.7854 K= 0.0001 reg=N
+    ut= 31.8 r=2.0954 m=0.9266 K= 0.4869 reg=N
+    ut= 42.6 r=1.2368 m=0.6250 K= 5.2367 reg=A
+    ut= 53.1 r=1.2822 m=0.6499 K= 4.5636 reg=A
+    ut= 63.7 r=1.3021 m=0.6584 K= 4.2695 reg=A
+    ut= 74.2 r=1.3125 m=0.6624 K= 4.1198 reg=A
+
+Saved results to /working_dir/c_776615eacf701fc8/wave15_results.json in 370.5s

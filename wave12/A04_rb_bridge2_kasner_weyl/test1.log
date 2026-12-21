@@ -1,0 +1,39 @@
+=== Test 1: Rao-Blackwellized Past-Buffered Bridge 2 (N_exp=3500, M=25, K=15) ===
+  [Minkowski_4D]  1/25 | elapsed=  11.3s | R_full=-522.54 | RB(R_A*R_B)= -33655.5 | single= -95444.2 | ncore=1091
+  [Minkowski_4D]  5/25 | elapsed=  53.5s | R_full= +56.62 | RB(R_A*R_B)= +17333.1 | single=-588228.2 | ncore=1146
+  [Minkowski_4D] 10/25 | elapsed= 104.3s | R_full=-803.44 | RB(R_A*R_B)= -35524.9 | single=-101636.1 | ncore=1127
+  [Minkowski_4D] 15/25 | elapsed= 157.8s | R_full=+243.18 | RB(R_A*R_B)= -55722.5 | single=  -8511.3 | ncore=1092
+  [Minkowski_4D] 20/25 | elapsed= 210.2s | R_full=-277.61 | RB(R_A*R_B)= -29119.3 | single=-249108.6 | ncore=1135
+  [Minkowski_4D] 25/25 | elapsed= 260.7s | R_full=-619.99 | RB(R_A*R_B)=  +2771.0 | single= -84885.6 | ncore=1120
+  [dS4_H1_R12]  1/25 | elapsed=   9.3s | R_full= -67.23 | RB(R_A*R_B)= -62242.7 | single= +14648.3 | ncore=1181
+  [dS4_H1_R12]  5/25 | elapsed=  52.2s | R_full=+506.24 | RB(R_A*R_B)=-192529.0 | single=-110572.3 | ncore=1164
+  [dS4_H1_R12] 10/25 | elapsed= 103.3s | R_full=+580.33 | RB(R_A*R_B)= +40828.5 | single=+284137.9 | ncore=1195
+  [dS4_H1_R12] 15/25 | elapsed= 147.6s | R_full=+365.86 | RB(R_A*R_B)=-100709.6 | single=-273016.7 | ncore=1217
+  [dS4_H1_R12] 20/25 | elapsed= 191.3s | R_full=+489.48 | RB(R_A*R_B)= -38711.2 | single=  -5503.3 | ncore=1224
+  [dS4_H1_R12] 25/25 | elapsed= 232.2s | R_full=-413.59 | RB(R_A*R_B)= +19422.0 | single=+321872.5 | ncore=1220
+/working_dir/c_41332ce78f70e6ee/run_test1_bridge2.py:62: RuntimeWarning: divide by zero encountered in divide
+  lhs = (dx / Bx_s) ** 2 + (dy * dy + dz * dz) / (Byz_s * Byz_s)
+  [Kasner_4D_R0]  1/25 | elapsed=   5.9s | R_full=+232.05 | RB(R_A*R_B)=  -1816.7 | single=   -931.2 | ncore=305
+  [Kasner_4D_R0]  5/25 | elapsed=  30.3s | R_full=+537.03 | RB(R_A*R_B)=   +297.7 | single= +11209.0 | ncore=331
+  [Kasner_4D_R0] 10/25 | elapsed=  60.9s | R_full=-170.93 | RB(R_A*R_B)=   +680.0 | single=    -44.4 | ncore=299
+  [Kasner_4D_R0] 15/25 | elapsed=  90.3s | R_full=+203.52 | RB(R_A*R_B)=  -7166.4 | single= -10288.0 | ncore=295
+  [Kasner_4D_R0] 20/25 | elapsed= 121.4s | R_full=+265.89 | RB(R_A*R_B)=  -1570.2 | single= -21457.4 | ncore=356
+  [Kasner_4D_R0] 25/25 | elapsed= 155.1s | R_full= +13.06 | RB(R_A*R_B)=  +9133.5 | single= +27163.1 | ncore=348
+
+Total Test 1 runtime: 648.1 s
+
+=== SUMMARY TABLE ===
+Minkowski_4D   | ncore=1118.7 | rho=1671.1 | R_full=+128.40+/-92.05 | RB=  -3634.3+/-8404.5 (p0=0.6693) | Single= -73475.0+/-46812.9 | VR=31.02x
+dS4_H1_R12     | ncore=1207.5 | rho=2905.9 | R_full= -18.92+/-109.81 | RB= -28205.8+/-15082.0 (p0=0.0737) | Single= -99090.6+/-61148.4 | VR=16.44x
+Kasner_4D_R0   | ncore= 332.6 | rho= 281.3 | R_full= +72.12+/-44.43 | RB=    -11.9+/- 907.0 (p0=0.9896) | Single=  -4921.1+/-3694.1 | VR=16.59x
+
+=== PAIRWISE WELCH SEPARATION TESTS ===
+RB: dS4 vs Mink              | diff=-24571.53 +/- 17265.62 | SNR= -1.42 | Welch p=0.162939
+RB: dS4 vs Kasner            | diff=-28193.92 +/- 15109.24 | SNR= -1.87 | Welch p=0.0742202
+RB: Kasner vs Mink           | diff= +3622.38 +/- 8453.29 | SNR= +0.43 | Welch p=0.672009
+SingleSplit: dS4 vs Mink     | diff=-25615.60 +/- 77010.26 | SNR= -0.33 | Welch p=0.740963
+SingleSplit: dS4 vs Kasner   | diff=-94169.50 +/- 61259.93 | SNR= -1.54 | Welch p=0.137228
+R_full: dS4 vs Mink          | diff=  -147.32 +/- 143.28 | SNR= -1.03 | Welch p=0.309177
+R_full: dS4 vs Kasner        | diff=   -91.03 +/- 118.45 | SNR= -0.77 | Welch p=0.447877
+
+Saved test1_bridge2_results.json
