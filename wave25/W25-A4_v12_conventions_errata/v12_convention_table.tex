@@ -1,0 +1,105 @@
+% ==============================================================================
+% Drop-in LaTeX Convention Unification & dof=8 Parameter Accounting Supplement
+% Prepared by Wave 25 Agent 4 for ICSF-HTN Monograph v12
+% Source audited: quantum_gravity_icsf_htn_v11.tex (read-only)
+% ==============================================================================
+
+\subsection*{Notation, Unit Conventions, and Parameter Accounting (v12 Unified Standard)}
+\label{sec:v12_conventions}
+
+To eliminate cross-section unit ambiguities flagged by the Wave~24 adversarial referee audit (W24-A10), all equations, tables, and numerical benchmarks in Monograph~v12 adhere strictly to the conventions in Table~\ref{tab:v12_conventions}. In particular: (i)~the inflationary scalaron mass $M_{\mathrm{inf}}$ is always quoted in \emph{reduced} Planck units $m_P \equiv M_P/\sqrt{8\pi} = 2.4353\times 10^{18}\,\mathrm{GeV}$ (preventing an $8\pi = 25.13\times$ overestimate of the CMB scalar amplitude $A_s$); (ii)~the Starobinsky curvature coupling $\alpha_R \equiv m_P^2/(6 M_{\mathrm{inf}}^2) \approx 9.86\times 10^8$ is kept strictly distinct from the UV dispersion cutoff scale $M_f \sim 1\,M_P$; and (iii)~near-horizon quantum-wall echo delays enforce the proper-distance regularization $\Delta s(r_+\to r_++\delta r)=\ell_P$, yielding $\delta r = \ell_P^2/(4 r_s)$ in Schwarzschild (preventing a $2.02\times$ coordinate-offset underestimate of $\Delta t_{\mathrm{echo}}$).
+
+\begin{table}[!htbp]
+  \centering
+  \footnotesize
+  \renewcommand{\arraystretch}{1.18}
+  \caption{Unified mass, coupling, and length-scale conventions for ICSF-HTN Monograph~v12.}
+  \label{tab:v12_conventions}
+  \begin{tabularx}{\linewidth}{@{}p{0.18\linewidth}p{0.23\linewidth}p{0.22\linewidth}L@{}}
+    \toprule
+    \textbf{Symbol} & \textbf{Definition} & \textbf{Numerical Value} & \textbf{Anti-Trap Note (W24-A10)} \\
+    \midrule
+    $M_P$ & $\sqrt{\hbar c / G}$ & $1.2209\times 10^{19}\,\mathrm{GeV}$ & Full Planck mass; used for $M_{\min}$, $M_{\mathrm{crit}}$, $M_f\sim 1\,M_P$. \\
+    $m_P$ & $M_P / \sqrt{8\pi}$ & $2.4353\times 10^{18}\,\mathrm{GeV}$ & Reduced Planck mass; $\sqrt{8\pi}=5.0133$, $8\pi=25.1327$. \\
+    $\ell_P$ & $\sqrt{\hbar G / c^3}$ & $1.6163\times 10^{-35}\,\mathrm{m}$ & Planck length; $t_P = 5.3912\times 10^{-44}\,\mathrm{s}$. \\
+    $M_{\mathrm{inf}}$ & Starobinsky scalaron mass & $1.3\times 10^{-5}\,m_P$ ($3.17\times 10^{13}\,\mathrm{GeV}$) & Gives $A_s(N_*=55)=2.158\times 10^{-9}$; exact Planck~2018 ($2.10\times 10^{-9}$) gives $1.282\times 10^{-5}\,m_P$. Using $M_P$ inflates $A_s$ by $8\pi=25.13\times$. \\
+    $\alpha_R$ & $m_P^2 / (6 M_{\mathrm{inf}}^2)$ & $9.86\times 10^8$ ($1.01\times 10^9$ exact) & Coeff.\ of $\frac{1}{2}R^2$ in $\frac{m_P^2}{2}(R + R^2/6M_{\mathrm{inf}}^2)$. Factor-of-2 alt.\ convention: $\alpha_R^{\mathrm{alt}}=m_P^2/(12M_{\mathrm{inf}}^2)=4.93\times 10^8$. \\
+    $M_f$ & UV dispersion cutoff scale & $\sim 1\,M_P = 5.013\,m_P$ & Strictly separated from $M_{\mathrm{inf}}$: $M_{\mathrm{inf}}/M_f = 2.59\times 10^{-6}$, $(M_{\mathrm{inf}}/M_f)^2 = 6.72\times 10^{-12}$. \\
+    $\delta r_{\mathrm{Schw}}$ & $\ell_P^2 / (4 r_s)$ & $7.37\times 10^{-76}\,\mathrm{m}$ ($30\,M_\odot$) & Proper-distance wall $\Delta s=\ell_P$; Kerr eq.\ generalization: $\delta r_{\mathrm{Kerr}} = \ell_P^2 \cdot 2 r_g\sqrt{1-a_*^2}/(4 r_+^2)$. \\
+    $\Delta t_{\mathrm{echo}}$ & $\frac{2GM}{c^3}\!\left(1+\frac{1}{\sqrt{1-a_*^2}}\right)\ln\!\left(\frac{r_+}{\delta r_{\mathrm{Kerr}}}\right)$ & $109.0\text{--}889.5\,\mathrm{ms}$ (Table~\ref{tab:v12_echo_delays}) & Proper-distance ratio vs.\ naive $\delta r=\ell_P$: $2.015\times$ ($a_*=0$) to $2.031\times$ ($a_*=0.99$), exact $2.02\times$ at $a_*=0.90$. \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+  \centering
+  \footnotesize
+  \renewcommand{\arraystretch}{1.15}
+  \caption{Proper-distance vs.\ naive coordinate-offset ($\delta r=\ell_P$) echo delay $\Delta t_{\mathrm{echo}}$ for $30\,M_\odot$ and $60\,M_\odot$ Kerr black holes ($r_s=2GM/c^2$, $r_+=r_g(1+\sqrt{1-a_*^2})$).}
+  \label{tab:v12_echo_delays}
+  \begin{tabular}{@{}cccccc@{}}
+    \toprule
+    $M_{\mathrm{BH}}$ [$M_\odot$] & $a_*$ & $\Delta t_{\mathrm{coord}}$ [ms] & $\Delta t_{\mathrm{proper}}$ [ms] & Ratio ($\mathrm{proper}/\mathrm{coord}$) & $f_{\mathrm{echo}}^{\mathrm{proper}}$ [Hz] \\
+    \midrule
+    30 & 0.00 &  54.08 & 108.99 & 2.0152 & 9.18 \\
+    30 & 0.68 &  63.82 & 128.73 & 2.0170 & 7.77 \\
+    30 & 0.70 &  64.80 & 130.71 & 2.0172 & 7.65 \\
+    30 & 0.90 &  88.76 & 179.35 & 2.0207 & 5.58 \\
+    30 & 0.98 & 162.02 & 328.47 & 2.0274 & 3.04 \\
+    30 & 0.99 & 217.39 & 441.44 & 2.0306 & 2.27 \\
+    \midrule
+    60 & 0.00 & 108.99 & 219.61 & 2.0150 & 4.55 \\
+    60 & 0.68 & 128.61 & 259.40 & 2.0169 & 3.86 \\
+    60 & 0.70 & 130.58 & 263.38 & 2.0170 & 3.80 \\
+    60 & 0.90 & 178.86 & 361.40 & 2.0205 & 2.77 \\
+    60 & 0.98 & 326.51 & 661.88 & 2.0271 & 1.51 \\
+    60 & 0.99 & 438.10 & 889.51 & 2.0304 & 1.12 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+  \centering
+  \footnotesize
+  \renewcommand{\arraystretch}{1.15}
+  \caption{Explicit 12-gate parameter accounting for ICSF-HTN Branch~A ($\mathrm{dof}=12-k_{\mathrm{eff}}=8$, $k_{\mathrm{eff}}=4$). Fixed UV/discrete constants are separated from fitted continuous parameters.}
+  \label{tab:v12_dof_accounting}
+  \begin{tabularx}{\linewidth}{@{}p{0.07\linewidth}p{0.19\linewidth}p{0.21\linewidth}p{0.13\linewidth}L@{}}
+    \toprule
+    \textbf{Gate} & \textbf{Bridge / Sector} & \textbf{Primary Parameter(s)} & \textbf{Class} & \textbf{Counting Contribution to $k_{\mathrm{eff}}$} \\
+    \midrule
+    G1 & B3: BD4 Scalar Curv. & $\ell_c=\ell_P$, $\epsilon^*=0.030$ & Fixed / Num. & $0$ (smearing $\epsilon^*$ is a numerical regulator, not physical fit) \\
+    G2 & B3: Weyl Triplet $Q_{\mathrm{sym}}$ & None (parameter-free) & Fixed & $0$ (pure spectral log-ratio of $L+L^T$) \\
+    G3 & B1: Inflation ($\alpha=1$) & $M_{\mathrm{inf}}$ ($\alpha_R$), $\alpha$ & \textbf{Fitted (1)} & $+1$ ($M_{\mathrm{inf}}$ fixed by $A_s$; $\alpha=1$ canonical Branch~A) \\
+    G4 & B1: Bianchi Interior & $N_v$, cell-center gauge & Fixed / Num. & $0$ (PDE convergence/discretization parameter) \\
+    G5 & B2: Spin-2 Crossing & $g_3 M_f^2/g_2$, Hankel & Fixed & $0$ (fixed by Lorentz crossing \& positivity) \\
+    G6 & B2: Causal UV Dressing & $M_f\sim 1\,M_P$ (or $\Lambda_{\mathrm{AS}}$) & \textbf{Fitted (1)} & $+1$ (effective UV dispersion/unitarity scale) \\
+    G7 & B4: Finite-Size TN & $N\in\{4,5,6\},\chi\in\{2,3,4\}$ & Fixed / Num. & $0$ (discrete HaPPY code architecture) \\
+    G8 & B4: SM120 Greybody & $g_{\mathrm{SM}}=120$, $l_{\mathrm{Hay}}$ & Fixed & $0$ (SM degrees of freedom fixed; $l$ shared with G9) \\
+    G9 & B5: Coupled NED QNM & $l_{\mathrm{Hay}}$ (NED scale) & \textbf{Fitted (1)} & $+1$ (regular-BH core scale controlling $\delta\omega_{\mathrm{pol}}$) \\
+    G10 & B5: Extremal Echoes & $\eta_{\mathrm{abs}}$ (via pivot $A_{\mathrm{eff}}$) & \textbf{Fitted (1)} & $+1$ (horizon reflectivity; $f_{\mathrm{ov}}$ absorbed in Stage-2/pivot) \\
+    G11 & B3: Type~N / Kerr $B_{ij}$ & None (parameter-free) & Fixed & $0$ (skew-curl $A=L-L^T$ frame-dragging observable) \\
+    G12 & B6: Pop.\ Bayes / Occam & Pivot $(\ln A_{\mathrm{eff}}, \beta, \ln r_c)$ & Derived & $0$ (reparameterization of G3/G9/G10; Jacobian $8.88\times 10^{-16}$) \\
+    \midrule
+    \multicolumn{4}{r}{\textbf{Total Effective Fitted Parameters $k_{\mathrm{eff}}$ / Degrees of Freedom $\mathrm{dof}=12-k_{\mathrm{eff}}$:}} & \textbf{$k_{\mathrm{eff}}=4$, $\mathrm{dof}=8$} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+  \centering
+  \footnotesize
+  \renewcommand{\arraystretch}{1.15}
+  \caption{Goodness-of-fit sensitivity holding Branch~A total $\chi^2$ fixed ($\chi^2_{\mathrm{HW}}=5.112$, $\chi^2_{\mathrm{unif}}=5.320$) across $k_{\mathrm{eff}}\in\{4,5,6,7\}$.}
+  \label{tab:v12_chi2_sens}
+  \begin{tabular}{@{}cccccc@{}}
+    \toprule
+    $k_{\mathrm{eff}}$ & $\mathrm{dof}=12-k_{\mathrm{eff}}$ & $\chi^2_{\mathrm{HW}}/\mathrm{dof}$ & $p_{\mathrm{HW}}$ & $\chi^2_{\mathrm{unif}}/\mathrm{dof}$ & $p_{\mathrm{unif}}$ \\
+    \midrule
+    4 (canonical) & 8 & 0.639 & 0.746 & 0.665 & 0.723 \\
+    5 & 7 & 0.730 & 0.646 & 0.760 & 0.621 \\
+    6 (add $c_3, f_{\mathrm{ov}}$) & 6 & 0.852 & 0.530 & 0.887 & 0.504 \\
+    7 (add $l_{\mathrm{Hay}}/\alpha$ free) & 5 & 1.022 & 0.402 & 1.064 & 0.378 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
