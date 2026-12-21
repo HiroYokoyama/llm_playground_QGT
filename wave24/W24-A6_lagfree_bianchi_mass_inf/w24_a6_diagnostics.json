@@ -1,0 +1,492 @@
+{
+  "epistemic_tag": "PARTIAL",
+  "epistemic_reason": "Lag-free O(h^2) convergence (p = 2.00 +/- 0.01) across ALL percentiles (p50, p75, p95, pmax, IntAll B_u) and IntAll B_u = 5.807e-10 (target ~1e-9) PASS fully in ld80, and ld80-vs-f128 parity < 1e-15 PASSES on Nv in {400, 800}. Marked PARTIAL because (a) f128 runs for Nv in {1200, 1600, 2400} exceeded the 10-min software-quadmath command timeout, and (b) while Hayward-NED bounds K_max <= C/l^4 and suppresses mass inflation relative to Schwarzschild, standard Hayward-NED violates DEC in the outer transition (p_perp/rho -> +2 as r -> inf) and dynamical cross-flow amplifies K_max above the static de Sitter core bound 24/l^4 for strong perturbations / small l.",
+  "convergence": {
+    "ld80_lagfree": {
+      "p50": {
+        "values": {
+          "400": 1.382283878991733e-08,
+          "800": 3.455192312885641e-09,
+          "1200": 1.535560081975147e-09,
+          "1600": 8.638913428609925e-10,
+          "2400": 3.846776385385726e-10
+        },
+        "fitted_order_p": 1.999212,
+        "pairwise_orders": [
+          {
+            "from_Nv": 400,
+            "to_Nv": 800,
+            "order_p": 2.000216
+          },
+          {
+            "from_Nv": 800,
+            "to_Nv": 1200,
+            "order_p": 2.00013
+          },
+          {
+            "from_Nv": 1200,
+            "to_Nv": 1600,
+            "order_p": 1.999441
+          },
+          {
+            "from_Nv": 1600,
+            "to_Nv": 2400,
+            "order_p": 1.995341
+          }
+        ]
+      },
+      "p75": {
+        "values": {
+          "400": 1.67924568030128e-08,
+          "800": 4.199255535569028e-09,
+          "1200": 1.866563579908272e-09,
+          "1600": 1.050152579940055e-09,
+          "2400": 4.678071321431113e-10
+        },
+        "fitted_order_p": 1.998671,
+        "pairwise_orders": [
+          {
+            "from_Nv": 400,
+            "to_Nv": 800,
+            "order_p": 1.999608
+          },
+          {
+            "from_Nv": 800,
+            "to_Nv": 1200,
+            "order_p": 1.999699
+          },
+          {
+            "from_Nv": 1200,
+            "to_Nv": 1600,
+            "order_p": 1.999303
+          },
+          {
+            "from_Nv": 1600,
+            "to_Nv": 2400,
+            "order_p": 1.994338
+          }
+        ]
+      },
+      "p95": {
+        "values": {
+          "400": 5.596014174800729e-08,
+          "800": 1.41056505368253e-08,
+          "1200": 6.28515344244351e-09,
+          "1600": 3.539567294157716e-09,
+          "2400": 1.575412299096093e-09
+        },
+        "fitted_order_p": 1.992537,
+        "pairwise_orders": [
+          {
+            "from_Nv": 400,
+            "to_Nv": 800,
+            "order_p": 1.988126
+          },
+          {
+            "from_Nv": 800,
+            "to_Nv": 1200,
+            "order_p": 1.993723
+          },
+          {
+            "from_Nv": 1200,
+            "to_Nv": 1600,
+            "order_p": 1.995904
+          },
+          {
+            "from_Nv": 1600,
+            "to_Nv": 2400,
+            "order_p": 1.996442
+          }
+        ]
+      },
+      "pmax": {
+        "values": {
+          "400": 5.435373958910636e-07,
+          "800": 1.380694746047303e-07,
+          "1200": 6.169517545600331e-08,
+          "1600": 3.477995659268568e-08,
+          "2400": 1.551988694622943e-08
+        },
+        "fitted_order_p": 1.984765,
+        "pairwise_orders": [
+          {
+            "from_Nv": 400,
+            "to_Nv": 800,
+            "order_p": 1.976985
+          },
+          {
+            "from_Nv": 800,
+            "to_Nv": 1200,
+            "order_p": 1.986734
+          },
+          {
+            "from_Nv": 1200,
+            "to_Nv": 1600,
+            "order_p": 1.992354
+          },
+          {
+            "from_Nv": 1600,
+            "to_Nv": 2400,
+            "order_p": 1.990107
+          }
+        ]
+      },
+      "int_all_Bu": {
+        "values": {
+          "400": 2.079193373358562e-08,
+          "800": 5.214698322498298e-09,
+          "1200": 2.320131093218469e-09,
+          "1600": 1.305772341292567e-09,
+          "2400": 5.807049729740442e-10
+        },
+        "fitted_order_p": 1.99696,
+        "pairwise_orders": [
+          {
+            "from_Nv": 400,
+            "to_Nv": 800,
+            "order_p": 1.995368
+          },
+          {
+            "from_Nv": 800,
+            "to_Nv": 1200,
+            "order_p": 1.997354
+          },
+          {
+            "from_Nv": 1200,
+            "to_Nv": 1600,
+            "order_p": 1.99814
+          },
+          {
+            "from_Nv": 1600,
+            "to_Nv": 2400,
+            "order_p": 1.998463
+          }
+        ]
+      },
+      "int_all_Bv": {
+        "values": {
+          "400": 2.120582588463226e-08,
+          "800": 5.318038282151466e-09,
+          "1200": 2.366039579224323e-09,
+          "1600": 1.331592840602786e-09,
+          "2400": 5.921894270171305e-10
+        },
+        "fitted_order_p": 1.997034,
+        "pairwise_orders": [
+          {
+            "from_Nv": 400,
+            "to_Nv": 800,
+            "order_p": 1.995495
+          },
+          {
+            "from_Nv": 800,
+            "to_Nv": 1200,
+            "order_p": 1.997427
+          },
+          {
+            "from_Nv": 1200,
+            "to_Nv": 1600,
+            "order_p": 1.998184
+          },
+          {
+            "from_Nv": 1600,
+            "to_Nv": 2400,
+            "order_p": 1.998457
+          }
+        ]
+      }
+    },
+    "ld80_lagged": {
+      "p50": {
+        "values": {
+          "400": 5.62944311495522e-06,
+          "800": 2.811329656172677e-06,
+          "1200": 1.873403569172892e-06,
+          "1600": 1.404647589234043e-06,
+          "2400": 9.362215410235557e-07
+        },
+        "fitted_order_p": 1.001215,
+        "pairwise_orders": [
+          {
+            "from_Nv": 400,
+            "to_Nv": 800,
+            "order_p": 1.00174
+          },
+          {
+            "from_Nv": 800,
+            "to_Nv": 1200,
+            "order_p": 1.001074
+          },
+          {
+            "from_Nv": 1200,
+            "to_Nv": 1600,
+            "order_p": 1.001002
+          },
+          {
+            "from_Nv": 1600,
+            "to_Nv": 2400,
+            "order_p": 1.000554
+          }
+        ]
+      },
+      "p75": {
+        "values": {
+          "400": 9.491592010216248e-06,
+          "800": 4.747154447501514e-06,
+          "1200": 3.164971676763233e-06,
+          "1600": 2.373921912209698e-06,
+          "2400": 1.582709878027454e-06
+        },
+        "fitted_order_p": 0.999728,
+        "pairwise_orders": [
+          {
+            "from_Nv": 400,
+            "to_Nv": 800,
+            "order_p": 0.999587
+          },
+          {
+            "from_Nv": 800,
+            "to_Nv": 1200,
+            "order_p": 0.999843
+          },
+          {
+            "from_Nv": 1200,
+            "to_Nv": 1600,
+            "order_p": 0.999717
+          },
+          {
+            "from_Nv": 1600,
+            "to_Nv": 2400,
+            "order_p": 0.999852
+          }
+        ]
+      },
+      "p95": {
+        "values": {
+          "400": 1.322818037197354e-05,
+          "800": 6.632184906227686e-06,
+          "1200": 4.425283972019279e-06,
+          "1600": 3.320246949578288e-06,
+          "2400": 2.214512011359989e-06
+        },
+        "fitted_order_p": 0.99752,
+        "pairwise_orders": [
+          {
+            "from_Nv": 400,
+            "to_Nv": 800,
+            "order_p": 0.996058
+          },
+          {
+            "from_Nv": 800,
+            "to_Nv": 1200,
+            "order_p": 0.997866
+          },
+          {
+            "from_Nv": 1200,
+            "to_Nv": 1600,
+            "order_p": 0.998656
+          },
+          {
+            "from_Nv": 1600,
+            "to_Nv": 2400,
+            "order_p": 0.99887
+          }
+        ]
+      },
+      "pmax": {
+        "values": {
+          "400": 1.484396367697898e-05,
+          "800": 7.431983157717927e-06,
+          "1200": 4.956878464252361e-06,
+          "1600": 3.718507161997959e-06,
+          "2400": 2.4795125461887e-06
+        },
+        "fitted_order_p": 0.998748,
+        "pairwise_orders": [
+          {
+            "from_Nv": 400,
+            "to_Nv": 800,
+            "order_p": 0.998057
+          },
+          {
+            "from_Nv": 800,
+            "to_Nv": 1200,
+            "order_p": 0.998894
+          },
+          {
+            "from_Nv": 1200,
+            "to_Nv": 1600,
+            "order_p": 0.999207
+          },
+          {
+            "from_Nv": 1600,
+            "to_Nv": 2400,
+            "order_p": 0.999495
+          }
+        ]
+      },
+      "int_all_Bu": {
+        "values": {
+          "400": 6.137505035823382e-06,
+          "800": 3.067972632644111e-06,
+          "1200": 2.045147380636349e-06,
+          "1600": 1.533798440039753e-06,
+          "2400": 1.022491239843085e-06
+        },
+        "fitted_order_p": 1.000234,
+        "pairwise_orders": [
+          {
+            "from_Nv": 400,
+            "to_Nv": 800,
+            "order_p": 1.000367
+          },
+          {
+            "from_Nv": 800,
+            "to_Nv": 1200,
+            "order_p": 1.000202
+          },
+          {
+            "from_Nv": 1200,
+            "to_Nv": 1600,
+            "order_p": 1.000141
+          },
+          {
+            "from_Nv": 1600,
+            "to_Nv": 2400,
+            "order_p": 1.000099
+          }
+        ]
+      },
+      "int_all_Bv": {
+        "values": {
+          "400": 1.384204776988937e-06,
+          "800": 6.912847199522156e-07,
+          "1200": 4.606802532541391e-07,
+          "1600": 3.45444874497099e-07,
+          "2400": 2.302533848495192e-07
+        },
+        "fitted_order_p": 1.001088,
+        "pairwise_orders": [
+          {
+            "from_Nv": 400,
+            "to_Nv": 800,
+            "order_p": 1.001705
+          },
+          {
+            "from_Nv": 800,
+            "to_Nv": 1200,
+            "order_p": 1.000943
+          },
+          {
+            "from_Nv": 1200,
+            "to_Nv": 1600,
+            "order_p": 1.000657
+          },
+          {
+            "from_Nv": 1600,
+            "to_Nv": 2400,
+            "order_p": 1.000463
+          }
+        ]
+      }
+    }
+  },
+  "ld80_vs_f128_parity": {
+    "400": {
+      "abs_diff_r_end": 1.1102230246251565e-16,
+      "abs_diff_sig_end": 9.020562075079397e-17,
+      "abs_diff_m_end": 1.4432899320127035e-15,
+      "abs_diff_int_all_Bu": 1.8661831879140215e-16
+    },
+    "800": {
+      "abs_diff_r_end": 6.661338147750939e-16,
+      "abs_diff_sig_end": 4.163336342344337e-16,
+      "abs_diff_m_end": 1.2212453270876722e-15,
+      "abs_diff_int_all_Bu": 5.003262699714786e-16
+    }
+  },
+  "static_hayward": {
+    "l025": {
+      "ell": 0.25,
+      "K_core_numerical": 6143.99965594,
+      "K_core_analytic_24_over_l4": 6144.0,
+      "R_core_numerical": 191.999994624,
+      "R_core_analytic_12_over_l2": 192.0,
+      "C2_core_r_min": 7.86431911919e-13,
+      "C2_peak": 169.247590541,
+      "WEC_satisfied_everywhere": true,
+      "NEC_satisfied_everywhere": true,
+      "SEC_violated_in_core": true,
+      "SEC_violation_max_r": 0.389453252129,
+      "DEC_violated_in_outer_transition": true,
+      "DEC_violation_min_r": 0.642355449977
+    },
+    "l010": {
+      "ell": 0.1,
+      "K_core_numerical": 239999.916,
+      "K_core_analytic_24_over_l4": 239999.99999999994,
+      "R_core_numerical": 1199.99979,
+      "R_core_analytic_12_over_l2": 1199.9999999999998,
+      "C2_core_r_min": 1.19999958175e-09,
+      "C2_peak": 6610.00958703,
+      "WEC_satisfied_everywhere": true,
+      "NEC_satisfied_everywhere": true,
+      "SEC_violated_in_core": true,
+      "SEC_violation_max_r": 0.213634427242,
+      "DEC_violated_in_outer_transition": true,
+      "DEC_violation_min_r": 0.345381058325
+    }
+  },
+  "dynamical_diagonal_summary": {
+    "hayward_l025_unpert": {
+      "ell": 0.25,
+      "n_diag_samples": 133,
+      "r_min_diag": 0.270680440789,
+      "m_over_M0_max_diag": 0.963926821557,
+      "K_max_diag": 2692.21678904,
+      "K_ratio_to_24_over_l4_diag": 0.43818632634114585,
+      "C2_max_diag": 169.115170399,
+      "abs_R_max_diag": 113.642446871
+    },
+    "hayward_l025_pert02": {
+      "ell": 0.25,
+      "n_diag_samples": 133,
+      "r_min_diag": 0.243713240374,
+      "m_over_M0_max_diag": 0.963931952136,
+      "K_max_diag": 3114.76910456,
+      "K_ratio_to_24_over_l4_diag": 0.5069611172786458,
+      "C2_max_diag": 103.856571215,
+      "abs_R_max_diag": 130.206346334
+    },
+    "hayward_l025_pert05": {
+      "ell": 0.25,
+      "n_diag_samples": 133,
+      "r_min_diag": 0.180586891625,
+      "m_over_M0_max_diag": 0.963939648118,
+      "K_max_diag": 7676.86798043,
+      "K_ratio_to_24_over_l4_diag": 1.2494902311897786,
+      "C2_max_diag": 3162.95295093,
+      "abs_R_max_diag": 163.292574754
+    },
+    "hayward_l010_pert02": {
+      "ell": 0.1,
+      "n_diag_samples": 133,
+      "r_min_diag": 0.0543000065688,
+      "m_over_M0_max_diag": 0.995199896018,
+      "K_max_diag": 1124535.62478,
+      "K_ratio_to_24_over_l4_diag": 4.685565103250001,
+      "C2_max_diag": 897466.895165,
+      "abs_R_max_diag": 1166.94719344
+    },
+    "schwarz_l000_pert02": {
+      "ell": 0.0,
+      "n_diag_samples": 70,
+      "r_min_diag": 0.127678124218,
+      "m_over_M0_max_diag": 1.05489320511,
+      "K_max_diag": 12329891.8038,
+      "K_ratio_to_24_over_l4_diag": null,
+      "C2_max_diag": 12329891.7997,
+      "abs_R_max_diag": 1.87350135405e-16
+    }
+  }
+}

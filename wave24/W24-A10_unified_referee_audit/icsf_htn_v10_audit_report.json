@@ -1,0 +1,390 @@
+{
+  "audit_metadata": {
+    "agent": "Wave 24 Agent 10",
+    "scope": "Cross-Bridge Unified Parameter Consistency, Dimensional Audit, & Adversarial Referee",
+    "framework": "ICSF-HTN v10 (Monograph v10, Branch A alpha=1)",
+    "epistemic_tag": "PARTIAL",
+    "epistemic_rationale": "Exact dimensional/analytic checks (Hayward M_min=1.299 l, echo scaling, chi^2/dof=0.639 dof=8 match) PASS internally, but PARTIAL overall due to: (1) 4.9-5.6 decade M_inf vs M_f/l_P hierarchy requiring a bare/large alpha_R ~ 10^9 R^2 coupling not explained by AS G(k) running alone; (2) sqrt(8 pi) reduced-vs-full Planck mass convention sensitivity; (3) total SM flux dephasing stress test shifting S2 to FAIL/tension; and (4) unverified raw Monograph v10 gate table (proxy model used)."
+  },
+  "bridge3_hayward_audit": {
+    "M_min_over_l_exact": 1.299038105676658,
+    "M_min_over_l_numerical": 1.2990381056770175,
+    "r_c_over_l_exact": 1.7320508075688772,
+    "r_c_over_l_numerical": 1.732050807569037,
+    "matches_monograph_1_299": true,
+    "T_max_times_l": 0.01768385329857365,
+    "M_at_Tmax_over_l": 1.6861725591572811,
+    "T_max_over_T_schw_at_M_Tmax": 0.749408786002985,
+    "remnant_T_H_limit": 0.0
+  },
+  "bridge4_gw_echo_audit": {
+    "M_solar": 30.0,
+    "chi_spin": 0.68,
+    "l_over_lP": 1.0,
+    "r_s_m": 88600.18146200635,
+    "dt_echo_proper_wall_s": 0.10887496023379342,
+    "dt_echo_proper_wall_ms": 108.87496023379342,
+    "dt_echo_proper_wall_over_M": 736.7906341622532,
+    "dt_echo_linear_wall_s": 0.05397069450082406,
+    "dt_echo_linear_wall_ms": 53.97069450082406,
+    "dt_echo_linear_wall_over_M": 365.23643399776694,
+    "dt_echo_kerr_approx_s": 0.1268806518809224,
+    "dt_echo_kerr_approx_ms": 126.8806518809224,
+    "proper_vs_linear_factor_trap": 2.0172977435398955,
+    "dt_echo_l1000_proper_ms": 100.70893263862358,
+    "fractional_shift_l1_to_l1000": -0.0750037251690789,
+    "note": "Echo delay is factor ~2x larger for proper-distance l_P wall vs coordinate-offset l_P wall; 1000x shift in l/l_P shifts Delta_t_echo by only ~7-8%."
+  },
+  "bridge1_scale_hierarchy_rg_audit": {
+    "M_P_full_GeV": 1.2208901282098643e+19,
+    "m_P_reduced_GeV": 2.435323459338204e+18,
+    "sqrt_8pi_trap_factor": 5.0132565492620005,
+    "M_inf_over_M_P_stated": 1.3e-05,
+    "M_inf_if_full_MP_GeV": 158715716667282.34,
+    "M_inf_if_reduced_mP_GeV": 31659204971396.652,
+    "A_s_planck2018_ref": 2.1e-09,
+    "A_s_if_M_inf_in_reduced_mP_N55": 2.1582467544814216e-09,
+    "A_s_if_M_inf_in_full_MP_N55": 5.424265718810279e-08,
+    "convention_verdict": "1.3e-5 matches Planck 2018 A_s = 2.1e-9 ONLY in reduced Planck units m_P = M_P/sqrt(8 pi); using full M_P inflates A_s by 8*pi = 25.13x to ~5.4e-8 (RULED OUT by CMB).",
+    "log10_gap_MP_over_Minf": 4.886056647693163,
+    "ln_RG_efolds_MP_to_Minf": 11.250561200502737,
+    "Starobinsky_alpha_R_reduced": 986193293.8856015,
+    "Starobinsky_alpha_R_full": 39239384.39149293,
+    "AS_G_running_deviation_at_Minf": 3.017857075349184e-10,
+    "N_eff_1loop_required_if_no_bare_R2_red": 13842278620.871933,
+    "N_eff_1loop_required_if_no_bare_R2_full": 550766766.541758,
+    "required_bare_or_AS_fixed_point_c2": 986193293.8856015,
+    "SM_N_eff_approx": 106.75,
+    "hierarchy_gap_orders_vs_1loop_SM": 8.112839702884415
+  },
+  "unified_theta_uv_audit": {
+    "theta_UV_Branch_A": {
+      "g_star": {
+        "value": 0.56,
+        "dim": "[1] dimensionless",
+        "bridges": [
+          1,
+          3
+        ],
+        "role": "AS UV Newton fixed point g_* = G(k) k^2"
+      },
+      "lambda_star": {
+        "value": 0.19,
+        "dim": "[1] dimensionless",
+        "bridges": [
+          1,
+          3
+        ],
+        "role": "AS UV cosmological constant fixed point lambda_* = Lambda(k)/k^2"
+      },
+      "M_f_over_M_P": {
+        "value": 1.0,
+        "dim": "[1] (M_f in [M])",
+        "bridges": [
+          1,
+          2,
+          4
+        ],
+        "role": "UV Lorentz/dispersion / spectral cutoff scale"
+      },
+      "l_over_l_P": {
+        "value": 1.0,
+        "dim": "[1] (l in [L])",
+        "bridges": [
+          3,
+          4
+        ],
+        "role": "Hayward regular-BH core scale; M_min = 1.299 l"
+      },
+      "alpha": {
+        "value": 1.0,
+        "dim": "[1] dimensionless",
+        "bridges": [
+          1,
+          2,
+          4
+        ],
+        "role": "Branch selector (Branch A: alpha=1, minimal coupling)"
+      },
+      "eta_abs": {
+        "value": 0.15,
+        "dim": "[1] dimensionless",
+        "bridges": [
+          2,
+          4
+        ],
+        "role": "Effective wall absorption fraction; R_wall = 1 - eta_abs"
+      },
+      "f_ov": {
+        "value": 0.5,
+        "dim": "[1] dimensionless",
+        "bridges": [
+          2,
+          4
+        ],
+        "role": "Mode overlap factor between interior echo cavity and exterior QNM"
+      }
+    },
+    "l_over_lP_from_AS_matching": 1.4952417898455201,
+    "S_min_nats": 9.42477796076938,
+    "S_min_bits": 13.59708042548158,
+    "R_wall": 0.85,
+    "echo_amp_decay_per_bounce": 0.425,
+    "cross_bridge_checks": [
+      {
+        "check": "Hayward M_min/l = 3 sqrt(3)/4",
+        "value": 1.299038105676658,
+        "target": 1.299,
+        "status": "PASS",
+        "detail": "Exact algebraic identity in natural units G=c=hbar=1."
+      },
+      {
+        "check": "AS (g_*, omega) -> Hayward l/l_P mapping",
+        "value": 1.4952417898455201,
+        "target": 1.0,
+        "status": "CONDITIONAL",
+        "detail": "Bonanno-Reuter matching gives l/l_P = 1.495 (ratio 1.50x vs 1.0); O(1) consistent up to scheme factor omega."
+      },
+      {
+        "check": "Starobinsky M_inf vs M_f hierarchy",
+        "value": 1.3e-05,
+        "target": 1.0,
+        "status": "TENSION",
+        "detail": "M_inf/M_f ~ 1.3e-5 (4.89 decades). AS Newton coupling G(k) runs by only ~1.7e-10 at k=M_inf; requires separate large c_2 ~ 10^9 R^2 sector."
+      },
+      {
+        "check": "Planck convention (M_P vs m_P = M_P/sqrt(8 pi))",
+        "value": 5.0132565492620005,
+        "target": 1.0,
+        "status": "WARNING",
+        "detail": "Factor sqrt(8 pi) = 5.013 shifts A_s by 8 pi = 25.13x; M_inf = 1.3e-5 must be in reduced Planck units m_P."
+      },
+      {
+        "check": "Wall reflectivity R_wall = 1 - eta_abs & echo decay",
+        "value": 0.425,
+        "target": 0.425,
+        "status": "CONDITIONAL",
+        "detail": "Phenomenological (eta_abs, f_ov) not yet derived from 2D rotating coupled NED QNM (Open Frontier 2)."
+      },
+      {
+        "check": "Remnant entropy S(M_min) at l = l_P",
+        "value": 13.59708042548158,
+        "target": 13.6,
+        "status": "PASS",
+        "detail": "S_BH(M_min) = 3 pi (l/l_P)^2 = 9.42 nats = 13.60 bits (finite, non-singular)."
+      },
+      {
+        "check": "Effective dof check (12 gates, chi^2/dof = 0.639, p = 0.746)",
+        "value": 8.0,
+        "target": 5,
+        "status": "WARNING",
+        "detail": "Exact match to chi^2/dof=0.639, p=0.746 occurs at dof=8 (chi^2=5.112, implying k_eff=4 fitted params), whereas theta_UV has 7 params (6 with alpha=1)."
+      }
+    ]
+  },
+  "monte_carlo_stress_test": {
+    "n_mc": 20000,
+    "seed": 42,
+    "baseline_calibration": {
+      "chi2_exact": 5.111999999999998,
+      "dof_monograph": 8,
+      "chi2_over_dof": 0.6389999999999998,
+      "p_value": 0.7455411115145125,
+      "note": "Exact match to prompt values: chi^2/dof = 0.639, p = 0.746 at dof = 8."
+    },
+    "scenarios": {
+      "S0_baseline_per_bit": {
+        "chi2_median": 5.9814291765911465,
+        "chi2_mean": 6.678750740043835,
+        "chi2_p16_p84": [
+          3.1741430433914055,
+          10.15421007513958
+        ],
+        "chi2_dof_median": 0.7476786470738933,
+        "chi2_dof_if_k6_dof6": 0.9969048627651911,
+        "chi2_dof_if_k7_dof5": 1.1962858353182293,
+        "p_value_median_dof8": 0.6493121989261641,
+        "p_value_at_median_chi2_dof8": 0.6493121992253049,
+        "p_value_at_median_chi2_dof6": 0.4252736176438193,
+        "frac_p_gt_0_05": 0.9714,
+        "frac_zero_fail_gates": 0.90975,
+        "median_gate_counts": {
+          "PASS": 9,
+          "CONDITIONAL": 3,
+          "FAIL": 0
+        },
+        "BIC_k_eff_4": 15.921055775743149,
+        "BIC_k_full_6": 20.89086907531915,
+        "gate_median_pulls": {
+          "G01_AS_UV_fixed_point": 0.39032661616912334,
+          "G02_5gate_LIV_dispersion": 0.372784614822119,
+          "G03_Starobinsky_ns_r_CMB": 0.6248657027116752,
+          "G04_SM_Weyl_UV_spectral_dens": 1.101245096765341,
+          "G05_Hawking_Page_dephasing": 1.0244768245459515,
+          "G06_Bekenstein_area_entropy": 0.2865877478425794,
+          "G07_Hayward_Mmin_stability": 0.2733910220541378,
+          "G08_Remnant_evap_endpoint": 0.4305589239782004,
+          "G09_Singularity_Kretschmann": 0.2870392826521335,
+          "G10_GW_echo_delay_scaling": 0.5214530664640926,
+          "G11_2D_rot_NED_QNM_ringdown": 1.0685861143925837,
+          "G12_Echo_amplitude_SNR_bound": 0.49691278589072585
+        }
+      },
+      "S1_optimistic_per_bit_AS": {
+        "chi2_median": 5.170627439799073,
+        "chi2_mean": 5.785089488824668,
+        "chi2_p16_p84": [
+          2.7241273619577524,
+          8.804437482157988
+        ],
+        "chi2_dof_median": 0.6463284299748842,
+        "chi2_dof_if_k6_dof6": 0.8617712399665122,
+        "chi2_dof_if_k7_dof5": 1.0341254879598147,
+        "p_value_median_dof8": 0.7391933106065791,
+        "p_value_at_median_chi2_dof8": 0.7391933106068045,
+        "p_value_at_median_chi2_dof6": 0.522122704011081,
+        "frac_p_gt_0_05": 0.98715,
+        "frac_zero_fail_gates": 0.9555,
+        "median_gate_counts": {
+          "PASS": 11,
+          "CONDITIONAL": 1,
+          "FAIL": 0
+        },
+        "BIC_k_eff_4": 15.110254038951075,
+        "BIC_k_full_6": 20.080067338527076,
+        "gate_median_pulls": {
+          "G01_AS_UV_fixed_point": 0.39032661616912334,
+          "G02_5gate_LIV_dispersion": 0.372784614822119,
+          "G03_Starobinsky_ns_r_CMB": 0.6248657027116752,
+          "G04_SM_Weyl_UV_spectral_dens": 0.93605833225054,
+          "G05_Hawking_Page_dephasing": 0.8195814596367611,
+          "G06_Bekenstein_area_entropy": 0.2865877478425794,
+          "G07_Hayward_Mmin_stability": 0.2733910220541378,
+          "G08_Remnant_evap_endpoint": 0.4305589239782004,
+          "G09_Singularity_Kretschmann": 0.2870392826521335,
+          "G10_GW_echo_delay_scaling": 0.5214530664640926,
+          "G11_2D_rot_NED_QNM_ringdown": 1.0685861143925837,
+          "G12_Echo_amplitude_SNR_bound": 0.49691278589072585
+        }
+      },
+      "S2_conservative_total_flux_Hayward": {
+        "chi2_median": 20.925448730253407,
+        "chi2_mean": 21.81848539796675,
+        "chi2_p16_p84": [
+          15.517462208009253,
+          28.071389336522287
+        ],
+        "chi2_dof_median": 2.615681091281676,
+        "chi2_dof_if_k6_dof6": 3.487574788375568,
+        "chi2_dof_if_k7_dof5": 4.185089746050681,
+        "p_value_median_dof8": 0.007348127200549115,
+        "p_value_at_median_chi2_dof8": 0.007348126850262315,
+        "p_value_at_median_chi2_dof6": 0.0018920604780020556,
+        "frac_p_gt_0_05": 0.15945,
+        "frac_zero_fail_gates": 0.0005,
+        "median_gate_counts": {
+          "PASS": 9,
+          "CONDITIONAL": 2,
+          "FAIL": 1
+        },
+        "BIC_k_eff_4": 30.865075329405407,
+        "BIC_k_full_6": 35.83488862898141,
+        "gate_median_pulls": {
+          "G01_AS_UV_fixed_point": 0.39032661616912334,
+          "G02_5gate_LIV_dispersion": 0.372784614822119,
+          "G03_Starobinsky_ns_r_CMB": 0.6248657027116752,
+          "G04_SM_Weyl_UV_spectral_dens": 1.9012080726817153,
+          "G05_Hawking_Page_dephasing": 3.3744768245459515,
+          "G06_Bekenstein_area_entropy": 0.2865877478425794,
+          "G07_Hayward_Mmin_stability": 0.2733910220541378,
+          "G08_Remnant_evap_endpoint": 0.8786240671628143,
+          "G09_Singularity_Kretschmann": 0.2870392826521335,
+          "G10_GW_echo_delay_scaling": 0.5214530664640926,
+          "G11_2D_rot_NED_QNM_ringdown": 1.6685861143925838,
+          "G12_Echo_amplitude_SNR_bound": 0.49691278589072585
+        }
+      },
+      "S3_adversarial_stress_all_frontiers": {
+        "chi2_median": 36.41603482094096,
+        "chi2_mean": 37.404262845242485,
+        "chi2_p16_p84": [
+          28.982532809508143,
+          45.74995178020992
+        ],
+        "chi2_dof_median": 4.55200435261762,
+        "chi2_dof_if_k6_dof6": 6.069339136823493,
+        "chi2_dof_if_k7_dof5": 7.283206964188191,
+        "p_value_median_dof8": 1.473307951616043e-05,
+        "p_value_at_median_chi2_dof8": 1.4733078791073773e-05,
+        "p_value_at_median_chi2_dof6": 2.28806902335954e-06,
+        "frac_p_gt_0_05": 0.0001,
+        "frac_zero_fail_gates": 0.0,
+        "median_gate_counts": {
+          "PASS": 7,
+          "CONDITIONAL": 1,
+          "FAIL": 4
+        },
+        "BIC_k_eff_4": 46.35566142009296,
+        "BIC_k_full_6": 51.32547471966896,
+        "gate_median_pulls": {
+          "G01_AS_UV_fixed_point": 0.39032661616912334,
+          "G02_5gate_LIV_dispersion": 0.372784614822119,
+          "G03_Starobinsky_ns_r_CMB": 2.524865702711675,
+          "G04_SM_Weyl_UV_spectral_dens": 2.451208072681715,
+          "G05_Hawking_Page_dephasing": 3.6744768245459514,
+          "G06_Bekenstein_area_entropy": 0.2865877478425794,
+          "G07_Hayward_Mmin_stability": 0.2733910220541378,
+          "G08_Remnant_evap_endpoint": 0.4305589239782004,
+          "G09_Singularity_Kretschmann": 0.2870392826521335,
+          "G10_GW_echo_delay_scaling": 0.5214530664640926,
+          "G11_2D_rot_NED_QNM_ringdown": 2.618586114392584,
+          "G12_Echo_amplitude_SNR_bound": 1.3359589065002426
+        }
+      }
+    },
+    "bayes_factors": {
+      "lnB_S0_vs_S2_perbit_vs_totalflux": 7.472009776831129,
+      "B_S0_vs_S2": 1758.136599420922,
+      "lnB_S1_vs_S2_opt_vs_cons": 7.877410645227166,
+      "B_S1_vs_S2": 2637.0354912892562,
+      "lnB_S0_vs_S3_baseline_vs_adversarial": 15.217302822174904,
+      "B_S0_vs_S3": 4062474.4735839674,
+      "interpretation": "Delta ln B > 2.5 = moderate/strong; > 5 = decisive (Jeffreys scale)."
+    },
+    "spearman_sensitivities_S0": {
+      "eta_abs": {
+        "spearman_rho": 0.5054602372236505,
+        "p_value": 0.0
+      },
+      "l/l_P": {
+        "spearman_rho": 0.4331098601472746,
+        "p_value": 0.0
+      },
+      "f_ov": {
+        "spearman_rho": 0.3824150643710376,
+        "p_value": 0.0
+      },
+      "M_f/M_P": {
+        "spearman_rho": 0.36490218664675544,
+        "p_value": 0.0
+      },
+      "alpha": {
+        "spearman_rho": 0.3507376993103442,
+        "p_value": 0.0
+      },
+      "g_star": {
+        "spearman_rho": 0.13659596554829112,
+        "p_value": 6.681695818470903e-84
+      },
+      "lambda_star": {
+        "spearman_rho": 0.033857533049194616,
+        "p_value": 1.6740418268324886e-06
+      }
+    }
+  },
+  "artifacts": {
+    "script": "/working_dir/c_174641b880e08b69/audit_icsf_htn_v10.py",
+    "json_report": "/working_dir/c_174641b880e08b69/icsf_htn_v10_audit_report.json",
+    "plot": "/working_dir/c_174641b880e08b69/icsf_htn_v10_audit_plot.png"
+  }
+}

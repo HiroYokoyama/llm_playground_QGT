@@ -1,0 +1,66 @@
+{
+  "pole_vs_zero_audit": {
+    "SM_1loop_noWeyl_eta0": {
+      "classification": "NO_POLE_NO_ZERO",
+      "strictly_negative_on_spacelike_axis": true,
+      "min_abs_G": 2.423352278564291e-12,
+      "max_abs_G": 10000.275107914553
+    },
+    "SM_1loop_fakeon_eta0": {
+      "classification": "ZERO_OF_G_PROP (POLE_OF_D_INV)",
+      "s_star": -4.6631181791772915,
+      "abs_G_at_s_star": 2.8335665681646314e-12,
+      "G_left": 1.7711118267611257e-05,
+      "G_right": -1.772153044898816e-05,
+      "actual_poles_of_G_on_spacelike_axis": 0
+    },
+    "SM_Weyl_1loop_fakeon_eta0": {
+      "classification": "ZERO_OF_G_PROP (POLE_OF_D_INV)",
+      "s_star": -2.87901121485936,
+      "abs_G_at_s_star": 5.239585731595397e-12,
+      "G_left": 6.79649011929712e-05,
+      "G_right": -6.803209792157405e-05,
+      "actual_poles_of_G_on_spacelike_axis": 0
+    },
+    "RG_2loop_fakeon_eta0": {
+      "classification": "ZERO_OF_G_PROP (POLE_OF_D_INV)",
+      "s_star": -2.9974023266479937,
+      "abs_G_at_s_star": 2.731238219389155e-12,
+      "G_left": 5.863124712547117e-05,
+      "G_right": -5.868774419945075e-05,
+      "actual_poles_of_G_on_spacelike_axis": 0
+    },
+    "RG_2loop_fakeon_eta1": {
+      "classification": "ZERO_OF_G_PROP (POLE_OF_D_INV)",
+      "s_star": -4.041813960777996,
+      "abs_G_at_s_star": 1.1168605990556668e-12,
+      "G_left": 2.1567310465908108e-05,
+      "G_right": -2.1584031596474093e-05,
+      "actual_poles_of_G_on_spacelike_axis": 0
+    },
+    "RG_2loop_fakeon_eta2": {
+      "classification": "ZERO_OF_G_PROP (POLE_OF_D_INV)",
+      "s_star": -6.536079713239348,
+      "abs_G_at_s_star": 1.0343441392565905e-12,
+      "G_left": 4.232138134531813e-06,
+      "G_right": -4.23444377549704e-06,
+      "actual_poles_of_G_on_spacelike_axis": 0
+    }
+  },
+  "eta_N_asymptotics": {
+    "eta_N_crit_tree_matching": 2.0,
+    "physical_meaning": "At eta_N = 2, G_N(s) ~ 1/s (Reuter/AS UV fixed point), so Sigma_RG(s) ~ s / ln(s) and G_phys(s) ~ 1/s (exact conformal scaling)."
+  },
+  "landau_pole_reference": {
+    "SM_only (283/120)": {
+      "A_loop_prefactor": 0.029868640594564157,
+      "Q2_Landau_over_Mf2": 13.038018194846694,
+      "Q_Landau_over_Mf": 3.6108196015373983
+    },
+    "SM+Weyl (1081/120)": {
+      "A_loop_prefactor": 0.11409187449725743,
+      "Q2_Landau_over_Mf2": 5.272240990990973,
+      "Q_Landau_over_Mf": 2.2961361002760645
+    }
+  }
+}

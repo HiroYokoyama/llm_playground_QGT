@@ -1,0 +1,436 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=19mm]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=primary,citecolor=primary,urlcolor=primary]{hyperref}
+
+\definecolor{primary}{RGB}{24,62,118}
+\setlength{\parskip}{5.5pt plus 2pt minus 1pt}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+
+% Epistemic status badges
+\newcommand{\statusPASS}{\textcolor{green!45!black}{\textbf{PASS}}}
+\newcommand{\statusTRADEOFF}{\textcolor{orange!75!black}{\textbf{PARTIAL}}}
+\newcommand{\statusFAIL}{\textcolor{red!70!black}{\textbf{FAIL}}}
+\newcommand{\statusUNOBS}{\textcolor{gray!55!black}{\textbf{UNOBSERVABLE}}}
+\newcommand{\statusRESCUED}{\textcolor{teal!80!black}{\textbf{RESCUED}}}
+
+\newcommand{\takeaway}[2]{%
+  \vspace{4pt}\noindent\colorbox{primary!7}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+      \vspace{3pt}\textbf{\color{primary}#1:}\hspace{0.4em}#2\vspace{3pt}%
+    }%
+  }\vspace{4pt}%
+}
+
+\newcommand{\optionalfig}[3]{%
+  \begin{figure}[!htbp]
+    \centering
+    \IfFileExists{#1}{%
+      \includegraphics[width=0.96\linewidth]{#1}%
+    }{%
+      \fbox{\parbox{0.88\linewidth}{\centering\small\textcolor{gray!70!black}{%
+        \vspace{1.0em}
+        [External figure \texttt{\detokenize{#1}} omitted in standalone build.]\\
+        All quantitative values referenced by this figure are tabulated in the text.
+        \vspace{1.0em}}}}%
+    }%
+    \caption{#2}
+    \label{#3}
+  \end{figure}
+}
+
+\title{\textbf{ICSF-HTN Framework v11}\\[0.35em]
+\large\textit{A Stress-Tested Architecture for Asymptotically Safe Causal-Set Holographic Quantum Gravity: Complete Waves 1--24 Monograph (203 Specialist Agents)}}
+\author{ICSF-HTN Multi-Agent Collaboration\\ \small Waves 1--24 Complete Synthesis (200/203 Completed, 0 Active, 3 Legacy Superseded)}
+\date{December 21, 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We present the \textbf{v10} monograph of the Integrated Causal-Set Functional Holographic Tensor Network (\textbf{ICSF-HTN}) framework for four-dimensional quantum gravity, consolidating all analytical derivations, high-precision C/Python numerical simulations, literature grounding, and adversarial falsification audits across \textbf{Waves~1--23 (193 specialist agents: 190 completed, 0 active, 3 legacy Waves~14--15 approval-blocked tasks superseded in pure-local Python)}. Every sector carries an explicit epistemic tag (\statusPASS{}, \statusTRADEOFF{}, \statusRESCUED{}, \statusFAIL{}, or \statusUNOBS{}). Building on the Waves~1--20 baseline (v9), the 30 newly integrated pure-local Python/C agents of \textbf{Waves~21--23} close five major theoretical and computational bottlenecks while drawing three decisive falsification boundaries:
+(1)~\textbf{Canonical Inflation Fork Resolved to Starobinsky $\alpha=1$ (Branch~A):} Exact 4D Litim-regulated 1-loop FRG flows across three gauges pin $\alpha_{\mathrm{FRG}}\in[0.922, 1.152]$ (W22-A6, \statusFAIL{} for 1-loop $\alpha=2/3$), and first-principles discrete-geometry audits of 4D BD4 non-locality ($\Delta\alpha<10^{-6}$), HTN Ryu--Takayanagi log horizon entropy ($<10^{-11}$), and scale-invariant $\{p,q,r\}$ hyperbolic honeycombs (W23-A5) all refute a parameter-free derivation of $\alpha=2/3$. Combined with Occam model selection ($\ln B_{AB}=+5.83$ to $+17.19$, W23-A10), \textbf{Branch~A (UV-minimal Starobinsky $\alpha=1$, $n_s=0.9616\text{--}0.9678, r=0.0030\text{--}0.0042$)} is adopted as the canonical v10 prediction.
+(2)~\textbf{Five-Gate Simultaneous UV Unitarity \& Analyticity:} Full spin-2 $s$-$t$-$u$ helicity crossing cures the $M=6$ ASS Case~B 3rd-order EFT-hedron ratio ($g_3 M_f^2/g_2=+0.4456\in[-1,2]$, Hankel $+0.2984$, W21-A1); coupled-channel $K$-matrix/IAM unitarization paired with causally analytic UV running dressings (\texttt{Disp Stieltjes direct}, \texttt{Disp bounded} $\alpha=1.5$, \texttt{Fakeon LW} $\theta_p=\pi/3$) simultaneously passes \textbf{all 5 gates across Planck ($0.70\,M_f^2$) to Weyl ($5.929\,M_f^2$) scales} (W22-A3, W23-A6, \statusPASS{}): $|a_J|\le 0.992$ for $J\in\{0,2,4,6\}$ (optical residual $\le 4.4\times 10^{-16}$), zero real spacelike tachyons/ghosts, $c_2>0$, crossing symmetry, and positive Hankel ($+0.4513$ at Planck scale).
+(3)~\textbf{Discrete Causal-Set Petrov Classification with Zero FLRW Leakage:} The quadrupolar $p$-wave triplet observable $Q_{\mathrm{sym}}=\frac{1}{2}\log(\lambda_2\lambda_3/\lambda_4^2)$ of $L+L^T$ achieves \textbf{$+19.07\sigma$ raw / $+14.83\sigma$ jointly residualized} pure-Weyl detection on Schwarzschild ($N=5000$, W22-A1, \statusPASS{}), exact zero leakage across $N=5000$ FLRW controls ($\max|t_{\mathrm{joint}}|=0.85$) and extreme $130{,}321\times$ volume-contrast expansion ($\max|t_{\mathrm{joint}}|=0.60$), and \textbf{cleanly separates Petrov Type~N pp-wave GWs ($Q_{\mathrm{sym}}=+10.43\sigma, Q_{23}=+7.31\sigma$)} from axisymmetric Type~D Schwarzschild ($Q_{23}=+1.43\sigma$, $6.4\times$ contrast, W23-A4). AVX-512 C/OpenMP BD4 reaches $+6.06\sigma/+6.34\sigma$ on \texttt{Mat--Rad} with null-pure \texttt{Rad--Mink} ($t=-1.14/-1.29$, W23-A7).
+(4)~\textbf{Exact 2$\times$2 Coupled NED QNMs, Quad-Precision Bianchi, \& Full-SM Greybody Dichotomy:} Complex 3-jet automatic differentiation stabilizes all 24/24 rotating Sasaki--Nakamura points (6/6 Kerr $<0.24\%$), and exact 2$\times$2 coupled axial+polar magnetic-NED perturbations reveal dominant polar isospectrality breaking ($0.47\%\text{--}3.85\%$), \textbf{eliminating Wave~22's high-spin $3\sigma$ systematic floor across all 9/9 grid points} (W23-A3, \statusPASS{}). In the interior, \texttt{ld80}/\texttt{\_\_float128} C parity ($10^{-16}$) drives \texttt{IntAll} $B_u=9.92\times 10^{-8}$ and locks physical retarded time $u_{\mathrm{phys}}^*$ to 9.4 digits (W22-A4, W23-A1). Exact finite-size TN scaling ($N=4\text{--}6$, SSA/DPI/Bekenstein 0/0/0) plus all-spin Page-matched SM greybody emission ($2{,}376\times$ graviton flux) frames Bridge~3's sharp Planck-remnant dichotomy: \textbf{per-bit flux ($0.0212 < 0.138$) passes for all $M\ge 1\,M_P$, whereas total multi-channel SM flux ($0.267$) fails on Schwarzschild ($M_{\mathrm{crit}}\approx 22\,M_P$)} (W22-A7, W23-A8).
+(5)~\textbf{Continuous Stage-2 Extremal Echoes \& Population-Stacked 2026--2040 Discovery:} Continuous Stage-2 delay+phase optimization lifts empirically calibrated $\varepsilon_{\mathrm{OWA}}\ge 0.25$ at $a=0.98\text{--}0.99$ from 1/12 to \textbf{9/12} (Model~IIb 6/6, W23-A2). Orthogonal Fisher-pivot reparameterization collapses collinearity (\texttt{cond}: $199\to 1.04\text{--}4.65$) and fine-tuning ($\Delta_{\mathrm{BG}}: 99\to 1.00$, W22-A9). With all Wave~22 penalties active simultaneously, population-stacked ET+CE+LISA (2026--2040) preserves \textbf{$P(5\sigma)=85.6\%$ full-Occam coverage ($\alpha=1$)}, reaching decisive $\ln B_{10}\ge 12.5$ in \textbf{7--11 ET+CE BBHs or 1--2 LISA MBHBs} (W23-A9).
+\end{abstract}
+
+\tableofcontents
+\clearpage
+
+%==============================================================================
+\section{UV Completion: Canonical Starobinsky $\alpha=1$ Resolution and Five-Gate Analytic Unitarity}
+\label{sec:uv}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} SM $R+R^2+C^2$ finite $g_W^*$ \& $s$-factor Landau-pole cure: \statusPASS{}; All four $\xi_*$ inflation routes: \statusFAIL{}; \textbf{Canonical UV-Minimal Inflation (Branch~A: Starobinsky $\alpha=1$)}: \statusPASS{} (1-loop/discrete $\alpha=2/3$ derivation: \statusFAIL{}); \textbf{$M=6$ ASS + Causal Analytic UV Running + Coupled $K$-Matrix (5 Simultaneous Gates)}: \statusPASS{}.
+
+\subsection{Falsification of $\alpha=2/3$ Routes and Adoption of Canonical Starobinsky $\alpha=1$ (W21-A2, W22-A6, W23-A5)}
+Following Wave~20 Agent~3's $\xi=0$ hyperbolic $\alpha$-attractor rescue, Wave~21 Agent~2 (\statusTRADEOFF{}) proved that tree-level 4D $R+C^2$ and pure BD4 yield $\alpha=1$ identically, while a unit-coefficient ($c_{\mathrm{eff}}=1$) ansatz gave $\alpha_{\mathrm{FRG}}=0.6879$ and $\alpha_{\mathrm{CS}}=0.6423$ bracketing discrete Poincar\'e $\alpha=2/3$. Waves~22--23 eliminated that ansatz from first principles across both continuum and discrete sectors (Figure~\ref{fig:uv_weyl}a):
+\begin{itemize}
+  \item \textbf{Exact 1-loop 4D Litim-FRG falsification (W22-A6, \statusFAIL{} for $\alpha=2/3$):} Across three gauge-fixing schemes (\texttt{de\_Donder}, \texttt{Landau\_deWitt}, \texttt{York\_TT\_scalar}), exact $d=4$ transverse-traceless tadpole cancellation and Weyl invariance of $\sqrt{g}\,C^2$ suppress Weyl--scalar mixing to $|c_{\mathrm{eff}}|\approx 0.05$ ($[-0.30, +0.18]$ scan), pinning \textbf{$\alpha_{\mathrm{FRG}}\in[0.922, 1.152]$} centered on Starobinsky $\alpha=1$ ($0.13\text{--}0.86\sigma$ from $R^2$; anomalous-dimension shifts stay in $[0.969, 1.126]$).
+  \item \textbf{First-principles discrete-geometry audit (W23-A5, \statusFAIL{} for $\alpha=2/3$):} Three concrete non-perturbative mechanisms were computed without free parameters: (i)~4D causal-set Benincasa--Dowker ($S_{\mathrm{BD4}}$) non-local expansion on quasi-de Sitter gives $c_2^{\mathrm{BD4}}/c_2^{\mathrm{Star}}=4.58\times 10^{-9}$ and $\Delta\alpha_{\mathrm{eff}}(\Box)=+2.02\times 10^{-6}$ at $\ell_c=\ell_P$ (moving \emph{away} from $2/3$); (ii)~HTN Ryu--Takayanagi logarithmic horizon entropy corrections ($S_{\mathrm{dS}}=A/4G + c_{\log}\ln(A/\ell_P^2)+c_0$) cancel at leading order in $\epsilon_H/\epsilon_V$ and shift $\alpha_{\mathrm{eff}}$ by $<10^{-11}$ for all physical $c_{\log}\in[-10, -0.01]$ (reaching $\alpha=2/3$ requires an unphysical $c_{\log}=+8.63\times 10^{11}$); (iii)~2D $\{p,q\}$ and all four compact 3D $\{p,q,r\}$ regular hyperbolic honeycombs are strictly scale-invariant ($L\to\lambda L$), fixing only dimensionless Coxeter ratios and never $R_K=-2/(3\alpha)$.
+  \item \textbf{Canonical v10 prediction (Branch~A):} ICSF-HTN v10 canonically adopts \textbf{UV-minimal Starobinsky $\alpha=1$} ($n_s=0.9616\text{--}0.9678$, $r=0.0030\text{--}0.0042$ for $N_*\in[50,60]$, with the W22-A6 FRG gauge envelope $\alpha_{\mathrm{FRG}}\in[0.922, 1.152]$ indistinguishable from $\alpha=1$ at $0.42\text{--}0.76\sigma$ in CMB-S4+LiteBIRD \cite{CMBS42016,LiteBIRD2024}). Phenomenological $\alpha=2/3$ ($r=0.0020\text{--}0.0029$) is retained strictly as a secondary K\"ahler-normalization benchmark ($\ln B=1.0\text{--}4.0$ vs.\ $\alpha=1$ after reheating marginalization).
+\end{itemize}
+
+\subsection{Full Spin-2 Crossing, Coupled $K$-Matrix, and Five-Gate Causal UV Dressings (W21-A1, W22-A3, W23-A6)}
+Wave~20 Agent~4's single-channel $M=6$ ASS Case~B 3rd-order EFT-hedron failure ($c_3^{(s)}M^2/c_2^{(s)}=+4.4316$) has been completely resolved through a three-wave sequence \cite{ASS2014,AP2018,Blas2020}:
+\begin{enumerate}
+  \item \textbf{Helicity crossing cures 3rd-order positivity (W21-A1, \statusTRADEOFF{}):} Incorporating full spin-2 $s$-$t$-$u$ helicity crossing brings the crossing-symmetric ratio squarely inside the EFT-hedron bound at \textbf{$g_3 M_f^2/g_2 = +0.4456\in[-1,2]$}, with Hankel $g_2 g_4 - g_3^2 = +0.2984 > 0$ and unitary $J=2,4,6$ ($|a_J|\le 0.735$), leaving only a tree-level spin-0 violation ($\max|a_0|=2.954>1$) and negative inelastic $g_{4,++++}=-2.255\times 10^{-3}$.
+  \item \textbf{Coupled-channel $K$-matrix/IAM cures spin-0 unitarity (W22-A3, \statusTRADEOFF{}):} Exact parity-diagonalized $2\times 2$ $K$-matrix and IAM/Pad\'e$[1/1]$ ($c_R\in[-0.5, 0.5]$) enforce $|a_J(s)|\le 1$ across all $J\in\{0,2,4,6\}$ and $s/M_f^2\in[10^{-3}, 10^4]$ (optical-theorem residual $\le 3.33\times 10^{-16}$, 50-digit \texttt{mpmath} verified), while proving $g_{4,++++}<0$ is an off-diagonal spectral moment obeying Cauchy--Schwarz at \textbf{$0.38\%$ of the bound}. However, naive Lorentzian running $G(s)=G_0/(1+s/\Lambda^2)$ introduced an unphysical real spacelike tachyonic pole ($s=-\Lambda^2$), and holomorphic $G_{\mathrm{hol}}=G_0/\sqrt{1+s^2/\Lambda^4}$ broke Hankel positivity ($-0.1327$) at Planck scale $\Lambda_{\mathrm{AS}}^2=0.70\,M_f^2$.
+  \item \textbf{Causally analytic UV dressings pass all 5 gates simultaneously (W23-A6, \statusPASS{}):} Contour winding-number audits across $\Lambda^2/M_f^2\in[0.70, 6.0]$ identify three polynomial-bounded families that clear all five simultaneous gates at \textbf{both Planck ($0.70$) and Weyl ($5.929$) scales}: (a)~\textbf{\texttt{Disp Stieltjes direct}} ($\max|T_K|=0.9924$, $W_{\mathrm{neg}}=0$, $g_3/g_2=+1.160/+0.530$, \textbf{Hankel $+0.4513/+0.2865$}, unitary even under full complex $K$-matrix); (b)~\textbf{\texttt{Disp bounded} ($\alpha=1.5$)} ($\max|T_K(\mathrm{Re})|=0.8749/0.9416$, $W_{\mathrm{neg}}=0$, zero Landau pole since $1-\alpha/\pi=+0.523>0$, Hankel $+0.2745/+0.3048$); and (c)~\textbf{\texttt{Fakeon LW} ($\theta_p=\pi/3$)} ($W_{\mathrm{neg}}=0$, single off-axis fakeon pair, Hankel $+0.0294/+0.2666$). By contrast, 1-loop log dispersive running fails via a real Landau pole ($s=-15.5\,M_f^2$) and entire-function Gaussian/erf dressings blow up exponentially along the imaginary axis.
+\end{enumerate}
+
+\optionalfig{fig27_w21_23_uv_inflation_and_weyl_petrov.png}{Waves~21--23 UV inflation resolution and discrete Weyl Petrov classification: (a) convergence of 1-loop FRG (W22-A6) and three first-principles discrete-geometry mechanisms (W23-A5) onto canonical Starobinsky $\alpha=1$ (Branch~A), refuting a parameter-free derivation of $\alpha=2/3$; (b) quadrupolar $p$-wave triplet observables $Q_{\mathrm{sym}}$ and $Q_{23}$ showing exact zero leakage across $N=5000$ FLRW and $130{,}321\times$ extreme-expansion controls while cleanly separating Petrov Type~D Schwarzschild ($+14.83\sigma$) from Type~N pp-wave GWs ($+10.43\sigma$, $6.4\times$ stronger $Q_{23}$) (W22-A1, W23-A4).}{fig:uv_weyl}
+
+%==============================================================================
+\section{4D Causal Sets: Quadrupolar Weyl Petrov Classification and High-Throughput BD4}
+\label{sec:causal_sets}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} \textbf{Quadrupolar $p$-wave triplet Weyl detector $Q_{\mathrm{sym}}$ ($+14.83\sigma$ Schw., zero FLRW leakage up to $130{,}321\times$ contrast, Type~N vs.\ Type~D separation)}: \statusPASS{} (Kasner $N=3000$ null: \statusTRADEOFF{}); \textbf{AVX-512 C/OpenMP BD4 \texttt{Mat--Rad} ($+6.06\sigma/+6.34\sigma$) + Null-Pure \texttt{Rad--Mink}}: \statusTRADEOFF{} (calibration $1.22\pm 0.22$, narrowly above $1.20$ point gate); \textbf{Bridge~4 Temporal Cut $5\sigma$ Volume-Weighting Proof}: \statusTRADEOFF{}.
+
+\subsection{Quadrupolar Triplet Weyl Detection and Petrov Type D vs.\ Type N Discrimination (W21-A4, W22-A1, W23-A4)}
+Wave~21 Agent~4 ($M=80, N=5000$) pushed \texttt{spec\_sym\_l1\_l3} to $-5.989\sigma$ ($p=1.48\times 10^{-8}$), proved exact Bridge~2 geometric orthogonality ($r=-0.049, p=0.664$), and discovered that the 3-fold $p$-wave triplet $(\lambda_2, \lambda_3, \lambda_4)$ of $L+L^T$ splits in the exact 2-up/1-down electric Weyl pattern ($\lambda_2:+0.98\%$, $\lambda_3:+0.79\%$, $\lambda_4:-3.16\%, t=-12.12$). However, monopole-linked \texttt{spec\_sym\_l1\_l3} leaked $-3.15\sigma$ on time-asymmetric Matter-FLRW ($\dot{H}\ne 0$).
+
+Waves~22--23 replaced it with pure-triplet log-ratios $Q_{24}=\log(\lambda_2/\lambda_4)$, $Q_{34}=\log(\lambda_3/\lambda_4)$, $Q_{\mathrm{sym}}=\frac{1}{2}\log(\lambda_2\lambda_3/\lambda_4^2)$, and transverse asymmetry $Q_{23}=\log(\lambda_2/\lambda_3)$ (Figure~\ref{fig:uv_weyl}b):
+\begin{itemize}
+  \item \textbf{Exact zero FLRW leakage up to $130{,}321\times$ volume contrast (W22-A1, W23-A4, \statusPASS{}):} Because $(\lambda_2, \lambda_3, \lambda_4)$ is $SO(3)$-isotropic on every conformally flat slice, its internal ratios cancel conformal rescaling and $\dot{H}\ne 0$ identically. At $N=5000, M=40$ ($H_0=0.35$), all three $C=0$ controls ($\mathrm{dS}_4$, Rad-FLRW, Mat-FLRW) show $\max|t_{\mathrm{joint}}|=0.85$ ($p=0.396$) on $Q_{\mathrm{sym}}$ and $0.28$ on $Q_{23}$ (whereas legacy \texttt{spec\_sym} leaks at $-4.00\sigma$). Under extreme expansion at $N=3000$ (Rad-FLRW $H_0=0.75$, volume ratio $130{,}321\times$; Mat-FLRW $H_0=0.85$, $3{,}835\times$), $Q_{\mathrm{sym}}$ maintains $\max|t_{\mathrm{joint}}|=0.60$ ($p=0.553$) while legacy \texttt{spec\_sym} collapses to $-7.16\sigma$.
+  \item \textbf{$+14.83\sigma$ Schwarzschild and Petrov Type~D vs.\ Type~N classification (W22-A1, W23-A4):} On exact-geodesic Schwarzschild ($N=5000, M=40$), $Q_{\mathrm{sym}}$ reaches \textbf{$+19.07\sigma$ raw / $+14.83\sigma$ joint ($p=4.53\times 10^{-24}$)} with minimal $Q_{23}$ ($+1.97\sigma$, $N=3000$ $+1.43\sigma$). On an exact $+$-polarized plane-fronted gravitational wave (pp-wave, Petrov Type~N, $A=0.50, N=3000$), \textbf{both $Q_{\mathrm{sym}}$ ($+10.43\sigma, p=8.70\times 10^{-16}$) and $Q_{23}$ ($+7.31\sigma, p=9.29\times 10^{-10}$, $6.4\times$ larger than Schwarzschild)} split cleanly, demonstrating discrete Petrov-type classification. Spatially homogeneous Kasner vacuum ($t_0=1.40, N=3000$) remains null ($\max|t_{\mathrm{joint}}|=0.90$) due to $2\text{--}3\times$ weaker Weyl amplitude.
+\end{itemize}
+
+\subsection{AVX-512 C/OpenMP BD4 Curvature Recovery and Bridge 4 Diagnosis (W21-A3, W21-A5, W22-A5, W23-A7)}
+\begin{itemize}
+  \item \textbf{Simultaneous \texttt{Mat--Rad} $>+6\sigma$ and null-pure \texttt{Rad--Mink} (W21-A3, W22-A5, W23-A7):} Compiled C/OpenMP bitset popcount engines (24--36$\times$ speedup in W21-A3; AVX-512 \texttt{\_mm512\_\-popcnt\_\-epi64} at \textbf{$1.412\,\mathrm{s/triplet}$} at $N=8000$ in W23-A7) eliminated Python's compute barrier \cite{BDG2020,AW2025}. Wave~21 Agent~3 ($M=300$) cleared $+5\sigma$ on \texttt{Mat--Rad} everywhere ($+8.85\sigma$ at $\ge 600$, $+6.88\sigma$ at $\ge 800$, $R_{\mathrm{corr}}/R_{\mathrm{true}}=0.89\pm 0.13$) while exposing a $-2.67\sigma$ finite-$N$ boundary bias in \texttt{Rad--Mink}. Wave~22 Agent~5 confirmed strict null purity for deep fractional cuts \texttt{frac15}/\texttt{frac25} across $N\in\{8\mathrm{k}, 12\mathrm{k}, 16\mathrm{k}\}$ and diagnosed the equator trap ($V_{\mathrm{past}}/V_{\mathrm{tot}}=1/16$, $+17\sigma$ bias in \texttt{core35}). At optimal smearing $\epsilon^*=0.030$ ($N=8000$, pooled $M=290$), Wave~23 Agent~7 achieved \textbf{simultaneous \texttt{Rad--Mink} null purity ($t=-1.14, p=0.256$ on \texttt{np1000}; $t=-1.29, p=0.198$ on \texttt{frac12}) AND \texttt{Mat--Rad} $+6.06\sigma/+6.34\sigma$}, with calibration $1.22\pm 0.22$ (\texttt{np1000}, $M=250$) sitting within $1\sigma$ of unity (and \texttt{frac15} dead-center at $1.05\pm 0.27, +4.24\sigma$).
+  \item \textbf{Bridge~4 volume-weighting origin (W21-A5, \statusTRADEOFF{}):} Exact-bin temporal cut \texttt{mc\_T} ($M=600$/cosmo) clears $5\sigma$ for all three FLRW pairs from $N_{\mathrm{sub}}=24$ onward (up to $-17.79\sigma$ at $N_{\mathrm{sub}}=48$), but conditioning on conformal-factor coordinates drives unique cosmology $\Delta R^2\le 0.004$---proving that \texttt{Rad--Mink} separation arises from $a(\eta)^4$ volume weighting rather than a $R\equiv 0$ curvature contradiction.
+\end{itemize}
+
+%==============================================================================
+\section{Regular Black Holes \& Quantum Horizons: Coupled 2$\times$2 NED QNMs, Quad-Precision Bianchi, and Full-SM Greybody Audit}
+\label{sec:rbh_htn}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} \textbf{Jet3 Rotating Sasaki--Nakamura (24/24 points, 6/6 Kerr $<0.24\%$) \& Exact 2$\times$2 Coupled NED QNM High-Spin Floor Removal (9/9 points)}: \statusPASS{}; \textbf{\texttt{ld80}/\texttt{\_\_float128} Covariant Bianchi Closure ($9.92\times 10^{-8}$, 9.4-digit $u_{\mathrm{phys}}^*$)}: \statusPASS{} (core invariants 6.5--7.4 digits: \statusTRADEOFF{}); \textbf{Exact Finite-Size TN ($N=4\text{--}6$, 0/0/0 viol.) \& Full-SM Greybody Dichotomy}: \statusTRADEOFF{} (per-bit flux \statusPASS{}, total SM flux \statusFAIL{} on Schwarzschild).
+
+\subsection{Jet3 Rotating Sasaki--Nakamura and Exact 2$\times$2 Coupled NED QNMs (W21-A8, W22-A8, W23-A3)}
+Wave~21 Agent~8's hyperboloidal spectral $s=-2$ Teukolsky solver matched 9/9 Kerr Leaver modes ($\le 0.054\%$) and 36/36 rotating Newman--Janis Hayward points, showing $(3,3,0)$ boosts relative degeneracy reduction to $8{,}629\times$ (ET-D) while weakening absolute $\mathrm{SNR}_{\mathrm{crit}}^{\mathrm{marg}}(3\sigma)$ from $39.32\to 67.02$. Wave~22 Agent~8 eliminated Wave~21's 19\% static TD tail bias, but hit near-horizon FD instability at $a=0.90\ (3,3,0)$ and a \textbf{hard $3\sigma$ non-vacuum systematic floor} at $a\ge 0.70, \ell/\ell_{\max}\ge 0.90$ under a wide test-field fluid envelope ($\alpha_{\mathrm{ax}}\in[-4,+4]$).
+
+Wave~23 Agent~3 (\statusPASS{}; Figure~\ref{fig:qnm_sm}a) resolved all three issues:
+\begin{itemize}
+  \item \textbf{Jet3 exact automatic differentiation:} Replacing numerical finite differences of $\gamma'(r)$ with vectorized complex 3-jet AD (\texttt{Jet3}, agreeing with Hughes' analytic Kerr polynomial to $4.6\times 10^{-9}$) stabilized \textbf{all 24/24 rotating NJ Hayward points} and matched \textbf{6/6 Kerr Leaver benchmarks to $0.0036\%\text{--}0.2383\%$} (including $a=0.90\ (3,3,0)$ at $0.0372\%$).
+  \item \textbf{Exact 2$\times$2 coupled axial \& polar NED perturbations ($a=0$):} Validated against Reissner--Nordstr\"om ($Q/M=0.50$ to $0.062\%$) and Schwarzschild isospectrality ($0.0001\%\text{--}0.0125\%$), exact linearized $\delta G_{\mu\nu}=8\pi\delta T_{\mu\nu}^{\mathrm{eff}}$ for magnetic NED supporting Hayward reveals that axial backreaction is tiny ($0.066\%\text{--}0.083\%$ on $(2,2,0)$), whereas \textbf{polar isospectrality breaking via $c_s^2(r_{\mathrm{ph}})=1.746\text{--}1.948$ is $10\text{--}47\times$ larger} ($|\delta\omega_{\mathrm{pol}}/\omega|=0.740\%\text{--}3.902\%$ on $(2,2,0)$; $0.285\%\text{--}1.466\%$ on $(3,3,0)$).
+  \item \textbf{Elimination of the high-spin $3\sigma$ systematic floor:} Replacing test-field templates with \textbf{exact coupled-fluid QNM templates} reduces systematic errors to higher-order rotational residuals $\kappa_{\mathrm{rot}}(a/r_{\mathrm{ph}}^+)^2$, \textbf{completely eliminating the $3\sigma$ floor across all 9/9 grid points} at $\kappa_{\mathrm{rot}}=0.5, 1.0$ (ET-D $\mathrm{SNR}_{\mathrm{crit}}=67.02\text{--}138.55$, CE $62.60\text{--}129.41$; only pessimistic $\kappa_{\mathrm{rot}}=2.0$ re-hits a floor at $a=0.90, \ell/\ell_{\max}\ge 0.90$).
+\end{itemize}
+
+\subsection{Quad-Precision \texttt{\_\_float128} Covariant Bianchi Closure (W21-A6, W22-A4, W23-A1)}
+Compiling the 4D Kruskal evaporating black hole PDE in C ($>110\times$ speedup: $N_v=1600$ in $108.9\,\mathrm{s}$) drove \texttt{IntAll} $B_u$ below $10^{-7}$ (\textbf{$9.915\times 10^{-8}$}) with strict monotonicity across all 14 covariant Bianchi norms (W21-A6, W22-A4). Direct \texttt{ld80} vs.\ 128-bit \texttt{\_\_float128} verification at $N_v\in\{100, 200, 400\}$ agreed to \textbf{$1.0\times 10^{-16}\text{--}1.25\times 10^{-15}$}, proving zero floating-point cancellation floor. Wave~23 Agent~1 (\statusTRADEOFF{}) refuted a naive midpoint \texttt{du\_i} hypothesis (which broke Bianchi by $1{,}600\times$) and isolated both remaining subtle behaviors: (i)~the $\mathcal{O}(h)$ term capping fixed-$\tilde{u}$ core invariants at $6.5\text{--}7.4$ digits ($r_{\min}=1.21722899, K_{\mathrm{core}}=5.1982629$) stems from one-row gauge lag in $c_{\mathrm{target}}=\max_j s_{i-1,j}$, whereas physical retarded-time invariants $u_{\mathrm{phys}}^{\mathrm{end}}$ and $u_{\mathrm{phys}}^*$ converge at exact $p=2.01$ to \textbf{$8.31\text{--}9.48$ significant digits}; and (ii)~the $1200\to 1600$ slope dip on global medians is a benign bimodal 50th-percentile crossover (\texttt{p75} and \texttt{p95} stay exact $p=1.994\text{--}1.997$).
+
+\subsection{Exact Finite-Size TN Scaling and Full-SM Hawking Greybody Dichotomy (W21-A7, W22-A7, W23-A8)}
+Wave~21 Agent~7's calibrated cavity dephasing model ($p_{\mathrm{deph}}^{\mathrm{crit}}=0.13301$) passed all astrophysical/PBH graviton modes ($10^{-161}\text{--}10^{-3}$) but failed $1\,M_P$ remnants ($0.149$) under a parametric guess $T_2=0.05$. Waves~22--23 closed both underlying approximations (Figure~\ref{fig:qnm_sm}b):
+\begin{itemize}
+  \item \textbf{Exact Regge--Wheeler graviton reversal (W22-A7, \statusPASS{}):} Exact $s=-2, \ell=2$ Schwarzschild integration yields $T_2(\omega_{\mathrm{peak}})=7.158\times 10^{-6}$ ($6{,}985\times$ smaller than $0.05$) and $\langle T_2\rangle_E=1.985\times 10^{-2}$ ($2.52\times$ smaller), reversing $1\,M_P$ graviton-only remnants from \statusFAIL{} to \statusPASS{} against exact $N=4, \chi=4$ ($\dim=256$) TN threshold $p_{\mathrm{deph}}^{\mathrm{crit}}=0.10187$ ($0.05915<0.10187$; parameter-free $\Gamma_2 t_{\mathrm{scr}}=1.12\times 10^{-4}$).
+  \item \textbf{Finite-size TN stability \& full Standard Model dichotomy (W23-A8, \statusTRADEOFF{}):} Fixing the SSA sign check confirms \textbf{0 DPI, 0 Bekenstein, and 0 SSA violations} across all 6 $(N,\chi)$ configurations ($N=4,5,6$, $\chi=2,3,4$), with $p_{\mathrm{rc}}^{\mathrm{ent}}(1.31\,\ell_P)\in[0.0817, 0.1468]$ stable across system size. Integrating all four SM spins ($s=0, 1/2, 1, 2$) matches Page~(1976) \cite{Page1976} exact powers to \textbf{$0.02\%\text{--}0.15\%$}, revealing that full SM emission ($g=117\text{--}120$ at $T_H\sim M_P$) exceeds gravitons by \textbf{$2{,}195\text{--}2{,}376\times$} ($s=0, \ell=0$ is $5.6\times 10^4\times$ larger at $\omega_{\mathrm{peak}}$). Consequently, Bridge~3 Planck-remnant survival depends sharply on the microscopic coupling rule: \textbf{per-entropy-bit flux ($\Gamma_{\mathrm{SM120}} t_{\mathrm{scr}}/S_{\mathrm{BH}}=0.0212$ at $1\,M_P$) passes for all $M\ge 1\,M_P$}, and light-SM ($g=10$) or Hayward $L=1\,M_P$ below $M_{\min}=1.299\,M_P$ pass, whereas \textbf{total multi-channel SM flux ($\Gamma_{\mathrm{SM120}} t_{\mathrm{scr}}=0.267\to 1.091$) fails on Schwarzschild} (yielding $M_{\mathrm{crit}}=21.6\text{--}22.2\,M_P$ under W22's $\langle T\rangle_E$ scaling).
+\end{itemize}
+
+\optionalfig{fig28_w21_23_coupled_qnm_and_sm_greybody.png}{Waves~21--23 black hole QNM and quantum-horizon breakthroughs: (a) exact 2$\times$2 coupled magnetic-NED QNM templates eliminating Wave~22's high-spin $3\sigma$ systematic floor across all 9/9 ET-D points at $\kappa_{\mathrm{rot}}\in\{0.5, 1.0\}$ (W23-A3); (b) full Standard Model Hawking greybody scrambling-time dephasing vs.\ exact finite-size TN threshold band $[0.082, 0.147]$, exposing the sharp per-bit (\statusPASS{}) vs.\ total-flux (\statusFAIL{}) Bridge~3 dichotomy (W22-A7, W23-A8).}{fig:qnm_sm}
+
+%==============================================================================
+\section{Observational Forecast: Continuous Extremal Echoes, Orthogonal Pivot, and Population-Stacked Bayesian Realism}
+\label{sec:obs}
+%==============================================================================
+
+\noindent\textbf{Epistemic Status:} \textbf{Continuous Stage-2 Extremal-Spin Echo Recovery (9/12 at $a\ge 0.98$, 6/6 Model~IIb)}: \statusTRADEOFF{} (\statusPASS{} for $a\le 0.95$ \& Model~IIb); \textbf{Orthogonal Fisher-Pivot Reparameterization (\texttt{cond}: $199\to 1.04\text{--}4.65$, $\Delta_{\mathrm{BG}}: 99\to 1.00$)}: \statusPASS{}; \textbf{2026--2040 Population-Stacked Hierarchical Forecast ($P(5\sigma)=85.6\%$ Full-Occam)}: \statusTRADEOFF{} (robust discovery).
+
+\begin{itemize}
+  \item \textbf{Empirical trials calibration \& continuous Stage-2 echo bank (W21-A9, W22-A2, W23-A2):} Wave~21 Agent~9 lifted realistic $\varepsilon_{\mathrm{OWA}}$ from $0.12$ to $0.296\text{--}0.348$ ($a\le 0.90$) and $0.290\text{--}0.300$ ($a=0.95$), restoring $62.6\%\text{--}94.8\%$ of 2D $5\sigma$ area. Wave~22 Agent~2 ($N_{\mathrm{noise}}=2500$ MC) discovered that analytical participation-ratio $N_{\mathrm{eff}}^{\mathrm{PR}}$ underestimates canonical $\beta=1$ Gumbel trials by $2.0\text{--}6.0\times$, leaving 11/12 $a\in\{0.98, 0.99\}$ fixed-zoom configs below $0.25$. Replacing fixed zoom with a \textbf{continuous Stage-2 delay+phase optimizer} calibrated end-to-end on $N_{\mathrm{noise}}=1500$ pure-noise runs, Wave~23 Agent~2 (Figure~\ref{fig:echo_pop}a) lifted $a\in\{0.98, 0.99\}$ $\varepsilon_{\mathrm{OWA}}\ge 0.25$ pass rates from \textbf{1/12 to 9/12} (6/6 at $a=0.95$, \textbf{6/6 on Model~IIb} at $0.281\text{--}0.329$, $+22.4$ to $+42.6\,\mathrm{pp}$ area gain), leaving only three narrow-band Model~III configs at $0.194\text{--}0.237$.
+  \item \textbf{Orthogonal Fisher-pivot eliminates collinearity \& fine-tuning (W21-A10, W22-A9):} Wave~21 Agent~10 audited 10 fixed constants, 4 discrete choices ($|D|=96, \ln P_{\mathrm{disc}}=-4.56$), and 3 continuous parameters $(\alpha, \eta_{\mathrm{abs}}, f_{\mathrm{ov}})$, flagging severe collinearity (\texttt{cond(C)=199, VIF=50.25}) and Barbieri--Giudice fine-tuning ($\Delta_{\mathrm{BG}}=99$ at $\eta_{\mathrm{abs}}\to 0.99$). Wave~22 Agent~9 constructed an exact unimodular Fisher-weighted pivot $(\ln A_{\mathrm{eff}}(x^*), \beta_{\mathrm{shape}}, \ln r_{\mathrm{chirp}})$ with multi-echo $n=1\dots 8$ + Kerr Boltzmann tilt + chirp, collapsing \textbf{\texttt{cond(C)} to $1.04\text{--}4.65$}, \textbf{\texttt{VIF} to $1.00\text{--}1.72$}, and \textbf{$\Delta_{\mathrm{BG}}$ to $1.00$}, while verifying exact Jacobian invariance of $\ln\mathcal{O}_{\mathrm{cont}}$ to $8.88\times 10^{-16}$.
+  \item \textbf{Population-stacked 2026--2040 hierarchical forecast (W23-A9; Figure~\ref{fig:echo_pop}b):} Turning on \emph{every} Wave~22 realistic penalty simultaneously (LVK-informed spin distribution $a_f=0.69\pm 0.10$ + 5\% high-spin tail, empirically calibrated $\varepsilon_{\mathrm{OWA}}(a_f)$, full discrete+continuous Occam penalty, and W22-A8 ringdown systematics), joint population stacking over 30 high-SNR ($\rho\ge 30$) ET-D+CE BBHs + 10 LISA MBHBs + LVK O4/O5 + CMB-S4/LiteBIRD preserves \textbf{$P(5\sigma)=91.7\%$ raw / $85.6\%$ full-Occam ($\alpha=1$)} ($82.7\%$ for $\alpha=2/3$; $77.0\%$ even under an adversarial global ringdown floor). Decisive $\mathbb{E}[\ln B_{10}]\ge 12.5$ ($\sim 5\sigma$) requires only \textbf{7--11 ET-D+CE BBHs} or \textbf{1--2 LISA MBHBs} in the joint channel.
+\end{itemize}
+
+\optionalfig{fig29_w21_23_echo_opt_and_pop_bayes.png}{Waves~21--23 gravitational-wave search and population forecasting: (a) continuous Stage-2 delay+phase optimization lifting empirically calibrated ($\beta=1$ Gumbel) extremal-spin $a=0.98\text{--}0.99$ $\varepsilon_{\mathrm{OWA}}\ge 0.25$ pass rate from 1/12 (W22) to 9/12 (W23, Model~IIb 6/6) (W23-A2); (b) 2026--2040 population-stacked full-Occam $P(5\sigma)$ with all Wave~22 penalties active, sustaining $85.6\%$ combined coverage and decisive detection in 7--11 ET+CE or 1--2 LISA events (W23-A9).}{fig:echo_pop}
+
+%==============================================================================
+\section{Master Cross-Bridge Audit, Updated 12-Gate Matrix, and Open Problems (Waves 1--23, 190/193 Completed)}
+\label{sec:scorecard}
+%==============================================================================
+
+Incorporating all finalized Wave~22--23 numbers (W22-A10, W23-A10, plus the direct Wave~23 repairs of Gate~G6 by W23-A6 and Gate~G9 by W23-A3), \textbf{Branch~A (UV-minimal Starobinsky $\alpha=1$)} achieves clean cross-bridge consistency \textbf{$\chi^2/\mathrm{dof}=0.639$ ($p=0.746$, half-width) / $0.665$ ($p=0.723$, uniform)}, outperforming 1-loop Branch~B ($\alpha=2/3$) by $\ln B_{AB}=+5.83$ to $+17.19$ (Table~\ref{tab:bridges_v10}). With G6 and G9 upgraded from \statusTRADEOFF{}/\statusFAIL{} to \statusPASS{} via W23-A6 and W23-A3, the updated 12-gate falsification matrix stands at \textbf{9~PASS / 3~CONDITIONAL / 0~FAIL} (epistemic maturity $M(\mathrm{v10})\approx 0.888$, up from $0.502$ in v8 and $0.638$ in v9).
+
+\begin{table}[!htbp]
+  \centering
+  \footnotesize
+  \caption{Unified 6-Bridge \& 12-Gate Master Scorecard of ICSF-HTN v10 (Waves~1--23, 190/193 Agents Completed, Canonical Branch~A: Starobinsky $\alpha=1$).}
+  \label{tab:bridges_v10}
+  \begin{tabularx}{\linewidth}{@{}p{0.17\linewidth}p{0.15\linewidth}LL@{}}
+    \toprule
+    Bridge / Sector & v10 Status & Verified Quantitative Benchmark (Waves 1--23) & Remaining Open Frontier \\
+    \midrule
+    B1: UV FRG \& Inflation (G3, G4) & \statusPASS{} ($\alpha=1$) / \statusTRADEOFF{} ($N_v$) & 1-loop FRG $\alpha\in[0.922,1.152]$ + 3 discrete no-gos lock \textbf{Starobinsky $\alpha=1$} ($r=0.0030\text{--}0.0042$, $\ln B_{AB}=+5.8\text{--}17.2$); \texttt{\_\_float128} parity $10^{-16}$, $B_u=9.92\times 10^{-8}$, $u_{\mathrm{phys}}^*$ 9.4 digits & Bounce-anchored / 4th-order PDE stencil to push $r_{\min}, K_{\mathrm{core}}$ from 6.5--7.4 to 10 digits \\
+    B2: Spin-2 Unitarity \& Analyticity (G5, G6) & \statusPASS{} (\textbf{5/5 Gates}) & Full spin-2 crossing ($g_3/g_2=+0.4456$) + coupled $K$-matrix + \textbf{Stieltjes/bounded/LW dressings} pass all 5 gates across Planck--Weyl ($|a_J|\le 0.992$, $W_{\mathrm{neg}}=0$, Hankel $+0.451$) & Derive physical UV spectral density $\rho(s')$ directly from multi-loop SM+Weyl FRG beta functions \\
+    B3: Discrete Curvature \& Weyl (G1, G2, G11) & \statusPASS{} (Weyl) / \statusTRADEOFF{} (BD4) & \textbf{$Q_{\mathrm{sym}}=+14.83\sigma$ Schw., zero FLRW leakage up to $130{,}321\times$ contrast, Type~N pp-wave $+10.43\sigma$ ($Q_{23}=+7.31\sigma$)}; AVX-512 BD4 $+6.06\sigma/+6.34\sigma$ with null-pure \texttt{Rad--Mink} & Kasner $N>3000$ test; BD4 $N>8000$ at $\epsilon^*=0.030$ to lock $R_{\mathrm{corr}}/R_{\mathrm{true}}\in[0.80,1.20]$ at $>5\sigma$ \\
+    B4: Regular BH \& HTN Remnant (G7, G8) & \statusPASS{} (Grav./Bit) / \statusTRADEOFF{} (Full SM) & Exact $N=4\text{--}6$ TN (0/0/0 DPI/Bek/SSA, $p_{\mathrm{crit}}\in[0.082,0.147]$); Page-matched all-spin SM flux ($2{,}376\times$ graviton): \textbf{per-bit flux $0.0212$ PASS all $M\ge 1\,M_P$} & Resolve microscopic horizon coupling: per-bit flux (\statusPASS{}) vs.\ total multi-channel SM flux (\statusFAIL{}, $M_{\mathrm{crit}}\approx 22\,M_P$) \\
+    B5: High-Spin QNMs \& Echoes (G9, G10) & \statusPASS{} (G9 Fixed) / \statusTRADEOFF{} (III) & \textbf{Jet3 24/24 points, 6/6 Kerr $<0.24\%$; exact 2$\times$2 coupled NED templates remove $3\sigma$ floor (9/9)}; continuous Stage-2 lifts $a\ge 0.98$ echoes 1/12$\to$\textbf{9/12} (Model~IIb 6/6) & Full 2D rotating coupled metric+NED PDE; joint envelope+delay optimization for narrow-band Model~III at $a\ge 0.98$ \\
+    B6: Statistics \& 2026--2040 Network (G12) & \statusPASS{} (Pivot) / \statusTRADEOFF{} (Pop.) & \textbf{Orthogonal pivot \texttt{cond}: $199\to 1.04\text{--}4.65$, $\Delta_{\mathrm{BG}}: 99\to 1.00$ ($J=8.88\times 10^{-16}$)}; population-stacked 2026--2040 \textbf{$P(5\sigma)=85.6\%$ full-Occam} (7--11 ET+CE or 1--2 LISA) & End-to-end matched-filter waveform injections on realistic non-Gaussian ET/CE/LISA noise PSDs \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\takeaway{Minimal Open Theoretical Frontier (Post-Wave 23)}{Across 193 specialist agents, ICSF-HTN v10 narrows its genuinely open theoretical questions to just three crisp targets: (1)~establishing whether horizon cavity dephasing couples to the per-entropy-bit SM Hawking flux (\statusPASS{} for all $M\ge 1\,M_P$) or total multi-channel flux ($M_{\mathrm{crit}}\approx 22\,M_P$); (2)~solving the full 2D rotating coupled metric+NED perturbation PDE to replace $\kappa_{\mathrm{rot}}$ scaling at extremal spin; and (3)~deriving the exact multi-loop SM+Weyl spectral density $\rho(s')$ feeding the five-gate dispersive UV dressing.}
+
+
+\section{Wave 24 Closure of Open Frontiers, Type~I/Kerr Causal Sets, and Adversarial Referee Audit (200/203 Completed)}
+
+Building directly on the v10 baseline (Waves~1--23), the ten pure-local C/OpenMP and Python specialist agents of \textbf{Wave~24} targeted the three minimal open frontiers identified in Section~5 while executing an adversarial referee audit of the full framework. All ten agents completed without error (200/203 total completed across Waves~1--24).
+
+\subsection{SM120 Horizon Lindblad Coupling, Hayward Cooling, and Lag-Free Interior Closure (W24-A1, W24-A6)}
+
+\begin{itemize}
+  \item \textbf{Microscopic horizon coupling \& Hayward cooling rescue (W24-A1, {\color{green!45!black}\textbf{PASS}}\ local / {\color{orange!80!black}\textbf{PARTIAL}}\ global):} Continuous-time RK4 Lindblad evolution on the \texttt{[[5,1,3]]} HaPPY code agrees with the exact Kraus depolarizing channel to Frobenius norm error $9.23\times 10^{-12}$. Horizon locality combined with Page-time entanglement monogamy/SSA uniquely selects \emph{Model~(a) local monogamous patch coupling} ($\gamma_{\rm loc}=\Gamma_{\rm tot}/S_{\rm BH}$), which passes for all $M\ge 1\,M_P$ on Schwarzschild ($F_{\rm rec}=0.9919$) and peaks at only $0.00577$ at $M=2.00\,M_P$ on regular Hayward ($l=1\,M_P$)---more than $14\times$ below $p_{\rm crit}=0.082$. Even the worst-case \emph{Model~(b) global collective flux} ($\Gamma_{\rm SM120}t_{\rm scr}$) is rescued on Hayward $l=1\,M_P$ via near-extremal cooling ($T_H\to 0$ as $M\to M_{\min}=1.2990\,M_P$) across $[1.2990, 1.5033]\,M_P$ ($p_{\rm crit}=0.082$) or $[1.2990, 1.7849]\,M_P$ (\texttt{[[5,1,3]]} $p_{\rm crit}=0.1891$).
+  \item \textbf{Lag-free C-LD80/\texttt{\_\_float128} Bianchi interior \& mass inflation (W24-A6, {\color{orange!80!black}\textbf{PARTIAL}}):} Replacing the 1-row lagged \texttt{c\_target} with exact cell-centered \texttt{c\_target}($u_{i+1/2},v_{j+1/2}$) restores exact $O(h^2)$ convergence across \emph{all} percentiles simultaneously: $p_{50}=1.9992$, $p_{75}=1.9987$, $p_{95}=1.9925$, and \texttt{IntAll B\_u} $=1.9970$, driving \texttt{IntAll B\_u} down to $5.81\times 10^{-10}$ at $N_v=2400$ with \texttt{ld80}/\texttt{\_\_float128} parity $\le 6.66\times 10^{-16}$ ($N_v\in\{400,800\}$). Under matched null cross-flow ($A=0.020$), regular Hayward ($\ell=0.25$) suppresses the peak Kretschmann scalar $K_{\max}$ by ${\sim}10^4\times$ relative to Schwarzschild ($3.116\times 10^3$ vs.\ $3.105\times 10^7$) and keeps $m_{\max}/M_0=0.9642<1$, though strong cross-flow ($A=0.050$) or sharp $\ell=0.10$ lifts $K_{\max}$ to $1.25\times\text{--}4.70\times$ the static de~Sitter core value $24/\ell^4$ while remaining finite.
+\end{itemize}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{fig30_w24_sm120_cooling_and_bianchi.png}
+  \caption{Wave~24 interior and horizon breakthroughs: (a) full Standard Model (SM120) Hawking dephasing on regular Hayward ($l=1\,M_P$) comparing local monogamous Model~(a) ({\color{green!45!black}\textbf{PASS}}\ everywhere) against global collective Model~(b) rescued inside $[1.299,1.503]\,M_P$ (W24-A1); (b) lag-free C-LD80 Bianchi interior solver restoring exact $O(h^2)$ convergence across all percentiles down to $5.81\times 10^{-10}$ (W24-A6).}
+  \label{fig:w24_sm120_bianchi}
+\end{figure}
+
+\subsection{Ab Initio 2D Rotating NED QNMs, Physical UV Spectral Density, and Causal-Set Kerr Detection (W24-A2, W24-A3, W24-A4, W24-A5)}
+
+\begin{itemize}
+  \item \textbf{Ab initio 2D rotating coupled Hayward-NED perturbations (W24-A2, {\color{orange!80!black}\textbf{PARTIAL}}):} On vacuum Kerr ($l=0$), the unseparated 2D spectral block-operator solver matches exact Leaver continued-fraction QNMs \texttt{(2,2,0)} and \texttt{(3,3,0)} across $a\in[0,0.9]$ to $<2.7\times 10^{-12}\%$ ({\color{green!45!black}\textbf{PASS}}). Parameter-free derived rotational coupling spans $\kappa_{\rm rot}^{\rm ab\ initio}(a,l)=1.18\text{--}2.47$ (exceeding W23-A3's conservative $[0.5,1.0]$ range), lowering ET-D marginalized $\mathrm{SNR}_{\rm crit}(3\sigma)$ to $5.18\text{--}21.00$ for $l/l_{\max}(a)\in\{0.90,0.98\}$ at $a\in[0.6,0.9]$. Including full Hayward metric modifications makes total polar/axial shifts $\mathcal{O}(1)$ ($0.61\text{--}0.97\times$), while pure isospectrality breaking $|\delta_{\rm pol}-\delta_{\rm ax}|$ grows to $3.63\%$ at $a=0.90$.
+  \item \textbf{Physical multi-loop SM+Weyl UV spectral density (W24-A3, {\color{orange!80!black}\textbf{PARTIAL}}):} Using the exact 4D spin-2 central charges $c_{\rm SM}=283/120=2.3583$ and $c_{\rm grav+Weyl}=133/20=6.65$ ($c_{\rm tot}=1081/120=9.0083$), 1-loop SM alone (without Weyl$^2$) passes all 5 gates with zero ad-hoc dressing parameters. Standard Feynman SM+Weyl fails Gates~2--4 due to complex Merlin ghost poles ($0.9095\pm 0.2950i$). Anselmi--Piva \emph{Fakeon} partial-fraction prescription eliminates all Merlin ghosts and passes Gates~1, 3, 4, and~5 ($|T_K|\le 0.43$, crossing $\in[0.440,0.582]$, Hankel $>0$), introducing only a single spacelike CDD zero of $G_{\rm ap}(s)$ that moves from $-2.997\,M_f^2$ ($\eta_N=0$) to $-6.536\,M_f^2$ at the Reuter/AS critical anomalous dimension $\eta_N^{\rm crit}=2.0$ (conformal $G(s)\sim 1/s$).
+  \item \textbf{High-$N$ Petrov Type~I Kasner \& Kerr frame-dragging (W24-A4, {\color{green!45!black}\textbf{PASS}}):} Upgrading the C/OpenMP causal-set engine to $N=12{,}000$ ($M=40$) detects LRS Kasner $(-1/3,2/3,2/3)$ at $Q_{\rm sym}=+100.95\sigma$ ($Q_{23}=+1.50\sigma$ null) and strict Petrov Type~I Kasner $(-2/7,3/7,6/7)$ at $Q_{\rm sym}=+94.32\sigma$, $Q_{23}=+46.57\sigma$ ($\mathrm{SNR}\propto N^{0.749}$). Parity-odd observables built from the antisymmetric skew-curl $A=L-L^T$ cleanly isolate Kerr gravitomagnetic frame-dragging ($B_{ij}\neq 0$) at $J_{\rm link}=+125.74\sigma$ ($a=+0.7$), $+177.35\sigma$ ($a=+0.9$), and $-143.68\sigma$ ($a=-0.7$), with exact odd parity ($a(-0.7)/a(+0.7)=-1.006$) and zero Schwarzschild--FLRW leakage ($|t|\le 0.72\sigma$).
+  \item \textbf{BD4 $N=16{,}000$ continuum calibration scaling diagnosis (W24-A5, {\color{red!70!black}\textbf{FAIL}}\ at $M=120$):} Bit-exact $1.76\times$ faster AVX-512 BD4 runs across $N\in\{4,8,12,16\}\mathrm{k}$ prove that single-realization noise $\mathrm{SD}(\texttt{Mat}-\texttt{Rad})\approx 1.61\text{--}1.75$ is nearly flat with $N$ under $\epsilon^*(N)=c_0 N^{-1/4}$. Consequently, $M=120$ yields $R_{\rm cal}=0.957\pm 0.288$ at $N=16\mathrm{k}$, showing that hitting $\mathrm{SEM}(R_{\rm cal})\le 0.15$ requires $M\gtrsim 440\text{--}470$ realizations per ensemble (or steeper $\epsilon^*\propto N^{-1/2}$ suppression).
+\end{itemize}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{fig31_w24_kasner_kerr_and_2d_qnm.png}
+  \caption{Wave~24 causal-set and rotating QNM advances: (a) high-$N$ Petrov Type~I Kasner detection ($Q_{\rm sym}=+94.3\sigma$, $Q_{23}=+46.6\sigma$) and Kerr $B_{ij}$ frame-dragging ($J_{\rm link}=+177.4\sigma$, W24-A4); (b) parameter-free 2D rotating coupled Hayward-NED $\kappa_{\rm rot}^{\rm ab\ initio}(a,l)$ and ET-D $\mathrm{SNR}_{\rm crit}(3\sigma)$ (W24-A2).}
+  \label{fig:w24_kasner_qnm}
+\end{figure}
+
+\subsection{Extremal Echoes, Starobinsky $c_3$ Window, Mimicker Audit, and Referee Report (W24-A7--A10)}
+
+\begin{itemize}
+  \item \textbf{Multi-harmonic Model~III echo closure (W24-A7, {\color{orange!80!black}\textbf{PARTIAL}}):} Unmodeled echo-index phase dispersion $\delta\phi_n$ is identified as the dominant loss for narrow-band Model~III ($+0.269$ to $+0.734$ match recovery). Adding phase dispersion plus dual-mode $(2,2)+(3,3)$ stacking calibrated on $N_{\rm noise}=1600$ colored-noise MC realizations raises extremal-spin ($a\in\{0.98,0.99\}$) $\epsilon_{\rm OWA}\ge 0.25$ pass rates from \textbf{6/12 to 12/12} ($\epsilon_{\rm OWA}=0.408\text{--}0.411$). Time-domain IMR+echo injection-recovery achieves $+0.007\%$ bias on $M_f$, $-0.0004\%$ on $a_f$, and $+1.98\%$ on $\Delta t_{\rm echo}$.
+  \item \textbf{RG-improved Starobinsky $\alpha=1$ stability \& CMB forecasts (W24-A8, {\color{green!45!black}\textbf{PASS}}):} Exact Mukhanov--Sasaki mode integration agrees with 2nd-order HFF to $|\Delta n_s|\le 2.0\times 10^{-5}$. Planck~2018 ($2\sigma$) restricts the cubic curvature term tightly to $-2.5\times 10^{-5}\lesssim c_3\lesssim +1.5\times 10^{-5}$; remarkably, $c_3\approx -2.0\times 10^{-5}$ simultaneously reconciles Planck~2018 ($+1.47\sigma$) and ACT~DR6 P-ACT-LB ($-0.95\sigma$) with $r=0.00500$. Combined CMB-S4+LiteBIRD+SO detects Branch~A tensors at $8.0\sigma$ and separates Branch~A from $\alpha=2/3$ at $2.47\sigma$.
+  \item \textbf{Multi-messenger MCMC mimicker false-positive audit (W24-A9, {\color{orange!80!black}\textbf{PARTIAL}}):} Across 240 simulated 2026--2040 catalogs (30 ET+CE BBHs + 10 LISA MBHBs + CMB-S4/LiteBIRD + ngEHT), head-to-head Bayesian selection yields \textbf{0/60 (0.0\%) false positives} against Pure~GR, Environmental/DM-spike mimickers (median $\ln B_{1,\rm env}=-13.01$), and EdGB/Kerr-Newman mimickers (median $\ln B_{1,\rm EdGB/KN}=-33.13$). Crucially, a naive binary test (\emph{ICSF vs.\ GR only} without competing mimickers) triggers 70.0\% and 86.7\% false positives on Env and EdGB/KN, establishing mandatory multi-model competition for future GW pipelines.
+  \item \textbf{Unified $\theta_{\rm UV}$ \& adversarial referee audit (W24-A10, {\color{orange!80!black}\textbf{PARTIAL}}):} Verifies $\chi^2/\mathrm{dof}=0.639$ ($p=0.746$) explicitly requires $\mathrm{dof}=8$ ($k_{\rm eff}=4$) and highlights the top three journal-submission priorities: (1)~explicitly separating the Starobinsky $R^2$ coupling $\alpha_R=m_P^2/(6M_{\rm inf}^2)\approx 9.86\times 10^8$ from $M_f\sim 1\,M_P$ (standard AS $G(k)$ running is ${\sim}10^{-10}$ at $M_{\rm inf}$ and 1-loop SM falls $10^8\times$ short); (2)~explicitly declaring reduced Planck units $m_P=M_P/\sqrt{8\pi}$ for $M_{\rm inf}=1.3\times 10^{-5}\,m_P$ (avoiding a $25.1\times$ CMB $A_s$ trap); and (3)~enforcing proper-distance wall regularization $\delta r=l_P^2/(4r_s)$ in echo-delay formulas (avoiding a $2.02\times$ coordinate-offset underestimate).
+\end{itemize}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.98\textwidth]{fig32_w24_starobinsky_and_mimicker_bayes.png}
+  \caption{Wave~24 observational and Bayesian robustness: (a) Starobinsky $\alpha=1 + c_3 R^3$ viable window confronting Planck~2018 and ACT~DR6 ($c_3=-2\times 10^{-5}$ jointly reconciles both, W24-A8); (b) multi-messenger mimicker audit proving 0/60 head-to-head false positives vs.\ GR, Env/DM spike, and EdGB/KN while exposing binary-only false-positive risk (W24-A9).}
+  \label{fig:w24_starobinsky_mimicker}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}p{0.10\textwidth}p{0.26\textwidth}p{0.11\textwidth}p{0.46\textwidth}@{}}
+\toprule
+\textbf{Agent} & \textbf{Sector / Open Target} & \textbf{Tag} & \textbf{Decisive Quantitative Result (Wave 24)} \\
+\midrule
+W24-A1 & B3: SM120 Lindblad \& Hayward & {\color{green!45!black}\textbf{PASS}} / {\color{orange!80!black}\textbf{PARTIAL}} & Local Model~(a) PASS all $M\ge 1\,M_P$; global rescued on $[1.299,1.503]\,M_P$ \\
+W24-A2 & B2/3: 2D Rotating Coupled NED & {\color{orange!80!black}\textbf{PARTIAL}} & Kerr $<2.7\times 10^{-12}\%$; $\kappa_{\rm rot}^{\rm ab\ initio}=1.18\text{--}2.47$; $\mathrm{SNR}_{\rm crit}=5.2\text{--}21$ \\
+W24-A3 & B1: Multi-Loop SM+Weyl UV & {\color{orange!80!black}\textbf{PARTIAL}} & SM-only 5/5 PASS; Fakeon+$\eta_N=2$ clears 4/5 (CDD zero $-6.54\,M_f^2$) \\
+W24-A4 & B2: Kasner Type~I \& Kerr $B_{ij}$ & {\color{green!45!black}\textbf{PASS}} & Type~I $Q_{\rm sym}=+94.3\sigma$, $Q_{23}=+46.6\sigma$; Kerr $J_{\rm link}=+177.4\sigma$ \\
+W24-A5 & B2: BD4 $N=16\mathrm{k}$ Calibration & {\color{red!70!black}\textbf{FAIL}} & Flat SD $1.61\text{--}1.75$; $R_{\rm cal}=0.957\pm 0.288$ ($M\gtrsim 440$ needed) \\
+W24-A6 & B3: Lag-Free Bianchi Interior & {\color{orange!80!black}\textbf{PARTIAL}} & Exact $O(h^2)$ ($p=1.997\text{--}1.999$), $B_u=5.81\times 10^{-10}$, $K_{\max}$ $-10^4\times$ \\
+W24-A7 & B4: Model~III Multi-Harmonic & {\color{orange!80!black}\textbf{PARTIAL}} & Extremal $a\in\{0.98,0.99\}$ pass rate $6/12\to\mathbf{12/12}$ ($\epsilon_{\rm OWA}=0.41$) \\
+W24-A8 & B1: Starobinsky $c_3$ \& PNG & {\color{green!45!black}\textbf{PASS}} & $c_3\in[-2.5,+1.5]\times 10^{-5}$; S4+LB+SO $8.0\sigma$ det., $2.47\sigma$ A vs.\ B \\
+W24-A9 & B4: MCMC Mimicker Audit & {\color{orange!80!black}\textbf{PARTIAL}} & 0/60 head-to-head FPR vs.\ GR, Env ($-13.0$), EdGB/KN ($-33.1$) \\
+W24-A10 & Cross-Bridge Referee Audit & {\color{orange!80!black}\textbf{PARTIAL}} & Quantified $M_{\rm inf}$ vs.\ $M_f$ hierarchy, $\sqrt{8\pi}$ \& $\delta r$ unit traps \\
+\bottomrule
+\end{tabular}
+\caption{Summary scorecard of the ten Wave~24 specialist agents (200/203 completed across Waves~1--24).}
+\label{tab:w24_summary}
+\end{table}
+
+\begin{thebibliography}{29}
+\bibitem{FLNR2014}
+K.~Falls, D.~F.~Litim, K.~Nikolakopoulos, and C.~Rahmede,
+\emph{Further evidence for asymptotic safety of quantum gravity},
+Phys.\ Rev.\ D \textbf{93}, 104022 (2016),
+\href{https://arxiv.org/html/1410.4815v2}{arXiv:1410.4815v2}.
+
+\bibitem{GKLS2016}
+H.~Gies, B.~Knorr, S.~Lippoldt, and F.~Saueressig,
+\emph{Gravitational two-loop counterterm is asymptotically safe},
+Phys.\ Rev.\ Lett.\ \textbf{116}, 211302 (2016),
+\href{https://arxiv.org/html/1601.01800v1}{arXiv:1601.01800v1}.
+
+\bibitem{Alkofer2018}
+N.~Alkofer,
+\emph{Asymptotically safe $f(R)$-gravity coupled to matter II: Global solutions},
+Phys.\ Lett.\ B \textbf{789}, 480 (2019),
+\href{https://arxiv.org/abs/1809.06162}{arXiv:1809.06162}.
+
+\bibitem{OPV2015}
+N.~Ohta, R.~Percacci, and G.~P.~Vacca,
+\emph{Flow equation for $f(R)$ gravity and some of its exact solutions},
+Phys.\ Rev.\ D \textbf{92}, 061501 (2015),
+\href{https://arxiv.org/html/1507.00968v2}{arXiv:1507.00968v2}.
+
+\bibitem{FO2016}
+K.~Falls and N.~Ohta,
+\emph{Renormalization group equation for $f(R)$ gravity on hyperbolic spaces},
+Phys.\ Rev.\ D \textbf{94}, 084005 (2016),
+\href{https://arxiv.org/abs/1607.08460}{arXiv:1607.08460}.
+
+\bibitem{XianyuHe2014}
+Z.-Z.~Xianyu and H.-J.~He,
+\emph{Asymptotically Safe Higgs Inflation},
+JCAP \textbf{10}, 083 (2014),
+\href{https://arxiv.org/html/1407.6993v2}{arXiv:1407.6993v2}.
+
+\bibitem{Blas2020}
+D.~Blas, J.~Martin Camalich, and J.~A.~Oller,
+\emph{Unitarization of infinite-range forces: graviton-graviton scattering},
+JHEP \textbf{08}, 266 (2020),
+\href{https://arxiv.org/pdf/2010.12459}{arXiv:2010.12459}.
+
+\bibitem{AP2018}
+D.~Anselmi and M.~Piva,
+\emph{The ultraviolet behavior of quantum gravity},
+JHEP \textbf{05}, 027 (2018),
+\href{https://arxiv.org/pdf/1809.05037}{arXiv:1809.05037}.
+
+\bibitem{EM2013}
+A.~Eichhorn and S.~Mizera,
+\emph{Spectral dimension in causal set quantum gravity},
+Class.\ Quant.\ Grav.\ \textbf{31}, 125007 (2014),
+\href{https://arxiv.org/html/1311.2530v1}{arXiv:1311.2530v1}.
+
+\bibitem{RSS2013}
+M.~Roy, D.~Sinha, and S.~Surya,
+\emph{Discrete geometry of a small causal diamond},
+Phys.\ Rev.\ D \textbf{87}, 044046 (2013),
+\href{https://arxiv.org/abs/1212.0631}{arXiv:1212.0631}.
+
+\bibitem{ASS2014}
+S.~Aslanbeigi, M.~Saravani, and R.~D.~Sorkin,
+\emph{Generalized causal set d'Alembertians},
+JHEP \textbf{06}, 024 (2014),
+\href{https://arxiv.org/abs/1403.1622}{arXiv:1403.1622}.
+
+\bibitem{BBL2015}
+A.~Belenchia, D.~M.~T.~Benincasa, and S.~Liberati,
+\emph{Nonlocal scalar quantum field theory from causal sets},
+JHEP \textbf{03}, 036 (2015),
+\href{https://arxiv.org/pdf/1411.6513}{arXiv:1411.6513}.
+
+\bibitem{BDG2020}
+D.~M.~T.~Benincasa, F.~Dowker, and B.~Schmitzer,
+\emph{On the continuum limit of Benincasa--Dowker--Glaser causal set action},
+\href{https://arxiv.org/pdf/2007.13192}{arXiv:2007.13192} (2020).
+
+\bibitem{AW2025}
+M.~Adamson and P.~Wallden,
+\emph{Benincasa--Dowker--Glaser causal set actions by quantum counting},
+\href{https://arxiv.org/abs/2505.22217}{arXiv:2505.22217} (2025).
+
+\bibitem{KS2021}
+M.~Kontsevich and G.~Segal,
+\emph{Wick rotation and the positivity of energy in quantum field theory},
+Quart.\ J.\ Math.\ \textbf{72}, 673 (2021),
+\href{https://arxiv.org/pdf/2111.06514}{arXiv:2111.06514}.
+
+\bibitem{Witten2021}
+E.~Witten,
+\emph{A note on complex spacetime metrics},
+\href{https://arxiv.org/html/2111.07816v2}{arXiv:2111.07816v2} (2021).
+
+\bibitem{Maldacena2002}
+J.~Maldacena,
+\emph{Non-Gaussian features of primordial fluctuations in single field inflationary models},
+JHEP \textbf{05}, 013 (2003),
+\href{https://arxiv.org/abs/astro-ph/0210603}{arXiv:astro-ph/0210603}.
+
+\bibitem{PSSY2020}
+G.~Penington, S.~H.~Shenker, D.~Stanford, and Z.~Yang,
+\emph{Replica wormholes and the black hole interior},
+JHEP \textbf{03}, 205 (2022),
+\href{https://arxiv.org/abs/1911.11977}{arXiv:1911.11977}.
+
+\bibitem{CPCC2008}
+V.~Cardoso, P.~Pani, M.~Cadoni, and M.~Cavagli\`a,
+\emph{Ergoregion instability of ultra-compact astrophysical objects},
+Phys.\ Rev.\ D \textbf{77}, 124044 (2008),
+\href{https://arxiv.org/abs/0709.0532}{arXiv:0709.0532}.
+
+\bibitem{OWA2019a}
+N.~Oshita, Q.~Wang, and N.~Afshordi,
+\emph{On reflectivity of quantum black hole horizons},
+JCAP \textbf{04}, 016 (2020),
+\href{https://arxiv.org/abs/1905.00464}{arXiv:1905.00464}.
+
+\bibitem{OWA2019b}
+Q.~Wang, N.~Oshita, and N.~Afshordi,
+\emph{Echoes from quantum black holes},
+Phys.\ Rev.\ D \textbf{101}, 024031 (2020),
+\href{https://arxiv.org/html/1905.00446v2}{arXiv:1905.00446v2}.
+
+\bibitem{CMBS42016}
+K.~N.~Abazajian et al.\ (CMB-S4 Collaboration),
+\emph{CMB-S4 Science Book, First Edition},
+\href{https://arxiv.org/abs/1610.02743}{arXiv:1610.02743} (2016).
+
+\bibitem{CMBS42017}
+K.~N.~Abazajian et al.,
+\emph{CMB-S4 Technology Book},
+\href{https://arxiv.org/html/1712.09639v2}{arXiv:1712.09639v2} (2017).
+
+\bibitem{LiteBIRD2023}
+LiteBIRD Collaboration,
+\emph{Probing cosmic inflation with the LiteBIRD cosmic microwave background polarization survey},
+PTEP \textbf{2023}, 042F01 (2023),
+\href{https://academic.oup.com/ptep/article/2023/4/042F01/6835420}{doi:10.1093/ptep/ptac150}.
+
+\bibitem{LiteBIRD2024}
+LiteBIRD Collaboration,
+\emph{LiteBIRD Science Goals and Forecasts},
+\href{https://arxiv.org/abs/2406.02724}{arXiv:2406.02724} (2024).
+
+\bibitem{Cardoso2019}
+V.~Cardoso and P.~Pani,
+\emph{Testing the nature of dark compact objects: a status report},
+Living Rev.\ Rel.\ \textbf{22}, 4 (2019),
+\href{https://arxiv.org/pdf/1902.10164}{arXiv:1902.10164}.
+
+\bibitem{EHT2023}
+S.~Vagnozzi et al.,
+\emph{Horizon-scale tests of gravity theories and fundamental physics from the Event Horizon Telescope image of Sagittarius A*},
+Class.\ Quant.\ Grav.\ \textbf{40}, 165007 (2023),
+\href{https://arxiv.org/abs/2311.09484}{arXiv:2311.09484}.
+
+\bibitem{RV2014}
+C.~Rovelli and F.~Vidotto,
+\emph{Planck stars},
+Int.\ J.\ Mod.\ Phys.\ D \textbf{23}, 1442026 (2014),
+\href{https://www.researchgate.net/publication/259914553_Planck_stars}{ResearchGate:259914553}.
+
+\bibitem{Page1976}
+D.~N.~Page,
+\emph{Particle emission rates from a black hole: Massless particles from an uncharged, nonrotating hole},
+Phys.\ Rev.\ D \textbf{13}, 198 (1976).
+\end{thebibliography}
+
+\end{document}

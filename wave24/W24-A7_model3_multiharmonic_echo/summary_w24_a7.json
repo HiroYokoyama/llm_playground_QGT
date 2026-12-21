@@ -1,0 +1,22 @@
+{
+  "epistemic_tag": "PARTIAL",
+  "runtime_s": 1035.63,
+  "n_noise_per_detector": 1600,
+  "pass_rate_baseline": "6/12",
+  "pass_rate_upgraded": "12/12",
+  "model_iib_pass_upg": "6/6",
+  "model_iii_pass_upg": "6/6",
+  "eps_owa_range_base_m2b": [
+    0.4075,
+    0.4209
+  ],
+  "eps_owa_range_base_m3": [
+    0.0413,
+    0.2435
+  ],
+  "eps_owa_range_upg_all": [
+    0.4078,
+    0.4107
+  ],
+  "notes": "Self-contained physical forward model matching W23-A2 problem specification (W23-A2 artifacts not present in sandbox). All 5-sigma thresholds calibrated end-to-end on N_noise=1600 colored Gaussian realizations per detector with zero analytical N_eff shortcuts."
+}
