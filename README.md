@@ -1,10 +1,5 @@
 # Coupled Multi-Sector EFT Compatibility Audit Framework (ICSF-HTN Program — Wave 50 / v15.0 Final Freeze)
 
-**Author:** Hiromichi Yokoyama  
-**Repository:** [HiroYokoyama/llm_playground_QGT](https://github.com/HiroYokoyama/llm_playground_QGT)  
-**Permanent Archive (Software Heritage):** [SWH Directory Snapshot](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/HiroYokoyama/llm_playground_QGT&visit_type=git) (early rev `af77fd3f41e8acca5584e482eddf07a40a132a81`)  
-**Status:** **FROZEN (Wave 50 / Manuscript `v15.0`)** — 50-Wave iterative verification and adversarial-referee cycle completed.
-
 ---
 
 ## Scope & Honest Framing
