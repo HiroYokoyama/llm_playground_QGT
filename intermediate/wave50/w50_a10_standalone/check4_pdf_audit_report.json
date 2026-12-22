@@ -1,0 +1,70 @@
+{
+  "check": "W50-A10 Check 4: Independent Textual & Numerical Audit of v14_8.pdf (and v15_0.pdf)",
+  "targets": {
+    "quantum_gravity_icsf_htn_v14_8.pdf": {
+      "file": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/output/quantum_gravity_icsf_htn_v14_8.pdf",
+      "exists": true,
+      "num_pages": 6,
+      "total_chars": 19911,
+      "check_6667": {
+        "count": 0,
+        "hits": [],
+        "status": "PASS"
+      },
+      "check_llm_scores": {
+        "count": 2,
+        "hits": [
+          {
+            "match": "10/10",
+            "context": "ational certs (46 feas., 162 infeas., 0 flips); Suite v3.6: 10/10 PASS (6/6 sync checks, 3.84 s) [Coupled Synthesis] / Verifi"
+          },
+          {
+            "match": "10/10",
+            "context": "status flips vs. v10) and the W48-A8 regression suite v3.6 (10/10 PASS, 6/6 sync checks in 3.84 s). References [1] Particle D"
+          }
+        ],
+        "status": "FAIL"
+      },
+      "check_pdg2024_mh": {
+        "exact_125_20_pm_0_11_count": 0,
+        "exact_hits": [],
+        "all_125_xx_mentions": [
+          {
+            "match": "125.2",
+            "context": "nder the scalar-portal convention L \u2283 \u2212 1 2 \u03bbHSS2|H|2 (mh = 125.2 GeV, \u0393SM h = 4.07 MeV, vEW = 246.22 GeV [Literature Benchma"
+          },
+          {
+            "match": "125.25",
+            "context": "gical spread alongside the PDG 2024 Higgs-mass uncertainty (125.25 \u00b1 0.17 GeV [Literature Benchmark]). 3 W48-A3: Canonical T7"
+          },
+          {
+            "match": "125.25",
+            "context": "ith > 2 dex sensitivity across the PDG 2024 mh uncertainty (125.25 \u00b1 0.17 GeV [Literature Benchmark]). Canonical R3 naturalnes"
+          }
+        ],
+        "stale_125_xx_count": 2,
+        "stale_hits": [
+          {
+            "match": "125.25",
+            "context": "gical spread alongside the PDG 2024 Higgs-mass uncertainty (125.25 \u00b1 0.17 GeV [Literature Benchmark]). 3 W48-A3: Canonical T7"
+          },
+          {
+            "match": "125.25",
+            "context": "ith > 2 dex sensitivity across the PDG 2024 mh uncertainty (125.25 \u00b1 0.17 GeV [Literature Benchmark]). Canonical R3 naturalnes"
+          }
+        ],
+        "status": "FAIL"
+      },
+      "check_residual_hype": {
+        "count": 0,
+        "hits": [],
+        "status": "PASS"
+      }
+    },
+    "quantum_gravity_icsf_htn_v15_0.pdf": {
+      "file": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/output/quantum_gravity_icsf_htn_v15_0.pdf",
+      "exists": false,
+      "status": "ABSENT_AT_AUDIT_TIME"
+    }
+  }
+}

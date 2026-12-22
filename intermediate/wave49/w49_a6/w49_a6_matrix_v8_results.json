@@ -1,0 +1,1563 @@
+{
+  "metadata": {
+    "track": "W49-A6",
+    "matrix_version": "v8",
+    "baseline_diff_version": "v7 (loaded directly from w48_a6_matrix_v7_results.json)",
+    "v7_json_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a6/w48_a6_matrix_v7_results.json",
+    "w48_a2_summary_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a2/w48_a2_summary.json",
+    "epochs": [
+      2028,
+      2035,
+      2042,
+      2050
+    ],
+    "rho_sweep": [
+      0.0,
+      0.3,
+      0.5
+    ],
+    "n_models_physical": 9,
+    "n_rows_total_incl_m7_fixed": 10,
+    "ei_threshold_sigma": 1.0,
+    "ei_label": "EMPIRICALLY_INDISTINGUISHABLE",
+    "wave48_locked_inputs": {
+      "M1_T7_source": "W48-A3 canonical (20 TeV)",
+      "M1_T7_shift_pct": -39.68,
+      "M1_T7_err_pct": 0.47,
+      "M1_T7_m_ref_TeV": 20.0,
+      "M2_T8_source": "W48-A1 asymptotic (x_end=15000)",
+      "M2_T8_m_chi_GeV": 62.6,
+      "M2_T8_sigma_SI_fN_028_cm2": 2.161e-50,
+      "M2_T8_sigma_SI_fN_030_cm2": 2.481e-50,
+      "M2_T8_sigma_SI_fN_032_cm2": 2.823e-50,
+      "M2_collider_source": "W48-A7",
+      "M2_fccee_br_hss_snr_ub": 0.002,
+      "M2_fcchh_dkl_snr_ub": 0.04,
+      "M2_coll_combined_snr_ub_2050": 0.04005,
+      "EMD_M6_M7_source": "W48-A2 closure ceiling (m_S=35 TeV)",
+      "EMD_T_reh_abs_max_GeV_range": [
+        956.0,
+        1025.0
+      ],
+      "M8_R3_source": "W48-A4 non-degeneracy vs stiff-reheating Starobinsky",
+      "M8_R3_r": 0.00539,
+      "stiff_starobinsky_r": 0.00192
+    }
+  },
+  "ei_counts_v7_rho0": {
+    "of_40_10row": 19,
+    "of_36_9row": 19
+  },
+  "ei_counts_v8_rho0": {
+    "of_40_10row": 19,
+    "of_36_9row": 19
+  },
+  "v7_corr_sensitivity_audit": {
+    "0.0": {
+      "ei_count_10row_of_40": 19,
+      "ei_count_9row_of_36": 19
+    },
+    "0.3": {
+      "ei_count_10row_of_40": 20,
+      "ei_count_9row_of_36": 20
+    },
+    "0.5": {
+      "ei_count_10row_of_40": 20,
+      "ei_count_9row_of_36": 20
+    }
+  },
+  "corr_sensitivity_audit_v8": {
+    "0.0": {
+      "ei_count_10row_of_40": 19,
+      "ei_count_9row_of_36": 19
+    },
+    "0.3": {
+      "ei_count_10row_of_40": 20,
+      "ei_count_9row_of_36": 20
+    },
+    "0.5": {
+      "ei_count_10row_of_40": 20,
+      "ei_count_9row_of_36": 20
+    }
+  },
+  "m1_t7_canonical_w48": {
+    "sigma_tree_cm2": 4.246414899415788e-46,
+    "sigma_v7_cm2": 2.8811925092536123e-46,
+    "sigma_v8_cm2": 2.5614374673276032e-46,
+    "sigma_v8_err_cm2": 1.9958150027254207e-48,
+    "shift_pct_v7": -32.15,
+    "err_pct_v7": 0.48,
+    "shift_pct_v8": -39.68,
+    "err_pct_v8": 0.47,
+    "ratio_v8_over_v7": 0.88902
+  },
+  "m2_fN_collider_audit_v8": [
+    {
+      "f_N": 0.28,
+      "sigma_SI_cm2": 2.161e-50,
+      "ratio_vs_fN030_sq": 0.871111,
+      "snr_dd_2028": 0.0178,
+      "status_dd_2028": "EMPIRICALLY_INDISTINGUISHABLE",
+      "snr_dd_2035": 0.0711,
+      "status_dd_2035": "EMPIRICALLY_INDISTINGUISHABLE",
+      "snr_dd_2042": 0.1777,
+      "status_dd_2042": "EMPIRICALLY_INDISTINGUISHABLE",
+      "snr_dd_2050": 0.3555,
+      "status_dd_2050": "EMPIRICALLY_INDISTINGUISHABLE",
+      "fccee_br_hss_snr_ub_2050": 0.002,
+      "fcchh_dkl_snr_ub_2050": 0.04,
+      "coll_combined_snr_ub_2050": 0.04005,
+      "snr_dd_plus_coll_ub_2050": 0.3577,
+      "status_dd_plus_coll_2050": "EMPIRICALLY_INDISTINGUISHABLE"
+    },
+    {
+      "f_N": 0.3,
+      "sigma_SI_cm2": 2.481e-50,
+      "ratio_vs_fN030_sq": 1.0,
+      "snr_dd_2028": 0.0204,
+      "status_dd_2028": "EMPIRICALLY_INDISTINGUISHABLE",
+      "snr_dd_2035": 0.0816,
+      "status_dd_2035": "EMPIRICALLY_INDISTINGUISHABLE",
+      "snr_dd_2042": 0.204,
+      "status_dd_2042": "EMPIRICALLY_INDISTINGUISHABLE",
+      "snr_dd_2050": 0.4081,
+      "status_dd_2050": "EMPIRICALLY_INDISTINGUISHABLE",
+      "fccee_br_hss_snr_ub_2050": 0.002,
+      "fcchh_dkl_snr_ub_2050": 0.04,
+      "coll_combined_snr_ub_2050": 0.04005,
+      "snr_dd_plus_coll_ub_2050": 0.41,
+      "status_dd_plus_coll_2050": "EMPIRICALLY_INDISTINGUISHABLE"
+    },
+    {
+      "f_N": 0.32,
+      "sigma_SI_cm2": 2.823e-50,
+      "ratio_vs_fN030_sq": 1.137778,
+      "snr_dd_2028": 0.0232,
+      "status_dd_2028": "EMPIRICALLY_INDISTINGUISHABLE",
+      "snr_dd_2035": 0.0929,
+      "status_dd_2035": "EMPIRICALLY_INDISTINGUISHABLE",
+      "snr_dd_2042": 0.2322,
+      "status_dd_2042": "EMPIRICALLY_INDISTINGUISHABLE",
+      "snr_dd_2050": 0.4643,
+      "status_dd_2050": "EMPIRICALLY_INDISTINGUISHABLE",
+      "fccee_br_hss_snr_ub_2050": 0.002,
+      "fcchh_dkl_snr_ub_2050": 0.04,
+      "coll_combined_snr_ub_2050": 0.04005,
+      "snr_dd_plus_coll_ub_2050": 0.4661,
+      "status_dd_plus_coll_2050": "EMPIRICALLY_INDISTINGUISHABLE"
+    }
+  ],
+  "m2_all_three_fN_strictly_ei_2050_dd": true,
+  "m2_all_three_fN_strictly_ei_2050_dd_plus_collider": true,
+  "m8_r3_vs_stiff_starobinsky_v8": [
+    {
+      "epoch": 2028,
+      "label": "SO+BICEP/Keck",
+      "sigma_r": 0.0018,
+      "m8_r3_r": 0.00539,
+      "starobinsky_std_r": 0.0037,
+      "starobinsky_stiff_r": 0.00192,
+      "delta_r_vs_std": 0.00169,
+      "delta_r_vs_stiff": 0.00347,
+      "snr_1d_r_vs_std": 0.9389,
+      "snr_1d_r_vs_stiff": 1.9278,
+      "snr_4d_corr_vs_std": 3.851,
+      "status_vs_stiff_1d_r": "DISCERNIBLE",
+      "non_degenerate_vs_stiff": true
+    },
+    {
+      "epoch": 2035,
+      "label": "LiteBIRD+SO+Euclid",
+      "sigma_r": 0.0007,
+      "m8_r3_r": 0.00539,
+      "starobinsky_std_r": 0.0037,
+      "starobinsky_stiff_r": 0.00192,
+      "delta_r_vs_std": 0.00169,
+      "delta_r_vs_stiff": 0.00347,
+      "snr_1d_r_vs_std": 2.4143,
+      "snr_1d_r_vs_stiff": 4.9571,
+      "snr_4d_corr_vs_std": 6.0774,
+      "status_vs_stiff_1d_r": "DISCERNIBLE",
+      "non_degenerate_vs_stiff": true
+    },
+    {
+      "epoch": 2042,
+      "label": "LiteBIRD+CMB-S4+Euclid",
+      "sigma_r": 0.0004,
+      "m8_r3_r": 0.00539,
+      "starobinsky_std_r": 0.0037,
+      "starobinsky_stiff_r": 0.00192,
+      "delta_r_vs_std": 0.00169,
+      "delta_r_vs_stiff": 0.00347,
+      "snr_1d_r_vs_std": 4.225,
+      "snr_1d_r_vs_stiff": 8.675,
+      "snr_4d_corr_vs_std": 9.4768,
+      "status_vs_stiff_1d_r": "DISCERNIBLE",
+      "non_degenerate_vs_stiff": true
+    },
+    {
+      "epoch": 2050,
+      "label": "CMB-S4+CMB-HD",
+      "sigma_r": 0.00025,
+      "m8_r3_r": 0.00539,
+      "starobinsky_std_r": 0.0037,
+      "starobinsky_stiff_r": 0.00192,
+      "delta_r_vs_std": 0.00169,
+      "delta_r_vs_stiff": 0.00347,
+      "snr_1d_r_vs_std": 6.76,
+      "snr_1d_r_vs_stiff": 13.88,
+      "snr_4d_corr_vs_std": 16.1782,
+      "status_vs_stiff_1d_r": "DISCERNIBLE",
+      "non_degenerate_vs_stiff": true
+    }
+  ],
+  "emd_poltergeist_check_v8": {
+    "source": "W48-A2 (w48_a2_summary.json, w47_a4_central curve)",
+    "m_s_max_TeV": 35.0,
+    "T_reh_abs_max_GeV_range": [
+      956.0,
+      1025.0
+    ],
+    "per_delta_summary": [
+      {
+        "delta": 100.0,
+        "m_s_tev": 35.0,
+        "T_reh_abs_max_gev": 956.0,
+        "binding_constraint": "XLZD"
+      },
+      {
+        "delta": 300.0,
+        "m_s_tev": 35.0,
+        "T_reh_abs_max_gev": 1009.94,
+        "binding_constraint": "XLZD"
+      },
+      {
+        "delta": 1000.0,
+        "m_s_tev": 35.0,
+        "T_reh_abs_max_gev": 1022.59,
+        "binding_constraint": "XLZD"
+      },
+      {
+        "delta": 10000.0,
+        "m_s_tev": 35.0,
+        "T_reh_abs_max_gev": 1025.02,
+        "binding_constraint": "XLZD"
+      }
+    ],
+    "f_reh_Hz_range": [
+      2.54296e-05,
+      2.7265e-05
+    ],
+    "f_peak_Hz_kratio_100_range": [
+      0.00254296,
+      0.0027265
+    ],
+    "f_peak_Hz_kratio_1e4_range": [
+      0.254296,
+      0.27265
+    ],
+    "v7_comparison_f_peak_kratio_100_Hz": 0.00133,
+    "frequency_shift_factor_vs_v7_range": [
+      1.912,
+      2.05
+    ],
+    "band_assessment": {
+      "PTA_nHz": "Lower tail remains compatible",
+      "LISA_mHz": "f_peak(k/k_reh=100) shifts from 1.33e-3 Hz (v7) to 2.54e-3 - 2.73e-3 Hz (deep in LISA mHz bucket)",
+      "ET_CE_Hz_kHz": "Not visible (requires T_reh >> 10^5 GeV)"
+    },
+    "epoch_snr_m6_gw_conservative": {
+      "2028": 0.0,
+      "2035": 0.04,
+      "2042": 0.4,
+      "2050": 0.8
+    },
+    "enhanced_mHz_scenario_note": "If LISA mHz peak lifts amplitude from 4e-13 to 1e-12, M6 2050 GW SNR rises from 0.80 to 2.00 (total SNR 2.14, DISCERNIBLE)."
+  },
+  "matrix_v7_rho0": {
+    "M1": {
+      "2028": {
+        "name": "M1 (T7): Starobinsky + Thermal Singlet (Scheme II, W47-A4)",
+        "snr_cmb": 2.091857,
+        "snr_dd": 59.239248,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 59.276171,
+        "status": "DISCERNIBLE",
+        "note": "sigma_SI=2.881e-46 cm^2 (Scheme II -32.15%+-0.48%)"
+      },
+      "2035": {
+        "name": "M1 (T7): Starobinsky + Thermal Singlet (Scheme II, W47-A4)",
+        "snr_cmb": 5.431916,
+        "snr_dd": 236.956994,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 237.019245,
+        "status": "DISCERNIBLE",
+        "note": "sigma_SI=2.881e-46 cm^2 (Scheme II -32.15%+-0.48%)"
+      },
+      "2042": {
+        "name": "M1 (T7): Starobinsky + Thermal Singlet (Scheme II, W47-A4)",
+        "snr_cmb": 9.688168,
+        "snr_dd": 592.392484,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 592.4717,
+        "status": "DISCERNIBLE",
+        "note": "sigma_SI=2.881e-46 cm^2 (Scheme II -32.15%+-0.48%)"
+      },
+      "2050": {
+        "name": "M1 (T7): Starobinsky + Thermal Singlet (Scheme II, W47-A4)",
+        "snr_cmb": 16.03839,
+        "snr_dd": 1184.784968,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 1184.893518,
+        "status": "DISCERNIBLE",
+        "note": "sigma_SI=2.881e-46 cm^2 (Scheme II -32.15%+-0.48%)"
+      }
+    },
+    "M2": {
+      "2028": {
+        "name": "M2 (T8): Higgs Resonance fBE (W47-A1, x_end=4000, 62.600 GeV)",
+        "snr_cmb": 0.0,
+        "snr_dd": 0.023711,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.023711,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "sigma_SI=2.883e-50 cm^2 (f_N=0.30; <1sigma across f_N=0.28-0.32 in 2050)"
+      },
+      "2035": {
+        "name": "M2 (T8): Higgs Resonance fBE (W47-A1, x_end=4000, 62.600 GeV)",
+        "snr_cmb": 0.0,
+        "snr_dd": 0.094842,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.094842,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "sigma_SI=2.883e-50 cm^2 (f_N=0.30; <1sigma across f_N=0.28-0.32 in 2050)"
+      },
+      "2042": {
+        "name": "M2 (T8): Higgs Resonance fBE (W47-A1, x_end=4000, 62.600 GeV)",
+        "snr_cmb": 0.0,
+        "snr_dd": 0.237106,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.237106,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "sigma_SI=2.883e-50 cm^2 (f_N=0.30; <1sigma across f_N=0.28-0.32 in 2050)"
+      },
+      "2050": {
+        "name": "M2 (T8): Higgs Resonance fBE (W47-A1, x_end=4000, 62.600 GeV)",
+        "snr_cmb": 0.0,
+        "snr_dd": 0.474211,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.474211,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "sigma_SI=2.883e-50 cm^2 (f_N=0.30; <1sigma across f_N=0.28-0.32 in 2050)"
+      }
+    },
+    "M3": {
+      "2028": {
+        "name": "M3: Starobinsky + Non-Thermal FIMP",
+        "snr_cmb": 2.091857,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 2.091857,
+        "status": "DISCERNIBLE",
+        "note": "lam_HS=1e-11 (DD below fog); CMB tensor-dominated"
+      },
+      "2035": {
+        "name": "M3: Starobinsky + Non-Thermal FIMP",
+        "snr_cmb": 5.431916,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 5.431916,
+        "status": "DISCERNIBLE",
+        "note": "lam_HS=1e-11 (DD below fog); CMB tensor-dominated"
+      },
+      "2042": {
+        "name": "M3: Starobinsky + Non-Thermal FIMP",
+        "snr_cmb": 9.688168,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 9.688168,
+        "status": "DISCERNIBLE",
+        "note": "lam_HS=1e-11 (DD below fog); CMB tensor-dominated"
+      },
+      "2050": {
+        "name": "M3: Starobinsky + Non-Thermal FIMP",
+        "snr_cmb": 16.03839,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 16.03839,
+        "status": "DISCERNIBLE",
+        "note": "lam_HS=1e-11 (DD below fog); CMB tensor-dominated"
+      }
+    },
+    "M4": {
+      "2028": {
+        "name": "M4: Palatini/alpha-Attractor (r=1e-5) + FIMP",
+        "snr_cmb": 0.060021,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.060021,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Deep stealth floor (r=1e-5, lam_HS=1e-11)"
+      },
+      "2035": {
+        "name": "M4: Palatini/alpha-Attractor (r=1e-5) + FIMP",
+        "snr_cmb": 0.107423,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.107423,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Deep stealth floor (r=1e-5, lam_HS=1e-11)"
+      },
+      "2042": {
+        "name": "M4: Palatini/alpha-Attractor (r=1e-5) + FIMP",
+        "snr_cmb": 0.158801,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.158801,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Deep stealth floor (r=1e-5, lam_HS=1e-11)"
+      },
+      "2050": {
+        "name": "M4: Palatini/alpha-Attractor (r=1e-5) + FIMP",
+        "snr_cmb": 0.307907,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.307907,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Deep stealth floor (r=1e-5, lam_HS=1e-11)"
+      }
+    },
+    "M5": {
+      "2028": {
+        "name": "M5: Post-Infl PQ Axion (N_DW=1) + Seesaw",
+        "snr_cmb": 2.078483,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.6,
+        "snr_total": 2.163352,
+        "status": "DISCERNIBLE",
+        "note": "f_a in [1.1e10, 2.2e11] GeV; KSVZ haloscope rep"
+      },
+      "2035": {
+        "name": "M5: Post-Infl PQ Axion (N_DW=1) + Seesaw",
+        "snr_cmb": 5.335413,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 4.2,
+        "snr_total": 6.790186,
+        "status": "DISCERNIBLE",
+        "note": "f_a in [1.1e10, 2.2e11] GeV; KSVZ haloscope rep"
+      },
+      "2042": {
+        "name": "M5: Post-Infl PQ Axion (N_DW=1) + Seesaw",
+        "snr_cmb": 9.443856,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 7.5,
+        "snr_total": 12.059702,
+        "status": "DISCERNIBLE",
+        "note": "f_a in [1.1e10, 2.2e11] GeV; KSVZ haloscope rep"
+      },
+      "2050": {
+        "name": "M5: Post-Infl PQ Axion (N_DW=1) + Seesaw",
+        "snr_cmb": 15.36127,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 10.0,
+        "snr_total": 18.329447,
+        "status": "DISCERNIBLE",
+        "note": "f_a in [1.1e10, 2.2e11] GeV; KSVZ haloscope rep"
+      }
+    },
+    "M6": {
+      "2028": {
+        "name": "M6: EMD Surviving Boundary (W47-A3, 672-pt)",
+        "snr_cmb": 0.199695,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.199695,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "W47-A3 672-pt (T_reh<=500 GeV, m_S>=19.8-23.2 TeV, area 62.37-86.04%); f_peak~1.33e-03 Hz"
+      },
+      "2035": {
+        "name": "M6: EMD Surviving Boundary (W47-A3, 672-pt)",
+        "snr_cmb": 0.295857,
+        "snr_dd": 0.0,
+        "snr_gw": 0.04,
+        "snr_other": 0.0,
+        "snr_total": 0.298549,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "W47-A3 672-pt (T_reh<=500 GeV, m_S>=19.8-23.2 TeV, area 62.37-86.04%); f_peak~1.33e-03 Hz"
+      },
+      "2042": {
+        "name": "M6: EMD Surviving Boundary (W47-A3, 672-pt)",
+        "snr_cmb": 0.432525,
+        "snr_dd": 0.0,
+        "snr_gw": 0.4,
+        "snr_other": 0.0,
+        "snr_total": 0.589133,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "W47-A3 672-pt (T_reh<=500 GeV, m_S>=19.8-23.2 TeV, area 62.37-86.04%); f_peak~1.33e-03 Hz"
+      },
+      "2050": {
+        "name": "M6: EMD Surviving Boundary (W47-A3, 672-pt)",
+        "snr_cmb": 0.75283,
+        "snr_dd": 0.0,
+        "snr_gw": 0.8,
+        "snr_other": 0.0,
+        "snr_total": 1.098523,
+        "status": "DISCERNIBLE",
+        "note": "W47-A3 672-pt (T_reh<=500 GeV, m_S>=19.8-23.2 TeV, area 62.37-86.04%); f_peak~1.33e-03 Hz"
+      }
+    },
+    "M7": {
+      "2028": {
+        "name": "M7: EMD Marginalized* (W47-A3 672-pt)",
+        "snr_cmb": 0.18,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.18,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "W47-A3 marginalized 672-pt EMD (T_reh<=500 GeV, area 62.37-86.04%); sub-1sigma across all epochs"
+      },
+      "2035": {
+        "name": "M7: EMD Marginalized* (W47-A3 672-pt)",
+        "snr_cmb": 0.25,
+        "snr_dd": 0.0,
+        "snr_gw": 0.02,
+        "snr_other": 0.0,
+        "snr_total": 0.250799,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "W47-A3 marginalized 672-pt EMD (T_reh<=500 GeV, area 62.37-86.04%); sub-1sigma across all epochs"
+      },
+      "2042": {
+        "name": "M7: EMD Marginalized* (W47-A3 672-pt)",
+        "snr_cmb": 0.31,
+        "snr_dd": 0.0,
+        "snr_gw": 0.2,
+        "snr_other": 0.0,
+        "snr_total": 0.368917,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "W47-A3 marginalized 672-pt EMD (T_reh<=500 GeV, area 62.37-86.04%); sub-1sigma across all epochs"
+      },
+      "2050": {
+        "name": "M7: EMD Marginalized* (W47-A3 672-pt)",
+        "snr_cmb": 0.376,
+        "snr_dd": 0.0,
+        "snr_gw": 0.4,
+        "snr_other": 0.0,
+        "snr_total": 0.548977,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "W47-A3 marginalized 672-pt EMD (T_reh<=500 GeV, area 62.37-86.04%); sub-1sigma across all epochs"
+      }
+    },
+    "M8_R3": {
+      "2028": {
+        "name": "M8_R3: R+a2 R^2+a3 R^3 (W47-A2, y_crit=+12500.0)",
+        "snr_cmb": 3.85103,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 3.85103,
+        "status": "DISCERNIBLE",
+        "note": "n_s=0.97423, r=0.00539, alpha_s=-0.000940, y_crit=+12500.0 vs Starobinsky"
+      },
+      "2035": {
+        "name": "M8_R3: R+a2 R^2+a3 R^3 (W47-A2, y_crit=+12500.0)",
+        "snr_cmb": 6.077401,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 6.077401,
+        "status": "DISCERNIBLE",
+        "note": "n_s=0.97423, r=0.00539, alpha_s=-0.000940, y_crit=+12500.0 vs Starobinsky"
+      },
+      "2042": {
+        "name": "M8_R3: R+a2 R^2+a3 R^3 (W47-A2, y_crit=+12500.0)",
+        "snr_cmb": 9.476764,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 9.476764,
+        "status": "DISCERNIBLE",
+        "note": "n_s=0.97423, r=0.00539, alpha_s=-0.000940, y_crit=+12500.0 vs Starobinsky"
+      },
+      "2050": {
+        "name": "M8_R3: R+a2 R^2+a3 R^3 (W47-A2, y_crit=+12500.0)",
+        "snr_cmb": 16.178219,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 16.178219,
+        "status": "DISCERNIBLE",
+        "note": "n_s=0.97423, r=0.00539, alpha_s=-0.000940, y_crit=+12500.0 vs Starobinsky"
+      }
+    },
+    "M9": {
+      "2028": {
+        "name": "M9: 4D EGB P1/P2 (retired)",
+        "snr_cmb": 0.21,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.21,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Retired in v14.5 (fine-tuned / EFT regularization caveat)"
+      },
+      "2035": {
+        "name": "M9: 4D EGB P1/P2 (retired)",
+        "snr_cmb": 0.45,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.45,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Retired in v14.5 (fine-tuned / EFT regularization caveat)"
+      },
+      "2042": {
+        "name": "M9: 4D EGB P1/P2 (retired)",
+        "snr_cmb": 0.78,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.78,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Retired in v14.5 (fine-tuned / EFT regularization caveat)"
+      },
+      "2050": {
+        "name": "M9: 4D EGB P1/P2 (retired)",
+        "snr_cmb": 0.94,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.94,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Retired in v14.5 (fine-tuned / EFT regularization caveat)"
+      }
+    },
+    "M7_fixed": {
+      "2028": {
+        "name": "M7_fixed: EMD Unmarginalized Ref*",
+        "snr_cmb": 3.8,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 3.8,
+        "status": "DISCERNIBLE",
+        "note": "Fixed-nuisance upper-bound reference only (collapses -98.6% when marginalized)"
+      },
+      "2035": {
+        "name": "M7_fixed: EMD Unmarginalized Ref*",
+        "snr_cmb": 9.2,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 9.2,
+        "status": "DISCERNIBLE",
+        "note": "Fixed-nuisance upper-bound reference only (collapses -98.6% when marginalized)"
+      },
+      "2042": {
+        "name": "M7_fixed: EMD Unmarginalized Ref*",
+        "snr_cmb": 17.5,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 17.5,
+        "status": "DISCERNIBLE",
+        "note": "Fixed-nuisance upper-bound reference only (collapses -98.6% when marginalized)"
+      },
+      "2050": {
+        "name": "M7_fixed: EMD Unmarginalized Ref*",
+        "snr_cmb": 26.86,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 26.86,
+        "status": "DISCERNIBLE",
+        "note": "Fixed-nuisance upper-bound reference only (collapses -98.6% when marginalized)"
+      }
+    }
+  },
+  "matrix_v8_rho0": {
+    "M1": {
+      "2028": {
+        "name": "M1 (T7): Starobinsky + Thermal Singlet (W48-A3 canonical, 20 TeV)",
+        "snr_cmb": 2.091857,
+        "snr_dd": 52.66487,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 52.706399,
+        "status": "DISCERNIBLE",
+        "note": "sigma_SI=2.561e-46 cm^2 (W48-A3 -39.68%+-0.47% at 20 TeV)"
+      },
+      "2035": {
+        "name": "M1 (T7): Starobinsky + Thermal Singlet (W48-A3 canonical, 20 TeV)",
+        "snr_cmb": 5.431916,
+        "snr_dd": 210.659482,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 210.729502,
+        "status": "DISCERNIBLE",
+        "note": "sigma_SI=2.561e-46 cm^2 (W48-A3 -39.68%+-0.47% at 20 TeV)"
+      },
+      "2042": {
+        "name": "M1 (T7): Starobinsky + Thermal Singlet (W48-A3 canonical, 20 TeV)",
+        "snr_cmb": 9.688168,
+        "snr_dd": 526.648705,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 526.737809,
+        "status": "DISCERNIBLE",
+        "note": "sigma_SI=2.561e-46 cm^2 (W48-A3 -39.68%+-0.47% at 20 TeV)"
+      },
+      "2050": {
+        "name": "M1 (T7): Starobinsky + Thermal Singlet (W48-A3 canonical, 20 TeV)",
+        "snr_cmb": 16.03839,
+        "snr_dd": 1053.29741,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 1053.41951,
+        "status": "DISCERNIBLE",
+        "note": "sigma_SI=2.561e-46 cm^2 (W48-A3 -39.68%+-0.47% at 20 TeV)"
+      }
+    },
+    "M2": {
+      "2028": {
+        "name": "M2 (T8): Higgs Resonance fBE (W48-A1 x_end=15000 + W48-A7 Collider)",
+        "snr_cmb": 0.0,
+        "snr_dd": 0.020404,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.020404,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "sigma_SI=2.481e-50 cm^2 (f_N=0.30); DD only (pre-FCC)"
+      },
+      "2035": {
+        "name": "M2 (T8): Higgs Resonance fBE (W48-A1 x_end=15000 + W48-A7 Collider)",
+        "snr_cmb": 0.0,
+        "snr_dd": 0.081618,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.081618,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "sigma_SI=2.481e-50 cm^2 (f_N=0.30); DD only (pre-FCC)"
+      },
+      "2042": {
+        "name": "M2 (T8): Higgs Resonance fBE (W48-A1 x_end=15000 + W48-A7 Collider)",
+        "snr_cmb": 0.0,
+        "snr_dd": 0.204044,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.204044,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "sigma_SI=2.481e-50 cm^2 (f_N=0.30); DD only (pre-FCC)"
+      },
+      "2050": {
+        "name": "M2 (T8): Higgs Resonance fBE (W48-A1 x_end=15000 + W48-A7 Collider)",
+        "snr_cmb": 0.0,
+        "snr_dd": 0.408088,
+        "snr_gw": 0.0,
+        "snr_other": 0.04005,
+        "snr_total": 0.410049,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "sigma_SI=2.481e-50 cm^2 (f_N=0.30); FCC-ee BR(h->SS)<0.002s, FCC-hh dkl<0.04s UB incl."
+      }
+    },
+    "M3": {
+      "2028": {
+        "name": "M3: Starobinsky + Non-Thermal FIMP",
+        "snr_cmb": 2.091857,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 2.091857,
+        "status": "DISCERNIBLE",
+        "note": "lam_HS=1e-11 (DD below fog); CMB tensor-dominated"
+      },
+      "2035": {
+        "name": "M3: Starobinsky + Non-Thermal FIMP",
+        "snr_cmb": 5.431916,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 5.431916,
+        "status": "DISCERNIBLE",
+        "note": "lam_HS=1e-11 (DD below fog); CMB tensor-dominated"
+      },
+      "2042": {
+        "name": "M3: Starobinsky + Non-Thermal FIMP",
+        "snr_cmb": 9.688168,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 9.688168,
+        "status": "DISCERNIBLE",
+        "note": "lam_HS=1e-11 (DD below fog); CMB tensor-dominated"
+      },
+      "2050": {
+        "name": "M3: Starobinsky + Non-Thermal FIMP",
+        "snr_cmb": 16.03839,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 16.03839,
+        "status": "DISCERNIBLE",
+        "note": "lam_HS=1e-11 (DD below fog); CMB tensor-dominated"
+      }
+    },
+    "M4": {
+      "2028": {
+        "name": "M4: Palatini/alpha-Attractor (r=1e-5) + FIMP",
+        "snr_cmb": 0.060021,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.060021,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Deep stealth floor (r=1e-5, lam_HS=1e-11)"
+      },
+      "2035": {
+        "name": "M4: Palatini/alpha-Attractor (r=1e-5) + FIMP",
+        "snr_cmb": 0.107423,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.107423,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Deep stealth floor (r=1e-5, lam_HS=1e-11)"
+      },
+      "2042": {
+        "name": "M4: Palatini/alpha-Attractor (r=1e-5) + FIMP",
+        "snr_cmb": 0.158801,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.158801,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Deep stealth floor (r=1e-5, lam_HS=1e-11)"
+      },
+      "2050": {
+        "name": "M4: Palatini/alpha-Attractor (r=1e-5) + FIMP",
+        "snr_cmb": 0.307907,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.307907,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Deep stealth floor (r=1e-5, lam_HS=1e-11)"
+      }
+    },
+    "M5": {
+      "2028": {
+        "name": "M5: Post-Infl PQ Axion (N_DW=1) + Seesaw",
+        "snr_cmb": 2.078483,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.6,
+        "snr_total": 2.163352,
+        "status": "DISCERNIBLE",
+        "note": "f_a in [1.1e10, 2.2e11] GeV; KSVZ haloscope rep"
+      },
+      "2035": {
+        "name": "M5: Post-Infl PQ Axion (N_DW=1) + Seesaw",
+        "snr_cmb": 5.335413,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 4.2,
+        "snr_total": 6.790186,
+        "status": "DISCERNIBLE",
+        "note": "f_a in [1.1e10, 2.2e11] GeV; KSVZ haloscope rep"
+      },
+      "2042": {
+        "name": "M5: Post-Infl PQ Axion (N_DW=1) + Seesaw",
+        "snr_cmb": 9.443856,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 7.5,
+        "snr_total": 12.059702,
+        "status": "DISCERNIBLE",
+        "note": "f_a in [1.1e10, 2.2e11] GeV; KSVZ haloscope rep"
+      },
+      "2050": {
+        "name": "M5: Post-Infl PQ Axion (N_DW=1) + Seesaw",
+        "snr_cmb": 15.36127,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 10.0,
+        "snr_total": 18.329447,
+        "status": "DISCERNIBLE",
+        "note": "f_a in [1.1e10, 2.2e11] GeV; KSVZ haloscope rep"
+      }
+    },
+    "M6": {
+      "2028": {
+        "name": "M6: EMD Surviving Boundary (W48-A2, T_reh<=956-1025 GeV)",
+        "snr_cmb": 0.199695,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.199695,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "W48-A2 closure ceiling T_reh^abs-max=956-1025 GeV (m_S=35 TeV); f_peak~2.54e-03-2.73e-03 Hz"
+      },
+      "2035": {
+        "name": "M6: EMD Surviving Boundary (W48-A2, T_reh<=956-1025 GeV)",
+        "snr_cmb": 0.295857,
+        "snr_dd": 0.0,
+        "snr_gw": 0.04,
+        "snr_other": 0.0,
+        "snr_total": 0.298549,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "W48-A2 closure ceiling T_reh^abs-max=956-1025 GeV (m_S=35 TeV); f_peak~2.54e-03-2.73e-03 Hz"
+      },
+      "2042": {
+        "name": "M6: EMD Surviving Boundary (W48-A2, T_reh<=956-1025 GeV)",
+        "snr_cmb": 0.432525,
+        "snr_dd": 0.0,
+        "snr_gw": 0.4,
+        "snr_other": 0.0,
+        "snr_total": 0.589133,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "W48-A2 closure ceiling T_reh^abs-max=956-1025 GeV (m_S=35 TeV); f_peak~2.54e-03-2.73e-03 Hz"
+      },
+      "2050": {
+        "name": "M6: EMD Surviving Boundary (W48-A2, T_reh<=956-1025 GeV)",
+        "snr_cmb": 0.75283,
+        "snr_dd": 0.0,
+        "snr_gw": 0.8,
+        "snr_other": 0.0,
+        "snr_total": 1.098523,
+        "status": "DISCERNIBLE",
+        "note": "W48-A2 closure ceiling T_reh^abs-max=956-1025 GeV (m_S=35 TeV); f_peak~2.54e-03-2.73e-03 Hz"
+      }
+    },
+    "M7": {
+      "2028": {
+        "name": "M7: EMD Marginalized* (W48-A2, T_reh<=956-1025 GeV)",
+        "snr_cmb": 0.18,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.18,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "W48-A2 marginalized EMD (T_reh^abs-max=956-1025 GeV, m_S=35 TeV); sub-1sigma across all epochs"
+      },
+      "2035": {
+        "name": "M7: EMD Marginalized* (W48-A2, T_reh<=956-1025 GeV)",
+        "snr_cmb": 0.25,
+        "snr_dd": 0.0,
+        "snr_gw": 0.02,
+        "snr_other": 0.0,
+        "snr_total": 0.250799,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "W48-A2 marginalized EMD (T_reh^abs-max=956-1025 GeV, m_S=35 TeV); sub-1sigma across all epochs"
+      },
+      "2042": {
+        "name": "M7: EMD Marginalized* (W48-A2, T_reh<=956-1025 GeV)",
+        "snr_cmb": 0.31,
+        "snr_dd": 0.0,
+        "snr_gw": 0.2,
+        "snr_other": 0.0,
+        "snr_total": 0.368917,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "W48-A2 marginalized EMD (T_reh^abs-max=956-1025 GeV, m_S=35 TeV); sub-1sigma across all epochs"
+      },
+      "2050": {
+        "name": "M7: EMD Marginalized* (W48-A2, T_reh<=956-1025 GeV)",
+        "snr_cmb": 0.376,
+        "snr_dd": 0.0,
+        "snr_gw": 0.4,
+        "snr_other": 0.0,
+        "snr_total": 0.548977,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "W48-A2 marginalized EMD (T_reh^abs-max=956-1025 GeV, m_S=35 TeV); sub-1sigma across all epochs"
+      }
+    },
+    "M8_R3": {
+      "2028": {
+        "name": "M8_R3: R+a2 R^2+a3 R^3 (W48-A4, r=0.00539 vs stiff 0.00192)",
+        "snr_cmb": 3.85103,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 3.85103,
+        "status": "DISCERNIBLE",
+        "note": "n_s=0.97423, r=0.00539, alpha_s=-0.000940; non-deg vs stiff-reh Starobinsky (r=0.00192)"
+      },
+      "2035": {
+        "name": "M8_R3: R+a2 R^2+a3 R^3 (W48-A4, r=0.00539 vs stiff 0.00192)",
+        "snr_cmb": 6.077401,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 6.077401,
+        "status": "DISCERNIBLE",
+        "note": "n_s=0.97423, r=0.00539, alpha_s=-0.000940; non-deg vs stiff-reh Starobinsky (r=0.00192)"
+      },
+      "2042": {
+        "name": "M8_R3: R+a2 R^2+a3 R^3 (W48-A4, r=0.00539 vs stiff 0.00192)",
+        "snr_cmb": 9.476764,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 9.476764,
+        "status": "DISCERNIBLE",
+        "note": "n_s=0.97423, r=0.00539, alpha_s=-0.000940; non-deg vs stiff-reh Starobinsky (r=0.00192)"
+      },
+      "2050": {
+        "name": "M8_R3: R+a2 R^2+a3 R^3 (W48-A4, r=0.00539 vs stiff 0.00192)",
+        "snr_cmb": 16.178219,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 16.178219,
+        "status": "DISCERNIBLE",
+        "note": "n_s=0.97423, r=0.00539, alpha_s=-0.000940; non-deg vs stiff-reh Starobinsky (r=0.00192)"
+      }
+    },
+    "M9": {
+      "2028": {
+        "name": "M9: 4D EGB P1/P2 (retired)",
+        "snr_cmb": 0.21,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.21,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Retired in v14.5 (fine-tuned / EFT regularization caveat)"
+      },
+      "2035": {
+        "name": "M9: 4D EGB P1/P2 (retired)",
+        "snr_cmb": 0.45,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.45,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Retired in v14.5 (fine-tuned / EFT regularization caveat)"
+      },
+      "2042": {
+        "name": "M9: 4D EGB P1/P2 (retired)",
+        "snr_cmb": 0.78,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.78,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Retired in v14.5 (fine-tuned / EFT regularization caveat)"
+      },
+      "2050": {
+        "name": "M9: 4D EGB P1/P2 (retired)",
+        "snr_cmb": 0.94,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 0.94,
+        "status": "EMPIRICALLY_INDISTINGUISHABLE",
+        "note": "Retired in v14.5 (fine-tuned / EFT regularization caveat)"
+      }
+    },
+    "M7_fixed": {
+      "2028": {
+        "name": "M7_fixed: EMD Unmarginalized Ref*",
+        "snr_cmb": 3.8,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 3.8,
+        "status": "DISCERNIBLE",
+        "note": "Fixed-nuisance upper-bound reference only (collapses -98.6% when marginalized)"
+      },
+      "2035": {
+        "name": "M7_fixed: EMD Unmarginalized Ref*",
+        "snr_cmb": 9.2,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 9.2,
+        "status": "DISCERNIBLE",
+        "note": "Fixed-nuisance upper-bound reference only (collapses -98.6% when marginalized)"
+      },
+      "2042": {
+        "name": "M7_fixed: EMD Unmarginalized Ref*",
+        "snr_cmb": 17.5,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 17.5,
+        "status": "DISCERNIBLE",
+        "note": "Fixed-nuisance upper-bound reference only (collapses -98.6% when marginalized)"
+      },
+      "2050": {
+        "name": "M7_fixed: EMD Unmarginalized Ref*",
+        "snr_cmb": 26.86,
+        "snr_dd": 0.0,
+        "snr_gw": 0.0,
+        "snr_other": 0.0,
+        "snr_total": 26.86,
+        "status": "DISCERNIBLE",
+        "note": "Fixed-nuisance upper-bound reference only (collapses -98.6% when marginalized)"
+      }
+    }
+  },
+  "diff_v7_vs_v8": [
+    {
+      "model": "M1",
+      "epoch": 2028,
+      "snr_v7": 59.276171,
+      "snr_v8": 52.706399,
+      "delta_snr": -6.569772,
+      "delta_pct": -11.0833,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M1",
+      "epoch": 2035,
+      "snr_v7": 237.019245,
+      "snr_v8": 210.729502,
+      "delta_snr": -26.289743,
+      "delta_pct": -11.0918,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M1",
+      "epoch": 2042,
+      "snr_v7": 592.4717,
+      "snr_v8": 526.737809,
+      "delta_snr": -65.733891,
+      "delta_pct": -11.0949,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M1",
+      "epoch": 2050,
+      "snr_v7": 1184.893518,
+      "snr_v8": 1053.41951,
+      "delta_snr": -131.474008,
+      "delta_pct": -11.0959,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M2",
+      "epoch": 2028,
+      "snr_v7": 0.023711,
+      "snr_v8": 0.020404,
+      "delta_snr": -0.003307,
+      "delta_pct": -13.9471,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M2",
+      "epoch": 2035,
+      "snr_v7": 0.094842,
+      "snr_v8": 0.081618,
+      "delta_snr": -0.013224,
+      "delta_pct": -13.9432,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M2",
+      "epoch": 2042,
+      "snr_v7": 0.237106,
+      "snr_v8": 0.204044,
+      "delta_snr": -0.033062,
+      "delta_pct": -13.944,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M2",
+      "epoch": 2050,
+      "snr_v7": 0.474211,
+      "snr_v8": 0.410049,
+      "delta_snr": -0.064162,
+      "delta_pct": -13.5303,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M3",
+      "epoch": 2028,
+      "snr_v7": 2.091857,
+      "snr_v8": 2.091857,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M3",
+      "epoch": 2035,
+      "snr_v7": 5.431916,
+      "snr_v8": 5.431916,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M3",
+      "epoch": 2042,
+      "snr_v7": 9.688168,
+      "snr_v8": 9.688168,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M3",
+      "epoch": 2050,
+      "snr_v7": 16.03839,
+      "snr_v8": 16.03839,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M4",
+      "epoch": 2028,
+      "snr_v7": 0.060021,
+      "snr_v8": 0.060021,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M4",
+      "epoch": 2035,
+      "snr_v7": 0.107423,
+      "snr_v8": 0.107423,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M4",
+      "epoch": 2042,
+      "snr_v7": 0.158801,
+      "snr_v8": 0.158801,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M4",
+      "epoch": 2050,
+      "snr_v7": 0.307907,
+      "snr_v8": 0.307907,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M5",
+      "epoch": 2028,
+      "snr_v7": 2.163352,
+      "snr_v8": 2.163352,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M5",
+      "epoch": 2035,
+      "snr_v7": 6.790186,
+      "snr_v8": 6.790186,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M5",
+      "epoch": 2042,
+      "snr_v7": 12.059702,
+      "snr_v8": 12.059702,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M5",
+      "epoch": 2050,
+      "snr_v7": 18.329447,
+      "snr_v8": 18.329447,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M6",
+      "epoch": 2028,
+      "snr_v7": 0.199695,
+      "snr_v8": 0.199695,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M6",
+      "epoch": 2035,
+      "snr_v7": 0.298549,
+      "snr_v8": 0.298549,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M6",
+      "epoch": 2042,
+      "snr_v7": 0.589133,
+      "snr_v8": 0.589133,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M6",
+      "epoch": 2050,
+      "snr_v7": 1.098523,
+      "snr_v8": 1.098523,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M7",
+      "epoch": 2028,
+      "snr_v7": 0.18,
+      "snr_v8": 0.18,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M7",
+      "epoch": 2035,
+      "snr_v7": 0.250799,
+      "snr_v8": 0.250799,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M7",
+      "epoch": 2042,
+      "snr_v7": 0.368917,
+      "snr_v8": 0.368917,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M7",
+      "epoch": 2050,
+      "snr_v7": 0.548977,
+      "snr_v8": 0.548977,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M8_R3",
+      "epoch": 2028,
+      "snr_v7": 3.85103,
+      "snr_v8": 3.85103,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M8_R3",
+      "epoch": 2035,
+      "snr_v7": 6.077401,
+      "snr_v8": 6.077401,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M8_R3",
+      "epoch": 2042,
+      "snr_v7": 9.476764,
+      "snr_v8": 9.476764,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M8_R3",
+      "epoch": 2050,
+      "snr_v7": 16.178219,
+      "snr_v8": 16.178219,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M9",
+      "epoch": 2028,
+      "snr_v7": 0.21,
+      "snr_v8": 0.21,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M9",
+      "epoch": 2035,
+      "snr_v7": 0.45,
+      "snr_v8": 0.45,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M9",
+      "epoch": 2042,
+      "snr_v7": 0.78,
+      "snr_v8": 0.78,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M9",
+      "epoch": 2050,
+      "snr_v7": 0.94,
+      "snr_v8": 0.94,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_v8": "EMPIRICALLY_INDISTINGUISHABLE",
+      "status_changed": false
+    },
+    {
+      "model": "M7_fixed",
+      "epoch": 2028,
+      "snr_v7": 3.8,
+      "snr_v8": 3.8,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M7_fixed",
+      "epoch": 2035,
+      "snr_v7": 9.2,
+      "snr_v8": 9.2,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M7_fixed",
+      "epoch": 2042,
+      "snr_v7": 17.5,
+      "snr_v8": 17.5,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    },
+    {
+      "model": "M7_fixed",
+      "epoch": 2050,
+      "snr_v7": 26.86,
+      "snr_v8": 26.86,
+      "delta_snr": 0.0,
+      "delta_pct": 0.0,
+      "status_v7": "DISCERNIBLE",
+      "status_v8": "DISCERNIBLE",
+      "status_changed": false
+    }
+  ]
+}

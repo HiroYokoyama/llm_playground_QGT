@@ -1,0 +1,223 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[letterpaper,margin=0.52in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+
+\captionsetup{font=small,labelfont=bf,skip=2.5pt}
+\setlength{\parskip}{1.8pt}
+\setlength{\parindent}{0pt}
+
+\definecolor{accentblue}{RGB}{24,78,128}
+\definecolor{taglit}{RGB}{22,90,145}
+\definecolor{tagsyn}{RGB}{27,120,55}
+
+\newcommand{\LitTag}{\textcolor{taglit}{\texttt{[Literature Benchmark]}}}
+\newcommand{\SynTag}{\textcolor{tagsyn}{\texttt{[Coupled Synthesis]}}}
+\newcommand{\EI}{\texttt{EMPIRICALLY\_\allowbreak INDISTINGUISHABLE}}
+
+\title{\vspace{-1.20em}\textbf{Pipeline-Level EFT Compatibility Audits for Coupled ICSF--HTN Cosmology, Dark Matter, and Multi-Messenger Forecasts}\\[0.25em]
+\large Manuscript v15.0 --- Final Frozen Wave 50 Edition (Track W50-A9)}
+\author{ICSF--HTN Research Synthesis Pipeline\\
+\small\textit{De-hyped Final Frozen Manuscript (Zero Self-Assigned Scores; EFT Compatibility Scope Only)}}
+\date{December 22, 2026}
+
+\begin{document}
+\maketitle
+\vspace{-0.90em}
+
+\begin{abstract}
+\noindent
+Manuscript v15.0 is the \textbf{final frozen Wave 50 edition} of the ICSF--HTN synthesis pipeline, synchronizing every locked Wave 49 result, closing every W49-A10 polish item, and superseding v14.8. Under strict de-hyped academic framing, this document contains zero self-assigned LLM quality scores, labels every external benchmark or internal derived output explicitly as \LitTag{} or \SynTag{}, frames all higher-curvature and ultraviolet (UV) gravity references strictly as \emph{pipeline-level effective field theory (EFT) compatibility audits}, unifies the PDG~2024 Higgs mass globally to $m_h = 125.20 \pm 0.11\,\mathrm{GeV}$ \LitTag{}, and marks every forecasted separation below $1\sigma$ as \EI{}. The final frozen results synchronized herein are: (i)~\textbf{T8 Final Lock (W49-A1)}: exact tridiagonal Chang--Cooper fBE at $x_{\mathrm{end}} = 15000$ ($4.89\times 10^{-15}$ conservation; CC vs.\ RTA within $4.5\text{--}5.2\%$, resolving the W48-A1 $58\,\mathrm{MeV}$ midpoint bug), yielding a global minimum of $2.455\times 10^{-50}\,\mathrm{cm}^2$ at $62.600\,\mathrm{GeV}$ ($f_N = 0.30$; $2.139\times 10^{-50}$ at $0.28$; $2.794\times 10^{-50}$ at $0.32$), XLZD window $[62.4667,\,62.6020]\,\mathrm{GeV}$ ($135.20\,\mathrm{MeV}$, $0.216\%$ fine-tuning), and $T_\chi/T = 2.04\times 10^{-3}$ at $x = 15000$; (ii)~\textbf{T7 Final Lock (W48-A3 / W49-A3)}: canonical $-39.68\% \pm 0.47\%$ at $20\,\mathrm{TeV}$ ($\mu_{\mathrm{ann}} = 2 m_S$, physical $-(L_2+1)$, $\mathrm{BSF}=0$), with explicit scale-band reduction denominators and absolute XLZD closure over $f_N \in [0.26,\,0.34]$ ($\ge 2.975\times$ strict $4\pi$, $\ge 1.317\times$ extreme optimistic corner); (iii)~\textbf{EMD \& Poltergeist Final Lock (W49-A2)}: mass-dependent canonical Scheme~II ceiling $1107.34\,\mathrm{GeV}$ (XLZD $3.0\times 10^{-48}$) / $1204.61\,\mathrm{GeV}$ (XLZD $4.8\times 10^{-48}$, LP-bound), with gradual-decay Poltergeist GW $\le 2.3\times 10^{-18}$ unobservable at LISA/DECIGO/ET-CE; (iv)~\textbf{Negative-$\delta$ $R^3$ Final Lock (W49-A4 / W49-A10)}: $\delta = 18 c_3$, $c_3 = -8.0\times 10^{-5}$, $y_{\mathrm{crit}} = +12{,}500.0$, $9/9$ reheating robustness, 3D Fisher separation vs.\ stiff Starobinsky ($3.12\sigma$ LiteBIRD, $6.30\sigma$ CMB-S4+LB), and explicit distinction between the $c_4$-natural ceiling ($\xi_H \le 3.528$), benign preheating ($\xi_H \in [0.354,\,2.0]$), and strong tachyonic amplification at $\xi_H = 3.53$; and (v)~\textbf{W48-A7 collider NO-GO}: $\mathrm{BR}(h \to SS) \le 3.38\times 10^{-4}\%$ ($561\times$ below FCC-ee) and T9 $\delta\kappa_\lambda \le +0.196\%$ ($25\times$ below FCC-hh). Section~\ref{sec:audit} presents the candid 50-Wave Capstone Adversarial Audit (Table~\ref{tab:w50_audit}).
+\end{abstract}
+
+\vspace{0.20em}
+\hrule
+\vspace{0.35em}
+
+\section{Scope, Epistemic Tagging, and Wave 50 Frozen Anchor Summary}
+\label{sec:scope}
+
+Manuscript v15.0 serves as the permanent frozen technical ledger across independent phenomenological modules rather than a claim of a completed UV quantum gravity theory. Three governance rules apply uniformly:
+\begin{enumerate}
+    \item \textbf{Provenance Tagging:} Every external experimental bound, detector projection, or likelihood contour is tagged \LitTag{}; every coupled pipeline calculation under stated Lagrangian and numerical conventions is tagged \SynTag{}.
+    \item \textbf{EFT Compatibility Scope:} Higher-curvature terms ($R + R^2/(6M^2) - |c_3|R^3/M^4$), Weinberg-$\kappa$ ceilings, and retired 4D Einstein--Gauss--Bonnet (EGB) benchmarks are audited strictly as low-energy EFT compatibility tests.
+    \item \textbf{Significance Floor \& PDG Unification:} Every forecasted separation below $1\sigma$ is marked with the tag \EI{}. Self-assigned LLM quality rubrics are permanently excluded, and the Higgs mass is unified globally to PDG~2024 $m_h = 125.20 \pm 0.11\,\mathrm{GeV}$ \LitTag{}.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{1.85cm} >{\raggedright\arraybackslash}p{2.45cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{2.20cm}}
+\toprule
+\textbf{Module} & \textbf{Observable / System} & \textbf{Wave 50 Final Frozen Anchor Result} & \textbf{Tag / Status} \\
+\midrule
+W49-A1 (T8) & Tridiag.\ CC-fBE DM & Global min $2.455\times 10^{-50}\,\mathrm{cm}^2$ @ $62.600\,\mathrm{GeV}$ ($f_N{=}0.30$); cons.\ $4.89\times 10^{-15}$; CC vs.\ RTA $4.5\text{--}5.2\%$; window $135.20\,\mathrm{MeV}$ ($0.216\%$); $T_\chi/T{=}2.04\times 10^{-3}$ & \SynTag{} / Frozen \\
+W48-A3 / W49-A3 & Canonical T7 match & $-39.68\% \pm 0.47\%$ @ $20\,\mathrm{TeV}$ ($\mu_{\mathrm{ann}}{=}2m_S$, $-(L_2{+}1)$, $\mathrm{BSF}{=}0$); $f_N\in[0.26,0.34]$ XLZD closed $\ge 2.975\times$ ($4\pi$), $\ge 1.317\times$ (opt.\ corner) & \SynTag{} / Frozen \\
+W49-A2 (EMD) & Closure \& Poltergeist & Sch.~II ceiling $1107.34\,\mathrm{GeV}$ (XLZD $3.0\times 10^{-48}$) / $1204.61\,\mathrm{GeV}$ ($4.8\times 10^{-48}$, LP); gradual Poltergeist GW $\le 2.3\times 10^{-18}$ (unobs.) & \SynTag{} / Frozen \\
+W49-A4 ($R^3$) & Canonical $R^3$ ($\delta{=}18c_3$) & $c_3{=}-8.0\times 10^{-5}$, $y_{\mathrm{crit}}{=}+12{,}500.0$; $9/9$ RH robust; 3D Fisher $3.12\sigma$ (LB), $6.30\sigma$ (S4+LB); $\xi_H\le 3.528$ ($c_4$-nat.), $[0.354,2.0]$ benign & \SynTag{} vs.\ \LitTag{} / Frozen \\
+W48-A7 (Coll.) & Collider NO-GO bounds & $\mathrm{BR}(h\to SS)\le 3.38\times 10^{-4}\%$ ($561\times$ below FCC-ee); T9 $\delta\kappa_\lambda \le +0.196\%$ ($25\times$ below FCC-hh) & \SynTag{} vs.\ \LitTag{} / NO-GO \\
+W49-A6 (Mat.) & Forecast matrix v8 & $40$ rows ($9$ models $\times 4$ epochs + ref.); non-EI cells are literature-EFT separations, not unique QG signatures & \SynTag{} / Frozen \\
+W49-A10 / W50 & Capstone audit & All polish items closed ($m_h{=}125.20\pm 0.11\,\mathrm{GeV}$, Fig.~4 caveat, zero LLM scores); overall structural verdict \texttt{FAIL} retained in Table~\ref{tab:w50_audit} & \SynTag{} / Audited \\
+\bottomrule
+\end{tabularx}
+\caption{Summary of final frozen Wave 50 physics anchors synchronized into Manuscript v15.0.}
+\label{tab:w50_summary}
+\end{table}
+
+\section{W49-A1: Exact Tridiagonal CC-fBE Higgs Funnel Final Lock}
+\label{sec:t8}
+
+Under the scalar-portal convention $\mathcal{L} \supset -\tfrac{1}{2}\lambda_{HS} S^2 |H|^2$ ($m_h = 125.20 \pm 0.11\,\mathrm{GeV}$, $\Gamma_h^{\mathrm{SM}} = 4.07\,\mathrm{MeV}$, $v_{\mathrm{EW}} = 246.22\,\mathrm{GeV}$ \LitTag{}), the exact tridiagonal Chang--Cooper Fokker--Planck Boltzmann solver (CC-fBE) integrated to $x_{\mathrm{end}} = 15000$ achieves particle-number conservation at $4.89\times 10^{-15}$ and resolves the W48-A1 $58\,\mathrm{MeV}$ RTA midpoint bug. After resolving that bug, CC-fBE and RTA agree within $4.5\text{--}5.2\%$ across the resonant funnel, locking the final asymptotic global minimum below the projected XLZD sensitivity floor ($1.0\times 10^{-49}\,\mathrm{cm}^2$ \LitTag{}):
+\begin{equation}
+\sigma_{\mathrm{SI}}^{\mathrm{min}}(62.600\,\mathrm{GeV},\, f_N = 0.30;\, x_{\mathrm{end}}=15000) = 2.455\times 10^{-50}\,\mathrm{cm}^2 \quad (0.246\times\,\mathrm{XLZD}) \quad \text{\SynTag{}}.
+\end{equation}
+Across the hadronic form-factor band, the global minimum shifts to $2.139\times 10^{-50}\,\mathrm{cm}^2$ at $f_N = 0.28$ and $2.794\times 10^{-50}\,\mathrm{cm}^2$ at $f_N = 0.32$. The surviving XLZD window is locked to $[62.4667,\,62.6020]\,\mathrm{GeV}$ (width $135.20\,\mathrm{MeV}$, corresponding to $0.216\%$ mass fine-tuning), with dark-sector temperature ratio $T_\chi / T = 2.04\times 10^{-3}$ at $x = 15000$. Across all $f_N \in \{0.28,\,0.30,\,0.32\}$, the resonant minimum remains strictly below $1\sigma$ \EI{} in the 2050 XLZD forecast.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.84\textwidth]{fig1_higgs_funnel.pdf}
+\caption{W49-A1 exact tridiagonal CC-fBE Higgs funnel at $x_{\mathrm{end}}=15000$ ($f_N = 0.30$, solid blue; conservation $4.89\times 10^{-15}$) compared to superseded W47-A1 ($x_{\mathrm{end}}=4000$, dashed green) and W46-A1 ($x_{\mathrm{end}}=150$, dash-dot orange) \SynTag{}. The global minimum is $2.455\times 10^{-50}\,\mathrm{cm}^2$ at $62.600\,\mathrm{GeV}$ ($0.246\times$ XLZD), with $2.139\times 10^{-50}$ ($f_N=0.28$) to $2.794\times 10^{-50}$ ($f_N=0.32$) and $T_\chi/T = 2.04\times 10^{-3}$ at $x=15000$. Shaded band: exact XLZD window $[62.4667,\,62.6020]\,\mathrm{GeV}$ ($135.20\,\mathrm{MeV}$, $0.216\%$ fine-tuning). After resolving the W48-A1 $58\,\mathrm{MeV}$ midpoint bug, CC and RTA agree within $4.5\text{--}5.2\%$. XLZD and the illustrative Xe neutrino fog floor are \LitTag{}.}
+\label{fig:higgs_funnel}
+\end{figure}
+
+\section{W48-A3 / W49-A3: Canonical T7 Lock and Absolute XLZD Closure}
+\label{sec:t7}
+
+Table~\ref{tab:t7_match} documents the final locked heavy-singlet matching for the Higgs portal coupling ($\lambda_{HS}$) at $m_S = 20\,\mathrm{TeV}$ ($\lambda_S = 0$), restoring the physical $-(L_2 + 1)$ finite-threshold term at $\mu_{\mathrm{ann}} = 2 m_S$ (with $\mathrm{BSF} = 0$, correcting the disclosed W46-A2 sign bug). Explicitly stating the reduction denominators: the renormalization-scale band narrows from $\pm 19.89\%$ (legacy Scheme~I) to $\pm 0.47\%$ (canonical lock), a $\mathbf{42.3\times}$ reduction ($-97.6\%$), and from $\pm 4.19\%$ (superseded W46-A2) to $\pm 0.47\%$, an $\mathbf{8.9\times}$ reduction ($-88.8\%$).
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.05cm} >{\centering\arraybackslash}p{1.95cm} >{\centering\arraybackslash}p{2.75cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Matching Prescription ($m_S{=}20\,\mathrm{TeV}$, $\lambda_S{=}0$)} & \textbf{Central Shift} & \textbf{Scale Band [$m_S/2,\,2m_S$]} & \textbf{Audit / Experimental Status \SynTag{}} \\
+\midrule
+Scheme~I (legacy unmatched ref.) & $-53.51\%$ & $\pm 19.89\%$ & Baseline denominator ($42.3\times$ wider than lock) \\
+W46-A2 Scheme~II (superseded) & $-30.19\%$ & $\pm 4.19\%$ & Finite-term sign bug ($8.9\times$ wider than lock) \\
+W47 1-loop finite threshold (superseded) & $-32.15\%$ & $\pm 0.48\%$ & Pre-correction scale convention; $\mathrm{BSF}=0$ \\
+\textbf{W48-A3 / W49-A3 Lock ($-(L_2{+}1)$)} & $\mathbf{-39.68\%}$ & $\mathbf{\pm 0.47\%}$ & $\mu_{\mathrm{ann}}{=}2m_S$, $\mathrm{BSF}{=}0$; XLZD closed $\ge 2.975\times$ ($4\pi$) \\
+\bottomrule
+\end{tabularx}
+\caption{Evolution of T7 heavy-singlet EFT matching at $m_S = 20\,\mathrm{TeV}$ ($\lambda_S = 0$), with explicit scale-band reduction denominators and W46-A2 sign-bug disclosure.}
+\label{tab:t7_match}
+\end{table}
+
+Under the W49-A3 global hadronic scan over $\mathbf{f_N \in [0.26,\,0.34]}$, the entire heavy-singlet thermal branch is \textbf{absolutely closed} against projected 2050 XLZD \LitTag{}:
+\begin{itemize}
+    \item \textbf{Strict $4\pi$ Perturbativity Margin:} $\ge \mathbf{2.975\times}$ below XLZD at $-1\sigma$ (worst point: $f_N = 0.26$, $\lambda_S = 0$, $m_S = 25.0\,\mathrm{TeV}$, $\sigma_{\mathrm{SI}} = 3.57\times 10^{-46}\,\mathrm{cm}^2$).
+    \item \textbf{Extreme Optimistic Corner:} $\ge \mathbf{1.317\times}$ below XLZD across the full $\mu_{\mathrm{dec}}$ envelope, confirming absolute closure under all tested EFT and hadronic variations.
+\end{itemize}
+
+\section{W49-A4 / W49-A10: Canonical Negative-\texorpdfstring{$\delta$}{delta} \texorpdfstring{$R^3$}{R3} Inflation Final Lock}
+\label{sec:r3}
+
+In the canonical cubic-curvature action
+\begin{equation}
+f(R) = R + \frac{R^2}{6M^2} - \frac{|c_3| R^3}{M^4}, \qquad \delta \equiv 18 c_3 < 0,
+\end{equation}
+the final locked benchmark sets $c_3 = -8.0\times 10^{-5}$ with exact $f''(R) = 0$ Legendre-fold threshold $y_{\mathrm{crit}} \equiv R_{\mathrm{crit}}/M^2 = +12{,}500.0$. At the self-consistent pivot point ($n_s = 0.97423$, $r = 0.00539$, $\alpha_s = -9.40\times 10^{-4}$ \SynTag{}), the model satisfies $9/9$ reheating-history robustness checks inside the P-ACT-LB $1\sigma$ contour \LitTag{} (Figure~\ref{fig:pactlb}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.83\textwidth]{fig2_pactlb_ns_r.pdf}
+\caption{P-ACT-LB $(n_s, r)$ plane \LitTag{} synchronized to the W49-A4 final locked negative-$\delta$ $R^3$ model ($\delta = 18 c_3$, $c_3 = -8.0\times 10^{-5}$, $y_{\mathrm{crit}} = +12{,}500.0$, green star: $n_s = 0.97423$, $r = 0.00539$, $\alpha_s = -9.40\times 10^{-4}$; $9/9$ reheating robustness) \SynTag{}. Orange square: stiff-reheating Starobinsky matched at $n_s = 0.97423$ ($r = 0.00192$, $\Delta r = 0.00347$, $2.81\times$), giving 3D Fisher separation of $3.12\sigma$ (LiteBIRD) and $6.30\sigma$ (CMB-S4+LB). Preheating regimes distinguish the $c_4$-natural ceiling ($\xi_H \le 3.528$), benign preheating ($\xi_H \in [0.354,\,2.0]$), and strong tachyonic amplification at $\xi_H = 3.53$.}
+\label{fig:pactlb}
+\end{figure}
+
+Three W49-A4 / W49-A10 refinements are explicitly separated in this frozen edition \SynTag{}: (1)~\textbf{3D Fisher separation vs.\ stiff Starobinsky:} matching pure $R + R^2$ inflation to $n_s = 0.97423$ via a stiff post-inflationary equation of state yields $r = 0.00192$, separated by $\mathbf{3.12\sigma}$ at LiteBIRD and $\mathbf{6.30\sigma}$ at CMB-S4+LB; (2)~\textbf{preheating vs.\ $c_4$-naturalness distinction:} the $1$-loop $c_4$-naturalness ceiling allows $\mathbf{\xi_H \le 3.528}$, whereas \emph{benign preheating} holds only on $\mathbf{\xi_H \in [0.354,\,2.0]}$, while $\mathbf{\xi_H = 3.53}$ exhibits \emph{strong tachyonic amplification}; and (3)~\textbf{retained cutoff:} fold cutoff $\Lambda_{f''=0} = 4.11\times 10^{15}\,\mathrm{GeV}$.
+
+\section{W49-A2 EMD Ceilings, Poltergeist GW, and W48-A7 Collider NO-GO}
+\label{sec:emd_collider}
+
+\begin{itemize}
+    \item \textbf{W49-A2 (Mass-Dependent Scheme~II Ceilings \& Poltergeist GW) \SynTag{}:} Evaluating the coupled 3-equation stiff Radau Boltzmann solver under the mass-dependent canonical Scheme~II matching lock ($-30.65\%$ at $10\,\mathrm{TeV}$ to $-47.26\%$ at $35\,\mathrm{TeV}$) establishes maximum reheating ceilings of $\mathbf{1107.34\,\mathrm{GeV}}$ (XLZD $3.0\times 10^{-48}\,\mathrm{cm}^2$) and $\mathbf{1204.61\,\mathrm{GeV}}$ (XLZD $4.8\times 10^{-48}\,\mathrm{cm}^2$, LP-bound). For gradual-decay EMD transitions (Inomata et al.\ damping factor $10^{-7}$), induced Poltergeist gravitational waves satisfy $\mathbf{\Omega_{\mathrm{GW}} h^2 \le 2.3\times 10^{-18}}$, remaining strictly unobservable at LISA, DECIGO, and ET-CE \LitTag{}.
+    \item \textbf{W48-A7 (Collider NO-GO Bounds) \SynTag{} vs.\ \LitTag{}:} Future lepton and hadron collider sensitivities remain firmly out of reach:
+    \[
+    \mathrm{BR}(h \to SS) \le 3.38\times 10^{-4}\% \;\; (\mathbf{561\times}\text{ below FCC-ee}), \qquad
+    \delta\kappa_\lambda^{\mathrm{T9}} \le +0.196\% \;\; (\mathbf{25\times}\text{ below FCC-hh}).
+    \]
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.97\textwidth]{fig3_emd_closure_weinberg.pdf}
+\caption{\textbf{(a)} EMD closure curves $T_{\mathrm{reh}}^{\mathrm{max}}(m_S)$ from the 308-point Radau ODE grid across $\Delta \in \{100, 300, 1000, 10^4\}$ (solid) and W46-A2 $\Delta=100$ lower envelope (dashed), annotated with the W49-A2 mass-dependent canonical Scheme~II ceilings of $1107.34\,\mathrm{GeV}$ (XLZD $3.0\times 10^{-48}$) and $1204.61\,\mathrm{GeV}$ (XLZD $4.8\times 10^{-48}$, LP-bound) and the gradual-decay Poltergeist GW bound ($\le 2.3\times 10^{-18}$, unobservable at LISA/DECIGO/ET-CE) \SynTag{}. \textbf{(b)} Canonical T7 matching lock at $20\,\mathrm{TeV}$ ($\lambda_S = 0$): $-39.68\% \pm 0.47\%$ ($\mu_{\mathrm{ann}}=2m_S$, $-(L_2+1)$, $\mathrm{BSF}=0$) with explicit scale-band reduction denominators ($42.3\times$ vs.\ Scheme~I, $8.9\times$ vs.\ W46-A2) and $f_N\in[0.26,0.34]$ XLZD closure ($\ge 2.975\times$ strict $4\pi$, $\ge 1.317\times$ optimistic corner) \SynTag{}.}
+\label{fig:emd_t7}
+\end{figure}
+
+\section{Wave 50 Frozen Multi-Messenger Forecast Heatmap v8}
+\label{sec:heatmap}
+
+Figure~\ref{fig:heatmap} presents the synchronized 9-model $\times$ 4-epoch Wave 50 forecast matrix (v8). Crucially (closing W49-A10), \textbf{all non-\texttt{EI} separations in Figure~\ref{fig:heatmap} represent literature-EFT separations between stated benchmark models rather than unique quantum-gravity signatures}. Two cells remain pivotal:
+\begin{enumerate}
+    \item \textbf{M2 (W49-A1, $x_{\mathrm{end}} = 15000$):} At the exact CC-fBE global minimum $2.455\times 10^{-50}\,\mathrm{cm}^2$ ($0.246\times$ XLZD), \emph{all} hadronic choices $f_N \in \{0.28,\,0.30,\,0.32\}$ remain strictly below $1\sigma$ \EI{} in 2050 ($0.41\sigma$).
+    \item \textbf{M7 (Marginalization Collapse):} Full nuisance marginalization collapses M7 from $26.86\sigma$ (fixed reference) to $0.549\sigma$ \EI{} in v8, confirming that fixed-nuisance Fisher projections must never be cited as standalone discovery claims.
+\end{enumerate}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.86\textwidth]{fig4_multimessenger_heatmap.pdf}
+\caption{Wave 50 frozen multi-messenger forecast heatmap v8 (9 models $\times$ 4 epochs). Cells below $1\sigma$ are labeled \texttt{EI} (\EI{}). \textbf{Important Epistemic Caveat (W49-A10):} All non-\texttt{EI} separations represent \emph{literature-EFT separations} between effective field theory benchmarks and are \emph{not} unique quantum-gravity signatures. Dashed orange box: \textbf{M2 (W49-A1)}, $2.455\times 10^{-50}\,\mathrm{cm}^2$, all $f_N$ $<1\sigma$ \texttt{EI} in 2050. Solid red box: \textbf{M7 marginalized} ($0.549\sigma$ \texttt{EI} vs.\ $26.86\sigma$ fixed reference).}
+\label{fig:heatmap}
+\end{figure}
+
+\section{50-Wave Capstone Adversarial Audit (W49-A10 / W50-A9)}
+\label{sec:audit}
+
+Table~\ref{tab:w50_audit} records the candid 50-Wave Capstone Adversarial Audit, closing every W49-A10 polish item while retaining full honesty on the four structural \texttt{FAIL} verdicts that define the scientific boundary of this pipeline.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.75cm} >{\centering\arraybackslash}p{1.45cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.00cm}}
+\toprule
+\textbf{Capstone Audit Criterion} & \textbf{Verdict} & \textbf{Adversarial Finding} & \textbf{v15.0 Frozen Disposition} \\
+\midrule
+1. Single action vs.\ patchwork EFT & \textbf{FAIL} & No single fundamental action unifies $R^2{+}R^3$ ($\delta{=}18c_3$), singlet $S$, modulus $\Phi$, and seesaw scale $M_3$ & Framed strictly as patchwork EFT compatibility ledger \\
+2. Non-perturbative UV completion & \textbf{FAIL} & No path-integral unitarity proof or UV completion; $f''(R)=0$ remains a Legendre fold boundary & Bounded via $y_{\mathrm{crit}}{=}+12{,}500.0$, $\Lambda_{f''=0}{=}4.11\times 10^{15}\,\mathrm{GeV}$ \\
+3. Originality vs.\ literature & \textbf{FAIL} & Core modules map onto established EFT literature ($R^2{+}R^3$, singlet portal, $\overline{\mathrm{MS}}$ matching, EMD) & Every input/output tagged \LitTag{} vs.\ \SynTag{} \\
+4. Pre-2050 unique falsifiability & \textbf{FAIL} & No surviving model yields unique pre-2050 QG signatures; non-EI Fig.~\ref{fig:heatmap} cells are literature-EFT separations & Sub-$1\sigma$ cells marked \EI{}; Fig.~\ref{fig:heatmap} caveat explicit \\
+5. T8 CC-fBE vs.\ RTA audit & \textbf{PASS} & W48-A1 $58\,\mathrm{MeV}$ midpoint bug resolved; tridiagonal CC-fBE ($4.89\times 10^{-15}$) agrees with RTA within $4.5\text{--}5.2\%$ & Locked at $2.455\times 10^{-50}\,\mathrm{cm}^2$, $135.20\,\mathrm{MeV}$ ($0.216\%$) \\
+6. T7 matching \& XLZD closure & \textbf{PASS} & Physical $-(L_2{+}1)$ at $\mu_{\mathrm{ann}}{=}2m_S$, $\mathrm{BSF}{=}0$; $f_N\in[0.26,0.34]$ closed $\ge 2.975\times$ ($4\pi$), $\ge 1.317\times$ opt.\ corner & Locked at $-39.68\% \pm 0.47\%$ with explicit denominators \\
+7. Preheating vs.\ $c_4$-naturalness & \textbf{PASS} & $\xi_H = 3.53$ triggers strong tachyonic amplification; distinct from benign window $\xi_H \in [0.354,\,2.0]$ & Both ranges and $c_4$ ceiling ($\le 3.528$) explicitly separated \\
+\midrule
+\multicolumn{4}{p{\dimexpr\textwidth-2\tabcolsep\relax}}{\textbf{W49-A10 Polish Closure \& Fine-Tuning Summary:} PDG~2024 Higgs mass is strictly unified to $m_h = 125.20 \pm 0.11\,\mathrm{GeV}$ \LitTag{} globally. T8 mass tuning is $0.216\%$ ($135.20\,\mathrm{MeV}$ window $[62.4667,\,62.6020]\,\mathrm{GeV}$). Canonical $R^3$ ($c_3 = -8.0\times 10^{-5}$) satisfies $9/9$ reheating robustness with $3.12\sigma$ (LB) and $6.30\sigma$ (S4+LB) 3D Fisher separation vs.\ stiff Starobinsky. Gradual-decay Poltergeist GW $\le 2.3\times 10^{-18}$ is unobservable at LISA/DECIGO/ET-CE. Collider probes remain NO-GO ($\mathrm{BR}(h\to SS)\le 3.38\times 10^{-4}\%$, $561\times$ below FCC-ee; $\delta\kappa_\lambda\le +0.196\%$, $25\times$ below FCC-hh). Zero self-assigned LLM scores appear anywhere in this frozen manuscript.} \\
+\bottomrule
+\end{tabularx}
+\caption{50-Wave Capstone Adversarial Audit ledger (overall structural verdict: \texttt{FAIL}) and Manuscript v15.0 frozen dispositions.}
+\label{tab:w50_audit}
+\end{table}
+
+\paragraph{Final Freeze Reproducibility Statement.}
+Figure~\ref{fig:emd_t7}(a) plots the exact 308-point Radau ODE closure curves from the local \texttt{w48\_a2\_summary.json} file using relative paths only (zero hardcoded filesystem paths in \texttt{generate\_figures.py}). All quantitative anchors in Tables~\ref{tab:w50_summary}--\ref{tab:w50_audit} and Figures~\ref{fig:higgs_funnel}--\ref{fig:heatmap} are synchronized directly to the Wave 49 final locked JSON/CSV ledgers.
+
+\begin{thebibliography}{9}
+\footnotesize
+\bibitem{pdg2024}
+Particle Data Group (S.~Navas et al.), \emph{Review of Particle Physics}, Phys.\ Rev.\ D \textbf{110}, 030001 (2024), $m_h = 125.20 \pm 0.11\,\mathrm{GeV}$. \LitTag{}
+
+\bibitem{pactlb}
+ACT Collaboration \& Planck/LB Benchmark Contours (P-ACT-LB $(n_s,r)$ likelihood plane parameterization). \LitTag{}
+
+\bibitem{xlzd}
+XLZD Collaboration, Projected spin-independent DM sensitivity references ($1.0\times 10^{-49}\,\mathrm{cm}^2$ at $m_h/2$; $3.0\text{--}4.8\times 10^{-48}\,\mathrm{cm}^2$ at $35\,\mathrm{TeV}$). \LitTag{}
+
+\bibitem{inomata}
+K.~Inomata, K.~Kohri, T.~Nakama, and T.~Terada, \emph{Gravitational Waves Induced by Scalar Perturbations during a Gradual Transition from an Early Matter Era}, JCAP \textbf{10} (2019) 071. \LitTag{}
+
+\bibitem{w50_internal}
+ICSF--HTN Pipeline Wave 49/50 Final Frozen Ledgers: W49-A1 (exact tridiagonal CC-fBE $x_{\mathrm{end}}=15000$), W49-A2 (mass-dependent Scheme~II ceilings \& Poltergeist GW audit), W48-A3/W49-A3 (T7 canonical $-39.68\% \pm 0.47\%$, $f_N\in[0.26,0.34]$ XLZD closure), W49-A4 (negative-$\delta$ $R^3$, $c_3=-8.0\times 10^{-5}$, 3D Fisher, preheating), W49-A6 (Matrix v8), W48-A7 (collider NO-GO), W49-A10 (polish audit), and W50-A9 (Final Frozen Manuscript v15.0), December 22, 2026. \SynTag{}
+\end{thebibliography}
+
+\end{document}

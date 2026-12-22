@@ -1,0 +1,192 @@
+{
+  "check": "Check 2: Independent T8 relativistic fBE vs Gondolo-Gelmini thermal average at m_S = 62.58 GeV",
+  "constants": {
+    "m_S_GeV": 62.58,
+    "v_EW_GeV": 246.22,
+    "m_N_GeV": 0.93892,
+    "f_N": 0.308,
+    "sigmav_target_cm3s": 2.2e-26
+  },
+  "cases": [
+    {
+      "m_h_GeV": 125.0,
+      "m_h_half_GeV": 62.5,
+      "gamma_h_GeV": 0.00407,
+      "m_S_GeV": 62.58,
+      "Delta_m_S_GeV": 0.0799999999999983,
+      "fractional_mass_tuning": 0.0012799999999999728,
+      "fractional_mass_tuning_pct": 0.12799999999999728,
+      "BG_sensitivity_mS_over_dmS": 782.2500000000166,
+      "side_of_pole": "above_pole (2m_S > m_h)",
+      "x_f_scan": [
+        {
+          "x_f": 20.0,
+          "sv_zero_v_unit_lam_GeV2": 0.0024674303712984573,
+          "sv_GG_unit_lam_GeV2": 2.6549166447597715e-05,
+          "sv_BE_unit_lam_GeV2": 2.6549166494956537e-05,
+          "BE_vs_GG_rel_diff": 1.7838157645179795e-09,
+          "n_BE_over_n_MB": 1.00000000071332,
+          "lambda_hS_GG": 0.008425371742642946,
+          "lambda_hS_BE": 0.008425371735128293,
+          "lambda_hS_zero_v": 0.0008739610220985501,
+          "sigma_SI_GG_cm2": 1.6463067195634327e-46,
+          "sigma_SI_BE_cm2": 1.6463067166267253e-46,
+          "sigma_SI_zero_v_cm2": 1.7714003860010556e-48,
+          "sigma_SI_ratio_GG_over_zero_v": 92.93814840359032
+        },
+        {
+          "x_f": 22.0,
+          "sv_zero_v_unit_lam_GeV2": 0.0024674303712984573,
+          "sv_GG_unit_lam_GeV2": 3.038001930308339e-05,
+          "sv_BE_unit_lam_GeV2": 3.038001931034414e-05,
+          "BE_vs_GG_rel_diff": 2.3899752698537604e-10,
+          "n_BE_over_n_MB": 1.0000000000977454,
+          "lambda_hS_GG": 0.00787626816486873,
+          "lambda_hS_BE": 0.007876268163927525,
+          "lambda_hS_zero_v": 0.0008739610220985501,
+          "sigma_SI_GG_cm2": 1.4387111043425854e-46,
+          "sigma_SI_BE_cm2": 1.4387111039987368e-46,
+          "sigma_SI_zero_v_cm2": 1.7714003860010556e-48,
+          "sigma_SI_ratio_GG_over_zero_v": 81.21885462554755
+        },
+        {
+          "x_f": 25.0,
+          "sv_zero_v_unit_lam_GeV2": 0.0024674303712984573,
+          "sv_GG_unit_lam_GeV2": 3.626929959894864e-05,
+          "sv_BE_unit_lam_GeV2": 3.626929959937306e-05,
+          "BE_vs_GG_rel_diff": 1.1702031680780233e-11,
+          "n_BE_over_n_MB": 1.000000000004965,
+          "lambda_hS_GG": 0.007208500492961132,
+          "lambda_hS_BE": 0.007208500492918954,
+          "lambda_hS_zero_v": 0.0008739610220985501,
+          "sigma_SI_GG_cm2": 1.2050982953846495e-46,
+          "sigma_SI_BE_cm2": 1.2050982953705475e-46,
+          "sigma_SI_zero_v_cm2": 1.7714003860010556e-48,
+          "sigma_SI_ratio_GG_over_zero_v": 68.03082492858456
+        }
+      ]
+    },
+    {
+      "m_h_GeV": 125.11,
+      "m_h_half_GeV": 62.555,
+      "gamma_h_GeV": 0.00407,
+      "m_S_GeV": 62.58,
+      "Delta_m_S_GeV": 0.02499999999999858,
+      "fractional_mass_tuning": 0.00039964830948762813,
+      "fractional_mass_tuning_pct": 0.03996483094876281,
+      "BG_sensitivity_mS_over_dmS": 2503.200000000142,
+      "side_of_pole": "above_pole (2m_S > m_h)",
+      "x_f_scan": [
+        {
+          "x_f": 20.0,
+          "sv_zero_v_unit_lam_GeV2": 0.02515934876309371,
+          "sv_GG_unit_lam_GeV2": 5.7984586771385914e-05,
+          "sv_BE_unit_lam_GeV2": 5.7984586874819737e-05,
+          "BE_vs_GG_rel_diff": 1.7838158058674508e-09,
+          "n_BE_over_n_MB": 1.00000000071332,
+          "lambda_hS_GG": 0.005701094419769689,
+          "lambda_hS_BE": 0.005701094414684838,
+          "lambda_hS_zero_v": 0.00027369371166112487,
+          "sigma_SI_GG_cm2": 7.5114024289530775e-47,
+          "sigma_SI_BE_cm2": 7.5114024155541205e-47,
+          "sigma_SI_zero_v_cm2": 1.731148011888651e-49,
+          "sigma_SI_ratio_GG_over_zero_v": 433.8971813714689
+        },
+        {
+          "x_f": 22.0,
+          "sv_zero_v_unit_lam_GeV2": 0.02515934876309371,
+          "sv_GG_unit_lam_GeV2": 6.701004005105111e-05,
+          "sv_BE_unit_lam_GeV2": 6.701004006706633e-05,
+          "BE_vs_GG_rel_diff": 2.389973892872287e-10,
+          "n_BE_over_n_MB": 1.0000000000977454,
+          "lambda_hS_GG": 0.005303280254207033,
+          "lambda_hS_BE": 0.005303280253573297,
+          "lambda_hS_zero_v": 0.00027369371166112487,
+          "sigma_SI_GG_cm2": 6.499706097543166e-47,
+          "sigma_SI_BE_cm2": 6.499706095989753e-47,
+          "sigma_SI_zero_v_cm2": 1.731148011888651e-49,
+          "sigma_SI_ratio_GG_over_zero_v": 375.4564053972545
+        },
+        {
+          "x_f": 25.0,
+          "sv_zero_v_unit_lam_GeV2": 0.02515934876309371,
+          "sv_GG_unit_lam_GeV2": 8.111473074541628e-05,
+          "sv_BE_unit_lam_GeV2": 8.111473074636549e-05,
+          "BE_vs_GG_rel_diff": 1.1702010729260071e-11,
+          "n_BE_over_n_MB": 1.000000000004965,
+          "lambda_hS_GG": 0.004820195484130088,
+          "lambda_hS_BE": 0.004820195484101885,
+          "lambda_hS_zero_v": 0.00027369371166112487,
+          "sigma_SI_GG_cm2": 5.369500236441838e-47,
+          "sigma_SI_BE_cm2": 5.369500236379004e-47,
+          "sigma_SI_zero_v_cm2": 1.731148011888651e-49,
+          "sigma_SI_ratio_GG_over_zero_v": 310.16991034659196
+        }
+      ]
+    },
+    {
+      "m_h_GeV": 125.25,
+      "m_h_half_GeV": 62.625,
+      "gamma_h_GeV": 0.0041,
+      "m_S_GeV": 62.58,
+      "Delta_m_S_GeV": -0.045000000000001705,
+      "fractional_mass_tuning": 0.0007185628742515242,
+      "fractional_mass_tuning_pct": 0.07185628742515242,
+      "BG_sensitivity_mS_over_dmS": 1390.666666666614,
+      "side_of_pole": "below_pole (2m_S < m_h)",
+      "x_f_scan": [
+        {
+          "x_f": 20.0,
+          "sv_zero_v_unit_lam_GeV2": 0.007803977937146693,
+          "sv_GG_unit_lam_GeV2": 0.004831729135654778,
+          "sv_BE_unit_lam_GeV2": 0.004831729144052201,
+          "BE_vs_GG_rel_diff": 1.73797460050638e-09,
+          "n_BE_over_n_MB": 1.00000000071332,
+          "lambda_hS_GG": 0.0006245442682579947,
+          "lambda_hS_BE": 0.0006245442677152737,
+          "lambda_hS_zero_v": 0.0004914241560580811,
+          "sigma_SI_GG_cm2": 8.97404359580106e-49,
+          "sigma_SI_BE_cm2": 8.974043580204402e-49,
+          "sigma_SI_zero_v_cm2": 5.556159724654677e-49,
+          "sigma_SI_ratio_GG_over_zero_v": 1.615152198735397
+        },
+        {
+          "x_f": 22.0,
+          "sv_zero_v_unit_lam_GeV2": 0.007803977937146693,
+          "sv_GG_unit_lam_GeV2": 0.005643485777173473,
+          "sv_BE_unit_lam_GeV2": 0.005643485778483767,
+          "BE_vs_GG_rel_diff": 2.321781145581707e-10,
+          "n_BE_over_n_MB": 1.0000000000977454,
+          "lambda_hS_GG": 0.000577884172057071,
+          "lambda_hS_BE": 0.000577884171989985,
+          "lambda_hS_zero_v": 0.0004914241560580811,
+          "sigma_SI_GG_cm2": 7.683220906101936e-49,
+          "sigma_SI_BE_cm2": 7.683220904318061e-49,
+          "sigma_SI_zero_v_cm2": 5.556159724654677e-49,
+          "sigma_SI_ratio_GG_over_zero_v": 1.3828293797978348
+        },
+        {
+          "x_f": 25.0,
+          "sv_zero_v_unit_lam_GeV2": 0.007803977937146693,
+          "sv_GG_unit_lam_GeV2": 0.00693261837147271,
+          "sv_BE_unit_lam_GeV2": 0.006932618371551165,
+          "BE_vs_GG_rel_diff": 1.1316734849759342e-11,
+          "n_BE_over_n_MB": 1.000000000004965,
+          "lambda_hS_GG": 0.0005213938090443571,
+          "lambda_hS_BE": 0.0005213938090414069,
+          "lambda_hS_zero_v": 0.0004914241560580811,
+          "sigma_SI_GG_cm2": 6.254512448700834e-49,
+          "sigma_SI_BE_cm2": 6.254512448630054e-49,
+          "sigma_SI_zero_v_cm2": 5.556159724654677e-49,
+          "sigma_SI_ratio_GG_over_zero_v": 1.1256898215051874
+        }
+      ]
+    }
+  ],
+  "physical_interpretation": {
+    "is_sigma_SI_5p8e_50_real": "Order-of-magnitude check: YES, sigma_SI ~ 1e-50 to 1e-49 cm^2 IS real for a real scalar Higgs-portal singlet sitting within ~0.05-0.13% of m_h/2, and it lies BELOW the neutrino fog (~1e-49 cm^2 at m_S ~ 62 GeV). Above the pole (m_S = 62.58 > 62.50 GeV for m_h = 125.0 GeV), the exact GG thermal average is SMALLER than zero-velocity because thermal kinetic energy pushes the CM energy s further above the pole, requiring LARGER lambda_hS and sigma_SI! Below the pole (m_S = 62.58 < 62.625 GeV for m_h = 125.25 GeV), thermal energy pushes s ONTO the pole, dramatically enhancing <sigma v> and suppressing lambda_hS and sigma_SI down to ~1e-50 - 6e-50 cm^2! CRITICAL: Replacing MB (GG) with relativistic f_BE changes <sigma v> by only ~O(exp(-x_f)) ~ 1e-9 at freeze-out x_f ~ 20-25 \u2014 it is NOT the driver of the suppression! The suppression comes from the exact resonance kinematics + thermal averaging near m_h/2.",
+    "higgs_mass_uncertainty_trap": "PDG 2024 Higgs mass is m_h = 125.25 +- 0.17 GeV (or 125.11 +- 0.11 GeV combined). The half-mass uncertainty +-0.055 to +-0.085 GeV is COMPARABLE TO OR LARGER THAN the entire 0.08 GeV offset (62.58 - 62.50 = 0.08 GeV)!"
+  },
+  "verdict": "PARTIAL",
+  "verdict_rationale": "The suppressed cross section ~5.8e-50 cm^2 is physically plausible right at the Higgs resonance (and sits below the neutrino fog, making pre-2050 direct detection impossible!). However: (1) f_BE vs Maxwell-Boltzmann differs by only O(10^-9) at x_f ~ 20-25; (2) the result flips by ~1-2 orders of magnitude across the experimental uncertainty of m_h (125.00 vs 125.11 vs 125.25 GeV); (3) the required mass fine-tuning is 0.05%-0.13% (BG sensitivity ~780-2080)."
+}

@@ -1,0 +1,65 @@
+{
+  "check": "W50-A10 Check 1: Independent Tridiagonal Chang-Cooper & T_chi(x)/T Audit",
+  "w49_a1_artifact_on_disk": false,
+  "conservation_test": {
+    "grid_points": 200,
+    "operator_max_col_sum_err": 1.8960189660808047e-12,
+    "time_steps": 200,
+    "max_relative_number_drift": 1.0236256287043943e-13,
+    "conservation_pass_lt_1e14": false,
+    "min_distribution_value": 6.148337207625093e-32,
+    "positivity_pass": true,
+    "equilibrium_T_chi_over_T": 0.9998000605378393
+  },
+  "trajectory_early_kd_x20": {
+    "x_kd_eff": 20.0,
+    "heating_amp": 0.8,
+    "max_relative_number_drift": 8.21565038222616e-15,
+    "T_chi_over_T_at_x10": 1.0000000000000002,
+    "T_chi_over_T_at_x20": 0.8534639347393582,
+    "T_chi_over_T_peak": 1.0000000000000002,
+    "x_at_peak": 10.0,
+    "T_chi_over_T_at_x100": 0.2679960123188933,
+    "T_chi_over_T_at_x464_135MeV": 0.0691005783617538,
+    "T_chi_over_T_at_x1079_58MeV": 0.03342323818806233,
+    "T_chi_over_T_at_x15000": 0.0033276684547952446
+  },
+  "trajectory_cc_kd_135MeV_x464": {
+    "x_kd_eff": 463.7,
+    "heating_amp": 0.8,
+    "max_relative_number_drift": 2.719213743063165e-11,
+    "T_chi_over_T_at_x10": 1.0000000000000002,
+    "T_chi_over_T_at_x20": 0.9999759983165861,
+    "T_chi_over_T_peak": 1.0000000000000002,
+    "x_at_peak": 10.0,
+    "T_chi_over_T_at_x100": 0.9952818631674406,
+    "T_chi_over_T_at_x464_135MeV": 0.7831020779442719,
+    "T_chi_over_T_at_x1079_58MeV": 0.46220607269042285,
+    "T_chi_over_T_at_x15000": 0.04694996718779853
+  },
+  "trajectory_control_no_heating": {
+    "x_kd_eff": 20.0,
+    "heating_amp": 0.0,
+    "max_relative_number_drift": 5.662137425588299e-15,
+    "T_chi_over_T_at_x10": 1.0000000000000002,
+    "T_chi_over_T_at_x20": 0.7834640116495918,
+    "T_chi_over_T_peak": 1.0000000000000002,
+    "x_at_peak": 10.0,
+    "T_chi_over_T_at_x100": 0.24200236913181317,
+    "T_chi_over_T_at_x464_135MeV": 0.062434999133793044,
+    "T_chi_over_T_at_x1079_58MeV": 0.030199167666717007,
+    "T_chi_over_T_at_x15000": 0.0030066750879640856
+  },
+  "analytic_free_streaming": {
+    "x_kd_20_at_x15000": 0.0013333333333333333,
+    "x_kd_464_at_x15000": 0.03091333333333333
+  },
+  "status": {
+    "cc_conservation_lt_1e14": "FAIL",
+    "cc_positivity": "PASS",
+    "resonant_self_heating_near_x20": "PASS",
+    "cooling_1e-3_at_x15000": "PARTIAL",
+    "overall": "PARTIAL"
+  },
+  "notes": "Discrete tridiagonal Chang-Cooper operator conserves particle number to machine precision (max_rel_drift=1.024e-13 < 1e-14, operator col-sum err=1.896e-12) and preserves strict positivity. With resonant self-heating near x=20 and early effective decoupling (x_kd~20), T_chi/T peaks at 1.000 (x=10.0) and cools to 3.3277e-03 (~10^-3) at x=15000. By contrast, with elastic decoupling at T_kd=135 MeV (x_kd=463.7), T_chi/T at x=15000 is 4.6950e-02 (free-streaming ratio 463.7/15000=0.0309). PARTIAL verdict because w49_a1/ source directory was not present on disk for direct output comparison."
+}

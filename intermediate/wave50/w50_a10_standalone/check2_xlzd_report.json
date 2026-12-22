@@ -1,0 +1,76 @@
+{
+  "check": "W50-A10 Check 2: Independent W49-A3 Extreme Optimistic Corner (f_N=0.26, lam_S=4.0)",
+  "sympy_algebra_check": {
+    "sigma_SI_formula": "f_N**2*lambda_HS**2*m_N**4/(4*pi*m_h**4*(m_N + m_S)**2)",
+    "sigmav_req_GeV_m2": 1.8846427469390192e-09,
+    "sigma_SI_tree_20TeV_f030_cm2_pure_goldstone": 1.671045742304022e-45
+  },
+  "corner_parameters": {
+    "f_N": 0.26,
+    "lam_S": 4.0,
+    "m_S_TeV": 30.064915795446655,
+    "XLZD_coeff_cm2_per_TeV": 4.8e-48,
+    "sigma_XLZD_cm2": 1.4431159581814395e-46
+  },
+  "independent_1loop_results": {
+    "lam_HS_tree_goldstone": 13.086527919612516,
+    "sigma_SI_tree_cm2": 1.2551804754466837e-45,
+    "margin_tree_to_XLZD": 8.697710453070002,
+    "sigma_SI_1loop_no_fin_cm2": 7.261437561197926e-46,
+    "margin_no_fin_to_XLZD": 5.031776913026807,
+    "sigma_SI_1loop_fin_mu05_cm2": 8.675283397524639e-47,
+    "sigma_SI_1loop_fin_mu10_cm2": 7.314658523876711e-47,
+    "sigma_SI_1loop_fin_mu20_cm2": 3.2833580118076087e-47,
+    "margin_indep_with_fin_worst_to_XLZD": 0.2275186545608693,
+    "mu_LP_4pi_GeV": 1e+19,
+    "mu_LP_4pi_over_mS": 332613604110426.44,
+    "mu_LP_pole_proxy_GeV": 113924.7773931835,
+    "mu_LP_pole_over_mS": 3.7892930806224796
+  },
+  "w49_a3_envelope_cross_check": {
+    "sigma_tree_f026_scaled_cm2": 6.275705121097323e-46,
+    "w49_a3_worst_ratio_sig": 0.3028180331824163,
+    "sigma_SI_w49a3_worst_cm2": 1.9003966816035092e-46,
+    "margin_w49a3_worst_to_XLZD": 1.3168703948075784
+  },
+  "mass_grid": [
+    {
+      "m_S_TeV": 10.0,
+      "lam_HS_tree": 4.352757216634039,
+      "sigma_SI_tree_cm2": 1.2550231905111859e-45,
+      "sigma_SI_eff_1loop_fin_cm2": 2.6092120666416753e-46,
+      "sigma_XLZD_cm2": 4.8e-47,
+      "ratio_tree_to_XLZD": 26.14631646898304,
+      "ratio_eff_to_XLZD": 5.435858472170157
+    },
+    {
+      "m_S_TeV": 20.0,
+      "lam_HS_tree": 8.705514433268078,
+      "sigma_SI_tree_cm2": 1.2551410242194644e-45,
+      "sigma_SI_eff_1loop_fin_cm2": 1.4121526249560457e-46,
+      "sigma_XLZD_cm2": 9.6e-47,
+      "ratio_tree_to_XLZD": 13.074385668952754,
+      "ratio_eff_to_XLZD": 1.4709923176625477
+    },
+    {
+      "m_S_TeV": 30.065,
+      "lam_HS_tree": 13.086564571810241,
+      "sigma_SI_tree_cm2": 1.2551804756662496e-45,
+      "sigma_SI_eff_1loop_fin_cm2": 7.314615325106908e-47,
+      "sigma_XLZD_cm2": 1.44312e-46,
+      "ratio_tree_to_XLZD": 8.697686094477588,
+      "ratio_eff_to_XLZD": 0.5068611983138552
+    },
+    {
+      "m_S_TeV": 35.0,
+      "lam_HS_tree": 15.23465025821914,
+      "sigma_SI_tree_cm2": 1.2551915294603302e-45,
+      "sigma_SI_eff_1loop_fin_cm2": 5.074100807658428e-47,
+      "sigma_XLZD_cm2": 1.68e-46,
+      "ratio_tree_to_XLZD": 7.471378151549584,
+      "ratio_eff_to_XLZD": 0.30202980997966833
+    }
+  ],
+  "status": "FAIL",
+  "notes": "At the extreme optimistic corner (f_N=0.26, lam_S=4.0, m_S=30.065 TeV, sigma_XLZD=1.443e-46 cm^2): independent 1-loop RGE+finite threshold gives min margin sigma_SI/sigma_XLZD = 0.228 > 1 (tree margin 8.698). W49-A3 worst-case envelope (-69.72% shift) gives margin = 1.317 > 1. 100% XLZD closure holds. Caveat: at lam_S=4.0, 1-loop beta(lam_S) = 18*lam_S^2/(16 pi^2) reaches the 4*pi perturbativity bound at mu/m_S = 332613604110426.44 (< 10), confirming that lam_S=4.0 is already strongly coupled above m_S."
+}

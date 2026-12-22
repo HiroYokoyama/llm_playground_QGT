@@ -1,0 +1,96 @@
+{
+  "track": "W47-A10",
+  "role": "Mandatory Adversarial First-Principles Referee (根本批判・敵対的査読エージェント)",
+  "date": "2026-12-22",
+  "overall_verdict": "FAIL",
+  "overall_summary": "As of Wave 46/47, the program fails adversarial first-principles review on unification, originality, UV completion, and unique pre-2050 falsifiability. Individual EFT modules are numerically respectable in narrow regimes, but the surviving islands rely on unmotivated fine-tuning (T8 0.13% mass tuning; R^3 |c_4| < 1e-8), an ad-hoc hidden modulus sector (EMD T_reh <= 200 GeV), and standard literature physics repackaged under a unified narrative. Check 1 also flags a major CMB/UV issue: at |c_3| matching y_crit = +6667, exact Einstein-frame slow-roll gives n_s = 0.991246 at N=55 (strongly excluded by Planck 2018), and f''(R)=0 is a genuine fold/Dolgov-Kawasaki pathology. Check 2 finds f_BE vs GG differs by only O(1e-9) at x_f=20-25 and sigma_SI flips by >2 orders of magnitude across the PDG Higgs mass error bar (6.3e-49 to 1.6e-46 cm^2).",
+  "five_point_adversarial_critique": {
+    "point_1_single_action_vs_patchwork_eft": {
+      "verdict": "FAIL",
+      "critique": "There is no single fundamental action deriving all surviving sectors. Starobinsky R^2+R^3 (with dimensionless coupling alpha_R = m_P^2/(6 M_inf^2) ~ 9.86e8, disconnected by ~9 orders of magnitude from standard asymptotic safety / 1-loop SM running), the real scalar Higgs-portal singlet S (T7/T8), the long-lived EMD modulus Phi (T_reh <= 200 GeV), and the UV dispersion/gravity scale M_f ~ M_P are bolted together as a patchwork EFT with independent, unlinked parameters."
+    },
+    "point_2_nonperturbative_quantization_and_uv_limit": {
+      "verdict": "FAIL",
+      "critique": "No non-perturbative path integral, unitarity proof, or UV continuum limit exists for the combined system. Specifically: (a) negative-delta f(R) = R + R^2/(6M^2) - |c_3| R^3/M^4 hits f''(R)=0 at y_crit = 1/(18|c_3|) = +6667, where the Einstein-frame Legendre transform becomes double-valued (fold singularity), m_sigma^2 -> +inf from below, and m_sigma^2 < 0 (Dolgov-Kawasaki tachyon/ghost instability) for y > y_crit; (b) truncating at R^3 requires unmotivated |c_4| < 1e-8 (analytic slope<5% bound at y_*=220 is 3.91e-10) with no symmetry protection; (c) causal-set/FRG/QEC bridges remain disconnected toy models."
+    },
+    "point_3_hidden_classical_gr_sm_assumptions": {
+      "verdict": "PARTIAL",
+      "critique": "Core calculations silently assume classical GR background geometry, exact Lorentz invariance at inflationary/freeze-out scales, exact SM MS-bar RG evolution (Buttazzo et al. 2013), equilibrium thermal bath kinematics, and PDG-exact electroweak parameters (m_h, v, Gamma_h, f_N). The T8 direct-detection verdict swings by >2 orders of magnitude across the PDG 2024 Higgs mass error bar (125.25 +- 0.17 GeV), proving extreme sensitivity to unpropagated SM input uncertainty. Standard unit/convention traps (reduced m_P vs M_P factor sqrt(8 pi), proper-distance echo wall delta r = l_P^2/(4 r_s), and delta vs c_3 normalization in f(R)) remain fragile points."
+    },
+    "point_4_originality_vs_established_literature": {
+      "verdict": "FAIL",
+      "critique": "Every surviving quantitative mechanism is already well-established in peer-reviewed literature: (1) Starobinsky + R^3 inflation (Ivanov et al. 2021; Cheong et al. 2020; Asaka et al. 2015); (2) Real scalar Higgs-portal singlet DM near resonance (Silveira & Zee 1985; McDonald 1994; Burgess et al. 2001; Cline et al. 2013; GAMBIT 2017); (3) Scheme II SM+singlet EFT RG running of lambda_hS (standard 1-loop MS-bar beta functions, Hill & Solon 2014 / Bishara et al. 2017); (4) Early Matter Domination freeze-out (Giudice, Kolb & Riotto 2001; Gelmini & Gondolo 2006). Renaming or repackaging these four textbook sectors does not confer novelty."
+    },
+    "point_5_surviving_pre2050_uniquely_falsifiable_predictions": {
+      "verdict": "FAIL",
+      "critique": "Across all 9 models in the program, ZERO genuinely unique pre-2050 falsifiable signatures survive that can be distinguished from standard literature baselines: (a) f(R) with negative delta produces CMB shifts (n_s, r, alpha_s) indistinguishable from standard Starobinsky+R^3 (and at y_crit=6667 actually shifts n_s to 0.9912 at N=55, ruled out by Planck 2018); (b) T8 singlet DM at sigma_SI ~ 5.8e-50 cm^2 lies below the neutrino fog (~1e-49 cm^2) and is completely invisible to pre-2050 direct detection; (c) T7 Scheme II EFT decoupling (-30.19% at 20 TeV) is generic SM+singlet RG running, not a QG signature; (d) EMD freeze-out (T_reh <= 200 GeV) leaves no unique pre-2050 observable distinguishable from generic modulus cosmology; (e) Planck-suppressed QG/echo signatures remain unobservable or degenerate with classical mimickers/systematic phase errors."
+    }
+  },
+  "independent_checks": {
+    "check_1_fR_negative_delta": {
+      "script": "check1_fR_negative_delta.py",
+      "results_file": "check1_results.json",
+      "verdict": "PARTIAL",
+      "key_metrics": {
+        "pure_starobinsky_N55": {"n_s": 0.964977, "r": 0.003498, "alpha_s": -0.000621},
+        "ycrit_6667_model_N55": {"c3_abs": 8.3329e-6, "y_crit": 6667.0, "N_max": 112.5, "n_s": 0.991246, "r": 0.007029, "alpha_s": -0.001281},
+        "delta_over_6_N55": {"c3_abs": 1.3333e-5, "y_crit": 4166.7, "N_max": 85.6, "n_s": 1.016031, "r": 0.011952, "alpha_s": -0.002400},
+        "delta_over_36_N55": {"c3_abs": 2.2222e-6, "y_crit": 25000.0, "N_max": 226.2, "n_s": 0.970865, "r": 0.004145, "alpha_s": -0.000731}
+      },
+      "adversarial_note": "f''(R)=0 at y_crit=+6667 IS a real UV/global-extension pathology (Legendre fold singularity + Dolgov-Kawasaki instability for y > y_crit). Moreover, matching y_crit=+6667 requires |c_3| = 1/(18*6667) = 8.333e-6 = |delta|/9.6 (not |delta|/6), and drives n_s to 0.9912 at N=55 (>6 sigma above Planck 2018 n_s = 0.9649 +- 0.0042)."
+    },
+    "check_2_t8_fbe_vs_gg": {
+      "script": "check2_t8_fbe_vs_gg.py",
+      "results_file": "check2_results.json",
+      "verdict": "PARTIAL",
+      "key_metrics": {
+        "m_S_GeV": 62.58,
+        "m_h_125p00_xf22": {"Delta_m_S_GeV": 0.080, "tuning_pct": 0.128, "BG": 782, "sigma_SI_GG_cm2": 1.439e-46, "sigma_SI_0_cm2": 1.771e-48, "BE_vs_GG": 2.39e-10},
+        "m_h_125p11_xf22": {"Delta_m_S_GeV": 0.025, "tuning_pct": 0.040, "BG": 2503, "sigma_SI_GG_cm2": 6.500e-47, "sigma_SI_0_cm2": 1.731e-49, "BE_vs_GG": 2.39e-10},
+        "m_h_125p25_xf22": {"Delta_m_S_GeV": -0.045, "tuning_pct": 0.072, "BG": 1391, "sigma_SI_GG_cm2": 7.683e-49, "sigma_SI_0_cm2": 5.556e-49, "BE_vs_GG": 2.32e-10}
+      },
+      "adversarial_note": "f_BE vs Maxwell-Boltzmann (GG) differs by only ~O(1e-11 to 2e-9) at freeze-out x_f=20-25 — f_BE is NOT the mechanism suppressing sigma_SI. The claimed sigma_SI ~ 5.8e-50 cm^2 is ~10x below even our m_h=125.25 GeV exact GG value (6.26e-49 cm^2 at x_f=25) and flips to 1.2-1.6e-46 cm^2 (excluded by LZ) at m_h=125.00 GeV. The PDG 2024 m_h/2 uncertainty (+-0.085 GeV) exceeds the entire 0.080 GeV offset."
+    },
+    "check_3_t7_scheme2_eft_decoupling": {
+      "script": "check3_t7_scheme2_eft_decoupling.py",
+      "results_file": "check3_results.json",
+      "verdict": "PASS",
+      "key_metrics": {
+        "scope": "T7 singlet WIMP sigma_SI matching at mu=m_S (NOT Weinberg kappa)",
+        "gamma_lam_hS_at_mt": 0.02975,
+        "shift_sigma_SI_62p58_to_20TeV_lamS0_pct": -23.43,
+        "shift_sigma_SI_173_to_20TeV_lamS0_pct": -18.23,
+        "lamS_needed_for_exact_minus_30p19_at_173GeV": 0.4382,
+        "lamS_needed_for_exact_minus_30p19_at_62p58GeV": 0.2108
+      },
+      "adversarial_note": "Numerically PASS: standard 1-loop MS-bar SM+singlet RG running of lambda_hS^2 from Lambda=20 TeV down to mu=m_S reproduces -18.2% to -23.4% with lambda_S=0, and hits exactly -30.19% with a perturbative singlet quartic lambda_S ~ 0.21-0.44. Power corrections (m_S/Lambda)^2 are negligible (~1e-5 to 2.5e-3). However, this is textbook SM EFT RG running, not a novel quantum-gravity signature."
+    },
+    "check_4_finetuning_claim_hygiene": {
+      "script": "check4_finetuning_claim_hygiene.py",
+      "results_file": "check4_results.json",
+      "verdict": "FAIL",
+      "key_metrics": {
+        "T8_mass_tuning_nominal_pct": 0.128,
+        "T8_BG_nominal": 782,
+        "R3_c4_claimed_bound": 1e-8,
+        "R3_c4_analytic_slope_lt_5pct_bound_at_y220": 3.91e-10,
+        "EMD_viable_decades_above_BBN": 4.70,
+        "EMD_grav_decay_modulus_mass_GeV": 1.61e8,
+        "naive_combined_tuning_factor_T8_x_c3_x_c4": 9.38e15
+      },
+      "adversarial_note": "T8 (0.13% mass tuning) and R^3 (|c_4| < 1e-8, |c_3| ~ 8.33e-6) suffer severe unprotected fine-tuning (naive combined ~9.4e15). EMD (T_reh <= 200 GeV) spans 4.7 decades above BBN so is not fine-tuned in log space, but adds an ad-hoc hidden modulus sector."
+    }
+  },
+  "verdict_table": {
+    "point_1_single_action_vs_patchwork": "FAIL",
+    "point_2_nonperturbative_uv_limit": "FAIL",
+    "point_3_hidden_gr_sm_assumptions": "PARTIAL",
+    "point_4_originality_vs_literature": "FAIL",
+    "point_5_unique_pre2050_falsifiability": "FAIL",
+    "check_1_fR_negative_delta": "PARTIAL",
+    "check_2_t8_fbe_vs_gg": "PARTIAL",
+    "check_3_t7_scheme2_eft_decoupling": "PASS",
+    "check_4_finetuning_claim_hygiene": "FAIL"
+  },
+  "unverified_gaps": "No local copies of W47-A1 through W47-A9 track scripts/JSONs were present in wave47/ at execution time (only empty w47_a3/ and w47_a9/ directories), so the exact delta-to-c3 normalization convention in A1-A9 and exact off-shell Higgs width / f_N / Omega_DM h^2 inputs behind sigma_SI ~ 5.8e-50 cm^2 could not be diffed line-by-line against upstream code. All 4 verification scripts were built independently from first principles."
+}

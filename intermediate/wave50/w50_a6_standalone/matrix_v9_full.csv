@@ -1,0 +1,45 @@
+model,epoch,name,snr_cmb,snr_dd,snr_gw,snr_other,snr_total,status,note
+M1,2028,"M1 (T7): Starobinsky + Thermal Singlet (W48-A3 canonical, 20 TeV)",2.091857,52.66487,0.0,0.0,52.706399,DISCERNIBLE,sigma_SI=2.561e-46 cm^2 (W48-A3 -39.68%+-0.47% at 20 TeV)
+M1,2035,"M1 (T7): Starobinsky + Thermal Singlet (W48-A3 canonical, 20 TeV)",5.431916,210.659482,0.0,0.0,210.729502,DISCERNIBLE,sigma_SI=2.561e-46 cm^2 (W48-A3 -39.68%+-0.47% at 20 TeV)
+M1,2042,"M1 (T7): Starobinsky + Thermal Singlet (W48-A3 canonical, 20 TeV)",9.688168,526.648705,0.0,0.0,526.737809,DISCERNIBLE,sigma_SI=2.561e-46 cm^2 (W48-A3 -39.68%+-0.47% at 20 TeV)
+M1,2050,"M1 (T7): Starobinsky + Thermal Singlet (W48-A3 canonical, 20 TeV)",16.03839,1053.29741,0.0,0.0,1053.41951,DISCERNIBLE,sigma_SI=2.561e-46 cm^2 (W48-A3 -39.68%+-0.47% at 20 TeV)
+M2,2028,M2 (T8): CC-fBE Higgs Resonance (W49-A1 x_end=15000 + W48-A7 Collider),0.0,0.020191,0.0,0.0,0.020191,EMPIRICALLY_INDISTINGUISHABLE,sigma_SI=2.455e-50 cm^2 (f_N=0.30); DD only (pre-FCC)
+M2,2035,M2 (T8): CC-fBE Higgs Resonance (W49-A1 x_end=15000 + W48-A7 Collider),0.0,0.080762,0.0,0.0,0.080762,EMPIRICALLY_INDISTINGUISHABLE,sigma_SI=2.455e-50 cm^2 (f_N=0.30); DD only (pre-FCC)
+M2,2042,M2 (T8): CC-fBE Higgs Resonance (W49-A1 x_end=15000 + W48-A7 Collider),0.0,0.201906,0.0,0.0,0.201906,EMPIRICALLY_INDISTINGUISHABLE,sigma_SI=2.455e-50 cm^2 (f_N=0.30); DD only (pre-FCC)
+M2,2050,M2 (T8): CC-fBE Higgs Resonance (W49-A1 x_end=15000 + W48-A7 Collider),0.0,0.403812,0.0,0.04005,0.405793,EMPIRICALLY_INDISTINGUISHABLE,"sigma_SI=2.455e-50 cm^2 (f_N=0.30); FCC-ee BR(h->SS)<0.002s, FCC-hh dkl<0.04s UB (<0.0401s) incl."
+M3,2028,M3: Starobinsky + Non-Thermal FIMP,2.091857,0.0,0.0,0.0,2.091857,DISCERNIBLE,lam_HS=1e-11 (DD below fog); CMB tensor-dominated
+M3,2035,M3: Starobinsky + Non-Thermal FIMP,5.431916,0.0,0.0,0.0,5.431916,DISCERNIBLE,lam_HS=1e-11 (DD below fog); CMB tensor-dominated
+M3,2042,M3: Starobinsky + Non-Thermal FIMP,9.688168,0.0,0.0,0.0,9.688168,DISCERNIBLE,lam_HS=1e-11 (DD below fog); CMB tensor-dominated
+M3,2050,M3: Starobinsky + Non-Thermal FIMP,16.03839,0.0,0.0,0.0,16.03839,DISCERNIBLE,lam_HS=1e-11 (DD below fog); CMB tensor-dominated
+M4,2028,M4: Palatini/alpha-Attractor (r=1e-5) + FIMP,0.060021,0.0,0.0,0.0,0.060021,EMPIRICALLY_INDISTINGUISHABLE,"Deep stealth floor (r=1e-5, lam_HS=1e-11)"
+M4,2035,M4: Palatini/alpha-Attractor (r=1e-5) + FIMP,0.107423,0.0,0.0,0.0,0.107423,EMPIRICALLY_INDISTINGUISHABLE,"Deep stealth floor (r=1e-5, lam_HS=1e-11)"
+M4,2042,M4: Palatini/alpha-Attractor (r=1e-5) + FIMP,0.158801,0.0,0.0,0.0,0.158801,EMPIRICALLY_INDISTINGUISHABLE,"Deep stealth floor (r=1e-5, lam_HS=1e-11)"
+M4,2050,M4: Palatini/alpha-Attractor (r=1e-5) + FIMP,0.307907,0.0,0.0,0.0,0.307907,EMPIRICALLY_INDISTINGUISHABLE,"Deep stealth floor (r=1e-5, lam_HS=1e-11)"
+M5,2028,M5: Post-Infl PQ Axion (N_DW=1) + Seesaw,2.078483,0.0,0.0,0.6,2.163352,DISCERNIBLE,"f_a in [1.1e10, 2.2e11] GeV; KSVZ haloscope rep"
+M5,2035,M5: Post-Infl PQ Axion (N_DW=1) + Seesaw,5.335413,0.0,0.0,4.2,6.790186,DISCERNIBLE,"f_a in [1.1e10, 2.2e11] GeV; KSVZ haloscope rep"
+M5,2042,M5: Post-Infl PQ Axion (N_DW=1) + Seesaw,9.443856,0.0,0.0,7.5,12.059702,DISCERNIBLE,"f_a in [1.1e10, 2.2e11] GeV; KSVZ haloscope rep"
+M5,2050,M5: Post-Infl PQ Axion (N_DW=1) + Seesaw,15.36127,0.0,0.0,10.0,18.329447,DISCERNIBLE,"f_a in [1.1e10, 2.2e11] GeV; KSVZ haloscope rep"
+M6,2028,"M6: EMD Surviving Boundary (W49-A2, sudden Poltergeist ref)",0.199695,0.0,0.0,0.0,0.199695,EMPIRICALLY_INDISTINGUISHABLE,T_reh<=1107.34/1204.61 GeV (m_S=35 TeV); sudden ref Omega_GW h^2=4.0e-13; f_peak(k/k_reh=100)~2.95e-03-3.20e-03 Hz
+M6,2035,"M6: EMD Surviving Boundary (W49-A2, sudden Poltergeist ref)",0.295857,0.0,0.04,0.0,0.298549,EMPIRICALLY_INDISTINGUISHABLE,T_reh<=1107.34/1204.61 GeV (m_S=35 TeV); sudden ref Omega_GW h^2=4.0e-13; f_peak(k/k_reh=100)~2.95e-03-3.20e-03 Hz
+M6,2042,"M6: EMD Surviving Boundary (W49-A2, sudden Poltergeist ref)",0.432525,0.0,0.4,0.0,0.589133,EMPIRICALLY_INDISTINGUISHABLE,T_reh<=1107.34/1204.61 GeV (m_S=35 TeV); sudden ref Omega_GW h^2=4.0e-13; f_peak(k/k_reh=100)~2.95e-03-3.20e-03 Hz
+M6,2050,"M6: EMD Surviving Boundary (W49-A2, sudden Poltergeist ref)",0.75283,0.0,0.8,0.0,1.098523,DISCERNIBLE,T_reh<=1107.34/1204.61 GeV (m_S=35 TeV); sudden ref Omega_GW h^2=4.0e-13; f_peak(k/k_reh=100)~2.95e-03-3.20e-03 Hz
+M7,2028,"M7: EMD Marginalized* (W49-A2, T_reh<=1107.34/1204.61 GeV)",0.18,0.0,0.0,0.0,0.18,EMPIRICALLY_INDISTINGUISHABLE,"W49-A2 marginalized EMD (T_reh<=1107.34/1204.61 GeV, sudden GW ref); sub-1sigma across all epochs"
+M7,2035,"M7: EMD Marginalized* (W49-A2, T_reh<=1107.34/1204.61 GeV)",0.25,0.0,0.02,0.0,0.250799,EMPIRICALLY_INDISTINGUISHABLE,"W49-A2 marginalized EMD (T_reh<=1107.34/1204.61 GeV, sudden GW ref); sub-1sigma across all epochs"
+M7,2042,"M7: EMD Marginalized* (W49-A2, T_reh<=1107.34/1204.61 GeV)",0.31,0.0,0.2,0.0,0.368917,EMPIRICALLY_INDISTINGUISHABLE,"W49-A2 marginalized EMD (T_reh<=1107.34/1204.61 GeV, sudden GW ref); sub-1sigma across all epochs"
+M7,2050,"M7: EMD Marginalized* (W49-A2, T_reh<=1107.34/1204.61 GeV)",0.376,0.0,0.4,0.0,0.548977,EMPIRICALLY_INDISTINGUISHABLE,"W49-A2 marginalized EMD (T_reh<=1107.34/1204.61 GeV, sudden GW ref); sub-1sigma across all epochs"
+M8_R3,2028,"M8_R3: R+a2 R^2+a3 R^3 (W49-A4: 3.12s LB, 6.30s S4+LB vs stiff)",3.85103,0.0,0.0,0.0,3.85103,DISCERNIBLE,"n_s=0.97423, r=0.00539, alpha_s=-0.000940; W49-A4 3D Fisher vs stiff Starobinsky (r=0.00192): 3.12s LB, 6.30s CMB-S4+LB"
+M8_R3,2035,"M8_R3: R+a2 R^2+a3 R^3 (W49-A4: 3.12s LB, 6.30s S4+LB vs stiff)",6.077401,0.0,0.0,0.0,6.077401,DISCERNIBLE,"n_s=0.97423, r=0.00539, alpha_s=-0.000940; W49-A4 3D Fisher vs stiff Starobinsky (r=0.00192): 3.12s LB, 6.30s CMB-S4+LB"
+M8_R3,2042,"M8_R3: R+a2 R^2+a3 R^3 (W49-A4: 3.12s LB, 6.30s S4+LB vs stiff)",9.476764,0.0,0.0,0.0,9.476764,DISCERNIBLE,"n_s=0.97423, r=0.00539, alpha_s=-0.000940; W49-A4 3D Fisher vs stiff Starobinsky (r=0.00192): 3.12s LB, 6.30s CMB-S4+LB"
+M8_R3,2050,"M8_R3: R+a2 R^2+a3 R^3 (W49-A4: 3.12s LB, 6.30s S4+LB vs stiff)",16.178219,0.0,0.0,0.0,16.178219,DISCERNIBLE,"n_s=0.97423, r=0.00539, alpha_s=-0.000940; W49-A4 3D Fisher vs stiff Starobinsky (r=0.00192): 3.12s LB, 6.30s CMB-S4+LB"
+M9,2028,M9: 4D EGB P1/P2 (retired),0.21,0.0,0.0,0.0,0.21,EMPIRICALLY_INDISTINGUISHABLE,Retired in v14.5 (fine-tuned / EFT regularization caveat)
+M9,2035,M9: 4D EGB P1/P2 (retired),0.45,0.0,0.0,0.0,0.45,EMPIRICALLY_INDISTINGUISHABLE,Retired in v14.5 (fine-tuned / EFT regularization caveat)
+M9,2042,M9: 4D EGB P1/P2 (retired),0.78,0.0,0.0,0.0,0.78,EMPIRICALLY_INDISTINGUISHABLE,Retired in v14.5 (fine-tuned / EFT regularization caveat)
+M9,2050,M9: 4D EGB P1/P2 (retired),0.94,0.0,0.0,0.0,0.94,EMPIRICALLY_INDISTINGUISHABLE,Retired in v14.5 (fine-tuned / EFT regularization caveat)
+M7_fixed,2028,M7_fixed: EMD Unmarginalized Ref*,3.8,0.0,0.0,0.0,3.8,DISCERNIBLE,Fixed-nuisance upper-bound reference only (collapses -98.6% when marginalized)
+M7_fixed,2035,M7_fixed: EMD Unmarginalized Ref*,9.2,0.0,0.0,0.0,9.2,DISCERNIBLE,Fixed-nuisance upper-bound reference only (collapses -98.6% when marginalized)
+M7_fixed,2042,M7_fixed: EMD Unmarginalized Ref*,17.5,0.0,0.0,0.0,17.5,DISCERNIBLE,Fixed-nuisance upper-bound reference only (collapses -98.6% when marginalized)
+M7_fixed,2050,M7_fixed: EMD Unmarginalized Ref*,26.86,0.0,0.0,0.0,26.86,DISCERNIBLE,Fixed-nuisance upper-bound reference only (collapses -98.6% when marginalized)
+M6_gradual,2028,"M6 (gradual): EMD Surviving Boundary (W49-A2, gradual decay)",0.199695,0.0,0.0,0.0,0.199695,EMPIRICALLY_INDISTINGUISHABLE,T_reh<=1107.34/1204.61 GeV (m_S=35 TeV); gradual decay Omega_GW h^2<=2.3e-18 -> LISA SNR~0.00s; EI unless nonlinear sudden transition
+M6_gradual,2035,"M6 (gradual): EMD Surviving Boundary (W49-A2, gradual decay)",0.295857,0.0,0.0,0.0,0.295857,EMPIRICALLY_INDISTINGUISHABLE,T_reh<=1107.34/1204.61 GeV (m_S=35 TeV); gradual decay Omega_GW h^2<=2.3e-18 -> LISA SNR~0.00s; EI unless nonlinear sudden transition
+M6_gradual,2042,"M6 (gradual): EMD Surviving Boundary (W49-A2, gradual decay)",0.432525,0.0,2e-06,0.0,0.432525,EMPIRICALLY_INDISTINGUISHABLE,T_reh<=1107.34/1204.61 GeV (m_S=35 TeV); gradual decay Omega_GW h^2<=2.3e-18 -> LISA SNR~0.00s; EI unless nonlinear sudden transition
+M6_gradual,2050,"M6 (gradual): EMD Surviving Boundary (W49-A2, gradual decay)",0.75283,0.0,5e-06,0.0,0.75283,EMPIRICALLY_INDISTINGUISHABLE,T_reh<=1107.34/1204.61 GeV (m_S=35 TeV); gradual decay Omega_GW h^2<=2.3e-18 -> LISA SNR~0.00s; EI unless nonlinear sudden transition

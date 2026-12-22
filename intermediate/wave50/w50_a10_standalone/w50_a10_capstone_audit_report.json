@@ -1,0 +1,65 @@
+{
+  "track": "W50-A10 (Final Freeze)",
+  "role": "Capstone Mandatory Adversarial First-Principles Referee",
+  "generated_utc": "2026-12-22T03:55:47.425003+00:00",
+  "output_dir": "/working_dir/c_5c64d18b5ce4ada2/w50_a10/",
+  "note_on_sandbox_dir": "Per subagent sandbox isolation rules (read-only access to other conversation directories), scripts and JSON reports were written to /working_dir/c_5c64d18b5ce4ada2/w50_a10/ rather than /working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave50/w50_a10/.",
+  "five_axis_adversarial_verdict": {
+    "axis_1_single_fundamental_action_vs_patchwork_eft": {
+      "verdict": "FAIL (as single fundamental QG action) / PASS (as documented coupled-EFT benchmark)",
+      "summary": "The 50-Wave ICSF-HTN framework is a modular patchwork of effective field theories (Starobinsky R+R^2+R^3 gravity + SM + Z2 scalar singlet S portal + optional EMD modulus + phenomenological kinetic-decoupling/reheating parameterizations), NOT a single unified fundamental action deriving SM couplings, DM mass, and gravity from one principle."
+    },
+    "axis_2_nonperturbative_quantization_and_uv_continuum_limit": {
+      "verdict": "FAIL",
+      "summary": "No non-perturbative path integral, UV fixed point proof, or continuum limit exists. Independent 1-loop RGE checks show the high-mass scalar portal at lambda_S = 4.0 hits a Landau-pole proxy at mu/m_S ~ 3.79 (< 10), proving the model is an IR EFT that loses perturbative control shortly above the DM mass scale."
+    },
+    "axis_3_hidden_classical_gr_sm_assumptions": {
+      "verdict": "PARTIAL (documented in v14.8, residual PDG-2022 mismatch found)",
+      "summary": "The program implicitly imports classical GR background geometry (FLRW, Friedmann equations, linearized Poisson equation for EMD perturbations) and PDG Standard Model inputs (m_h, m_t, v_EW, g', g, g_s, y_t, lam_H, g_*(T)) as external boundary conditions. Check 4 found a stale PDG 2022 Higgs mass (125.25 +- 0.17 GeV) twice in v14_8.pdf mislabeled as PDG 2024."
+    },
+    "axis_4_originality_vs_established_literature": {
+      "verdict": "PARTIAL",
+      "summary": "Core physical ingredients are established literature: scalar-singlet Higgs portal DM (Silveira & Zee; McDonald; Burgess, Pospelov & ter Veldhuis), Starobinsky R^2/R^3 inflation, Chang-Cooper Fokker-Planck discretization (1970), and Poltergeist GWs from EMD (Inomata, Kohri, Nakama, Terada 2019). Original value lies in the rigorous cross-sector auditing, exact rational Farkas feasibility certificates, and error-corrected negative-result ledger."
+    },
+    "axis_5_surviving_pre2050_uniquely_falsifiable_predictions": {
+      "verdict": "PARTIAL / WEAK",
+      "summary": "19/36 (rho=0) to 20/36 (rho=0.3, 0.5) model-epoch cells in Matrix v8 are classified as EMPIRICALLY_INDISTINGUISHABLE across 2028-2050. High-mass T7 WIMP is closed at 100% by XLZD (margin >= 1.32 in W49-A3's worst-case envelope). Gradual-decay Poltergeist GWs are ~4.2e4x below LISA sensitivity. The Higgs-funnel T8 window (62.600 GeV, sigma_SI ~ 2.48e-50 cm^2) lies below standard XLZD/DARWIN reach and is unconstrained by FCC-ee/FCC-hh (combined SNR <= 0.04)."
+    }
+  },
+  "check_verdicts": {
+    "check_1_chang_cooper_and_cooling": {
+      "status": "PARTIAL",
+      "w49_a1_on_disk": false,
+      "geometric_grid_max_rel_drift_early_kd": 8.21565038222616e-15,
+      "geometric_grid_max_rel_drift_noheat": 5.662137425588299e-15,
+      "uniform_grid_max_rel_drift": 1.0236256287043943e-13,
+      "T_chi_over_T_x15000_xkd20": 0.0033276684547952446,
+      "T_chi_over_T_x15000_xkd464_135MeV": 0.04694996718779853
+    },
+    "check_2_w49_a3_xlzd_extreme_corner": {
+      "status": "PASS_WITH_PERTURBATIVITY_CAVEAT",
+      "w49_a3_worst_margin_sigma_SI_over_XLZD": 1.3168703948075784,
+      "independent_tree_margin": 8.697710453070002,
+      "independent_1loop_no_fin_margin": 5.031776913026807,
+      "independent_1loop_double_counted_fin_margin": 0.2275186545608693,
+      "mu_LP_pole_proxy_over_mS": 3.7892930806224796
+    },
+    "check_3_w49_a2_poltergeist_gw": {
+      "status": "PASS",
+      "indep_max_gradual_mid_Omega_h2": 2.3722325350378537e-18,
+      "lisa_sensitivity_Omega_h2": 1e-13,
+      "factor_below_lisa": 42154.3834860204,
+      "nonlinear_threshold_poisson_2over5": 233.56898886410005,
+      "nonlinear_threshold_0p25_conv": 295.4439982372242,
+      "nonlinear_threshold_0p10_ketaR": 467.1379777282001
+    },
+    "check_4_pdf_audit_v14_8": {
+      "status": "FAIL (PDG 2024 m_h mismatch)",
+      "v15_0_present": false,
+      "zero_6667": "PASS",
+      "zero_llm_scores": "PASS (2 regex hits are test-suite '10/10 PASS' false positives)",
+      "pdg_2024_mh_125_20_pm_0_11": "FAIL (0 hits of 125.20+-0.11; 2 stale hits of 125.25+-0.17 mislabeled PDG 2024; 1 rounded 125.2)",
+      "zero_residual_hype": "PASS"
+    }
+  }
+}

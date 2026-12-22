@@ -1,0 +1,216 @@
+{
+  "meta": {
+    "track": "Wave 50 Track W50-A5 (Final Freeze)",
+    "suite": "Exact Rational Farkas Certificate Suite v13 (Full Wave 49 Sync, Zero Hardcoded Paths)",
+    "date": "2026-12-22",
+    "total_runtime_seconds": 0.6784,
+    "path_policy": "self-contained relative Path(__file__).resolve().parent only",
+    "zero_hardcoded_paths_verified": true,
+    "v12_reproduction_exact": true,
+    "all_feasible_exact_x_ge_0_and_Ax_le_b": true,
+    "all_infeasible_exact_y_ge_0_yTA_ge_0_yTb_lt_0_and_mus": true,
+    "combined_v13_plus_subsuite": {
+      "total_certificates": 209,
+      "feasible": 45,
+      "infeasible": 164,
+      "verified_pct": 100.0
+    }
+  },
+  "v12_to_v13_diff_summary": {
+    "v12_feasible": 36,
+    "v12_infeasible": 156,
+    "v13_feasible": 36,
+    "v13_infeasible": 156,
+    "net_feasible_delta": 0,
+    "total_status_flips": 0,
+    "flips_by_direction": {
+      "INFEASIBLE_to_FEASIBLE": 0,
+      "FEASIBLE_to_INFEASIBLE": 0
+    },
+    "flips_by_wave49_update": {
+      "W49-A1": 0,
+      "W49-A2": 0,
+      "W49-A3": 0,
+      "W49-A4": 0
+    },
+    "by_dm": {
+      "WIMP_low_funnel": {
+        "v12_feasible": 6,
+        "v13_feasible": 6,
+        "total": 24
+      },
+      "WIMP_high_lamS3": {
+        "v12_feasible": 6,
+        "v13_feasible": 6,
+        "total": 24
+      },
+      "WIMP_high_lamS4": {
+        "v12_feasible": 6,
+        "v13_feasible": 6,
+        "total": 24
+      },
+      "EMD_high_Treh": {
+        "v12_feasible": 6,
+        "v13_feasible": 6,
+        "total": 24
+      },
+      "EMD_low_Treh": {
+        "v12_feasible": 0,
+        "v13_feasible": 0,
+        "total": 24
+      },
+      "FreezeIn_IR": {
+        "v12_feasible": 6,
+        "v13_feasible": 6,
+        "total": 24
+      },
+      "WIMP_mid_direct": {
+        "v12_feasible": 0,
+        "v13_feasible": 0,
+        "total": 24
+      },
+      "Axion_like_FDM": {
+        "v12_feasible": 6,
+        "v13_feasible": 6,
+        "total": 24
+      }
+    },
+    "by_inf": {
+      "Starobinsky_R3": {
+        "v12_feasible": 24,
+        "v13_feasible": 24,
+        "total": 48
+      },
+      "Starobinsky_R2": {
+        "v12_feasible": 12,
+        "v13_feasible": 12,
+        "total": 48
+      },
+      "Starobinsky_Kination": {
+        "v12_feasible": 0,
+        "v13_feasible": 0,
+        "total": 48
+      },
+      "EGB_P1P2": {
+        "v12_feasible": 0,
+        "v13_feasible": 0,
+        "total": 48
+      }
+    },
+    "by_cmb": {
+      "P-ACT-LB_1sig": {
+        "v12_feasible": 12,
+        "v13_feasible": 12,
+        "total": 64
+      },
+      "P-ACT-LB_2sig": {
+        "v12_feasible": 12,
+        "v13_feasible": 12,
+        "total": 64
+      },
+      "Planck_LB_2sig": {
+        "v12_feasible": 12,
+        "v13_feasible": 12,
+        "total": 64
+      }
+    },
+    "infeasible_mus_tag_shifts_count": 24,
+    "feasible_witness_shifts_count": 12
+  },
+  "witness_shifts_by_var": {
+    "sigma_SI": 6,
+    "T_reh": 6
+  },
+  "wave49_subsuite_summary": {
+    "total_subchecks": 17,
+    "feasible_count": 9,
+    "infeasible_count": 8,
+    "checks": {
+      "W49A1_T8_CCfBE_xend15000_min_fN028_030_032": {
+        "tag": "W49-A1",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "W49A1_T8_XLZD_window_width_finetuning_CCvsRTA_Tchi": {
+        "tag": "W49-A1",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "W49A1_T8_CC_vs_RTA_gt_5p2pct_INFEASIBLE": {
+        "tag": "W49-A1",
+        "status": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      "W49A1_T8_stale_v12_min_2p481e-50_INFEASIBLE": {
+        "tag": "W49-A1",
+        "status": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      "W49A2_EMD_SchemeII_1107p34_XLZD_3p0e-48": {
+        "tag": "W49-A2",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "W49A2_EMD_SchemeII_1204p61_XLZD_4p8e-48_LP_bound": {
+        "tag": "W49-A2",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "W49A2_EMD_Treh_gt_1204p61_LP_bound_INFEASIBLE": {
+        "tag": "W49-A2",
+        "status": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      "W49A2_EMD_Poltergeist_GW_le_2p3e-18": {
+        "tag": "W49-A2",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "W49A2_EMD_Poltergeist_GW_observable_probe_INFEASIBLE": {
+        "tag": "W49-A2",
+        "status": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      "W49A3_T7_fN_026_034_strict4pi_2p975x_and_opt_1p317x": {
+        "tag": "W49-A3",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "W49A3_T7_XLZD_open_strict4pi_INFEASIBLE": {
+        "tag": "W49-A3",
+        "status": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      "W49A3_T7_XLZD_open_optimistic_INFEASIBLE": {
+        "tag": "W49-A3",
+        "status": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      "W49A4_R3_9of9_reheating_and_3D_Fisher_3p12_6p30": {
+        "tag": "W49-A4",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "W49A4_R3_xiH_tier1_benign_preheating_0p354_to_2p0": {
+        "tag": "W49-A4",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "W49A4_R3_xiH_tier2_c4_natural_0p354_to_3p528": {
+        "tag": "W49-A4",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "W49A4_R3_xiH_gt_3p528_c4_natural_INFEASIBLE": {
+        "tag": "W49-A4",
+        "status": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      "W49A4_R3_xiH_gt_2p0_benign_preheating_INFEASIBLE": {
+        "tag": "W49-A4",
+        "status": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      }
+    }
+  }
+}

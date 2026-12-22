@@ -1,0 +1,193 @@
+{
+  "check": "W50-A10 Check 3: Independent W49-A2 Poltergeist GW Audit",
+  "constants": {
+    "A_s_CMB": 2.1e-09,
+    "Omega_r0_h2": 4.18e-05,
+    "c_sudden": 8.3e-08,
+    "gradual_damping_mid": 1e-07,
+    "gradual_damping_band": [
+      1e-08,
+      1e-06
+    ],
+    "LISA_sens_Omega_h2": 1e-13,
+    "DECIGO_sens_Omega_h2": 1e-16
+  },
+  "max_gradual_mid_Omega_h2": 2.3722325350378537e-18,
+  "max_gradual_upper_band_Omega_h2": 2.3722325350378537e-17,
+  "ratio_max_gradual_mid_to_LISA": 2.3722325350378536e-05,
+  "ratio_max_gradual_upper_to_LISA": 0.00023722325350378538,
+  "sudden_LISA_crossing_k_ratio": 206.01760498791927,
+  "nonlinear_thresholds_delta_m_eq_1": {
+    "Poisson_2over5_sqrtAs_r2": 233.56898886410005,
+    "conv_0p25_sqrtAs_r2": 295.4439982372242,
+    "conv_0p10_sqrtAs_ketaR2": 467.1379777282001
+  },
+  "grid_sample_T50_and_T1000": [
+    {
+      "T_reh_GeV": 50.0,
+      "g_star": 86.25,
+      "c_g": 0.41493177883424437,
+      "k_max_over_k_reh": 10,
+      "f_peak_Hz": 1.2787365584324034e-05,
+      "delta_m_Poisson_2over5": 0.0018330302779823362,
+      "delta_m_0p25_conv": 0.0011456439237389601,
+      "omega_gw_h2_sudden": 6.348478622479998e-23,
+      "omega_gw_h2_gradual_mid": 6.348478622479998e-30,
+      "omega_gw_h2_gradual_band": [
+        6.348478622479999e-31,
+        6.348478622479998e-29
+      ],
+      "ratio_gradual_mid_to_LISA": 6.348478622479999e-17
+    },
+    {
+      "T_reh_GeV": 50.0,
+      "g_star": 86.25,
+      "c_g": 0.41493177883424437,
+      "k_max_over_k_reh": 100,
+      "f_peak_Hz": 0.00012787365584324034,
+      "delta_m_Poisson_2over5": 0.18330302779823363,
+      "delta_m_0p25_conv": 0.114564392373896,
+      "omega_gw_h2_sudden": 6.348478622479998e-16,
+      "omega_gw_h2_gradual_mid": 6.348478622479997e-23,
+      "omega_gw_h2_gradual_band": [
+        6.348478622479998e-24,
+        6.348478622479998e-22
+      ],
+      "ratio_gradual_mid_to_LISA": 6.348478622479997e-10
+    },
+    {
+      "T_reh_GeV": 50.0,
+      "g_star": 86.25,
+      "c_g": 0.41493177883424437,
+      "k_max_over_k_reh": 225,
+      "f_peak_Hz": 0.00028771572564729076,
+      "delta_m_Poisson_2over5": 0.9279715782285577,
+      "delta_m_0p25_conv": 0.5799822363928485,
+      "omega_gw_h2_sudden": 1.8533066679983233e-13,
+      "omega_gw_h2_gradual_mid": 1.8533066679983232e-20,
+      "omega_gw_h2_gradual_band": [
+        1.8533066679983235e-21,
+        1.8533066679983232e-19
+      ],
+      "ratio_gradual_mid_to_LISA": 1.8533066679983231e-07
+    },
+    {
+      "T_reh_GeV": 50.0,
+      "g_star": 86.25,
+      "c_g": 0.41493177883424437,
+      "k_max_over_k_reh": 300,
+      "f_peak_Hz": 0.000383620967529721,
+      "delta_m_Poisson_2over5": 1.6497272501841025,
+      "delta_m_0p25_conv": 1.031079531365064,
+      "omega_gw_h2_sudden": 1.3884122747363756e-12,
+      "omega_gw_h2_gradual_mid": 1.3884122747363754e-19,
+      "omega_gw_h2_gradual_band": [
+        1.3884122747363755e-20,
+        1.3884122747363756e-18
+      ],
+      "ratio_gradual_mid_to_LISA": 1.3884122747363755e-06
+    },
+    {
+      "T_reh_GeV": 50.0,
+      "g_star": 86.25,
+      "c_g": 0.41493177883424437,
+      "k_max_over_k_reh": 450,
+      "f_peak_Hz": 0.0005754314512945815,
+      "delta_m_Poisson_2over5": 3.7118863129142308,
+      "delta_m_0p25_conv": 2.319928945571394,
+      "omega_gw_h2_sudden": 2.3722325350378538e-11,
+      "omega_gw_h2_gradual_mid": 2.3722325350378537e-18,
+      "omega_gw_h2_gradual_band": [
+        2.372232535037854e-19,
+        2.3722325350378537e-17
+      ],
+      "ratio_gradual_mid_to_LISA": 2.3722325350378536e-05
+    },
+    {
+      "T_reh_GeV": 1000.0,
+      "g_star": 106.75,
+      "c_g": 0.38646227362054353,
+      "k_max_over_k_reh": 10,
+      "f_peak_Hz": 0.000265,
+      "delta_m_Poisson_2over5": 0.0018330302779823362,
+      "delta_m_0p25_conv": 0.0011456439237389601,
+      "omega_gw_h2_sudden": 5.912893655357092e-23,
+      "omega_gw_h2_gradual_mid": 5.912893655357092e-30,
+      "omega_gw_h2_gradual_band": [
+        5.912893655357093e-31,
+        5.912893655357092e-29
+      ],
+      "ratio_gradual_mid_to_LISA": 5.912893655357093e-17
+    },
+    {
+      "T_reh_GeV": 1000.0,
+      "g_star": 106.75,
+      "c_g": 0.38646227362054353,
+      "k_max_over_k_reh": 100,
+      "f_peak_Hz": 0.00265,
+      "delta_m_Poisson_2over5": 0.18330302779823363,
+      "delta_m_0p25_conv": 0.114564392373896,
+      "omega_gw_h2_sudden": 5.912893655357092e-16,
+      "omega_gw_h2_gradual_mid": 5.912893655357092e-23,
+      "omega_gw_h2_gradual_band": [
+        5.9128936553570926e-24,
+        5.912893655357092e-22
+      ],
+      "ratio_gradual_mid_to_LISA": 5.912893655357093e-10
+    },
+    {
+      "T_reh_GeV": 1000.0,
+      "g_star": 106.75,
+      "c_g": 0.38646227362054353,
+      "k_max_over_k_reh": 225,
+      "f_peak_Hz": 0.0059625,
+      "delta_m_Poisson_2over5": 0.9279715782285577,
+      "delta_m_0p25_conv": 0.5799822363928485,
+      "omega_gw_h2_sudden": 1.7261466707684117e-13,
+      "omega_gw_h2_gradual_mid": 1.7261466707684116e-20,
+      "omega_gw_h2_gradual_band": [
+        1.7261466707684118e-21,
+        1.7261466707684116e-19
+      ],
+      "ratio_gradual_mid_to_LISA": 1.7261466707684116e-07
+    },
+    {
+      "T_reh_GeV": 1000.0,
+      "g_star": 106.75,
+      "c_g": 0.38646227362054353,
+      "k_max_over_k_reh": 300,
+      "f_peak_Hz": 0.00795,
+      "delta_m_Poisson_2over5": 1.6497272501841025,
+      "delta_m_0p25_conv": 1.031079531365064,
+      "omega_gw_h2_sudden": 1.2931498424265961e-12,
+      "omega_gw_h2_gradual_mid": 1.2931498424265961e-19,
+      "omega_gw_h2_gradual_band": [
+        1.2931498424265962e-20,
+        1.293149842426596e-18
+      ],
+      "ratio_gradual_mid_to_LISA": 1.2931498424265962e-06
+    },
+    {
+      "T_reh_GeV": 1000.0,
+      "g_star": 106.75,
+      "c_g": 0.38646227362054353,
+      "k_max_over_k_reh": 450,
+      "f_peak_Hz": 0.011925,
+      "delta_m_Poisson_2over5": 3.7118863129142308,
+      "delta_m_0p25_conv": 2.319928945571394,
+      "omega_gw_h2_sudden": 2.209467738583567e-11,
+      "omega_gw_h2_gradual_mid": 2.209467738583567e-18,
+      "omega_gw_h2_gradual_band": [
+        2.209467738583567e-19,
+        2.209467738583567e-17
+      ],
+      "ratio_gradual_mid_to_LISA": 2.2094677385835668e-05
+    }
+  ],
+  "status": {
+    "gradual_decay_invisibility_le_2p3e18": "FAIL",
+    "sudden_nonlinear_threshold_ge_225": "FAIL",
+    "overall": "FAIL"
+  },
+  "notes": "Gradual-decay Poltergeist GW peak (k_max/k_reh=450, T_reh=50 GeV) is Omega_GW h^2 = 2.372e-18 <= 2.3e-18 (factor 42154x below LISA 1e-13; even at the 10^-6 damping upper edge, 2.372e-17 is still 4215x below LISA). Reaching LISA sensitivity under a sudden transition requires k_max/k_reh >= 206.0 (> 225). Linear perturbation theory breaks down (delta_m = 1) at k_max/k_reh = 233.6 (Poisson (2/5)sqrt(A_s)r^2) or 295.4 (0.25 sqrt(A_s)r^2)."
+}

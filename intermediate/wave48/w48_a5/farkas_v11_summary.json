@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "track": "Wave 48 Track W48-A5",
+    "suite": "Exact Rational Farkas Certificate Suite v11 (Full Wave 47 Synchronization)",
+    "date": "2026-12-22",
+    "total_runtime_seconds": 0.7662,
+    "v10_source_file": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a5/farkas_v10_w47_a5.py",
+    "v10_reproduction_exact": true,
+    "all_feasible_exact_x_ge_0_and_Ax_le_b": true,
+    "all_infeasible_exact_y_ge_0_yTA_ge_0_yTb_lt_0_and_mus": true,
+    "combined_v11_plus_subsuite": {
+      "total_certificates": 208,
+      "feasible": 46,
+      "infeasible": 162,
+      "verified_pct": 100.0
+    }
+  },
+  "v10_to_v11_diff_summary": {
+    "v10_feasible": 36,
+    "v10_infeasible": 156,
+    "v11_feasible": 36,
+    "v11_infeasible": 156,
+    "net_feasible_delta": 0,
+    "total_status_flips": 0,
+    "flips_by_direction": {
+      "INFEASIBLE_to_FEASIBLE": 0,
+      "FEASIBLE_to_INFEASIBLE": 0
+    },
+    "flips_by_wave47_update": {
+      "W47-T8": 0,
+      "W47-T7": 0,
+      "W47-R3": 0,
+      "W47-EMD": 0,
+      "W47-T9": 0
+    },
+    "by_dm": {
+      "WIMP_low_funnel": {
+        "v10_feasible": 6,
+        "v11_feasible": 6,
+        "total": 24
+      },
+      "WIMP_high_lamS3": {
+        "v10_feasible": 6,
+        "v11_feasible": 6,
+        "total": 24
+      },
+      "WIMP_high_lamS4": {
+        "v10_feasible": 6,
+        "v11_feasible": 6,
+        "total": 24
+      },
+      "EMD_high_Treh": {
+        "v10_feasible": 6,
+        "v11_feasible": 6,
+        "total": 24
+      },
+      "EMD_low_Treh": {
+        "v10_feasible": 0,
+        "v11_feasible": 0,
+        "total": 24
+      },
+      "FreezeIn_IR": {
+        "v10_feasible": 6,
+        "v11_feasible": 6,
+        "total": 24
+      },
+      "WIMP_mid_direct": {
+        "v10_feasible": 0,
+        "v11_feasible": 0,
+        "total": 24
+      },
+      "Axion_like_FDM": {
+        "v10_feasible": 6,
+        "v11_feasible": 6,
+        "total": 24
+      }
+    },
+    "by_inf": {
+      "Starobinsky_R3": {
+        "v10_feasible": 24,
+        "v11_feasible": 24,
+        "total": 48
+      },
+      "Starobinsky_R2": {
+        "v10_feasible": 12,
+        "v11_feasible": 12,
+        "total": 48
+      },
+      "Starobinsky_Kination": {
+        "v10_feasible": 0,
+        "v11_feasible": 0,
+        "total": 48
+      },
+      "EGB_P1P2": {
+        "v10_feasible": 0,
+        "v11_feasible": 0,
+        "total": 48
+      }
+    },
+    "by_cmb": {
+      "P-ACT-LB_1sig": {
+        "v10_feasible": 12,
+        "v11_feasible": 12,
+        "total": 64
+      },
+      "P-ACT-LB_2sig": {
+        "v10_feasible": 12,
+        "v11_feasible": 12,
+        "total": 64
+      },
+      "Planck_LB_2sig": {
+        "v10_feasible": 12,
+        "v11_feasible": 12,
+        "total": 64
+      }
+    },
+    "infeasible_mus_tag_shifts_count": 24,
+    "feasible_witness_shifts_count": 36
+  },
+  "wave47_subsuite_summary": {
+    "total_subchecks": 16,
+    "feasible_count": 10,
+    "infeasible_count": 6,
+    "checks": {
+      "T8_xend4000_fN028_2p512e-50": {
+        "tag": "W47-T8",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "T8_xend4000_fN030_2p883e-50_global_min": {
+        "tag": "W47-T8",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "T8_xend4000_fN032_3p280e-50": {
+        "tag": "W47-T8",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "T7_1loop_20TeV_threshold_and_Sommerfeld": {
+        "tag": "W47-T7",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "T7_1loop_XLZD_strictly_closed_gt_140TeV": {
+        "tag": "W47-T7",
+        "status": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      "R3_neg_delta_ycrit_12500_floquet_PACTLB_1sig": {
+        "tag": "W47-R3",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "R3_neg_delta_stale_ycrit_6667_INFEASIBLE": {
+        "tag": "W47-R3",
+        "status": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      "R3_neg_delta_PlanckLB_2sig_INFEASIBLE": {
+        "tag": "W47-R3",
+        "status": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      "R3_quartic_abs_c4_natural_xiH_le_1": {
+        "tag": "W47-R3",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "R3_quartic_abs_c4_ge_1e-8_INFEASIBLE": {
+        "tag": "W47-R3",
+        "status": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      "EMD_672pt_Delta100_area_62p37_Treh200_mS14p62": {
+        "tag": "W47-EMD",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "EMD_672pt_Delta10000_area_86p04_Treh200_mS9p53": {
+        "tag": "W47-EMD",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "EMD_672pt_Treh200_below_mS9p53_INFEASIBLE": {
+        "tag": "W47-EMD",
+        "status": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      },
+      "T9_NO_IO_32of32_flavored_3p661_to_5p094_dex": {
+        "tag": "W47-T9",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "T9_3scalar_funnel_and_EMD_15TeV_stable_to_MP": {
+        "tag": "W47-T9",
+        "status": "FEASIBLE",
+        "expected": "FEASIBLE"
+      },
+      "T9_3scalar_stdRD_15TeV_lamHS_4p62_INFEASIBLE": {
+        "tag": "W47-T9",
+        "status": "INFEASIBLE",
+        "expected": "INFEASIBLE"
+      }
+    }
+  }
+}

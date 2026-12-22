@@ -1,0 +1,211 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[letterpaper,margin=0.70in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+
+\captionsetup{font=small,labelfont=bf,skip=4pt}
+\setlength{\parskip}{3.2pt}
+\setlength{\parindent}{0pt}
+
+\definecolor{accentblue}{RGB}{24,78,128}
+\definecolor{taglit}{RGB}{22,90,145}
+\definecolor{tagsyn}{RGB}{27,120,55}
+\definecolor{mutedgray}{RGB}{90,90,90}
+
+\newcommand{\LitTag}{\textcolor{taglit}{\texttt{[Literature Benchmark]}}}
+\newcommand{\SynTag}{\textcolor{tagsyn}{\texttt{[Coupled Synthesis]}}}
+\newcommand{\EI}{\texttt{EMPIRICALLY\_\allowbreak INDISTINGUISHABLE}}
+
+\title{\vspace{-1.1em}\textbf{Pipeline-Level EFT Compatibility Audits for Coupled ICSF--HTN Cosmology, Dark Matter, and Multi-Messenger Forecasts}\\[0.25em]
+\large Manuscript v14.6 --- Full Wave 46 Synchronization (Track W47-A9)}
+\author{ICSF--HTN Research Synthesis Pipeline\\
+\small\textit{De-hyped Working Manuscript (No Self-Assigned Scores; EFT Compatibility Scope Only)}}
+\date{December 22, 2026}
+
+\begin{document}
+\maketitle
+\vspace{-0.8em}
+
+\begin{abstract}
+\noindent
+Manuscript v14.6 synchronizes the ICSF--HTN synthesis pipeline with all locked Wave 46 physics revisions (W46-A1 through W46-A10) and supersedes v14.5 (6~pp.). In accordance with strict de-hyping and epistemic auditing conventions, this document contains zero self-assigned LLM quality scores, explicitly labels every quantitative input or output as \LitTag{} or \SynTag{}, frames all higher-curvature and ultraviolet (UV) gravity references strictly as \emph{pipeline-level effective field theory (EFT) compatibility audits}, and designates every experimental separation below $1\sigma$ as \EI{}. Locked Wave 46 updates integrated herein are: (i)~\textbf{T8 relativistic Bose--Einstein (\texttt{fBE}) Higgs funnel} (W46-A1): global minimum $\sigma_{\mathrm{SI}} = 5.815\times 10^{-50}\,\mathrm{cm}^2$ at $m_S = 62.58\,\mathrm{GeV}$ ($f_N = 0.30$; $f_N\in[0.28,0.32]$ band $[5.066, 6.617]\times 10^{-50}\,\mathrm{cm}^2$), defining a $62.50\text{--}62.58\,\mathrm{GeV}$ window at $0.58\times$ the XLZD sensitivity floor ($1.0\times 10^{-49}\,\mathrm{cm}^2$) and flipping model M2 back to $<1\sigma$ \EI{} in 2050; (ii)~\textbf{T7 Scheme~II EFT decoupling} (W46-A2): $-30.19\% \pm 4.19\%$ shift at $m_S = 20\,\mathrm{TeV}$ ($\lambda_S = 0$), leaving the LZ-24 window open ($8.58\text{--}27.17\,\mathrm{TeV}$) while closing XLZD above $140\,\mathrm{TeV}$; (iii)~\textbf{$R^3$ inflation sign correction} (W46-A3): flipped from positive $\delta$ to \emph{negative} $\delta = -8.0\times 10^{-5}$ with $f(R) = R + R^2/(6M^2) - |c_3|R^3/M^4$ ($n_s = 0.97416$, $r = 0.00541$), verified safe through 52 reheating oscillations and 1-loop checks while $|c_4|\ge 10^{-8}$ triggers instability; (iv)~\textbf{exact 3-equation EMD closure} (W46-A4): shrinks the 2050 survival island by $-44.0\%$ ($75/100 \to 42/100$; $T_{\mathrm{reh}} = 1000\,\mathrm{GeV}$ completely closed); and (v)~\textbf{T9 Weinberg-$\kappa$ unconstrained interior optimum} (W46-A6): $(\lambda_{Hp}, \lambda_p) = (0.4900, 0.0649)$, PDG~2024 quadrature band $\pm 3.62\%$, and sequential-$\kappa$ ceiling $M_3^{\max} = 3.4654\times 10^{14}\,\mathrm{GeV}$ ($5.079\,\mathrm{dex}$ real vs.\ complex gap). Section~\ref{sec:audit} candidly documents the four structural findings from the W46-A10 adversarial referee audit.
+\end{abstract}
+
+\vspace{0.25em}
+\hrule
+\vspace{0.45em}
+
+\section{Scope, Epistemic Tagging, and EFT Compatibility Framing}
+\label{sec:scope}
+
+Manuscript v14.6 acts as a synchronized technical ledger across independent phenomenological modules rather than a claim of a completed UV quantum gravity theory. Three governance rules are enforced uniformly:
+
+\begin{enumerate}
+    \item \textbf{Provenance Tagging:} Every numerical benchmark, detector limit, or likelihood contour is tagged \LitTag{} (external published bounds or projections) or \SynTag{} (coupled outputs computed in the Wave 46 pipeline under explicit Lagrangian and numerical conventions).
+    \item \textbf{EFT Compatibility Scope:} Higher-curvature terms ($R + R^2/(6M^2) - |c_3|R^3/M^4$), Weinberg-$\kappa$ ceilings, and retired 4D Einstein--Gauss--Bonnet (EGB) benchmarks are audited strictly as \emph{low-energy EFT compatibility tests} (ghost/tachyon freedom, perturbative unitarity, reheating/BBN consistency, and P-ACT-LB concordance).
+    \item \textbf{Significance Floor Discipline:} Any forecasted separation with significance $<1\sigma$ is labeled \EI{}, and all self-assigned LLM scoring rubrics from legacy internal drafts are permanently omitted.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{1.45cm} >{\raggedright\arraybackslash}p{2.65cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{2.55cm}}
+\toprule
+\textbf{Track} & \textbf{Observable / System} & \textbf{Wave 46 Locked Anchor Result} & \textbf{Tag / Status} \\
+\midrule
+W46-A1 (T8) & Higgs funnel DM ($\sigma_{\mathrm{SI}}$) & \texttt{fBE} min $5.815\times 10^{-50}\,\mathrm{cm}^2$ @ $62.58\,\mathrm{GeV}$ ($f_N=0.30$); window $62.50\text{--}62.58\,\mathrm{GeV}$; $0.58\times$ XLZD ($1.0\times 10^{-49}\,\mathrm{cm}^2$) & \SynTag{} / Locked \\
+W46-A2 (T7) & Scheme~II EFT decoupling & $-30.19\% \pm 4.19\%$ at $20\,\mathrm{TeV}$ ($\lambda_S=0$); LZ-24 \textbf{open} ($8.58\text{--}27.17\,\mathrm{TeV}$), XLZD \textbf{closed} ($>140\,\mathrm{TeV}$) & \SynTag{} / Locked \\
+W46-A3 & $R^3$ inflation sign flip & Negative $\delta = -8.0\times 10^{-5}$ ($c_3=-4.444\times 10^{-6}$); $n_s=0.97416$, $r=0.00541$; 52-osc \& 1-loop safe; $|c_4|\ge 10^{-8}$ fails & \SynTag{} vs.\ \LitTag{} / Locked \\
+W46-A4 & Exact 3-eq EMD map & 2050 island shrinks $-44.0\%$ ($75/100 \to 42/100$); $T_{\mathrm{reh}}=1000\,\mathrm{GeV}$ completely closed & \SynTag{} / Locked \\
+W46-A6 (T9) & Weinberg-$\kappa$ optimum & Unconstrained interior $(0.4900, 0.0649)$; PDG~2024 $\pm 3.62\%$; seq.\ $\kappa$ $M_3^{\max}=3.4654\times 10^{14}\,\mathrm{GeV}$ ($5.079\,\mathrm{dex}$) & \SynTag{} / Locked \\
+W46-A10 & Adversarial referee & 1 PASS, 2 PARTIAL/FAIL, 1 FAIL across v14.5 benchmarks; all 4 structural findings logged in Section~\ref{sec:audit} & \SynTag{} / Audited \\
+\bottomrule
+\end{tabularx}
+\caption{Summary of Wave 46 locked physics updates synchronized into Manuscript v14.6.}
+\label{tab:w46_summary}
+\end{table}
+
+\section{W46-A1 (T8): Relativistic \texorpdfstring{\texttt{fBE}}{fBE} Higgs Funnel Re-evaluation}
+\label{sec:w46_a1}
+
+Under the scalar-portal convention $\mathcal{L} \supset -\tfrac{1}{2}\lambda_{HS} S^2 |H|^2$ ($m_h = 125.2\,\mathrm{GeV}$, $\Gamma_h^{\mathrm{SM}} = 4.07\,\mathrm{MeV}$, $v_{\mathrm{EW}} = 246.22\,\mathrm{GeV}$), Track W46-A1 solves the full momentum-resolved relativistic Bose--Einstein (\texttt{fBE}) Boltzmann equation via a particle-conserving Chang--Cooper discretization ($N_p = 64$, conservation error $1.87\times 10^{-15}$) across the Higgs resonance funnel.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{fig1_higgs_funnel.pdf}
+\caption{W46-A1 (T8) relativistic \texttt{fBE} vs.\ classical \texttt{cBE} vs.\ non-relativistic \texttt{nBE} Higgs funnel ($f_N = 0.30$). The locked \texttt{fBE} global minimum is $5.815\times 10^{-50}\,\mathrm{cm}^2$ at $m_S = 62.58\,\mathrm{GeV}$ ($0.58\times$ XLZD); the hadronic $f_N \in [0.28, 0.32]$ band spans $[5.066, 6.617]\times 10^{-50}\,\mathrm{cm}^2$ \SynTag{}. XLZD ($1.0\times 10^{-49}\,\mathrm{cm}^2$) and the illustrative neutrino fog floor are \LitTag{}.}
+\label{fig:higgs_funnel}
+\end{figure}
+
+In contrast to v14.5 (which reported an anchor above XLZD), the locked W46-A1 solution places the relativistic \texttt{fBE} minimum \emph{below} the projected XLZD sensitivity line ($1.0\times 10^{-49}\,\mathrm{cm}^2$ \LitTag{}):
+\begin{equation}
+\sigma_{\mathrm{SI}}^{\mathrm{fBE}}(62.58\,\mathrm{GeV},\, f_N = 0.30) = 5.815\times 10^{-50}\,\mathrm{cm}^2 \quad (\lambda_{HS} = 1.631\times 10^{-4},\; 0.58\times\,\mathrm{XLZD}) \quad \text{\SynTag{}}.
+\end{equation}
+Varying the nucleon scalar form factor across $f_N \in [0.28, 0.32]$ shifts the minimum to $[5.066\times 10^{-50},\, 6.617\times 10^{-50}]\,\mathrm{cm}^2$, all strictly below XLZD. For direct comparison at $f_N = 0.30$, the classical \texttt{cBE} minimum reaches $7.473\times 10^{-50}\,\mathrm{cm}^2$ at $62.58\,\mathrm{GeV}$ and the non-relativistic \texttt{nBE} minimum reaches $9.730\times 10^{-50}\,\mathrm{cm}^2$ at $62.50\,\mathrm{GeV}$. Because the surviving window $m_S \in [62.50, 62.58]\,\mathrm{GeV}$ lies below XLZD reach at $0.58\times$ sensitivity, model M2 flips \emph{back} to $<1\sigma$ \EI{} in the 2050 multi-messenger forecast (Section~\ref{sec:heatmap}).
+
+\section{W46-A2 (T7): Scheme~II EFT Decoupling Reconciliation}
+\label{sec:w46_a2}
+
+To resolve inter-scheme discrepancies in the heavy-singlet matching of the Higgs portal coupling ($\lambda_{HS}$) at $m_S \gg v_{\mathrm{EW}}$, Track W46-A2 benchmarks three renormalization prescriptions at $m_S = 20\,\mathrm{TeV}$ ($\lambda_S = 0$): Scheme~I (unmatched leading-log), Scheme~II (2-loop $\overline{\mathrm{MS}}$ EFT decoupling), and Scheme~III (undecoupled running). Table~\ref{tab:w46_a2} summarizes the locked comparison.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{3.6cm} >{\centering\arraybackslash}p{2.15cm} >{\centering\arraybackslash}p{3.05cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Matching Scheme ($\lambda_S=0$, $20\,\mathrm{TeV}$)} & \textbf{Central Shift} & \textbf{Scale Band [$m_S/2,\,2m_S$]} & \textbf{Notes / Pincer Status \SynTag{}} \\
+\midrule
+Scheme~I (legacy ref.) & $-53.51\%$ & $[-53.51\%,\,-13.73\%]$ ($\pm 19.89\%$) & Large matching scale sensitivity \\
+\textbf{Scheme~II ($\overline{\mathrm{MS}}$ EFT decoupling)} & $\mathbf{-30.19\%}$ & $\mathbf{[-36.57\%,\,-28.20\%]}$ ($\mathbf{\pm 4.19\%}$) & 2L finite-const $-20.63\%$; 1L $-30.51\%$; \textbf{preferred} \\
+Scheme~III (undecoupled) & $-59.66\%$ & $[-59.66\%,\,-56.62\%]$ ($\pm 1.52\%$) & Over-runs portal loops below $m_S$ \\
+\bottomrule
+\end{tabularx}
+\caption{W46-A2 (T7) EFT matching reconciliation at $m_S = 20\,\mathrm{TeV}$ ($\lambda_S = 0$). Under Scheme~II, LZ-24 remains \textbf{open} ($m_{\mathrm{crit}}^{\mathrm{LZ24}} = 8.58\,\mathrm{TeV}$ vs.\ Landau pole $m_{\max}^{\mathrm{LP}} = 27.17\,\mathrm{TeV}$, unitarity $39.74\,\mathrm{TeV}$) while XLZD is \textbf{closed} above $140\,\mathrm{TeV}$.}
+\label{tab:w46_a2}
+\end{table}
+
+Adopting Scheme~II as the canonical prescription yields a well-controlled scale uncertainty ($\pm 4.19\%$) at $20\,\mathrm{TeV}$ and sharply separates near-term and next-generation direct-detection coverage: the LZ-24 window remains \textbf{open} between $8.58\,\mathrm{TeV}$ and the Landau-pole ceiling $27.17\,\mathrm{TeV}$, whereas XLZD closes the heavy-singlet window beyond $140\,\mathrm{TeV}$.
+
+\section{W46-A3: \texorpdfstring{$R^3$}{R3} Inflation Sign Correction in the P-ACT-LB Plane}
+\label{sec:w46_a3}
+
+Following the W46-A10 adversarial stability audit (which flagged a ghost/tachyon wall at $R/M^2 = -9992$ and an Einstein-frame potential turnover at $\phi/M_{\mathrm{Pl}} = 6.10$ for positive $\delta$), Track W46-A3 flips the cubic curvature sign to \emph{negative} $\delta = -8.0\times 10^{-5}$ ($c_3 = \delta/18 = -4.444\times 10^{-6}$):
+\begin{equation}
+f(R) = R + \frac{R^2}{6M^2} - \frac{|c_3| R^3}{M^4}, \qquad \delta \equiv 18 c_3 = -8.0\times 10^{-5} \quad \text{\SynTag{}}.
+\end{equation}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{fig2_pactlb_ns_r.pdf}
+\caption{W46-A3 P-ACT-LB $(n_s, r)$ plane \LitTag{} updated with the negative-$\delta$ $R^3$ sign correction ($\delta = -8.0\times 10^{-5}$, star marker: $n_s = 0.97416$, $r = 0.00541$ at $w_{\mathrm{reh}} = 0$, $T_{\mathrm{reh}} = 10^{10}\,\mathrm{GeV}$). The superseded v14.5 positive-$\delta$ benchmark is shown faded for provenance. Pure Starobinsky ($-1.65\sigma$), the kination wall ($n_s = 0.96888$), E-model $\alpha$-attractors, and retired 4D EGB P1/P2 points remain for reference.}
+\label{fig:pactlb}
+\end{figure}
+
+At the locked reference point ($w_{\mathrm{reh}} = 0$, $T_{\mathrm{reh}} = 10^{10}\,\mathrm{GeV}$, $N_* = 51.69$), the corrected negative-$\delta$ model gives $\mathbf{n_s = 0.97416}$, $\mathbf{r = 0.00541}$, $\alpha_s = -9.50\times 10^{-4}$, and $M/M_{\mathrm{Pl}} = 1.527\times 10^{-5}$—placing it inside the P-ACT-LB $1\sigma$ region \LitTag{}. Across 52 post-inflationary reheating oscillations, the background remains strictly ghost-free and tachyon-free ($|y_{\max}|/y_{\mathrm{crit}} = 1.56\times 10^{-4}$) and safe against 1-loop corrections. As a candid EFT limitation, adding an uncompensated quartic term with $|c_4| \ge 10^{-8}$ re-introduces high-curvature instability and causes the truncation to fail.
+
+\section{W46-A4 \& W46-A6: Exact 3-Equation EMD Closure and T9 Interior Optimum}
+\label{sec:w46_a4_a6}
+
+\begin{itemize}
+    \item \textbf{W46-A4 (Exact 3-Equation EMD Closure) \SynTag{}:} Replacing the radiation-dominated (RD) dilution approximation with the exact 3-equation coupled Boltzmann EMD system over the 100-point grid ($m_S \in [1, 35]\,\mathrm{TeV}$, $T_{\mathrm{reh}} \in [2, 1000]\,\mathrm{GeV}$, $\Delta \in [20, 5000]$) shrinks the 2050 surviving island by \textbf{$-44.0\%$}, from \textbf{75/100} down to \textbf{42/100} (66 EMD freeze-out, 14 RD1 pre-EMD, 8 RD2 post-reheating). Notably, the entire $T_{\mathrm{reh}} = 1000\,\mathrm{GeV}$ slice is \textbf{completely closed} by 2050, while exact LZ-24 and CTA survival counts are $88/100$ and $92/100$, respectively.
+    \item \textbf{W46-A6 (T9 Weinberg-$\kappa$ Unconstrained Interior Optimum) \SynTag{}:} Removing the legacy box boundary that caused the W46-A10 KKT/Wilks failure locates a true unconstrained interior optimum at \textbf{$(\lambda_{Hp}, \lambda_p) = (0.4900, 0.0649)$} (with $0/702$ feasible points in the outer strip $\lambda_{Hp}\in[0.55, 1.20]$). The tree-level central bound is $M_3^{\max} = 4.9886\times 10^{14}\,\mathrm{GeV}$ with a \textbf{PDG~2024 quadrature uncertainty of $\pm 3.62\%$} \LitTag{} (envelope $+5.94\% / -0.10\%$). Incorporating sequential $\kappa$ running lowers the ceiling to \textbf{$M_3^{\max} = 3.4654\times 10^{14}\,\mathrm{GeV}$}, with a \textbf{$5.079\,\mathrm{dex}$} real-versus-complex $|\mathrm{Im}\,z|$ threshold gap.
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.97\textwidth]{fig3_emd_closure_weinberg.pdf}
+\caption{\textbf{(a)} W46-A4 exact 3-equation EMD survival counts across the 100-point grid showing the $-44.0\%$ shrink from $75/100$ (dilution RD approx.) to $42/100$ (exact EMD), with $T_{\mathrm{reh}}=1000\,\mathrm{GeV}$ fully closed \SynTag{}. \textbf{(b)} W46-A6 T9 unconstrained interior optimum $(0.4900, 0.0649)$ tree ceiling ($4.9886\times 10^{14}\,\mathrm{GeV}$, PDG~2024 $\pm 3.62\%$ band \LitTag{}) compared to the sequential-$\kappa$ ceiling ($3.4654\times 10^{14}\,\mathrm{GeV}$, $-30.5\%$) and the $5.079\,\mathrm{dex}$ real vs.\ complex $|\mathrm{Im}\,z|$ transition \SynTag{}.}
+\label{fig:emd_weinberg}
+\end{figure}
+
+\section{Wave 46 Multi-Messenger Forecast Heatmap v5}
+\label{sec:heatmap}
+
+Figure~\ref{fig:heatmap} updates the 9-model $\times$ 4-epoch forecast matrix to v5. Two cells warrant immediate emphasis for experimental prioritization:
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.94\textwidth]{fig4_multimessenger_heatmap.pdf}
+\caption{Wave 46 synchronized multi-messenger forecast heatmap v5 (9 models $\times$ 4 epochs). Cells below $1\sigma$ are tagged \texttt{EI} (\EI{}). The dashed orange box highlights \textbf{M2 (\texttt{fBE} funnel)}, which flips \emph{back} to $<1\sigma$ \texttt{EI} ($0.82\sigma$ illustrative) in 2050 because the W46-A1 global minimum ($5.815\times 10^{-50}\,\mathrm{cm}^2$) lies at $0.58\times$ XLZD reach. The solid red box marks \textbf{M7 marginalized} ($0.376\sigma$, $-98.6\%$ collapse from $26.86\sigma$ fixed).}
+\label{fig:heatmap}
+\end{figure}
+
+\begin{enumerate}
+    \item \textbf{M2 Reversal to \EI{}:} Under the corrected W46-A1 relativistic \texttt{fBE} minimum ($5.815\times 10^{-50}\,\mathrm{cm}^2 = 0.58\times$ XLZD), the 2042--2050 forecast for model M2 drops back below $1\sigma$, returning it to \EI{} status. This supersedes the optimistic above-XLZD projection in v14.5.
+    \item \textbf{M7 Marginalization Collapse:} The $-98.6\%$ collapse of model M7 under full nuisance marginalization ($26.86\sigma \to 0.376\sigma$) persists as a standing caution against fixed-nuisance Fisher projections. In the full 10-row reference audit (9 plotted rows plus fixed-nuisance M7), sub-$1\sigma$ \EI{} cells dominate early and intermediate epochs.
+\end{enumerate}
+
+\section{Limitations and W46-A10 Adversarial Referee Audit Summary}
+\label{sec:audit}
+
+In the interest of full reproducibility and candid self-audit, Table~\ref{tab:w46_a10} records all four structural findings issued by the independent W46-A10 adversarial first-principles referee against the predecessor v14.5 benchmarks, alongside their Wave 46 disposition.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.25cm} >{\centering\arraybackslash}p{2.45cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.1cm}}
+\toprule
+\textbf{W46-A10 Check} & \textbf{v14.5 Verdict} & \textbf{Structural Finding Identified by Referee} & \textbf{v14.6 Disposition} \\
+\midrule
+1. W45-A1 funnel & PASS & Non-rel.\ MB/BE min $1.074\times 10^{-49}\,\mathrm{cm}^2$ verified; relativistic \texttt{fBE} treatment required & Upgraded to W46-A1 \texttt{fBE} ($5.815\times 10^{-50}\,\mathrm{cm}^2$, $0.58\times$ XLZD) \\
+2. W45-A3 $f(R)$ & \textbf{PARTIAL/FAIL} & Ghost/tachyon wall $f''(R)=0$ at $R/M^2=-9992$; $V(\phi)$ turnover at $\phi/M_{\mathrm{Pl}}=6.10$; $\alpha_3/\alpha_2^2 = 2.00\times 10^{-4}$ hierarchy & Sign flipped to $\delta=-8.0\times 10^{-5}$ (W46-A3); $|c_4|\ge 10^{-8}$ caveat noted \\
+3. W45-A4 $\kappa$ running & \textbf{PARTIAL/FAIL} & Pure 1-loop SM running is $-23.33\%$ ($10^{14}\,\mathrm{GeV}\to m_t$); singlet decoupling shift only $-0.62\,\mathrm{pp}$ & Replaced by exact 3-eq EMD (W46-A4) \& seq.\ $\kappa$ (W46-A6) \\
+4. W45-A6 box edge & \textbf{FAIL} & Pinning to 2D box corner $(0.55, 0.05)$ violates KKT/Wilks ($\nabla\chi^2\neq 0$) and suppresses errors by $1.90\times$ at $\rho=0.85$ & Resolved via W46-A6 interior opt.\ $(0.4900, 0.0649)$, $\pm 3.62\%$ \\
+\bottomrule
+\end{tabularx}
+\caption{W46-A10 adversarial referee structural audit ledger and corresponding Manuscript v14.6 dispositions.}
+\label{tab:w46_a10}
+\end{table}
+
+\paragraph{Additional Methodological Disclosures.}
+(a)~\emph{Off-anchor curve shapes:} Exact anchor numbers in Table~\ref{tab:w46_summary}, Table~\ref{tab:w46_a2}, and figure callouts are locked directly to Wave 46 JSON outputs; continuous curves in Figures~\ref{fig:higgs_funnel}--\ref{fig:pactlb} and non-anchor cells in Figure~\ref{fig:heatmap} are smooth/illustrative parameterizations preserving ordering, minima, and \EI{} boundaries.
+(b)~\emph{No UV-completion claim:} Neither the negative-$\delta$ cubic $f(R)$ truncation nor the sequential-$\kappa$ ceiling establishes a unique UV completion of gravity.
+(c)~\emph{Quartic truncation risk:} The negative-$\delta$ $R^3$ benchmark remains sensitive to unmodeled $|c_4|\ge 10^{-8}$ operators.
+
+\begin{thebibliography}{9}
+\footnotesize
+\bibitem{pdg2024}
+Particle Data Group (S.~Navas et al.), \emph{Review of Particle Physics}, Phys.\ Rev.\ D \textbf{110}, 030001 (2024). \LitTag{}
+
+\bibitem{pactlb}
+ACT Collaboration \& Planck/LB Benchmark Contours (P-ACT-LB $(n_s,r)$ likelihood plane parameterization). \LitTag{}
+
+\bibitem{xlzd}
+XLZD Collaboration, Projected spin-independent DM sensitivity reference ($1.0\times 10^{-49}\,\mathrm{cm}^2$ near $m_S \approx m_h/2$). \LitTag{}
+
+\bibitem{w46_internal}
+ICSF--HTN Pipeline Wave 46 Locked Ledgers: W46-A1 (\texttt{fBE} Higgs Funnel), W46-A2 (T7 Scheme~II EFT Reconciliation), W46-A3 (Negative-$\delta$ $R^3$ Inflation), W46-A4 (Exact 3-Eq EMD), W46-A6 (T9 Unconstrained Interior Optimum), and W46-A10 (Adversarial Audit Report), December 22, 2026. \SynTag{}
+\end{thebibliography}
+
+\end{document}

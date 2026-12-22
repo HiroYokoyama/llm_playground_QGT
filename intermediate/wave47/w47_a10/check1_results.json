@@ -1,0 +1,380 @@
+{
+  "check": "Check 1: Independent Einstein-frame slow-roll audit of negative-delta f(R)",
+  "delta_input": -8e-05,
+  "target_y_crit": 6667,
+  "runs": [
+    {
+      "convention": "pure_starobinsky_c3_0",
+      "c3_abs": 1e-30,
+      "y_crit_fRR_zero": 5.555555555555555e+28,
+      "fR_at_y_crit": 9.259259259259259e+27,
+      "phi_max_in_mP": 78.86796230001268,
+      "U_at_y_crit_over_M2mP2": 1.0000000000000004,
+      "dU_dy_signs": {
+        "y_100": 0.00041181374670892193,
+        "y_0.5_ycrit": 5.3333333333333284e-30,
+        "y_0.99_ycrit": 3.494124532539563e-31
+      },
+      "y_hilltop_below_ycrit": null,
+      "y_end_eps_eq_1": 3.4641016151374053,
+      "efolds": {
+        "N=50": {
+          "reachable": true,
+          "y_star": 214.00507166636626,
+          "y_star_over_y_crit": 3.852091289994593e-27,
+          "phi_star_in_mP": 5.243510550245172,
+          "epsilon_V": 0.00026201919895200667,
+          "eta_V": -0.018429126617610682,
+          "xi_V2": 0.00033466661477295624,
+          "n_s": 0.9615696315710666,
+          "r": 0.004192307183232107,
+          "alpha_s": -0.0007482414869004826,
+          "m_sigma2_over_M2": 1.0,
+          "U_star_over_M2mP2": 0.7294064963464483,
+          "R3_over_R2_ratio": 1.2840304299981978e-27
+        },
+        "N=55": {
+          "reachable": true,
+          "y_star": 234.2729429002397,
+          "y_star_over_y_crit": 4.216912972204315e-27,
+          "phi_star_in_mP": 5.352868523538466,
+          "epsilon_V": 0.00021864370589208431,
+          "eta_V": -0.016855457769425607,
+          "xi_V2": 0.00028032550672542285,
+          "n_s": 0.9649772222257963,
+          "r": 0.003498299294273349,
+          "alpha_s": -0.0006207637711533109,
+          "m_sigma2_over_M2": 1.0,
+          "U_star_over_M2mP2": 0.7311543967241514,
+          "R3_over_R2_ratio": 1.4056376574014384e-27
+        },
+        "N=60": {
+          "reachable": true,
+          "y_star": 254.51858517011257,
+          "y_star_over_y_crit": 4.5813345330620264e-27,
+          "phi_star_in_mP": 5.453151560279705,
+          "epsilon_V": 0.0001852431874657646,
+          "eta_V": -0.01553070147459701,
+          "xi_V2": 0.0002382571015713112,
+          "n_s": 0.9678271379260114,
+          "r": 0.0029638909994522335,
+          "alpha_s": -0.0005233690703824194,
+          "m_sigma2_over_M2": 0.9999999999999905,
+          "U_star_over_M2mP2": 0.732627318736424,
+          "R3_over_R2_ratio": 1.5271115110206756e-27
+        }
+      },
+      "N_max_below_ycrit": 1244.1453278685435,
+      "uv_pathology": {
+        "m_sigma2_over_M2_at_0.999_ycrit": 9.240749999999477e+30,
+        "m_sigma2_over_M2_at_1.001_ycrit": -9.277787037038057e+30,
+        "legendre_transform_invertible_beyond_ycrit": false,
+        "dolgov_kawasaki_stable_beyond_ycrit": false,
+        "diagnosis": "Severe global/UV pathology: at y = y_crit, f''(R) = 0 so the Einstein-frame scalaron field mapping phi = sqrt(3/2) m_P ln f'(R) hits a fold singularity (double-valued Legendre transform), m_sigma^2 -> +inf (from below) and jumps to -inf (Dolgov-Kawasaki tachyon/ghost instability) for y > y_crit. Even below y_crit, the potential is strictly bounded above and cannot be UV-completed by truncating at R^3."
+      }
+    },
+    {
+      "convention": "c3_match_ycrit_6667",
+      "c3_abs": 8.332916687498959e-06,
+      "y_crit_fRR_zero": 6667.0,
+      "fR_at_y_crit": 1112.1666666666652,
+      "phi_max_in_mP": 8.590440557272112,
+      "U_at_y_crit_over_M2mP2": 0.9982025168402314,
+      "dU_dy_signs": {
+        "y_100": 0.00044917862675667336,
+        "y_0.5_ycrit": 4.4760849908934204e-05,
+        "y_0.99_ycrit": 2.911776199307328e-06
+      },
+      "y_hilltop_below_ycrit": null,
+      "y_end_eps_eq_1": 3.4656493300531874,
+      "efolds": {
+        "N=50": {
+          "reachable": true,
+          "y_star": 252.6316926204084,
+          "y_star_over_y_crit": 0.037892859250098755,
+          "phi_star_in_mP": 5.420994926794687,
+          "epsilon_V": 0.00046435567378508573,
+          "eta_V": -0.00625418390284219,
+          "xi_V2": 0.0006462856341515974,
+          "n_s": 0.984705498151605,
+          "r": 0.007429690780561372,
+          "alpha_s": -0.0013442129493887102,
+          "m_sigma2_over_M2": 2.697713610572388,
+          "U_star_over_M2mP2": 0.7415034786061776,
+          "R3_over_R2_ratio": 0.01263095308336625
+        },
+        "N=55": {
+          "reachable": true,
+          "y_star": 286.7106059543752,
+          "y_star_over_y_crit": 0.04300444067112272,
+          "phi_star_in_mP": 5.571071693976582,
+          "epsilon_V": 0.0004392934329714569,
+          "eta_V": -0.003058870955659714,
+          "xi_V2": 0.0006273076591656578,
+          "n_s": 0.9912464974908518,
+          "r": 0.007028694927543311,
+          "alpha_s": -0.001280746678387415,
+          "m_sigma2_over_M2": 3.1922525771524874,
+          "U_star_over_M2mP2": 0.7448514115054933,
+          "R3_over_R2_ratio": 0.014334813557040907
+        },
+        "N=60": {
+          "reachable": true,
+          "y_star": 324.6462232669316,
+          "y_star_over_y_crit": 0.048694498765101485,
+          "phi_star_in_mP": 5.718213867215564,
+          "epsilon_V": 0.0004290735900349042,
+          "eta_V": 8.382463821050479e-05,
+          "xi_V2": 0.0006309130767073662,
+          "n_s": 0.9975932077362115,
+          "r": 0.006865177440558467,
+          "alpha_s": -0.0012656691818954974,
+          "m_sigma2_over_M2": 3.8207994329295802,
+          "U_star_over_M2mP2": 0.7480837719003729,
+          "R3_over_R2_ratio": 0.01623149958836716
+        }
+      },
+      "N_max_below_ycrit": 112.52138132227748,
+      "uv_pathology": {
+        "m_sigma2_over_M2_at_0.999_ycrit": 1109945.444498825,
+        "m_sigma2_over_M2_at_1.001_ycrit": -1114390.1111677138,
+        "legendre_transform_invertible_beyond_ycrit": false,
+        "dolgov_kawasaki_stable_beyond_ycrit": false,
+        "diagnosis": "Severe global/UV pathology: at y = y_crit, f''(R) = 0 so the Einstein-frame scalaron field mapping phi = sqrt(3/2) m_P ln f'(R) hits a fold singularity (double-valued Legendre transform), m_sigma^2 -> +inf (from below) and jumps to -inf (Dolgov-Kawasaki tachyon/ghost instability) for y > y_crit. Even below y_crit, the potential is strictly bounded above and cannot be UV-completed by truncating at R^3."
+      }
+    },
+    {
+      "convention": "delta_over_6_f_eq_R_plus_R2_6_1_plus_deltaR",
+      "c3_abs": 1.3333333333333335e-05,
+      "y_crit_fRR_zero": 4166.666666666666,
+      "fR_at_y_crit": 695.4444444444445,
+      "phi_max_in_mP": 8.015405431523524,
+      "U_at_y_crit_over_M2mP2": 0.9971262088775239,
+      "dU_dy_signs": {
+        "y_100": 0.00047182034058133426,
+        "y_0.5_ycrit": 7.192482816076961e-05,
+        "y_0.99_ycrit": 4.6592087115436776e-06
+      },
+      "y_hilltop_below_ycrit": null,
+      "y_end_eps_eq_1": 3.466579412225854,
+      "efolds": {
+        "N=50": {
+          "reachable": true,
+          "y_star": 286.85433903166296,
+          "y_star_over_y_crit": 0.06884504136759911,
+          "phi_star_in_mP": 5.555572808760748,
+          "epsilon_V": 0.0007045664492285335,
+          "eta_V": 0.004442727494717483,
+          "xi_V2": 0.0011087253524498443,
+          "n_s": 1.0046580562940637,
+          "r": 0.011273063187656536,
+          "alpha_s": -0.0021792814902792837,
+          "m_sigma2_over_M2": 4.6087028083430255,
+          "U_star_over_M2mP2": 0.7511474800317592,
+          "R3_over_R2_ratio": 0.02294834712253304
+        },
+        "N=55": {
+          "reachable": true,
+          "y_star": 337.6483376503307,
+          "y_star_over_y_crit": 0.08103560103607937,
+          "phi_star_in_mP": 5.745582788147679,
+          "epsilon_V": 0.0007470024510737222,
+          "eta_V": 0.010256499100391359,
+          "xi_V2": 0.0012547509064378512,
+          "n_s": 1.0160309834943404,
+          "r": 0.011952039217179555,
+          "alpha_s": -0.0024003080372827015,
+          "m_sigma2_over_M2": 6.050567359290672,
+          "U_star_over_M2mP2": 0.7565913592559479,
+          "R3_over_R2_ratio": 0.027011867012026458
+        },
+        "N=60": {
+          "reachable": true,
+          "y_star": 400.81027305307884,
+          "y_star_over_y_crit": 0.09619446553273894,
+          "phi_star_in_mP": 5.944196088904265,
+          "epsilon_V": 0.0008419385395831519,
+          "eta_V": 0.017047587820646977,
+          "xi_V2": 0.001533412474294447,
+          "n_s": 1.029043544403795,
+          "r": 0.01347101663333043,
+          "alpha_s": -0.0028541892616052475,
+          "m_sigma2_over_M2": 8.216319458336233,
+          "U_star_over_M2mP2": 0.762585859372346,
+          "R3_over_R2_ratio": 0.03206482184424631
+        }
+      },
+      "N_max_below_ycrit": 85.59291819774742,
+      "uv_pathology": {
+        "m_sigma2_over_M2_at_0.999_ycrit": 694056.2499999605,
+        "m_sigma2_over_M2_at_1.001_ycrit": -696834.0277778544,
+        "legendre_transform_invertible_beyond_ycrit": false,
+        "dolgov_kawasaki_stable_beyond_ycrit": false,
+        "diagnosis": "Severe global/UV pathology: at y = y_crit, f''(R) = 0 so the Einstein-frame scalaron field mapping phi = sqrt(3/2) m_P ln f'(R) hits a fold singularity (double-valued Legendre transform), m_sigma^2 -> +inf (from below) and jumps to -inf (Dolgov-Kawasaki tachyon/ghost instability) for y > y_crit. Even below y_crit, the potential is strictly bounded above and cannot be UV-completed by truncating at R^3."
+      }
+    },
+    {
+      "convention": "delta_over_12",
+      "c3_abs": 6.6666666666666675e-06,
+      "y_crit_fRR_zero": 8333.333333333332,
+      "fR_at_y_crit": 1389.888888888889,
+      "phi_max_in_mP": 8.863453021022654,
+      "U_at_y_crit_over_M2mP2": 0.9985615537083518,
+      "dU_dy_signs": {
+        "y_100": 0.0004416704177856439,
+        "y_0.5_ycrit": 3.575966880941426e-05,
+        "y_0.99_ycrit": 2.3295141766804928e-06
+      },
+      "y_hilltop_below_ycrit": null,
+      "y_end_eps_eq_1": 3.46533962768283,
+      "efolds": {
+        "N=50": {
+          "reachable": true,
+          "y_star": 243.44811546889935,
+          "y_star_over_y_crit": 0.029213773856267927,
+          "phi_star_in_mP": 5.38153509867148,
+          "epsilon_V": 0.00040989322318808454,
+          "eta_V": -0.009120226520739376,
+          "xi_V2": 0.0005547303382166212,
+          "n_s": 0.9793001876193927,
+          "r": 0.006558291571009353,
+          "alpha_s": -0.0011733060800558758,
+          "m_sigma2_over_M2": 2.2511029098424915,
+          "U_star_over_M2mP2": 0.7387638330762754,
+          "R3_over_R2_ratio": 0.009737924618755974
+        },
+        "N=55": {
+          "reachable": true,
+          "y_star": 273.8010448226674,
+          "y_star_over_y_crit": 0.03285612537872009,
+          "phi_star_in_mP": 5.521521243323278,
+          "epsilon_V": 0.00037635987455250034,
+          "eta_V": -0.006414407164937385,
+          "xi_V2": 0.0005184415173078727,
+          "n_s": 0.9849130264228102,
+          "r": 0.0060217579928400055,
+          "alpha_s": -0.0010789085643546934,
+          "m_sigma2_over_M2": 2.5842486402536524,
+          "U_star_over_M2mP2": 0.7416653375047925,
+          "R3_over_R2_ratio": 0.010952041792906696
+        },
+        "N=60": {
+          "reachable": true,
+          "y_star": 306.68914829909164,
+          "y_star_over_y_crit": 0.036802697795891,
+          "phi_star_in_mP": 5.65656450730123,
+          "epsilon_V": 0.0003549486848536097,
+          "eta_V": -0.0038593078917016814,
+          "xi_V2": 0.0004986017697034697,
+          "n_s": 0.990151692107475,
+          "r": 0.005679178957657755,
+          "alpha_s": -0.0010221449652297173,
+          "m_sigma2_over_M2": 2.9912507718775787,
+          "U_star_over_M2mP2": 0.7443755746618861,
+          "R3_over_R2_ratio": 0.012267565931963667
+        }
+      },
+      "N_max_below_ycrit": 127.49479148239952,
+      "uv_pathology": {
+        "m_sigma2_over_M2_at_0.999_ycrit": 1387112.499999921,
+        "m_sigma2_over_M2_at_1.001_ycrit": -1392668.0555557085,
+        "legendre_transform_invertible_beyond_ycrit": false,
+        "dolgov_kawasaki_stable_beyond_ycrit": false,
+        "diagnosis": "Severe global/UV pathology: at y = y_crit, f''(R) = 0 so the Einstein-frame scalaron field mapping phi = sqrt(3/2) m_P ln f'(R) hits a fold singularity (double-valued Legendre transform), m_sigma^2 -> +inf (from below) and jumps to -inf (Dolgov-Kawasaki tachyon/ghost instability) for y > y_crit. Even below y_crit, the potential is strictly bounded above and cannot be UV-completed by truncating at R^3."
+      }
+    },
+    {
+      "convention": "delta_over_36",
+      "c3_abs": 2.2222222222222225e-06,
+      "y_crit_fRR_zero": 24999.999999999996,
+      "fR_at_y_crit": 4167.666666666665,
+      "phi_max_in_mP": 10.208385191712996,
+      "U_at_y_crit_over_M2mP2": 0.9995201727447196,
+      "dU_dy_signs": {
+        "y_100": 0.0004217332338984509,
+        "y_0.5_ycrit": 1.1874581938263859e-05,
+        "y_0.99_ycrit": 7.764832713666926e-07
+      },
+      "y_hilltop_below_ycrit": null,
+      "y_end_eps_eq_1": 3.4645140893904256,
+      "efolds": {
+        "N=50": {
+          "reachable": true,
+          "y_star": 222.73450962356634,
+          "y_star_over_y_crit": 0.008909380384942656,
+          "phi_star_in_mP": 5.286417859621063,
+          "epsilon_V": 0.00030173037711316475,
+          "eta_V": -0.015639436562454243,
+          "xi_V2": 0.00038938639838505647,
+          "n_s": 0.9669107446124126,
+          "r": 0.004827686033810636,
+          "alpha_s": -0.0008564600755306892,
+          "m_sigma2_over_M2": 1.3427003735526644,
+          "U_star_over_M2mP2": 0.7322838134387742,
+          "R3_over_R2_ratio": 0.0029697934616475514
+        },
+        "N=55": {
+          "reachable": true,
+          "y_star": 245.7138856085906,
+          "y_star_over_y_crit": 0.009828555424343625,
+          "phi_star_in_mP": 5.404583645767838,
+          "epsilon_V": 0.00025905154260401483,
+          "eta_V": -0.013790495699921093,
+          "xi_V2": 0.00033618288769726403,
+          "n_s": 0.9708646993445338,
+          "r": 0.004144824681664237,
+          "alpha_s": -0.0007311355471853581,
+          "m_sigma2_over_M2": 1.4164234872882937,
+          "U_star_over_M2mP2": 0.7343326638978767,
+          "R3_over_R2_ratio": 0.003276185141447875
+        },
+        "N=60": {
+          "reachable": true,
+          "y_star": 269.21204802509624,
+          "y_star_over_y_crit": 0.010768481921003851,
+          "phi_star_in_mP": 5.5145729172392866,
+          "epsilon_V": 0.00022644177720504842,
+          "eta_V": -0.012184459822060205,
+          "xi_V2": 0.0002953975138001651,
+          "n_s": 0.9742724296926494,
+          "r": 0.0036230684352807747,
+          "alpha_s": -0.0006361707804657141,
+          "m_sigma2_over_M2": 1.4993128351719254,
+          "U_star_over_M2mP2": 0.7361122254183374,
+          "R3_over_R2_ratio": 0.00358949397366795
+        }
+      },
+      "N_max_below_ycrit": 226.20914304986275,
+      "uv_pathology": {
+        "m_sigma2_over_M2_at_0.999_ycrit": 4159337.4999893517,
+        "m_sigma2_over_M2_at_1.001_ycrit": -4176004.166678228,
+        "legendre_transform_invertible_beyond_ycrit": false,
+        "dolgov_kawasaki_stable_beyond_ycrit": false,
+        "diagnosis": "Severe global/UV pathology: at y = y_crit, f''(R) = 0 so the Einstein-frame scalaron field mapping phi = sqrt(3/2) m_P ln f'(R) hits a fold singularity (double-valued Legendre transform), m_sigma^2 -> +inf (from below) and jumps to -inf (Dolgov-Kawasaki tachyon/ghost instability) for y > y_crit. Even below y_crit, the potential is strictly bounded above and cannot be UV-completed by truncating at R^3."
+      }
+    }
+  ],
+  "starobinsky_vs_negative_delta_N55": {
+    "pure_starobinsky": {
+      "n_s": 0.9649772222257963,
+      "r": 0.003498299294273349,
+      "alpha_s": -0.0006207637711533109
+    },
+    "ycrit_6667_model": {
+      "n_s": 0.9912464974908518,
+      "r": 0.007028694927543311,
+      "alpha_s": -0.001280746678387415
+    },
+    "delta_n_s": 0.026269275265055514,
+    "delta_r": 0.0035303956332699616,
+    "delta_alpha_s": -0.0006599829072341041,
+    "delta_over_6_model": {
+      "n_s": 1.0160309834943404,
+      "r": 0.011952039217179555,
+      "alpha_s": -0.0024003080372827015
+    }
+  },
+  "note_on_convention_mismatch": "If delta = -8.0e-5 enters as f(R) = R + (R^2/6M^2)(1 + delta R/M^2), then c_3 = delta/6 and y_crit = 1/(3|delta|) = 4166.7, NOT 6667. Getting y_crit = 6667 requires |c_3| = 1/(18*6667) = 8.333e-6 = |delta|/9.6 (e.g. from a factor 3/16 or effective delta_eff = 1.6*delta in a different parameterization).",
+  "verdict": "PARTIAL",
+  "verdict_rationale": "Slow-roll observables at N=50-60 (n_s ~ 0.962-0.968, r ~ 0.003-0.004, alpha_s ~ -0.0005) are numerically valid below y_crit because y_*/y_crit ~ 0.02-0.03 << 1. HOWEVER, f''(R)=0 at y_crit = +6667 IS a genuine UV/global-extension pathology (Legendre fold singularity + Dolgov-Kawasaki instability for y > y_crit), and the CMB shift relative to standard Starobinsky+R^3 literature is not uniquely distinguishable."
+}

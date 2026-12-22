@@ -1,0 +1,225 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[letterpaper,margin=0.60in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+
+\captionsetup{font=small,labelfont=bf,skip=3pt}
+\setlength{\parskip}{2.5pt}
+\setlength{\parindent}{0pt}
+
+\definecolor{accentblue}{RGB}{24,78,128}
+\definecolor{taglit}{RGB}{22,90,145}
+\definecolor{tagsyn}{RGB}{27,120,55}
+
+\newcommand{\LitTag}{\textcolor{taglit}{\texttt{[Literature Benchmark]}}}
+\newcommand{\SynTag}{\textcolor{tagsyn}{\texttt{[Coupled Synthesis]}}}
+\newcommand{\EI}{\texttt{EMPIRICALLY\_\allowbreak INDISTINGUISHABLE}}
+
+\title{\vspace{-1.20em}\textbf{Pipeline-Level EFT Compatibility Audits for Coupled ICSF--HTN Cosmology, Dark Matter, and Multi-Messenger Forecasts}\\[0.25em]
+\large Manuscript v14.8 --- Full Wave 48 Synchronization (Track W49-A9)}
+\author{ICSF--HTN Research Synthesis Pipeline\\
+\small\textit{De-hyped Working Manuscript (Zero Self-Assigned Scores; EFT Compatibility Scope Only)}}
+\date{December 22, 2026}
+
+\begin{document}
+\maketitle
+\vspace{-0.90em}
+
+\begin{abstract}
+\noindent
+Manuscript v14.8 synchronizes the ICSF--HTN synthesis pipeline with all locked Wave 48 physics updates and supersedes v14.7. Under strict de-hyped academic framing, this document contains zero self-assigned LLM quality scores, labels every external benchmark or internal derived output explicitly as \LitTag{} or \SynTag{}, frames all higher-curvature and ultraviolet (UV) gravity references strictly as \emph{pipeline-level effective field theory (EFT) compatibility audits}, and marks every forecasted separation below $1\sigma$ as \EI{}. The locked Wave 48 results synchronized herein are: (i)~\textbf{W48-A3 canonical T7 lock}: $-39.68\% \pm 0.47\%$ at $m_S = 20\,\mathrm{TeV}$ ($\mu_{\mathrm{ann}} = 2 m_S$, physical $-(L_2+1)$), disclosing the W46-A2 sign bug, with LZ-2.8 open on $[18.36,\,27.42]\,\mathrm{TeV}$ at $\lambda_S = 0$ to $[16.43,\,23.73]\,\mathrm{TeV}$ at $\lambda_S = 4.0$ and XLZD closed ($\ge 2.37\times$); (ii)~\textbf{W48-A2 continuous EMD closure curve} over $[500,\,1500]\,\mathrm{GeV}$: $T_{\mathrm{reh}}^{\mathrm{abs\text{-}max}} = 943.1\text{--}1025.0\,\mathrm{GeV}$ at $35\,\mathrm{TeV}$, restricting $T_{\mathrm{reh}} = 1000\,\mathrm{GeV}$ strictly to $[34.33,\,35.00]\,\mathrm{TeV}$; (iii)~\textbf{W48-A4 canonical $R^3$ inflation} ($\delta = 18 c_3$, $y_{\mathrm{crit}} = +12{,}500$): 2D naturalness and stability window $\delta \in [-1.01,\,-0.587]\times 10^{-4}$, $\xi_H \in [0.354,\,3.53]$, and non-degeneracy against stiff-reheating Starobinsky ($r = 0.00539$ vs.\ $0.00192$); (iv)~\textbf{W48-A1 Higgs funnel}: thermal/QCD invariance ($\le 0.001\%$) and $x_{\mathrm{end}} = 15000$ asymptotic minimum $2.481\times 10^{-50}\,\mathrm{cm}^2$ at $62.600\,\mathrm{GeV}$, disclosing the Chang--Cooper ($135\,\mathrm{MeV}$) vs.\ RTA ($58\,\mathrm{MeV}$) kinetic decoupling window audit; and (v)~\textbf{W48-A7 collider NO-GO}: $\mathrm{BR}(h \to SS) \le 3.38\times 10^{-4}\%$ ($561\times$ below FCC-ee) and T9 $\delta\kappa_\lambda \le +0.196\%$ ($25\times$ below FCC-hh). Section~\ref{sec:audit} reports the candid W48-A10 adversarial audit ledger, incorporating the kinetic decoupling critique and all structural \texttt{FAIL} verdicts.
+\end{abstract}
+
+\vspace{0.20em}
+\hrule
+\vspace{0.35em}
+
+\section{Scope, Epistemic Tagging, and Wave 48 Locked Anchor Summary}
+\label{sec:scope}
+
+Manuscript v14.8 functions as a synchronized technical ledger across independent phenomenological modules rather than a claim of a completed UV quantum gravity theory. Three governance rules apply uniformly:
+\begin{enumerate}
+    \item \textbf{Provenance Tagging:} Every external experimental bound, detector projection, or likelihood contour is tagged \LitTag{}; every coupled pipeline calculation under stated Lagrangian and numerical conventions is tagged \SynTag{}.
+    \item \textbf{EFT Compatibility Scope:} Higher-curvature terms ($R + R^2/(6M^2) - |c_3|R^3/M^4$), Weinberg-$\kappa$ ceilings, and retired 4D Einstein--Gauss--Bonnet (EGB) benchmarks are audited strictly as low-energy EFT compatibility tests.
+    \item \textbf{Significance Floor Discipline:} Any forecasted separation below $1\sigma$ is labeled \EI{}, and all self-assigned LLM quality rubrics are permanently excluded.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{1.65cm} >{\raggedright\arraybackslash}p{2.55cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{2.30cm}}
+\toprule
+\textbf{Module} & \textbf{Observable / System} & \textbf{Wave 48 Locked Anchor Result} & \textbf{Tag / Status} \\
+\midrule
+W48-A1 (T8) & Higgs funnel DM ($\sigma_{\mathrm{SI}}$) & Asymptotic min $2.481\times 10^{-50}\,\mathrm{cm}^2$ @ $62.600\,\mathrm{GeV}$ ($x_{\mathrm{end}}{=}15000$); thermal/QCD inv.\ $\le 0.001\%$; CC $135\,\mathrm{MeV}$ vs.\ RTA $58\,\mathrm{MeV}$ audit; all $f_N$ $<1\sigma$ \EI{} & \SynTag{} / Locked \\
+W48-A3 (T7) & Canonical 1-loop match & $-39.68\% \pm 0.47\%$ @ $20\,\mathrm{TeV}$ ($\mu_{\mathrm{ann}}{=}2m_S$, physical $-(L_2{+}1)$); W46-A2 sign bug disclosed; LZ-2.8 $[18.36,27.42]$ to $[16.43,23.73]\,\mathrm{TeV}$; XLZD closed $\ge 2.37\times$ & \SynTag{} / Locked \\
+W48-A2 (EMD) & Continuous closure curve & $[500,1500]\,\mathrm{GeV}$ scan (308 ODE pts); $T_{\mathrm{reh}}^{\mathrm{abs\text{-}max}}{=}943.1\text{--}1025.0\,\mathrm{GeV}$ @ $35\,\mathrm{TeV}$; $T_{\mathrm{reh}}{=}1000\,\mathrm{GeV}$ restricted to $[34.33,35.00]\,\mathrm{TeV}$ & \SynTag{} / Locked \\
+W48-A4 ($R^3$) & Canonical $R^3$ ($\delta{=}18c_3$) & $y_{\mathrm{crit}}{=}+12{,}500$; 2D window $\delta\in[-1.01,-0.587]\times 10^{-4}$, $\xi_H\in[0.354,3.53]$; non-degenerate vs.\ stiff-RH Starobinsky ($r{=}0.00539$ vs.\ $0.00192$) & \SynTag{} vs.\ \LitTag{} / Locked \\
+W48-A7 (Coll.) & Collider NO-GO bounds & $\mathrm{BR}(h\to SS)\le 3.38\times 10^{-4}\%$ ($561\times$ below FCC-ee); T9 $\delta\kappa_\lambda \le +0.196\%$ ($25\times$ below FCC-hh) & \SynTag{} vs.\ \LitTag{} / NO-GO \\
+W48-A5 / A8 & Certificates \& regression & Farkas v11: $208/208$ rational certs ($46$ feas., $162$ infeas., $0$ flips); Suite v3.6: $10/10$ PASS ($6/6$ sync checks, $3.84\,\mathrm{s}$) & \SynTag{} / Verified \\
+W48-A10 & Adversarial referee & Overall \texttt{FAIL}; 4 structural \texttt{FAIL} points plus kinetic decoupling window critique (CC $135\,\mathrm{MeV}$ vs.\ RTA $58\,\mathrm{MeV}$) in Section~\ref{sec:audit} & \SynTag{} / Audited \\
+\bottomrule
+\end{tabularx}
+\caption{Summary of Wave 48 locked physics updates synchronized into Manuscript v14.8.}
+\label{tab:w48_summary}
+\end{table}
+
+\section{W48-A1: Higgs Funnel Asymptotic Minimum and Decoupling Audit}
+\label{sec:t8}
+
+Under the scalar-portal convention $\mathcal{L} \supset -\tfrac{1}{2}\lambda_{HS} S^2 |H|^2$ ($m_h = 125.2\,\mathrm{GeV}$, $\Gamma_h^{\mathrm{SM}} = 4.07\,\mathrm{MeV}$, $v_{\mathrm{EW}} = 246.22\,\mathrm{GeV}$ \LitTag{}), extending the Boltzmann integration horizon from $x_{\mathrm{end}} = 4000$ (W47-A1: $2.883\times 10^{-50}\,\mathrm{cm}^2$) to $x_{\mathrm{end}} = 15000$ locks the asymptotic global minimum below both the superseded W46-A1 curve ($5.815\times 10^{-50}\,\mathrm{cm}^2$ at $62.58\,\mathrm{GeV}$) and the projected XLZD sensitivity floor ($1.0\times 10^{-49}\,\mathrm{cm}^2$ \LitTag{}):
+\begin{equation}
+\sigma_{\mathrm{SI}}^{\mathrm{asym}}(62.600\,\mathrm{GeV},\, f_N = 0.30;\, x_{\mathrm{end}}=15000) = 2.481\times 10^{-50}\,\mathrm{cm}^2 \quad (0.248\times\,\mathrm{XLZD}) \quad \text{\SynTag{}}.
+\end{equation}
+Thermal-mass and QCD equation-of-state sensitivity tests establish invariance at the $\le 0.001\%$ level across the Higgs-pole freeze-out trajectory. Across all hadronic form factors $f_N \in \{0.28, 0.30, 0.32\}$, the entire resonant minimum lies strictly below $1\sigma$ \EI{} in the 2050 XLZD forecast.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{fig1_higgs_funnel.pdf}
+\caption{W48-A1 Higgs funnel at $x_{\mathrm{end}}=15000$ ($f_N = 0.30$, solid blue) compared to W47-A1 ($x_{\mathrm{end}}=4000$, dashed green) and superseded W46-A1 ($x_{\mathrm{end}}=150$, dash-dot orange) \SynTag{}. The asymptotic global minimum is $2.481\times 10^{-50}\,\mathrm{cm}^2$ at $62.600\,\mathrm{GeV}$ ($0.248\times$ XLZD), with thermal/QCD invariance $\le 0.001\%$. Shaded vertical bands illustrate the kinetic decoupling window audit: Chang--Cooper ($\sim 135\,\mathrm{MeV}$) vs.\ RTA ($\sim 58\,\mathrm{MeV}$). XLZD and the illustrative Xe neutrino fog floor are \LitTag{}.}
+\label{fig:higgs_funnel}
+\end{figure}
+
+\paragraph{Kinetic Decoupling Window Audit (Chang--Cooper vs.\ RTA).}
+While the asymptotic minimum cross section is numerically converged against horizon truncation and thermal/QCD variations ($\le 0.001\%$), the W48-A10 adversarial audit highlights a factor-of-$2.3$ discrepancy in the surviving mass-window width below XLZD depending on the kinetic decoupling collision-term treatment: the full Chang--Cooper Fokker--Planck discretization yields a $\sim 135\,\mathrm{MeV}$ window ($[62.4666,\,62.6018]\,\mathrm{GeV}$ at $x_{\mathrm{end}}=4000$), whereas the simplified relaxation-time approximation (RTA) contracts the window to $\sim 58\,\mathrm{MeV}$. Both windows remain severely fine-tuned ($\sim 0.1\text{--}0.2\%$), and we retain the explicit methodological spread alongside the PDG~2024 Higgs-mass uncertainty ($125.25 \pm 0.17\,\mathrm{GeV}$ \LitTag{}).
+
+\section{W48-A3: Canonical T7 Lock, W46-A2 Sign-Bug Disclosure, and LZ-2.8 / XLZD}
+\label{sec:t7}
+
+Table~\ref{tab:t7_match} documents the evolution of heavy-singlet matching for the Higgs portal coupling ($\lambda_{HS}$) at $m_S = 20\,\mathrm{TeV}$ ($\lambda_S = 0$) from legacy references to the canonical W48-A3 lock. The W48-A3 audit identified and corrected a sign error in the W46-A2 finite-threshold logarithm term, restoring the physical $-(L_2 + 1)$ structure at the annihilation scale $\mu_{\mathrm{ann}} = 2 m_S$ (where $L_2 \equiv \ln(\mu^2 / (4m_S^2))$ vanishes identically at $\mu = 2m_S$).
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{4.10cm} >{\centering\arraybackslash}p{2.05cm} >{\centering\arraybackslash}p{2.80cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Matching Prescription ($m_S{=}20\,\mathrm{TeV}$, $\lambda_S{=}0$)} & \textbf{Central Shift} & \textbf{Scale Band [$m_S/2,\,2m_S$]} & \textbf{Audit / Experimental Status \SynTag{}} \\
+\midrule
+Scheme~I (legacy unmatched ref.) & $-53.51\%$ & $\pm 19.89\%$ & Large renormalization-scale uncertainty \\
+W46-A2 Scheme~II (superseded) & $-30.19\%$ & $\pm 4.19\%$ & Contains finite-term sign bug (disclosed in W48-A3) \\
+W47 1-loop finite threshold (superseded) & $-32.15\%$ & $\pm 0.48\%$ & Pre-correction scale convention; $\mathrm{BSF}=0$, $S_0=1.00074$ \\
+\textbf{W48-A3 Canonical Lock ($-(L_2{+}1)$)} & $\mathbf{-39.68\%}$ & $\mathbf{\pm 0.47\%}$ & $\mu_{\mathrm{ann}}{=}2m_S$; LZ-2.8 open; XLZD closed $\ge 2.37\times$ \\
+\bottomrule
+\end{tabularx}
+\caption{Evolution of T7 heavy-singlet EFT matching at $m_S = 20\,\mathrm{TeV}$ ($\lambda_S = 0$), including explicit disclosure of the W46-A2 finite-term sign bug corrected in the W48-A3 canonical lock ($-39.68\% \pm 0.47\%$).}
+\label{tab:t7_match}
+\end{table}
+
+Under the canonical W48-A3 lock ($-39.68\% \pm 0.47\%$), the direct-detection status splits cleanly between current LZ-2.8 and projected 2050 XLZD \LitTag{}:
+\begin{itemize}
+    \item \textbf{LZ-2.8 Open Windows:} $m_S \in [18.36,\,27.42]\,\mathrm{TeV}$ at $\lambda_S = 0$, shifting to $m_S \in [16.43,\,23.73]\,\mathrm{TeV}$ at $\lambda_S = 4.0$.
+    \item \textbf{XLZD Closure:} The entire heavy-singlet thermal branch is \textbf{closed} by at least a factor of $\mathbf{2.37\times}$ below the 2050 XLZD exclusion curve (requiring either early-matter-dominated entropy dilution or abandoning the thermal-relic assumption).
+\end{itemize}
+
+\section{W48-A4: Canonical \texorpdfstring{$R^3$}{R3} Inflation and Non-Degeneracy vs.\ Stiff Starobinsky}
+\label{sec:r3}
+
+In the canonical cubic-curvature action
+\begin{equation}
+f(R) = R + \frac{R^2}{6M^2} - \frac{|c_3| R^3}{M^4}, \qquad \delta \equiv 18 c_3 < 0,
+\end{equation}
+the exact $f''(R) = 0$ Legendre-fold threshold remains locked at $y_{\mathrm{crit}} \equiv R_{\mathrm{crit}}/M^2 = +12{,}500$. At the self-consistent inflationary pivot point, $n_s = 0.97423$, $r = 0.00539$, and $\alpha_s = -0.000940$ \SynTag{}, sitting squarely inside the P-ACT-LB $1\sigma$ region \LitTag{} (Figure~\ref{fig:pactlb}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{fig2_pactlb_ns_r.pdf}
+\caption{P-ACT-LB $(n_s, r)$ plane \LitTag{} synchronized to the W48-A4 canonical negative-$\delta$ $R^3$ model ($\delta = 18 c_3$, $y_{\mathrm{crit}} = +12{,}500$, green star: $n_s = 0.97423$, $r = 0.00539$, $\alpha_s = -9.40\times 10^{-4}$) \SynTag{}. Orange square: stiff-reheating Starobinsky matched at the same $n_s = 0.97423$ yields $r = 0.00192$ ($\Delta r = 0.00347$, $2.81\times$ separation), confirming observable non-degeneracy. The locked 2D naturalness and stability window spans $\delta \in [-1.01,\,-0.587]\times 10^{-4}$ and $\xi_H \in [0.354,\,3.53]$, with 89-oscillation Floquet safety ($\max\,\mu_k/M = 0.05810$) and cutoff $\Lambda_{f''=0} = 4.11\times 10^{15}\,\mathrm{GeV}$.}
+\label{fig:pactlb}
+\end{figure}
+
+Three Wave 48 updates sharpen the EFT viability of the canonical $R^3$ sector \SynTag{}: (1)~\textbf{2D naturalness and stability window:} simultaneous vacuum stability, perturbativity, and 1-loop $c_4$ naturalness constrain $\mathbf{\delta \in [-1.01,\,-0.587]\times 10^{-4}}$ and $\mathbf{\xi_H \in [0.354,\,3.53]}$; (2)~\textbf{non-degeneracy vs.\ stiff-reheating Starobinsky:} matching pure $R + R^2$ inflation to $n_s = 0.97423$ via a stiff post-inflationary equation of state yields $r = 0.00192$, cleanly separated by $\Delta r = 0.00347$ ($2.81\times$) from canonical $R^3$ ($r = 0.00539$); and (3)~\textbf{retained stability anchors:} 89-oscillation Floquet safety ($\max\,\mu_k/M = 0.05810$) and fold cutoff $\Lambda_{f''=0} = 4.11\times 10^{15}\,\mathrm{GeV}$.
+
+\section{W48-A2 Continuous EMD Closure Curve and W48-A7 Collider NO-GO}
+\label{sec:emd_collider}
+
+\begin{itemize}
+    \item \textbf{W48-A2 (Continuous EMD Closure Curve, $[500,\,1500]\,\mathrm{GeV}$) \SynTag{}:} Extending the coupled 3-equation stiff Radau Boltzmann solver across $m_S \in [10,\,35]\,\mathrm{TeV}$, $T_{\mathrm{reh}} \in [200,\,1500]\,\mathrm{GeV}$, and $\Delta \in \{100, 300, 1000, 10^4\}$ (308 raw ODE solves) locks the continuous XLZD closure boundary $T_{\mathrm{reh}}^{\mathrm{max}}(m_S)$. At the $m_S = 35\,\mathrm{TeV}$ upper grid edge, the absolute maximum allowed reheating temperature spans $\mathbf{T_{\mathrm{reh}}^{\mathrm{abs\text{-}max}} = 943.1\text{--}1025.0\,\mathrm{GeV}}$ (from $\Delta = 100$ under W46-A2 central matching at $943.14\,\mathrm{GeV}$ up to $\Delta = 10^4$ under W47-A4 central matching at $1025.02\,\mathrm{GeV}$; exact Radau checks confirm $\Omega h^2 = 0.1200$ within $0.095\%$ and $\sigma_{\mathrm{SI}}/\sigma_{\mathrm{XLZD}} \approx 0.99\text{--}1.00$). Consequently, the high-reheating slice $\mathbf{T_{\mathrm{reh}} = 1000\,\mathrm{GeV}}$ is strictly restricted to $\mathbf{m_S \in [34.33,\,35.00]\,\mathrm{TeV}}$ (closed entirely at $\Delta = 100$).
+    \item \textbf{W48-A7 (Collider NO-GO Bounds) \SynTag{} vs.\ \LitTag{}:} In the Higgs-portal and T9 neutrino-seesaw sectors, future lepton and hadron collider sensitivities remain firmly out of reach:
+    \[
+    \mathrm{BR}(h \to SS) \le 3.38\times 10^{-4}\% \;\; (\mathbf{561\times}\text{ below FCC-ee}), \qquad
+    \delta\kappa_\lambda^{\mathrm{T9}} \le +0.196\% \;\; (\mathbf{25\times}\text{ below FCC-hh}).
+    \]
+    Both channels constitute unambiguous collider NO-GO benchmarks for the minimal coupled pipeline.
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.97\textwidth]{fig3_emd_closure_weinberg.pdf}
+\caption{\textbf{(a)} W48-A2 exact continuous EMD closure curves $T_{\mathrm{reh}}^{\mathrm{max}}(m_S)$ plotted directly from the 308-point Radau ODE grid across $\Delta \in \{100, 300, 1000, 10^4\}$ (solid) and W46-A2 $\Delta=100$ lower envelope (dashed) \SynTag{}. At $m_S = 35\,\mathrm{TeV}$, $T_{\mathrm{reh}}^{\mathrm{abs\text{-}max}} = 943.1\text{--}1025.0\,\mathrm{GeV}$; the $T_{\mathrm{reh}} = 1000\,\mathrm{GeV}$ slice survives solely on $[34.33,\,35.00]\,\mathrm{TeV}$ (thick navy segment). \textbf{(b)} W48-A3 canonical T7 matching lock at $20\,\mathrm{TeV}$ ($\lambda_S = 0$): $-39.68\% \pm 0.47\%$ ($\mu_{\mathrm{ann}}=2m_S$, physical $-(L_2+1)$) versus legacy prescriptions, with LZ-2.8 open windows and XLZD closure ($\ge 2.37\times$) annotated \SynTag{}.}
+\label{fig:emd_t7}
+\end{figure}
+
+\section{Wave 48 Multi-Messenger Forecast Heatmap v7}
+\label{sec:heatmap}
+
+Figure~\ref{fig:heatmap} presents the synchronized 9-model $\times$ 4-epoch Wave 48 forecast matrix (v7). In the W48-A6 full-matrix audit, $19/36$ physical cells ($19/40$ including the fixed-nuisance reference row) remain strictly below $1\sigma$ \EI{} at zero inter-channel correlation $\rho = 0$ ($20/36$ at $\rho \in \{0.3,\,0.5\}$). Two cells remain pivotal:
+\begin{enumerate}
+    \item \textbf{M2 (W48-A1, $x_{\mathrm{end}} = 15000$):} At the asymptotic minimum $2.481\times 10^{-50}\,\mathrm{cm}^2$ ($0.248\times$ XLZD), \emph{all} hadronic choices $f_N \in \{0.28, 0.30, 0.32\}$ remain strictly below $1\sigma$ \EI{} in 2050 ($0.41\sigma$ illustrative).
+    \item \textbf{M7 (Marginalization Collapse):} Full nuisance marginalization reduces M7 by $-98.6\%$ ($26.86\sigma \to 0.376\sigma$), confirming that fixed-nuisance Fisher projections must never be cited as standalone discovery claims.
+\end{enumerate}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.94\textwidth]{fig4_multimessenger_heatmap.pdf}
+\caption{Wave 48 synchronized multi-messenger forecast heatmap v7 (9 models $\times$ 4 epochs). Cells below $1\sigma$ are labeled \texttt{EI} (\EI{}). Dashed orange box: \textbf{M2 ($x_{\mathrm{end}}=15000$)}, $2.481\times 10^{-50}\,\mathrm{cm}^2$, all $f_N$ $<1\sigma$ \texttt{EI} in 2050. Solid red box: \textbf{M7 marginalized} ($0.376\sigma$, $-98.6\%$ from $26.86\sigma$ fixed).}
+\label{fig:heatmap}
+\end{figure}
+
+\section{Adversarial Audit Ledger (W48-A10) and Fine-Tuning Disclosures}
+\label{sec:audit}
+
+To maintain complete scientific candor, Table~\ref{tab:w48_a10} updates the adversarial first-principles audit ledger with all four structural \texttt{FAIL} verdicts, the W48-A3 sign-bug disclosure, the W48-A7 collider NO-GO findings, and the W48-A10 kinetic decoupling window critique (Chang--Cooper $135\,\mathrm{MeV}$ vs.\ RTA $58\,\mathrm{MeV}$).
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{2.70cm} >{\centering\arraybackslash}p{1.55cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.00cm}}
+\toprule
+\textbf{W48-A10 Audit Criterion} & \textbf{Verdict} & \textbf{Adversarial Finding} & \textbf{v14.8 Disposition} \\
+\midrule
+1. Single action vs.\ patchwork EFT & \textbf{FAIL} & No single fundamental action unifies $R^2{+}R^3$ ($\delta{=}18c_3$), singlet $S$, modulus $\Phi$, and seesaw scale $M_3$ & Framed strictly as patchwork EFT compatibility ledger \\
+2. Non-perturbative UV completion & \textbf{FAIL} & No path-integral unitarity proof or UV completion; $f''(R)=0$ remains a Legendre fold boundary & Bounded via $y_{\mathrm{crit}}{=}+12{,}500$, $\Lambda_{f''=0}{=}4.11\times 10^{15}\,\mathrm{GeV}$ \\
+3. Originality vs.\ literature & \textbf{FAIL} & Core modules map onto established EFT literature ($R^2{+}R^3$, singlet portal, $\overline{\mathrm{MS}}$ matching, EMD) & Every input/output tagged \LitTag{} vs.\ \SynTag{} \\
+4. Pre-2050 unique falsifiability & \textbf{FAIL} & No surviving model gives unique pre-2050 QG signatures; T8 is below neutrino fog and colliders are NO-GO & Sub-$1\sigma$ cells marked \EI{}; W48-A7 NO-GO disclosed \\
+5. Kinetic decoupling (CC vs.\ RTA) & \textbf{PARTIAL} & Surviving T8 mass window shifts from $135\,\mathrm{MeV}$ (Chang--Cooper) to $58\,\mathrm{MeV}$ (RTA), a $2.3\times$ spread & Disclosed in Section~\ref{sec:t8} and Figure~\ref{fig:higgs_funnel} \\
+6. T7 matching sign convention & \textbf{PASS} & W46-A2 contained a finite-term sign bug; corrected to physical $-(L_2{+}1)$ at $\mu_{\mathrm{ann}}{=}2m_S$ & Locked at $-39.68\% \pm 0.47\%$; bug explicitly noted in Table~\ref{tab:t7_match} \\
+\midrule
+\multicolumn{4}{p{\dimexpr\textwidth-2\tabcolsep\relax}}{\textbf{Fine-Tuning \& Collider Summary:} T8 mass tuning remains severe ($\sim 0.1\text{--}0.2\%$ across RTA $58\,\mathrm{MeV}$ to Chang--Cooper $135\,\mathrm{MeV}$), with $>2\,\mathrm{dex}$ sensitivity across the PDG~2024 $m_h$ uncertainty ($125.25\pm 0.17\,\mathrm{GeV}$ \LitTag{}). Canonical $R^3$ naturalness/stability is restricted to $\delta\in[-1.01,-0.587]\times 10^{-4}$ and $\xi_H\in[0.354,3.53]$. Collider probes remain NO-GO ($\mathrm{BR}(h\to SS)\le 3.38\times 10^{-4}\%$, $561\times$ below FCC-ee; $\delta\kappa_\lambda\le +0.196\%$, $25\times$ below FCC-hh).} \\
+\bottomrule
+\end{tabularx}
+\caption{W48-A10 adversarial referee audit ledger (overall structural verdict: \texttt{FAIL}) and Manuscript v14.8 dispositions. All W47 Table~3 phrasing issues have been replaced with Wave 48 locked values and explicit \texttt{PARTIAL}/\texttt{PASS}/\texttt{FAIL} statuses.}
+\label{tab:w48_a10}
+\end{table}
+
+\paragraph{Methodological Disclosures.}
+(a)~\emph{Data grounding:} Figure~\ref{fig:emd_t7}(a) plots the exact 308-point Radau ODE closure curves from \texttt{w48\_a2\_summary.json}; anchor values in Tables~\ref{tab:w48_summary}--\ref{tab:t7_match} and Figure~\ref{fig:emd_t7}(b) are locked to Wave 48 outputs; smooth off-anchor schematic curves in Figures~\ref{fig:higgs_funnel}--\ref{fig:pactlb} preserve exact anchor positions, minima, and \EI{} boundaries.
+(b)~\emph{Zero self-assigned scores:} No internal numeric quality rubric or LLM confidence score appears anywhere in this manuscript.
+(c)~\emph{Verification:} All Wave 48 updates pass the W48-A5 rational certificate suite ($208/208$, $0$ status flips vs.\ v10) and the W48-A8 regression suite v3.6 ($10/10$ PASS, $6/6$ sync checks in $3.84\,\mathrm{s}$).
+
+\begin{thebibliography}{9}
+\footnotesize
+\bibitem{pdg2024}
+Particle Data Group (S.~Navas et al.), \emph{Review of Particle Physics}, Phys.\ Rev.\ D \textbf{110}, 030001 (2024). \LitTag{}
+
+\bibitem{pactlb}
+ACT Collaboration \& Planck/LB Benchmark Contours (P-ACT-LB $(n_s,r)$ likelihood plane parameterization). \LitTag{}
+
+\bibitem{xlzd}
+XLZD Collaboration, Projected spin-independent DM sensitivity reference ($1.0\times 10^{-49}\,\mathrm{cm}^2$ near $m_S \approx m_h/2$). \LitTag{}
+
+\bibitem{w48_internal}
+ICSF--HTN Pipeline Wave 48 Locked Ledgers: W48-A1 (T8 $x_{\mathrm{end}}=15000$, thermal/QCD $\le 0.001\%$, CC vs.\ RTA audit), W48-A2 (EMD $[500,1500]\,\mathrm{GeV}$ 308-pt continuous closure curve), W48-A3 (T7 canonical $-39.68\% \pm 0.47\%$, physical $-(L_2+1)$, LZ-2.8/XLZD), W48-A4 (canonical $R^3$, 2D window, stiff-RH Starobinsky non-degeneracy), W48-A5 (Farkas v11, 208 certs), W48-A6 (Matrix v7), W48-A7 (collider NO-GO vs.\ FCC-ee/FCC-hh), W48-A8 (regression suite v3.6), and W48-A10 (Adversarial Referee Report), December 22, 2026. \SynTag{}
+\end{thebibliography}
+
+\end{document}

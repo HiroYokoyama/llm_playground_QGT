@@ -1,0 +1,1879 @@
+{
+  "manifest_version": "1.0-preaudit",
+  "track": "W49-A7",
+  "audit_title": "Wave 50 Final Reproducibility & Archival Packaging Pre-Audit",
+  "generated_utc": "2026-12-22T03:44:37.177863+00:00",
+  "source_root": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d",
+  "overall_status": "PARTIAL",
+  "overall_verdict_reason": "All canonical Wave 47/48 artifacts and all 12 referenced cross-conversation dependency files exist and are SHA-256 verified, but hardcoded /working_dir/c_.../ sandbox paths remain in multiple scripts and JSON provenance fields and must be patched to relative paths (or bundled under deps/) before Wave 50 freezes the standalone Zenodo/GitHub ZIP archive.",
+  "summary_canonical_bundle": {
+    "total_files": 68,
+    "total_bytes": 4626845,
+    "clean_files": 44,
+    "path_dependent_files": 24,
+    "by_path_status": {
+      "clean": 44,
+      "self_sandbox_path": 16,
+      "cross_conversation_path": 6,
+      "both_self_and_cross": 2,
+      "missing": 0
+    },
+    "by_category": {
+      "audit_suite": 3,
+      "audit_suite_report": 2,
+      "compiled_pdf": 3,
+      "documentation": 1,
+      "farkas_certificate": 2,
+      "figure": 9,
+      "json_summary": 12,
+      "latex_source": 2,
+      "matrix_csv": 8,
+      "numerical_grid": 8,
+      "script": 18
+    },
+    "python_scripts_total": 21,
+    "python_scripts_clean": 5,
+    "python_scripts_path_dependent": 16
+  },
+  "summary_wave47": {
+    "total_files": 39,
+    "total_bytes": 2203843,
+    "clean_files": 28,
+    "path_dependent_files": 11,
+    "by_path_status": {
+      "clean": 28,
+      "self_sandbox_path": 5,
+      "cross_conversation_path": 6,
+      "both_self_and_cross": 0,
+      "missing": 0
+    },
+    "by_category": {
+      "audit_suite": 2,
+      "audit_suite_report": 1,
+      "compiled_pdf": 1,
+      "farkas_certificate": 1,
+      "figure": 5,
+      "json_summary": 9,
+      "latex_source": 1,
+      "matrix_csv": 4,
+      "numerical_grid": 4,
+      "script": 11
+    },
+    "python_scripts_total": 13,
+    "python_scripts_clean": 5,
+    "python_scripts_path_dependent": 8
+  },
+  "summary_wave48": {
+    "total_files": 27,
+    "total_bytes": 1619053,
+    "clean_files": 14,
+    "path_dependent_files": 13,
+    "by_path_status": {
+      "clean": 14,
+      "self_sandbox_path": 11,
+      "cross_conversation_path": 0,
+      "both_self_and_cross": 2,
+      "missing": 0
+    },
+    "by_category": {
+      "audit_suite": 1,
+      "audit_suite_report": 1,
+      "compiled_pdf": 1,
+      "farkas_certificate": 1,
+      "figure": 4,
+      "json_summary": 3,
+      "latex_source": 1,
+      "matrix_csv": 4,
+      "numerical_grid": 4,
+      "script": 7
+    },
+    "python_scripts_total": 8,
+    "python_scripts_clean": 0,
+    "python_scripts_path_dependent": 8
+  },
+  "summary_external_deps": {
+    "total_files": 12,
+    "total_bytes": 437128,
+    "clean_files": 10,
+    "path_dependent_files": 2,
+    "by_path_status": {
+      "clean": 10,
+      "self_sandbox_path": 0,
+      "cross_conversation_path": 2,
+      "both_self_and_cross": 0,
+      "missing": 0
+    },
+    "by_category": {
+      "audit_suite": 1,
+      "json_summary": 9,
+      "script": 2
+    },
+    "python_scripts_total": 3,
+    "python_scripts_clean": 2,
+    "python_scripts_path_dependent": 1
+  },
+  "summary_combined_with_deps": {
+    "total_files": 80,
+    "total_bytes": 5063973,
+    "clean_files": 54,
+    "path_dependent_files": 26,
+    "by_path_status": {
+      "clean": 54,
+      "self_sandbox_path": 16,
+      "cross_conversation_path": 8,
+      "both_self_and_cross": 2,
+      "missing": 0
+    },
+    "by_category": {
+      "audit_suite": 4,
+      "audit_suite_report": 2,
+      "compiled_pdf": 3,
+      "documentation": 1,
+      "farkas_certificate": 2,
+      "figure": 9,
+      "json_summary": 21,
+      "latex_source": 2,
+      "matrix_csv": 8,
+      "numerical_grid": 8,
+      "script": 20
+    },
+    "python_scripts_total": 24,
+    "python_scripts_clean": 7,
+    "python_scripts_path_dependent": 17
+  },
+  "excluded_build_junk_count": 28,
+  "excluded_build_junk_files": [
+    "intermediate/wave47/w47_a3/__pycache__/w47_a3_emd_solver.cpython-311.pyc",
+    "intermediate/wave47/w47_a3/__pycache__/w47_a3_fast_scan.cpython-311.pyc",
+    "intermediate/wave47/w47_a7/__pycache__/w47_a7_audit.cpython-311.pyc",
+    "intermediate/wave47/w47_a9/ms_page-1.png",
+    "intermediate/wave47/w47_a9/ms_page-2.png",
+    "intermediate/wave47/w47_a9/ms_page-3.png",
+    "intermediate/wave47/w47_a9/ms_page-4.png",
+    "intermediate/wave47/w47_a9/ms_page-5.png",
+    "intermediate/wave47/w47_a9/ms_page-6.png",
+    "intermediate/wave47/w47_a9/pdflatex_pass1.log",
+    "intermediate/wave47/w47_a9/pdflatex_pass2.log",
+    "intermediate/wave47/w47_a9/pdflatex_pass3.log",
+    "intermediate/wave47/w47_a9/quantum_gravity_icsf_htn_v14_6.aux",
+    "intermediate/wave47/w47_a9/quantum_gravity_icsf_htn_v14_6.log",
+    "intermediate/wave47/w47_a9/quantum_gravity_icsf_htn_v14_6.out",
+    "intermediate/wave48/w48_a5/__pycache__/farkas_v11_w48_a5.cpython-311.pyc",
+    "intermediate/wave48/w48_a9/ms_page-1.png",
+    "intermediate/wave48/w48_a9/ms_page-2.png",
+    "intermediate/wave48/w48_a9/ms_page-3.png",
+    "intermediate/wave48/w48_a9/ms_page-4.png",
+    "intermediate/wave48/w48_a9/ms_page-5.png",
+    "intermediate/wave48/w48_a9/ms_page-6.png",
+    "intermediate/wave48/w48_a9/pdflatex_pass1.log",
+    "intermediate/wave48/w48_a9/pdflatex_pass2.log",
+    "intermediate/wave48/w48_a9/pdflatex_pass3.log",
+    "intermediate/wave48/w48_a9/quantum_gravity_icsf_htn_v14_7.aux",
+    "intermediate/wave48/w48_a9/quantum_gravity_icsf_htn_v14_7.log",
+    "intermediate/wave48/w48_a9/quantum_gravity_icsf_htn_v14_7.out"
+  ],
+  "excluded_historical_outputs_count": 53,
+  "excluded_historical_outputs_total_bytes": 266143400,
+  "excluded_historical_outputs": [
+    {
+      "name": "fig5_wave7_double_null_unfolding.png",
+      "size_bytes": 524155
+    },
+    {
+      "name": "fig6_wave7_bdg_fixed_scale.png",
+      "size_bytes": 451025
+    },
+    {
+      "name": "fig7_wave7_frg_vs_cs_anomaly.png",
+      "size_bytes": 427142
+    },
+    {
+      "name": "fig8_wave7_cmb_falsifiability.png",
+      "size_bytes": 352352
+    },
+    {
+      "name": "icsf_htn_complete_archive.zip",
+      "size_bytes": 5187966
+    },
+    {
+      "name": "icsf_htn_numerical_verification.pdf",
+      "size_bytes": 961357
+    },
+    {
+      "name": "icsf_htn_wave1_10_complete_archive.zip",
+      "size_bytes": 14132696
+    },
+    {
+      "name": "icsf_htn_wave1_13_complete_archive.zip",
+      "size_bytes": 14594117
+    },
+    {
+      "name": "icsf_htn_wave1_14_complete_archive.zip",
+      "size_bytes": 17824213
+    },
+    {
+      "name": "icsf_htn_wave1_16_complete_archive.zip",
+      "size_bytes": 18479672
+    },
+    {
+      "name": "icsf_htn_wave1_17_complete_archive.zip",
+      "size_bytes": 21799361
+    },
+    {
+      "name": "icsf_htn_wave1_18_complete_archive.zip",
+      "size_bytes": 24881368
+    },
+    {
+      "name": "icsf_htn_wave1_20_complete_archive.zip",
+      "size_bytes": 29612978
+    },
+    {
+      "name": "icsf_htn_wave1_23_complete_archive.zip",
+      "size_bytes": 32902892
+    },
+    {
+      "name": "icsf_htn_wave1_9_complete_archive.zip",
+      "size_bytes": 10331814
+    },
+    {
+      "name": "icsf_htn_wave24_delta.zip",
+      "size_bytes": 6996813
+    },
+    {
+      "name": "icsf_htn_wave25_delta.zip",
+      "size_bytes": 5189537
+    },
+    {
+      "name": "icsf_htn_wave26_41_delta.zip",
+      "size_bytes": 1158562
+    },
+    {
+      "name": "icsf_htn_wave26_42_full_delta.zip",
+      "size_bytes": 34526327
+    },
+    {
+      "name": "icsf_htn_wave4_6_visual_report.pdf",
+      "size_bytes": 1703718
+    },
+    {
+      "name": "quantum_gravity_icsf_htn.tex",
+      "size_bytes": 54423
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v10.pdf",
+      "size_bytes": 1420252
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v10.tex",
+      "size_bytes": 41995
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v11.pdf",
+      "size_bytes": 2119397
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v11.tex",
+      "size_bytes": 54932
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v12.pdf",
+      "size_bytes": 2368471
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v12.tex",
+      "size_bytes": 59280
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v14.pdf",
+      "size_bytes": 448038
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v14_1.pdf",
+      "size_bytes": 447255
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v14_2.pdf",
+      "size_bytes": 664465
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v14_3.pdf",
+      "size_bytes": 445865
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v14_4.pdf",
+      "size_bytes": 705971
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v14_5.pdf",
+      "size_bytes": 1022834
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v14_6.pdf",
+      "size_bytes": 775418
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v2.tex",
+      "size_bytes": 82582
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v3.aux",
+      "size_bytes": 10777
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v3.log",
+      "size_bytes": 39340
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v3.out",
+      "size_bytes": 9068
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v3.pdf",
+      "size_bytes": 1786868
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v3.tex",
+      "size_bytes": 37180
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v3.toc",
+      "size_bytes": 3425
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v4.pdf",
+      "size_bytes": 1887689
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v4.tex",
+      "size_bytes": 35027
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v5.pdf",
+      "size_bytes": 2392602
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v5.tex",
+      "size_bytes": 43283
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v6.pdf",
+      "size_bytes": 2162261
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v6.tex",
+      "size_bytes": 41349
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v7.pdf",
+      "size_bytes": 1665429
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v7.tex",
+      "size_bytes": 49065
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v8.pdf",
+      "size_bytes": 1671520
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v8.tex",
+      "size_bytes": 41161
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v9.pdf",
+      "size_bytes": 1478369
+    },
+    {
+      "name": "quantum_gravity_icsf_htn_v9.tex",
+      "size_bytes": 39744
+    }
+  ],
+  "files": [
+    {
+      "archive_relpath": "wave47/w47_a10/check1_fR_negative_delta.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a10/check1_fR_negative_delta.py",
+      "wave": "wave47",
+      "category": "script",
+      "size_bytes": 11364,
+      "sha256": "686c06426039e1c7868c33c7472c5b3e3c1e4193f79f6250d9271cbd3c1f5d8e",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a10/check1_results.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a10/check1_results.json",
+      "wave": "wave47",
+      "category": "json_summary",
+      "size_bytes": 16981,
+      "sha256": "3be9a4cf0e3ca225dd10ae5e25847a293f3d2db1709d7470d494ccbb67257aea",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a10/check2_results.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a10/check2_results.json",
+      "wave": "wave47",
+      "category": "json_summary",
+      "size_bytes": 9446,
+      "sha256": "6b75aed5d29e747fe985dd83848917907d257247f737d8c8dde1445875ef9094",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a10/check2_t8_fbe_vs_gg.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a10/check2_t8_fbe_vs_gg.py",
+      "wave": "wave47",
+      "category": "script",
+      "size_bytes": 20750,
+      "sha256": "82a72322778d340f40c92a783b5ed35802db14a86d27c3144a197b3dd75d4fb2",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a10/check3_results.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a10/check3_results.json",
+      "wave": "wave47",
+      "category": "json_summary",
+      "size_bytes": 4120,
+      "sha256": "fc2d6a7d1d89ff6ce836c457c0417bed14ff090b7173f38d2d4a89f07e7dfd7a",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a10/check3_t7_scheme2_eft_decoupling.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a10/check3_t7_scheme2_eft_decoupling.py",
+      "wave": "wave47",
+      "category": "script",
+      "size_bytes": 9755,
+      "sha256": "283a2b89a98c422f54eb4292844fd29960187247b2672f0cbbe9f5875130541a",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a10/check4_finetuning_claim_hygiene.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a10/check4_finetuning_claim_hygiene.py",
+      "wave": "wave47",
+      "category": "script",
+      "size_bytes": 10375,
+      "sha256": "4df5001985fdc1a49348df627fd427a0e2589a6cff5eded8a00323fe11cfa0ed",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a10/check4_results.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a10/check4_results.json",
+      "wave": "wave47",
+      "category": "json_summary",
+      "size_bytes": 4341,
+      "sha256": "c611f1b40d2de3716672c6740e87ff20a37e802e1afa6ec348788548256172d6",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a10/w47_a10_referee_report.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a10/w47_a10_referee_report.json",
+      "wave": "wave47",
+      "category": "json_summary",
+      "size_bytes": 9850,
+      "sha256": "e2afe47d96683880c848118d928fbf503c071e318ebeb08ae0c44ccf1e803941",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a3/w47_a3_build_summary.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_build_summary.py",
+      "wave": "wave47",
+      "category": "script",
+      "size_bytes": 13961,
+      "sha256": "4668a072ea2780903dffa3198661ea0a2e5b96e2d01927244b506cb521448a44",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 19,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave47/w47_a3/w47_a3_emd_solver.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_emd_solver.py",
+      "wave": "wave47",
+      "category": "script",
+      "size_bytes": 21873,
+      "sha256": "2fb33790eba03207a274fd6e58e106da20c2976053b159c26dcee7ff7843c006",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a3/w47_a3_fast_scan.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_fast_scan.py",
+      "wave": "wave47",
+      "category": "script",
+      "size_bytes": 12435,
+      "sha256": "53372fb9194ffc7bc7d7cef45d8e091089a84ee0c6c2c3a1d8278b6b46ae6936",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 23,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave47/w47_a3/w47_a3_grid_D100.npz",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_grid_D100.npz",
+      "wave": "wave47",
+      "category": "numerical_grid",
+      "size_bytes": 31184,
+      "sha256": "1116c8f54e8b2e010b37f9eab2c15fd9f0a2ebae49885a9f5ff59d62c45211e7",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a3/w47_a3_grid_D1000.npz",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_grid_D1000.npz",
+      "wave": "wave47",
+      "category": "numerical_grid",
+      "size_bytes": 31184,
+      "sha256": "cc7dd341c3509514d9020597ab10b086ae5397c3aea0fe7f478d487d9c1d233e",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a3/w47_a3_grid_D10000.npz",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_grid_D10000.npz",
+      "wave": "wave47",
+      "category": "numerical_grid",
+      "size_bytes": 31184,
+      "sha256": "760f1e9dcbcd61f0a3e8052af03434b991a92ad3482bdca88baacf86de89afac",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a3/w47_a3_grid_D300.npz",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_grid_D300.npz",
+      "wave": "wave47",
+      "category": "numerical_grid",
+      "size_bytes": 31184,
+      "sha256": "e2dea4a97e4fef8f440ff835ea7eba436b5679c64c553eb7bbeffb220bc67490",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a3/w47_a3_run_scan.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_run_scan.py",
+      "wave": "wave47",
+      "category": "script",
+      "size_bytes": 11818,
+      "sha256": "1775bad9f872625d141877dd0c9cb338c988241d80aad3efd66ecd21e55fa03c",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 28,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave47/w47_a3/w47_a3_summary.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_summary.json",
+      "wave": "wave47",
+      "category": "json_summary",
+      "size_bytes": 40263,
+      "sha256": "6fc5318f44751dc580400d8e2f2365b997509cb78cc42b8ef57aa0592bc4d6be",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a3/w47_a3_survival_boundary.png",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_survival_boundary.png",
+      "wave": "wave47",
+      "category": "figure",
+      "size_bytes": 314482,
+      "sha256": "68d8b5b66b55979390ca0509f4306735ad435fb3a0125fa692bda7cfcd04c1e8",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a5/farkas_v10_certificates.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a5/farkas_v10_certificates.json",
+      "wave": "wave47",
+      "category": "farkas_certificate",
+      "size_bytes": 276285,
+      "sha256": "dc9c5299c3816a494e713967303cd01721f98cfe09d2f08a4f2b32d0a3c46c67",
+      "path_status": "cross_conversation_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [
+        "c_f39ad8f0279b872b"
+      ],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 7,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_f39ad8f0279b872b",
+          "path": "/working_dir/c_f39ad8f0279b872b/farkas_v9_w46_a5.py"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave47/w47_a5/farkas_v10_summary.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a5/farkas_v10_summary.json",
+      "wave": "wave47",
+      "category": "json_summary",
+      "size_bytes": 4970,
+      "sha256": "146f5e6e05e9efc1e788d20d32d53ae3bba18a40cdf3680f17774f20e8dcc752",
+      "path_status": "cross_conversation_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [
+        "c_f39ad8f0279b872b"
+      ],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 7,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_f39ad8f0279b872b",
+          "path": "/working_dir/c_f39ad8f0279b872b/farkas_v9_w46_a5.py"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave47/w47_a5/farkas_v10_w47_a5.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a5/farkas_v10_w47_a5.py",
+      "wave": "wave47",
+      "category": "script",
+      "size_bytes": 45442,
+      "sha256": "817a5f5e4f366331cd51e071d3530cd0e7a4294c89097cd7c1a372bfbe64d5a0",
+      "path_status": "cross_conversation_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [
+        "c_f39ad8f0279b872b"
+      ],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 891,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_f39ad8f0279b872b",
+          "path": "/working_dir/c_f39ad8f0279b872b/farkas_v9_w46_a5.py"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave47/w47_a6/corr_sensitivity_rho.csv",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a6/corr_sensitivity_rho.csv",
+      "wave": "wave47",
+      "category": "matrix_csv",
+      "size_bytes": 7103,
+      "sha256": "6a8b21128f7439574302b727213bf342c69781ea23ec5d844622e1b25480ad19",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a6/m2_fN_sensitivity.csv",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a6/m2_fN_sensitivity.csv",
+      "wave": "wave47",
+      "category": "matrix_csv",
+      "size_bytes": 599,
+      "sha256": "a292b945f0fdeaf195a302bbe2637a800bb0be832c4401821cf2ba1bb1fbe041",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a6/matrix_v5_vs_v6_diff.csv",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a6/matrix_v5_vs_v6_diff.csv",
+      "wave": "wave47",
+      "category": "matrix_csv",
+      "size_bytes": 3290,
+      "sha256": "bc4a827d5529758729b3e18e0e9cc5bb51e3e0d666e1bddd021817b5975c6566",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a6/matrix_v6_full.csv",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a6/matrix_v6_full.csv",
+      "wave": "wave47",
+      "category": "matrix_csv",
+      "size_bytes": 6390,
+      "sha256": "fe439fe16744d99c46c36e58509edf9b13db466b0eb1d0bd96c7806c9bd2e1b3",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a6/w47_a6_matrix_v6.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a6/w47_a6_matrix_v6.py",
+      "wave": "wave47",
+      "category": "script",
+      "size_bytes": 28859,
+      "sha256": "8b39d8e2522d3a723ebefce10a0162a5d03b221c6b786e073153db5d0c993048",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 3,
+      "hardcoded_paths": [
+        {
+          "line": 8,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a6/"
+        },
+        {
+          "line": 12,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/."
+        },
+        {
+          "line": 39,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a6"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave47/w47_a6/w47_a6_matrix_v6_results.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a6/w47_a6_matrix_v6_results.json",
+      "wave": "wave47",
+      "category": "json_summary",
+      "size_bytes": 41863,
+      "sha256": "31704d5cb9a546e2366bc968c1329014032df87abe2dc6973c2eefda7996d4a5",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a7/w47_a7_audit.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a7/w47_a7_audit.py",
+      "wave": "wave47",
+      "category": "audit_suite",
+      "size_bytes": 41114,
+      "sha256": "b017f161348496e1cac5eff1c40746fef237f2e072ab7e9156cf89af4fdab88b",
+      "path_status": "cross_conversation_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [
+        "c_a80a24965b342357"
+      ],
+      "hardcoded_path_count": 2,
+      "hardcoded_paths": [
+        {
+          "line": 7,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_a80a24965b342357",
+          "path": "/working_dir/c_a80a24965b342357/w46_a6_analysis.py"
+        },
+        {
+          "line": 30,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_a80a24965b342357",
+          "path": "/working_dir/c_a80a24965b342357"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave47/w47_a7/w47_a7_results.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a7/w47_a7_results.json",
+      "wave": "wave47",
+      "category": "json_summary",
+      "size_bytes": 45628,
+      "sha256": "da4304b0a1b643db4e1cb59748018a9215a793841e4fe17a6d213a6e3c1f8e52",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a8/suite_v35_report.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a8/suite_v35_report.json",
+      "wave": "wave47",
+      "category": "audit_suite_report",
+      "size_bytes": 9018,
+      "sha256": "40c91416627eb78b1482d63ed77ccf9db8df6174bed5c45ccd788a4835ec6878",
+      "path_status": "cross_conversation_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [
+        "c_606b3a724a725323",
+        "c_7caace5c7a1a2c29",
+        "c_a80a24965b342357",
+        "c_aecb20fa2bccecc0",
+        "c_b47e65c78cc8be82",
+        "c_ecef3918b918a2c6"
+      ],
+      "hardcoded_path_count": 7,
+      "hardcoded_paths": [
+        {
+          "line": 6,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_aecb20fa2bccecc0",
+          "path": "/working_dir/c_aecb20fa2bccecc0/verify_v14_5_t1_t10.py"
+        },
+        {
+          "line": 156,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_606b3a724a725323",
+          "path": "/working_dir/c_606b3a724a725323/w46_a2_eft_reconciliation.json"
+        },
+        {
+          "line": 190,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_b47e65c78cc8be82",
+          "path": "/working_dir/c_b47e65c78cc8be82/w46_a1_results.json"
+        },
+        {
+          "line": 203,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_ecef3918b918a2c6",
+          "path": "/working_dir/c_ecef3918b918a2c6/w46_a4_emd_exact_results.json"
+        },
+        {
+          "line": 228,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_a80a24965b342357",
+          "path": "/working_dir/c_a80a24965b342357/w46_a6_refined.json"
+        },
+        {
+          "line": 258,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_7caace5c7a1a2c29",
+          "path": "/working_dir/c_7caace5c7a1a2c29/w46_a3_neg_delta_check.json"
+        },
+        {
+          "line": 259,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_7caace5c7a1a2c29",
+          "path": "/working_dir/c_7caace5c7a1a2c29/w46_a3_results.json"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave47/w47_a8/verify_v14_6_t1_t10_v35.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a8/verify_v14_6_t1_t10_v35.py",
+      "wave": "wave47",
+      "category": "audit_suite",
+      "size_bytes": 38790,
+      "sha256": "8736b0299bcca54c2ecf68459e991fb4428446bc48176a2c06635e5c588614a8",
+      "path_status": "cross_conversation_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [
+        "c_606b3a724a725323",
+        "c_7caace5c7a1a2c29",
+        "c_a80a24965b342357",
+        "c_aecb20fa2bccecc0",
+        "c_b47e65c78cc8be82",
+        "c_ecef3918b918a2c6"
+      ],
+      "hardcoded_path_count": 7,
+      "hardcoded_paths": [
+        {
+          "line": 61,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_b47e65c78cc8be82",
+          "path": "/working_dir/c_b47e65c78cc8be82/w46_a1_results.json"
+        },
+        {
+          "line": 62,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_606b3a724a725323",
+          "path": "/working_dir/c_606b3a724a725323/w46_a2_eft_reconciliation.json"
+        },
+        {
+          "line": 63,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_7caace5c7a1a2c29",
+          "path": "/working_dir/c_7caace5c7a1a2c29/w46_a3_neg_delta_check.json"
+        },
+        {
+          "line": 64,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_7caace5c7a1a2c29",
+          "path": "/working_dir/c_7caace5c7a1a2c29/w46_a3_results.json"
+        },
+        {
+          "line": 65,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_ecef3918b918a2c6",
+          "path": "/working_dir/c_ecef3918b918a2c6/w46_a4_emd_exact_results.json"
+        },
+        {
+          "line": 66,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_a80a24965b342357",
+          "path": "/working_dir/c_a80a24965b342357/w46_a6_refined.json"
+        },
+        {
+          "line": 841,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_aecb20fa2bccecc0",
+          "path": "/working_dir/c_aecb20fa2bccecc0/verify_v14_5_t1_t10.py"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave47/w47_a9/fig1_higgs_funnel.pdf",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a9/fig1_higgs_funnel.pdf",
+      "wave": "wave47",
+      "category": "figure",
+      "size_bytes": 50695,
+      "sha256": "fae4f2973db28794c0c73daf70c278b76f427f34f7b131517b6e59f1f4b91345",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a9/fig2_pactlb_ns_r.pdf",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a9/fig2_pactlb_ns_r.pdf",
+      "wave": "wave47",
+      "category": "figure",
+      "size_bytes": 52106,
+      "sha256": "8a26a3b7718d053e59e1a7dc71a3fc5fe46369a20f5263ca5a64102ce8559f39",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a9/fig3_emd_closure_weinberg.pdf",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a9/fig3_emd_closure_weinberg.pdf",
+      "wave": "wave47",
+      "category": "figure",
+      "size_bytes": 40803,
+      "sha256": "1430f929d139f3c0fc9f2f4fd53aa9d6e84dda0efbdbae2f604ec52dc1208db4",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a9/fig4_multimessenger_heatmap.pdf",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a9/fig4_multimessenger_heatmap.pdf",
+      "wave": "wave47",
+      "category": "figure",
+      "size_bytes": 60059,
+      "sha256": "e81b3aca655771b707a23a5cd09d323390688aedf205a3eac4d1c1b25eb6b859",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a9/generate_figures.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a9/generate_figures.py",
+      "wave": "wave47",
+      "category": "script",
+      "size_bytes": 18249,
+      "sha256": "8b7486f4cf246f61471109181c7b2855efa4c63853953459c9835aa0ce8703ef",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 28,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a9"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave47/w47_a9/quantum_gravity_icsf_htn_v14_6.pdf",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a9/quantum_gravity_icsf_htn_v14_6.pdf",
+      "wave": "wave47",
+      "category": "compiled_pdf",
+      "size_bytes": 775418,
+      "sha256": "aef71ec474ade4637d5f7f36ba437ee742a79dba928c847bf479b607b30a48bd",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave47/w47_a9/quantum_gravity_icsf_htn_v14_6.tex",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a9/quantum_gravity_icsf_htn_v14_6.tex",
+      "wave": "wave47",
+      "category": "latex_source",
+      "size_bytes": 20612,
+      "sha256": "5045bed18a998376be7e269f1557d86e7d24aaa6a0f614287d611e849d82ff10",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave48/w48_a2/w48_a2_build_summary.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a2/w48_a2_build_summary.py",
+      "wave": "wave48",
+      "category": "script",
+      "size_bytes": 9298,
+      "sha256": "8c143fd40b74cc4d23a09a596cdbac098d3c8b7c8c59eb36b938bac071825a38",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 2,
+      "hardcoded_paths": [
+        {
+          "line": 20,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3"
+        },
+        {
+          "line": 21,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a2"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave48/w48_a2/w48_a2_closure_scan.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a2/w48_a2_closure_scan.py",
+      "wave": "wave48",
+      "category": "script",
+      "size_bytes": 14230,
+      "sha256": "d632f7be6ce21c639c1160a85c66e849eb0ceffc6c3fbe57257b37ec00f31b01",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 3,
+      "hardcoded_paths": [
+        {
+          "line": 7,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_emd_solver.py"
+        },
+        {
+          "line": 36,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3"
+        },
+        {
+          "line": 37,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a2"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave48/w48_a2/w48_a2_finish_and_summarize.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a2/w48_a2_finish_and_summarize.py",
+      "wave": "wave48",
+      "category": "script",
+      "size_bytes": 12991,
+      "sha256": "19d8e81656900f9a9b4588291026986136d81fd83b8c9b3c8a5c7218a364feea",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 2,
+      "hardcoded_paths": [
+        {
+          "line": 16,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3"
+        },
+        {
+          "line": 17,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a2"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave48/w48_a2/w48_a2_grid_D100.npz",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a2/w48_a2_grid_D100.npz",
+      "wave": "wave48",
+      "category": "numerical_grid",
+      "size_bytes": 6200,
+      "sha256": "c4efe135cef01fd1aea7b584101242347159293dcc293ae8e6389f1639058fb8",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave48/w48_a2/w48_a2_grid_D1000.npz",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a2/w48_a2_grid_D1000.npz",
+      "wave": "wave48",
+      "category": "numerical_grid",
+      "size_bytes": 6200,
+      "sha256": "8019d51150e1f8daed9ea15a69840fe89578802b56cdd711069d77bf4a7c2218",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave48/w48_a2/w48_a2_grid_D10000.npz",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a2/w48_a2_grid_D10000.npz",
+      "wave": "wave48",
+      "category": "numerical_grid",
+      "size_bytes": 6200,
+      "sha256": "60d026a01c96a7452b478f618205436b1db24315fbf37e07e21d52a0af723fab",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave48/w48_a2/w48_a2_grid_D300.npz",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a2/w48_a2_grid_D300.npz",
+      "wave": "wave48",
+      "category": "numerical_grid",
+      "size_bytes": 6200,
+      "sha256": "3147eda19acaef407b41e217e53dc8312fb0118694e0536d211fe7240f1d376e",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave48/w48_a2/w48_a2_probe.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a2/w48_a2_probe.py",
+      "wave": "wave48",
+      "category": "script",
+      "size_bytes": 2222,
+      "sha256": "10fd9e68d6bbb60afad62a1f70098a19dc251e66dd8d1cab1ff0117d1d9f2a4b",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 10,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave48/w48_a2/w48_a2_summary.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a2/w48_a2_summary.json",
+      "wave": "wave48",
+      "category": "json_summary",
+      "size_bytes": 37802,
+      "sha256": "2de7b9a1be1a35ccd8e4fbca78e20ced46acf28f311e78bf0aea2e6408646f57",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 4,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_emd_solver.py"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave48/w48_a5/farkas_v11_certificates.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a5/farkas_v11_certificates.json",
+      "wave": "wave48",
+      "category": "farkas_certificate",
+      "size_bytes": 270957,
+      "sha256": "a3600ead50d4bf9f4812ce92a64101c76b23e1f929d20c59abb6f7738aef593d",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 7,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a5/farkas_v10_w47_a5.py"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave48/w48_a5/farkas_v11_summary.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a5/farkas_v11_summary.json",
+      "wave": "wave48",
+      "category": "json_summary",
+      "size_bytes": 5377,
+      "sha256": "1ec7f211933c8c32f6236515b02a1412b8a63279a52a22311ddcbbc870752e7a",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 7,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a5/farkas_v10_w47_a5.py"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave48/w48_a5/farkas_v11_w48_a5.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a5/farkas_v11_w48_a5.py",
+      "wave": "wave48",
+      "category": "script",
+      "size_bytes": 48490,
+      "sha256": "7d7a24b07a0f909f145b29d5cd2bb5975fbbd3bfd5770011627581b9cdff53fa",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 939,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a5/farkas_v10_w47_a5.py"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave48/w48_a6/corr_sensitivity_rho_v7.csv",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a6/corr_sensitivity_rho_v7.csv",
+      "wave": "wave48",
+      "category": "matrix_csv",
+      "size_bytes": 7106,
+      "sha256": "0dc09c414b931d2741ceb6eb16d720752593ddac70a969d894e3afeb3a62915e",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave48/w48_a6/m2_fN_sensitivity_v7.csv",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a6/m2_fN_sensitivity_v7.csv",
+      "wave": "wave48",
+      "category": "matrix_csv",
+      "size_bytes": 631,
+      "sha256": "c698c668047cc87702b7cdc756c9a38f3292964659bc2c0ecbf2b2aa3be3daa0",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave48/w48_a6/matrix_v6_vs_v7_diff.csv",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a6/matrix_v6_vs_v7_diff.csv",
+      "wave": "wave48",
+      "category": "matrix_csv",
+      "size_bytes": 3465,
+      "sha256": "ab73984a3a3d479a4598d9b135b91407383055feb2c6ed2d0c54f085ae0e9c90",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave48/w48_a6/matrix_v7_full.csv",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a6/matrix_v7_full.csv",
+      "wave": "wave48",
+      "category": "matrix_csv",
+      "size_bytes": 6899,
+      "sha256": "a612e172b544de454b5f33b8da5770e01adb4e6785162c9ff97b785a26bbb395",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave48/w48_a6/w48_a6_matrix_v7.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a6/w48_a6_matrix_v7.py",
+      "wave": "wave48",
+      "category": "script",
+      "size_bytes": 27949,
+      "sha256": "4299a19bc7aaca8e0789be41b45c8fb5cdc47ea6220e859dea35b086cff28a77",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 5,
+      "hardcoded_paths": [
+        {
+          "line": 8,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a6/w47_a6_matrix_v6_results.json"
+        },
+        {
+          "line": 11,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a6/"
+        },
+        {
+          "line": 27,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a6"
+        },
+        {
+          "line": 30,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_summary.json"
+        },
+        {
+          "line": 32,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a6"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave48/w48_a6/w48_a6_matrix_v7_results.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a6/w48_a6_matrix_v7_results.json",
+      "wave": "wave48",
+      "category": "json_summary",
+      "size_bytes": 45556,
+      "sha256": "73244bc51a618c4078192acb822b5728ef4310759cd41fb68269695d0eb10522",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 6,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a6/w47_a6_matrix_v6_results.json"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave48/w48_a8/suite_v36_report.json",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a8/suite_v36_report.json",
+      "wave": "wave48",
+      "category": "audit_suite_report",
+      "size_bytes": 9655,
+      "sha256": "074656a0d4dcf2a57407e4e61f665c97846f18dcae11f0917e560184f83734e9",
+      "path_status": "both_self_and_cross",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [
+        "c_2bdcb6a54efc9109",
+        "c_755fd84704011b71",
+        "c_e2167a1b726bf04f"
+      ],
+      "hardcoded_path_count": 7,
+      "hardcoded_paths": [
+        {
+          "line": 6,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a8/verify_v14_6_t1_t10_v35.py"
+        },
+        {
+          "line": 155,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_755fd84704011b71",
+          "path": "/working_dir/c_755fd84704011b71/w47_a4/w47_a4_summary.json"
+        },
+        {
+          "line": 190,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_2bdcb6a54efc9109",
+          "path": "/working_dir/c_2bdcb6a54efc9109/w47_a1_results.json"
+        },
+        {
+          "line": 205,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_summary.json"
+        },
+        {
+          "line": 216,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a5/farkas_v10_summary.json"
+        },
+        {
+          "line": 237,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a7/w47_a7_results.json"
+        },
+        {
+          "line": 266,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_e2167a1b726bf04f",
+          "path": "/working_dir/c_e2167a1b726bf04f/w47_a2/summary_w47_a2.json"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave48/w48_a8/verify_v14_7_t1_t10_v36.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a8/verify_v14_7_t1_t10_v36.py",
+      "wave": "wave48",
+      "category": "audit_suite",
+      "size_bytes": 41223,
+      "sha256": "d6822bb1c40deffd98c81f840b55b025edde66f3515e0830db6cb7bb02830650",
+      "path_status": "both_self_and_cross",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [
+        "c_2bdcb6a54efc9109",
+        "c_755fd84704011b71",
+        "c_e2167a1b726bf04f"
+      ],
+      "hardcoded_path_count": 8,
+      "hardcoded_paths": [
+        {
+          "line": 61,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_2bdcb6a54efc9109",
+          "path": "/working_dir/c_2bdcb6a54efc9109/w47_a1_results.json"
+        },
+        {
+          "line": 62,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_e2167a1b726bf04f",
+          "path": "/working_dir/c_e2167a1b726bf04f/w47_a2/summary_w47_a2.json"
+        },
+        {
+          "line": 63,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a3/w47_a3_summary.json"
+        },
+        {
+          "line": 64,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_755fd84704011b71",
+          "path": "/working_dir/c_755fd84704011b71/w47_a4/w47_a4_summary.json"
+        },
+        {
+          "line": 65,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a5/farkas_v10_summary.json"
+        },
+        {
+          "line": 66,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a6/w47_a6_matrix_v6_results.json"
+        },
+        {
+          "line": 67,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a7/w47_a7_results.json"
+        },
+        {
+          "line": 899,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave47/w47_a8/verify_v14_6_t1_t10_v35.py"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave48/w48_a9/fig1_higgs_funnel.pdf",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a9/fig1_higgs_funnel.pdf",
+      "wave": "wave48",
+      "category": "figure",
+      "size_bytes": 53505,
+      "sha256": "a757fc01d8a55c07ef0e588b3c71b548add6125b6e32d26891cc6bc7dd19c211",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave48/w48_a9/fig2_pactlb_ns_r.pdf",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a9/fig2_pactlb_ns_r.pdf",
+      "wave": "wave48",
+      "category": "figure",
+      "size_bytes": 53180,
+      "sha256": "8c7b01bf84f739b1804ba24a9ec318b100270a28a6a22375283a189f4e2327b2",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave48/w48_a9/fig3_emd_closure_weinberg.pdf",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a9/fig3_emd_closure_weinberg.pdf",
+      "wave": "wave48",
+      "category": "figure",
+      "size_bytes": 42588,
+      "sha256": "3c1ddfd69f1c55fd7718400053c80b4e02605f0e357c8aa4d7806e9623ef366e",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave48/w48_a9/fig4_multimessenger_heatmap.pdf",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a9/fig4_multimessenger_heatmap.pdf",
+      "wave": "wave48",
+      "category": "figure",
+      "size_bytes": 60215,
+      "sha256": "83fe9b7bf56de503f42f4a2076007c81889fda978a1636cca995a94aa1311d8b",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave48/w48_a9/generate_figures.py",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a9/generate_figures.py",
+      "wave": "wave48",
+      "category": "script",
+      "size_bytes": 18872,
+      "sha256": "c32aed1ce8d0ce28c506244fccd26943d9762f8a15d1eb00121cfd25e09e4b0e",
+      "path_status": "self_sandbox_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 28,
+          "type": "self_sandbox_path",
+          "conversation_id": "c_c41bebd31d29d698",
+          "path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a9"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "wave48/w48_a9/quantum_gravity_icsf_htn_v14_7.pdf",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a9/quantum_gravity_icsf_htn_v14_7.pdf",
+      "wave": "wave48",
+      "category": "compiled_pdf",
+      "size_bytes": 799335,
+      "sha256": "f3eebb662bd3db1db2cacfc9992cb8964d391c39c4aede158b9126e6b91ea0b1",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "wave48/w48_a9/quantum_gravity_icsf_htn_v14_7.tex",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/intermediate/wave48/w48_a9/quantum_gravity_icsf_htn_v14_7.tex",
+      "wave": "wave48",
+      "category": "latex_source",
+      "size_bytes": 22707,
+      "sha256": "52a583c01b6d486f7db3c4a678ea08a54a3d91fc9c0e1f9b816839a89081720c",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "output/quantum_gravity_icsf_htn_v14_7.pdf",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/output/quantum_gravity_icsf_htn_v14_7.pdf",
+      "wave": "output",
+      "category": "compiled_pdf",
+      "size_bytes": 799335,
+      "sha256": "f3eebb662bd3db1db2cacfc9992cb8964d391c39c4aede158b9126e6b91ea0b1",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "output/README.md",
+      "source_path": "/working_dir/c_c41bebd31d29d698/artifacts/file_generation/ttl=63d/output/README.md",
+      "wave": "output",
+      "category": "documentation",
+      "size_bytes": 4614,
+      "sha256": "b8ac1f6674c2201f0924bf277755158888f7ff7af5e19a447304375524c999ed",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    }
+  ],
+  "external_cross_conversation_deps": [
+    {
+      "archive_relpath": "deps/w46/farkas_v9_w46_a5.py",
+      "source_path": "/working_dir/c_f39ad8f0279b872b/farkas_v9_w46_a5.py",
+      "exists": true,
+      "wave": "external_dep_w46",
+      "category": "script",
+      "size_bytes": 29844,
+      "sha256": "5d78966f33a294f39d36de38b77e98f94edba0b1550d9eabb55d99c3b7916dc6",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "deps/w46/w46_a6_analysis.py",
+      "source_path": "/working_dir/c_a80a24965b342357/w46_a6_analysis.py",
+      "exists": true,
+      "wave": "external_dep_w46",
+      "category": "script",
+      "size_bytes": 30754,
+      "sha256": "c0b5c3e98c4f00cebac3728f3241e7aac19f64957dc953b7c6d4c0deab9143b3",
+      "path_status": "cross_conversation_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [
+        "c_a80a24965b342357"
+      ],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 645,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_a80a24965b342357",
+          "path": "/working_dir/c_a80a24965b342357/w46_a6_results.json"
+        }
+      ]
+    },
+    {
+      "archive_relpath": "deps/w46/w46_a6_refined.json",
+      "source_path": "/working_dir/c_a80a24965b342357/w46_a6_refined.json",
+      "exists": true,
+      "wave": "external_dep_w46",
+      "category": "json_summary",
+      "size_bytes": 4955,
+      "sha256": "c9e02d4df9f97383428567a1d221017d1f49ccecacc26e90230aeaed3b55187d",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "deps/w46/w46_a2_eft_reconciliation.json",
+      "source_path": "/working_dir/c_606b3a724a725323/w46_a2_eft_reconciliation.json",
+      "exists": true,
+      "wave": "external_dep_w46",
+      "category": "json_summary",
+      "size_bytes": 16076,
+      "sha256": "7edb5eb28ce5cba52d29272702b0f810d6e6256fb80bc3cda133fc3763272c29",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "deps/w46/w46_a3_neg_delta_check.json",
+      "source_path": "/working_dir/c_7caace5c7a1a2c29/w46_a3_neg_delta_check.json",
+      "exists": true,
+      "wave": "external_dep_w46",
+      "category": "json_summary",
+      "size_bytes": 59697,
+      "sha256": "499e28d48758757c29fd88eb1ebc1e1c6206224498c76cf95f5a5b563065fe02",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "deps/w46/w46_a3_results.json",
+      "source_path": "/working_dir/c_7caace5c7a1a2c29/w46_a3_results.json",
+      "exists": true,
+      "wave": "external_dep_w46",
+      "category": "json_summary",
+      "size_bytes": 70905,
+      "sha256": "5afe99d9d494f366c8b522128c2d042f018ee22e4964fcde9ca5374c85a926b5",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "deps/w46/verify_v14_5_t1_t10.py",
+      "source_path": "/working_dir/c_aecb20fa2bccecc0/verify_v14_5_t1_t10.py",
+      "exists": true,
+      "wave": "external_dep_w46",
+      "category": "audit_suite",
+      "size_bytes": 34395,
+      "sha256": "4ba401772f9c74c0b12c040373cf6b7a76b3809b15a8198cd53b381958cc1e9d",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "deps/w46/w46_a1_results.json",
+      "source_path": "/working_dir/c_b47e65c78cc8be82/w46_a1_results.json",
+      "exists": true,
+      "wave": "external_dep_w46",
+      "category": "json_summary",
+      "size_bytes": 15800,
+      "sha256": "9e6a611a8101eb0e070fbe70654907f2f7928c0fa4822154d6e746b1b2cbf3f8",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "deps/w46/w46_a4_emd_exact_results.json",
+      "source_path": "/working_dir/c_ecef3918b918a2c6/w46_a4_emd_exact_results.json",
+      "exists": true,
+      "wave": "external_dep_w46",
+      "category": "json_summary",
+      "size_bytes": 119453,
+      "sha256": "50f1f4c48f0571fba484d739ffee897c4081f7dfa489ccfa271f65fc8ca8eb61",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "deps/w47/w47_a1_results.json",
+      "source_path": "/working_dir/c_2bdcb6a54efc9109/w47_a1_results.json",
+      "exists": true,
+      "wave": "external_dep_w47",
+      "category": "json_summary",
+      "size_bytes": 18395,
+      "sha256": "ef19e6c44d65cb5dfbe3a98160a01c55d116796d2f64794a80152318025961ef",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "deps/w47/w47_a4_summary.json",
+      "source_path": "/working_dir/c_755fd84704011b71/w47_a4/w47_a4_summary.json",
+      "exists": true,
+      "wave": "external_dep_w47",
+      "category": "json_summary",
+      "size_bytes": 22926,
+      "sha256": "24b8c81f28d2135578af37153b7b6cf1eb8dbd371d74b4801e044c4c7aebeaf7",
+      "path_status": "clean",
+      "needs_patch_for_wave50": false,
+      "cross_conversation_ids": [],
+      "hardcoded_path_count": 0,
+      "hardcoded_paths": []
+    },
+    {
+      "archive_relpath": "deps/w47/summary_w47_a2.json",
+      "source_path": "/working_dir/c_e2167a1b726bf04f/w47_a2/summary_w47_a2.json",
+      "exists": true,
+      "wave": "external_dep_w47",
+      "category": "json_summary",
+      "size_bytes": 13928,
+      "sha256": "ac84f6148c69a1b7fa5a2e26a6755880c779a8a1694010ae174edde13f56aadd",
+      "path_status": "cross_conversation_path",
+      "needs_patch_for_wave50": true,
+      "cross_conversation_ids": [
+        "c_e2167a1b726bf04f"
+      ],
+      "hardcoded_path_count": 1,
+      "hardcoded_paths": [
+        {
+          "line": 6,
+          "type": "cross_conversation_path",
+          "conversation_id": "c_e2167a1b726bf04f",
+          "path": "/working_dir/c_e2167a1b726bf04f/w47_a2"
+        }
+      ]
+    }
+  ]
+}

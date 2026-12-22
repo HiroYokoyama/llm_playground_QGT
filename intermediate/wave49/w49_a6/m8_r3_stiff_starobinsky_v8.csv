@@ -1,0 +1,5 @@
+epoch,label,sigma_r,m8_r3_r,starobinsky_std_r,starobinsky_stiff_r,delta_r_vs_std,delta_r_vs_stiff,snr_1d_r_vs_std,snr_1d_r_vs_stiff,snr_4d_corr_vs_std,status_vs_stiff_1d_r,non_degenerate_vs_stiff
+2028,SO+BICEP/Keck,0.0018,0.00539,0.0037,0.00192,0.00169,0.00347,0.9389,1.9278,3.851,DISCERNIBLE,True
+2035,LiteBIRD+SO+Euclid,0.0007,0.00539,0.0037,0.00192,0.00169,0.00347,2.4143,4.9571,6.0774,DISCERNIBLE,True
+2042,LiteBIRD+CMB-S4+Euclid,0.0004,0.00539,0.0037,0.00192,0.00169,0.00347,4.225,8.675,9.4768,DISCERNIBLE,True
+2050,CMB-S4+CMB-HD,0.00025,0.00539,0.0037,0.00192,0.00169,0.00347,6.76,13.88,16.1782,DISCERNIBLE,True
