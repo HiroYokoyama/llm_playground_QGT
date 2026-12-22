@@ -1,0 +1,163 @@
+{
+  "pure_sm": {
+    "central": {
+      "stable": false,
+      "lam_stable": false,
+      "lam_min": -0.011060831628378582,
+      "lamS_min": 0.0,
+      "mu_inst": 47902427481.83152,
+      "mu_LP": null,
+      "hit_LP": false,
+      "lam_MP": -0.010775378561151143,
+      "kap_MP": 0.0,
+      "lamS_MP": 0.0
+    },
+    "m1sigma": {
+      "stable": false,
+      "lam_stable": false,
+      "lam_min": -0.009267144839872336,
+      "lamS_min": 0.0,
+      "mu_inst": 130015303211.23837,
+      "mu_LP": null,
+      "hit_LP": false,
+      "lam_MP": -0.008999566278645512,
+      "kap_MP": 0.0,
+      "lamS_MP": 0.0
+    },
+    "p1sigma": {
+      "stable": false,
+      "lam_stable": false,
+      "lam_min": -0.012860632672287696,
+      "lamS_min": 0.0,
+      "mu_inst": 17648960947.285313,
+      "mu_LP": null,
+      "hit_LP": false,
+      "lam_MP": -0.012555406950981392,
+      "kap_MP": 0.0,
+      "lamS_MP": 0.0
+    }
+  },
+  "regime_a_thermal_contour": [
+    {
+      "M_phi_TeV": 5.0,
+      "kappa_C1_relic": 1.5660468171333308,
+      "lam_C2_relic": 0.7830234085666654,
+      "sigma_SI_cm2": 8.636006984095275e-46,
+      "LZ24_cm2": 1.1e-46,
+      "ratio_LZ24": 7.850915440086614,
+      "hit_LP": true,
+      "mu_LP_GeV": 55761691800.54648,
+      "lam_stable": true
+    },
+    {
+      "M_phi_TeV": 8.94,
+      "kappa_C1_relic": 2.8294051300535057,
+      "lam_C2_relic": 1.4147025650267528,
+      "sigma_SI_cm2": 8.81922900927603e-46,
+      "LZ24_cm2": 1.9668e-46,
+      "ratio_LZ24": 4.484049730158649,
+      "hit_LP": true,
+      "mu_LP_GeV": 56826291.17124032,
+      "lam_stable": true
+    },
+    {
+      "M_phi_TeV": 10.0,
+      "kappa_C1_relic": 3.1711662204830384,
+      "lam_C2_relic": 1.5855831102415192,
+      "sigma_SI_cm2": 8.85448010574274e-46,
+      "LZ24_cm2": 2.2e-46,
+      "ratio_LZ24": 4.0247636844285175,
+      "hit_LP": true,
+      "mu_LP_GeV": 22187457.826578386,
+      "lam_stable": true
+    },
+    {
+      "M_phi_TeV": 15.0,
+      "kappa_C1_relic": 4.790700951283242,
+      "lam_C2_relic": 2.395350475641621,
+      "sigma_SI_cm2": 8.981892255374766e-46,
+      "LZ24_cm2": 3.3e-46,
+      "ratio_LZ24": 2.721785531931747,
+      "hit_LP": true,
+      "mu_LP_GeV": 1507375.2970194079,
+      "lam_stable": true
+    },
+    {
+      "M_phi_TeV": 20.0,
+      "kappa_C1_relic": 6.419526419309017,
+      "lam_C2_relic": 3.2097632096545086,
+      "sigma_SI_cm2": 9.07218330612735e-46,
+      "LZ24_cm2": 4.4e-46,
+      "ratio_LZ24": 2.0618598423016703,
+      "hit_LP": true,
+      "mu_LP_GeV": 373509.73561910586,
+      "lam_stable": true
+    },
+    {
+      "M_phi_TeV": 30.0,
+      "kappa_C1_relic": 9.696382026074213,
+      "lam_C2_relic": 4.848191013037106,
+      "sigma_SI_cm2": 9.199333107896391e-46,
+      "LZ24_cm2": 6.6e-46,
+      "ratio_LZ24": 1.3938383496812712,
+      "hit_LP": true,
+      "mu_LP_GeV": 83683.51952282731,
+      "lam_stable": true
+    },
+    {
+      "M_phi_TeV": 50.0,
+      "kappa_C1_relic": 16.30042214092194,
+      "lam_C2_relic": 8.15021107046097,
+      "sigma_SI_cm2": 9.359399536571926e-46,
+      "LZ24_cm2": 1.1000000000000001e-45,
+      "ratio_LZ24": 0.8508545033247205,
+      "hit_LP": false,
+      "mu_LP_GeV": null,
+      "lam_stable": false
+    },
+    {
+      "M_phi_TeV": 75.0,
+      "kappa_C1_relic": 24.61579268822196,
+      "lam_C2_relic": 12.30789634411098,
+      "sigma_SI_cm2": 9.486387343344972e-46,
+      "LZ24_cm2": 1.65e-45,
+      "ratio_LZ24": 0.5749325662633317,
+      "hit_LP": false,
+      "mu_LP_GeV": null,
+      "lam_stable": false
+    },
+    {
+      "M_phi_TeV": 100.0,
+      "kappa_C1_relic": 32.97640845060186,
+      "lam_C2_relic": 16.48820422530093,
+      "sigma_SI_cm2": 9.576463436412174e-46,
+      "LZ24_cm2": 2.2000000000000002e-45,
+      "ratio_LZ24": 0.43529379256418965,
+      "hit_LP": false,
+      "mu_LP_GeV": null,
+      "lam_stable": false
+    }
+  ],
+  "regime_a_max_kappa_no_LP": {
+    "5.00_TeV": 0.719514950364828,
+    "8.94_TeV": 0.7379293501377107,
+    "10.00_TeV": 0.7414952129125595,
+    "50.00_TeV": 0.7935044348239901,
+    "100.00_TeV": 0.8165053158998491
+  },
+  "regime_a_pass_counts": {
+    "C1_half": 0,
+    "C2_nohalf": 0
+  },
+  "regime_b_pass_counts": {
+    "total_scanned": 270,
+    "no_grav": 15,
+    "conformal_xi16": 11,
+    "minimal_xi0": 0
+  },
+  "verdict": {
+    "regime_a": "FAIL",
+    "regime_b_minimal_xi0": "FAIL",
+    "regime_b_conformal_xi16": "PARTIAL"
+  }
+}

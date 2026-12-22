@@ -1,0 +1,74 @@
+{
+  "gilkey_verified_c_a_bR2": {
+    "scalar_real_conf": [
+      "1/120",
+      "1/360",
+      "0"
+    ],
+    "scalar_real_min": [
+      "1/120",
+      "1/360",
+      "1/72"
+    ],
+    "fermion_dirac": [
+      "1/40",
+      "11/720",
+      "0"
+    ],
+    "fermion_weyl_or_majorana": [
+      "1/80",
+      "11/1440",
+      "0"
+    ],
+    "vector_massless": [
+      "1/10",
+      "31/180",
+      "0"
+    ],
+    "antisym_2form_B": [
+      "1/120",
+      "-179/360",
+      "1/72"
+    ],
+    "antisym_3form_C": [
+      "0",
+      "1",
+      "0"
+    ],
+    "graviton_einstein_2nd_order_ricci_flat_53_45": "53/45"
+  },
+  "twoform_traces_exact": {
+    "c_E2": [
+      "1",
+      "-2",
+      "1"
+    ],
+    "c_RE": [
+      "0",
+      "0",
+      "-2"
+    ],
+    "c_Om2": [
+      "-2",
+      "0",
+      "0"
+    ]
+  },
+  "sym2_lichnerowicz_traces_exact": {
+    "c_E2": [
+      "3",
+      "10",
+      "1"
+    ],
+    "c_RE": [
+      "0",
+      "0",
+      "-6"
+    ],
+    "c_Om2": [
+      "-6",
+      "0",
+      "0"
+    ]
+  }
+}

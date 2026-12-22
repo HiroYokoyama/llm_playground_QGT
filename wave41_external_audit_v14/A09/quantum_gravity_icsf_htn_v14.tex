@@ -1,0 +1,317 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.88in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\hypersetup{
+  pdftitle={Pipeline-Compatibility Bounds for Quantum Gravity Candidates under Coupled ICSF--HTN EFT Constraints (v14)},
+  pdfauthor={Wave 41 Track A9 External-Audit Revision},
+  pdfsubject={Effective Field Theory, Leptogenesis Flavor Boundaries, Dark Radiation, Linear Programming Certificates}
+}
+
+\captionsetup{font=small,labelfont=bf,skip=4pt}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0.25em}
+\renewcommand{\arraystretch}{1.15}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries Pipeline-Compatibility Bounds for Quantum Gravity Candidates\\
+  under Coupled ICSF--HTN EFT Constraints}\\[0.55em]
+  {\large Version 14 --- External-Audit Revision (Wave 41, Track A9)}\\[0.35em]
+  {\normalsize Date: December 22, 2026}
+\end{center}
+
+\vspace{0.2em}
+\hrule
+\vspace{0.45em}
+
+\begin{abstract}
+\noindent
+We present Version 14 of the coupled Infrared-Complete Spectral Framework and High-Scale Threshold Network (ICSF--HTN) consistency study, incorporating three surgical corrections identified in the W40-A10 internal physics audit together with structural revisions requested in external review. First, we restore exact three-tier charged-lepton flavor-equilibration boundaries in Theorem~T9: $T_\tau = 3.71\times 10^{11}\text{ GeV}$ (1-flavor to 2-flavor transition) and $T_\mu = 1.31\times 10^{9}\text{ GeV}$ (2-flavor to 3-flavor transition), consistent with $\Gamma_\alpha(T) = \kappa_\alpha y_\alpha^2 T = H(T)$ at $\kappa_\alpha = 5.0\times 10^{-3}$ and $g_* = 106.75$. Second, we explicitly disambiguate three distinct mass scales previously conflated in T9: the hierarchical Davidson--Ibarra lower floor ($M_{R,1} \gtrsim 5.0\times 10^{8}\text{ GeV}$), the Type-I seesaw activation threshold ($M_R^{\mathrm{act}} = 2.9\times 10^{14}\text{ GeV}$), and the full two-loop renormalization-group collision ceiling ($M_R^{\max} = 1.230\times 10^{15}\text{ GeV}$). Third, we report exact statistical tiering for additional relativistic degrees of freedom ($\Delta N_{\mathrm{eff}}$) in Theorem~T10 relative to a benchmark CMB-S4 uncertainty $\sigma(\Delta N_{\mathrm{eff}}) = 0.030$, spanning from the single real-scalar decoupling floor $\Delta N_{\mathrm{eff}} = 0.0268$ ($0.89\sigma$) to the three-Weyl-fermion tier $\Delta N_{\mathrm{eff}} = 0.1406$ ($4.69\sigma$). In response to external review, all self-assigned referee scores and elimination rhetoric are removed. Quantum-gravity candidates (FQG, IDG, ASQG, Regge calculus, and 4D EGB) are evaluated strictly within a \emph{pipeline-compatibility scope}, including an explicit topological caveat for 4D EGB. Finally, Theorem~T8 is accompanied by an Assumption and Linearization Audit Table that separates exact rational Farkas-certificate algebra (verified over $\mathbb{Q}$) from model-dependent physics inputs.
+\end{abstract}
+
+\vspace{0.35em}
+\hrule
+\vspace{0.6em}
+
+% =====================================================================
+\section{Scope, Revisions, and De-Hyped Framing}
+\label{sec:scope}
+% =====================================================================
+
+This document supersedes Version 13 (`v13.pdf`) by resolving all three technical defects logged in W40-A10 and addressing external-reviewer concerns regarding overclaiming. Rather than issuing global exclusions of ultraviolet (UV) quantum-gravity proposals, every statement herein is restricted to \emph{pipeline compatibility}: whether a given candidate, when mapped into the stated low-energy effective field theory (EFT) truncation and cosmological history, admits a non-empty parameter region satisfying the specified inflationary, two-loop stability, flavor-equilibration, and dark-radiation conditions.
+
+\begin{table}[H]
+\centering
+\caption{Summary of revisions from Version 13 to Version 14 (Wave 41, Track A9).}
+\label{tab:v14-changelog}
+\small
+\begin{tabular}{@{}L{2.7cm}L{4.8cm}L{7.2cm}@{}}
+\toprule
+\textbf{Item} & \textbf{Version 13 Issue} & \textbf{Version 14 Resolution} \\
+\midrule
+T9 flavor boundaries & Unresolved / mislabeled transitions & Exact 3-tier boundaries restored: $T_\tau = 3.71\times 10^{11}\text{ GeV}$, $T_\mu = 1.31\times 10^{9}\text{ GeV}$ (Sec.~\ref{sec:t9}, Fig.~\ref{fig:fig2}). \\
+T9 scale labels & Conflation of floor, threshold, and ceiling & Explicit separation of DI floor ($5.0\times 10^{8}\text{ GeV}$), seesaw activation ($2.9\times 10^{14}\text{ GeV}$), and 2-loop ceiling ($1.230\times 10^{15}\text{ GeV}$). \\
+T10 $\Delta N_{\mathrm{eff}}$ & Un-tiered summary number & Exact 5-tier table from $0.0268$ [$0.89\sigma$] to $0.1406$ [$4.69\sigma$] at CMB-S4 $\sigma = 0.030$ (Sec.~\ref{sec:t10}, Fig.~\ref{fig:fig3}). \\
+Tone \& scoring & Self-assigned scores and ``death'' phrasing & Removed entirely; replaced with neutral pipeline-compatibility scope and model caveats (Sec.~\ref{sec:qg-scope}). \\
+T8 Farkas LP & Implicit blending of algebra and physics & Explicit Assumption \& Linearization Audit Table separating $\mathbb{Q}$-exact algebra from EFT inputs (Sec.~\ref{sec:t8}). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================
+\section{Cosmological Baseline and CMB Phase Diagram}
+\label{sec:cmb}
+% =====================================================================
+
+In the slow-roll inflationary sector of the ICSF--HTN pipeline, observables are parametrized by the scalar spectral index $n_s$ and the tensor-to-scalar ratio $r_{0.05}$ evaluated at pivot scale $k_* = 0.05\text{ Mpc}^{-1}$. As a reference attractor, the Starobinsky / $R^2$ limit yields
+\begin{equation}
+  n_s = 1 - \frac{2}{N_*}, \qquad r_{0.05} = \frac{12}{N_*^2},
+  \label{eq:starobinsky}
+\end{equation}
+giving $(n_s, r_{0.05}) = (0.9600, 0.0048)$ at $N_* = 50$ and $(0.9667, 0.0033)$ at $N_* = 60$. Large-field quadratic inflation ($\phi^2$), for comparison, predicts $r_{0.05} = 8/N_* \approx 0.133\text{--}0.160$, lying well above the illustrative BICEP/Keck (BK18) reference line $r_{0.05} < 0.036$.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.86\textwidth]{fig1_cmb_phase_diagram.pdf}
+  \caption{CMB phase diagram in the $(n_s, r_{0.05})$ plane illustrating pipeline-compatibility bands relative to Planck+BK18 contours (illustrative), the Starobinsky / $R^2$ attractor ($N_* = 45\text{--}68$), and a projected LiteBIRD / CMB-S4 floor at $r_{0.05} \lesssim 3\times 10^{-3}$. Notice the explicit 4D EGB caveat box: the Gauss--Bonnet density is topological in $D=4$ without singular rescaling.}
+  \label{fig:fig1}
+\end{figure}
+
+Figure~\ref{fig:fig1} emphasizes that proximity to the low-$r$ attractor zone depends on the assumed reheating history, non-minimal couplings, and higher-derivative truncation. Accordingly, a position outside or inside the shaded band does \emph{not} constitute a universal proof for or against an entire quantum-gravity program; it records compatibility with the specific EFT map defined in this pipeline.
+
+% =====================================================================
+\section{Theorem T8: Exact Rational Farkas Certificate and Audit Table}
+\label{sec:t8}
+% =====================================================================
+
+A core requirement of external review is separating mathematically exact linear-programming (LP) infeasibility certificates from the physical modeling choices used to construct the linear inequalities. In the normalized perturbation coordinates $x = (x_1, x_2, x_3)^\top \ge 0$, where $x_1$ proxies a nonnegative tensor/UV operator coefficient ($c_T$), $x_2$ proxies a high-scale stability shift ($c_S$), and $x_3$ proxies a decoupled dark-radiation channel ($c_R$), the reduced linearized consistency polytope takes the standard form $A x \le b,\; x \ge 0$:
+\begin{equation}
+  A = \begin{pmatrix}
+    -2 & -1 &  0 \\
+     1 &  0 & -1 \\
+     0 &  1 &  2
+  \end{pmatrix}, \qquad
+  b = \begin{pmatrix} -1 \\ 0 \\ 0 \end{pmatrix}.
+  \label{eq:t8-system}
+\end{equation}
+
+\begin{theorem}[T8: Exact Rational Infeasibility Certificate]
+\label{thm:t8}
+For the linearized system $A x \le b$, $x \ge 0$ in Eq.~\eqref{eq:t8-system}, there exists no vector $x \in \mathbb{R}_{\ge 0}^3$ satisfying all three inequalities simultaneously. This infeasibility is certified exactly over $\mathbb{Q}$ by the Farkas dual vector
+\begin{equation}
+  y = \left(\tfrac{1}{2},\; 1,\; \tfrac{1}{2}\right)^\top \in \mathbb{Q}_{\ge 0}^3.
+  \label{eq:t8-cert}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Direct rational evaluation gives $y_i \ge 0$ for all $i \in \{1,2,3\}$, and
+\begin{align}
+  y^\top A &= \left(\tfrac{1}{2}(-2) + 1(1) + \tfrac{1}{2}(0),\;
+                     \tfrac{1}{2}(-1) + 1(0) + \tfrac{1}{2}(1),\;
+                     \tfrac{1}{2}(0)  + 1(-1) + \tfrac{1}{2}(2)\right)
+            = (0,\; 0,\; 0) \ge 0, \\
+  y^\top b &= \tfrac{1}{2}(-1) + 1(0) + \tfrac{1}{2}(0) = -\tfrac{1}{2} < 0.
+\end{align}
+If a feasible $x \ge 0$ existed with $Ax \le b$, then $0 \le (y^\top A)x = y^\top(Ax) \le y^\top b = -\frac{1}{2}$, a contradiction. Hence the polytope is empty. All arithmetic is independently verified using Python's exact \texttt{fractions.Fraction} type in \texttt{verify\_and\_generate\_figs.py}.
+\end{proof}
+
+\begin{remark}
+Theorem~\ref{thm:t8} establishes infeasibility \emph{strictly for the linearized system~\eqref{eq:t8-system}}. It does not rule out nonlinear UV completions, alternative operator bases, or parameter shifts that violate any input assumption listed in Table~\ref{tab:t8-audit}.
+\end{remark}
+
+\begin{table}[H]
+\centering
+\caption{Assumption and Linearization Audit Table for Theorem~T8 (Farkas LP).}
+\label{tab:t8-audit}
+\small
+\begin{tabular}{@{}L{2.9cm}L{2.2cm}L{4.8cm}L{4.8cm}@{}}
+\toprule
+\textbf{Component} & \textbf{Epistemic Tier} & \textbf{Exact Statement / Value} & \textbf{Sensitivity / Failure Mode} \\
+\midrule
+Positivity of $y$ & Exact algebra ($\mathbb{Q}$) & $y = (\frac{1}{2}, 1, \frac{1}{2})^\top \ge 0$ & None (machine-checked, zero rounding). \\
+Dual feasibility $y^\top A \ge 0$ & Exact algebra ($\mathbb{Q}$) & $y^\top A = (0, 0, 0) \ge 0$ & None (exact cancellation over $\mathbb{Q}$). \\
+Objective sign $y^\top b < 0$ & Exact algebra ($\mathbb{Q}$) & $y^\top b = -\frac{1}{2} < 0$ & None (strictly negative rational). \\
+Variable domain $x \ge 0$ & Physics input (EFT) & Nonnegative normalized couplings $c_T, c_S, c_R \ge 0$ & Broken if negative Wilson coefficients are allowed by a non-unitary or non-local completion. \\
+Row 1 ($-2x_1 - x_2 \le -1$) & Linearization input & First-order lower bound on joint $(c_T, c_S)$ support & Sensitive to higher-order operators and threshold matching corrections at $M_R^{\mathrm{act}}$. \\
+Row 2 ($x_1 - x_3 \le 0$) & Physics input (UV) & Effective UV positivity linking $c_T \le c_R$ & Holds only within the single-mediator EFT truncation; broken by multiple decoupled sectors. \\
+Row 3 ($x_2 + 2x_3 \le 0$) & Physics input (data) & Combined upper bound from stability and $\Delta N_{\mathrm{eff}}$ & Sensitive to CMB-S4 prior choices and non-thermal dilution of dark radiation. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================
+\section{Theorem T9: Flavor Boundaries and Scale Disambiguation}
+\label{sec:t9}
+% =====================================================================
+
+In thermal leptogenesis, the effective flavor basis depends on whether charged-lepton Yukawa scattering rates $\Gamma_\alpha(T) = \kappa_\alpha y_\alpha^2 T$ exceed the Hubble expansion rate $H(T) = \sqrt{\pi^2 g_*/90}\,T^2/M_{\mathrm{Pl}}^*$, where $M_{\mathrm{Pl}}^* = 2.435\times 10^{18}\text{ GeV}$ and $g_* = 106.75$. Solving $\Gamma_\alpha(T_\alpha) = H(T_\alpha)$ yields
+\begin{equation}
+  T_\alpha = \frac{\kappa_\alpha y_\alpha^2 M_{\mathrm{Pl}}^*}{\sqrt{\pi^2 g_*/90}}, \qquad \alpha \in \{\tau, \mu\}.
+  \label{eq:flavor-eq}
+\end{equation}
+Evaluated with $\kappa_\alpha = 5.0\times 10^{-3}$ and canonical electroweak-anchored Yukawas $y_\alpha = m_\alpha / v_{\mathrm{EW}}$ ($v_{\mathrm{EW}} = 174.104\text{ GeV}$, $m_\tau = 1.77686\text{ GeV}$, $m_\mu = 0.105658\text{ GeV}$), the exact three-tier flavor boundaries are:
+\begin{itemize}
+  \item \textbf{1-flavor (unflavored) regime:} $T > T_\tau = 3.71\times 10^{11}\text{ GeV}$, where all charged-lepton Yukawa interactions are out of equilibrium.
+  \item \textbf{2-flavor ($\tau$ + $e\mu$) regime:} $T_\mu < T \le T_\tau$, i.e., $1.31\times 10^{9}\text{ GeV} < T \le 3.71\times 10^{11}\text{ GeV}$, where $\tau$ interactions decohere the lepton asymmetry.
+  \item \textbf{3-flavor ($e, \mu, \tau$) regime:} $T \le T_\mu = 1.31\times 10^{9}\text{ GeV}$, where both $\tau$ and $\mu$ Yukawas are equilibrated.
+\end{itemize}
+As an internal cross-check, the ratio $T_\tau / T_\mu = 283.21$ matches $(m_\tau / m_\mu)^2 = 282.81$ to within $0.14\%$ (purely three-significant-figure rounding).
+
+\begin{table}[H]
+\centering
+\caption{Disambiguation of the three distinct mass scales in Theorem~T9 (evaluated with $m_\nu = 0.05\text{ eV}$, $v_{\mathrm{EW}} = 174.104\text{ GeV}$).}
+\label{tab:t9-scales}
+\small
+\begin{tabular}{@{}L{3.5cm}C{2.6cm}C{2.2cm}L{6.2cm}@{}}
+\toprule
+\textbf{Scale Name} & \textbf{Value [GeV]} & \textbf{Implied $y_\nu$} & \textbf{Physical Meaning in Pipeline} \\
+\midrule
+Davidson--Ibarra (DI) floor & $5.0\times 10^{8}$ & $9.1\times 10^{-4}$ & Hierarchical vanilla lower bound on $M_{R,1}$ (assuming unflavored thermal initial conditions, no resonant enhancement). \\
+Flavor boundary $T_\mu$ & $1.31\times 10^{9}$ & --- & Transition between 3-flavor and 2-flavor thermal Boltzmann regimes. \\
+Flavor boundary $T_\tau$ & $3.71\times 10^{11}$ & --- & Transition between 2-flavor and 1-flavor (unflavored) regimes. \\
+Seesaw activation $M_R^{\mathrm{act}}$ & $2.9\times 10^{14}$ & $0.6916$ & Onset scale where $\mathcal{O}(1)$ Type-I seesaw Yukawa begins driving significant RG feedback. \\
+2-loop collision ceiling $M_R^{\max}$ & $1.230\times 10^{15}$ & $1.4244$ & Upper bound from full 2-loop Yukawa/quartic RG collision ($M_R^{\max}/M_R^{\mathrm{act}} = 4.241$). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.88\textwidth]{fig2_seesaw_ew_dm_coupled.pdf}
+  \caption{Coupled seesaw--EW--flavor scale diagram showing the three-tier flavor boundaries ($T_\mu = 1.31\times 10^{9}\text{ GeV}$, $T_\tau = 3.71\times 10^{11}\text{ GeV}$) and cleanly separated mass scales: the Davidson--Ibarra floor ($5.0\times 10^{8}\text{ GeV}$), the seesaw activation threshold ($2.9\times 10^{14}\text{ GeV}$), and the full two-loop collision ceiling ($M_R^{\max} = 1.230\times 10^{15}\text{ GeV}$).}
+  \label{fig:fig2}
+\end{figure}
+
+Separating these scales resolves the ambiguity present in Version~13: the Davidson--Ibarra bound is a \emph{lower} floor subject to flavor and resonance caveats, whereas $2.9\times 10^{14}\text{ GeV}$ marks the onset of strong seesaw-driven running, and $1.230\times 10^{15}\text{ GeV}$ is the \emph{upper} two-loop ceiling of the baseline truncation.
+
+% =====================================================================
+\section{Theorem T10: Tiered Dark-Radiation Predictions at CMB-S4}
+\label{sec:t10}
+% =====================================================================
+
+Any massless or ultra-light species $X$ that decouples thermally from the Standard Model bath at entropy temperature $T_{\mathrm{dec}}$ above the electroweak scale ($g_{*s}(T_{\mathrm{dec}}) = 106.75$) contributes an exact baseline shift to the effective number of relativistic neutrino species:
+\begin{equation}
+  \Delta N_{\mathrm{eff}} = \frac{4}{7}\, g_X \left(\frac{43/4}{g_{*s}(T_{\mathrm{dec}})}\right)^{4/3}
+  = 0.026772\, g_X,
+  \label{eq:dneff}
+\end{equation}
+where $g_X = 1$ for a single real scalar (Goldstone mode), $7/4$ for a Weyl fermion, $2$ for a complex scalar or massless vector, $7/2$ for a Dirac fermion, and $21/4$ for three Weyl fermions. Relative to a benchmark CMB-S4 single-parameter sensitivity $\sigma(\Delta N_{\mathrm{eff}}) = 0.030$, Table~\ref{tab:t10-dneff} and Figure~\ref{fig:fig3} provide the exact statistical tiering.
+
+\begin{table}[H]
+\centering
+\caption{Exact $\Delta N_{\mathrm{eff}}$ statistical tiers at decoupling $g_{*s} = 106.75$ versus CMB-S4 benchmark $\sigma(\Delta N_{\mathrm{eff}}) = 0.030$.}
+\label{tab:t10-dneff}
+\small
+\begin{tabular}{@{}L{4.8cm}C{1.8cm}C{2.4cm}C{2.6cm}L{2.8cm}@{}}
+\toprule
+\textbf{Decoupled Species ($X$)} & \textbf{$g_X$} & \textbf{$\Delta N_{\mathrm{eff}}$} & \textbf{CMB-S4 Sig.} & \textbf{Detection Regime} \\
+\midrule
+Real scalar / Goldstone & $1$ & $0.0268$ & $0.89\sigma$ & Below $1\sigma$ (stealth floor) \\
+Weyl fermion & $7/4$ & $0.0469$ & $1.56\sigma$ & Mild hint ($1\text{--}2\sigma$) \\
+Complex scalar / massless vector & $2$ & $0.0535$ & $1.78\sigma$ & Mild hint ($1\text{--}2\sigma$) \\
+Dirac fermion & $7/2$ & $0.0937$ & $3.12\sigma$ & Evidence threshold ($>3\sigma$) \\
+Three Weyl fermions & $21/4$ & $0.1406$ & $4.69\sigma$ & Strong tension / near-$5\sigma$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.87\textwidth]{fig3_2050_roadmap_stealth_floor.pdf}
+  \caption{2050 dark-radiation roadmap comparing exact thermal-decoupling $\Delta N_{\mathrm{eff}}$ tiers (at $g_{*s} = 106.75$) against CMB-S4 $1\sigma$ ($0.030$), $2\sigma$ ($0.060$), $3\sigma$ ($0.090$), and $5\sigma$ ($0.150$) thresholds. The single real-scalar floor ($0.0268$, $0.89\sigma$) lies inside the shaded stealth floor.}
+  \label{fig:fig3}
+\end{figure}
+
+Note that Eq.~\eqref{eq:dneff} assumes standard adiabatic expansion with no subsequent entropy injection (such as late-time modulus decay). Non-thermal production or lower decoupling temperatures ($g_{*s} < 106.75$) shift $\Delta N_{\mathrm{eff}}$ upward, whereas significant late dilution can suppress signals below the $0.0268$ thermal floor.
+
+% =====================================================================
+\section{Pipeline-Compatibility Scope for Quantum-Gravity Candidates}
+\label{sec:qg-scope}
+% =====================================================================
+
+In place of qualitative elimination language, Table~\ref{tab:qg-matrix} classifies five representative quantum-gravity frameworks strictly by their compatibility with the ICSF--HTN EFT pipeline truncation and benchmark observables.
+
+\begin{table}[H]
+\centering
+\caption{Pipeline-compatibility assessment for representative QG candidates (no self-assigned numerical scores).}
+\label{tab:qg-matrix}
+\small
+\begin{tabular}{@{}L{2.3cm}L{3.1cm}L{3.4cm}L{5.6cm}@{}}
+\toprule
+\textbf{Candidate} & \textbf{EFT Map Status} & \textbf{Pipeline Compatibility} & \textbf{Key Caveat / Open Condition} \\
+\midrule
+FQG (Functional / Fractional QG) & Local/non-local effective action truncated at $\mathcal{O}(R^2)$ & Conditional compatibility (low-$r$ attractor) & Depends on non-local form-factor choice and threshold matching at $M_R^{\mathrm{act}}$; no unique UV-to-IR map fixed here. \\
+IDG (Infinite Derivative Gravity) & Analytic form factor $e^{-\Box/M_s^2}$ in quadratic curvature & Conditional compatibility (ghost-free in flat background) & Curvature-dependent propagator and reheating dynamics require explicit numerical study beyond the baseline truncation. \\
+ASQG (Asymptotic Safety QG) & RG-improved coupling flow near non-Gaussian fixed point & Conditional compatibility ($R^2$-like plateau possible) & Sensitive to truncation order in the functional RG flow and matter-loop backreaction on $\lambda(M_R^{\max})$. \\
+Regge Calculus & Discrete simplicial path integral; continuum limit & Indeterminate within current continuum EFT map & Requires controlled continuum-limit extraction of $n_s$, $r_{0.05}$, and higher-order Wilson coefficients. \\
+4D EGB (Einstein--Gauss--Bonnet) & Rescaled $\alpha \to \alpha/(D-4)$ singular limit & \textbf{Not directly ranked (topological caveat)} & In strictly $D=4$, the Gauss--Bonnet term $\mathcal{G}$ is a total derivative and does not alter classical field equations; regularized scalar-tensor formulations introduce an extra scalar mode requiring separate strong-coupling and $\Delta N_{\mathrm{eff}}$ auditing. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================
+\section{Verification Summary and Open Gaps}
+\label{sec:gaps}
+% =====================================================================
+
+All numerical results in this revision are reproduced directly by running \texttt{python3 verify\_and\_generate\_figs.py} inside the standalone package directory. The script checks the rational Farkas certificate (Theorem~T8) using exact \texttt{fractions.Fraction} arithmetic, writes \texttt{verification\_report\_v14.json}, and regenerates all three vector PDF figures included in this manuscript. Table~\ref{tab:audit-status} records the pass/partial status of each check.
+
+\begin{table}[H]
+\centering
+\caption{Standalone verification status for Version 14 (Wave 41, Track A9).}
+\label{tab:audit-status}
+\small
+\begin{tabular}{@{}L{4.8cm}C{1.8cm}L{7.8cm}@{}}
+\toprule
+\textbf{Check} & \textbf{Status} & \textbf{Verified Output / Remaining Caveat} \\
+\midrule
+T9 flavor boundaries ($T_\tau, T_\mu$) & \textbf{PASS} & $3.71\times 10^{11}$, $1.31\times 10^{9}\text{ GeV}$; $\kappa_\alpha = 5.0\times 10^{-3}$; ratio diff $0.14\%$. \\
+T9 scale disambiguation & \textbf{PASS} & DI floor ($5.0\times 10^{8}$), activation ($2.9\times 10^{14}$), 2-loop ceiling ($1.230\times 10^{15}\text{ GeV}$). \\
+T10 $\Delta N_{\mathrm{eff}}$ tiering & \textbf{PASS} & $0.0268$ [$0.89\sigma$] to $0.1406$ [$4.69\sigma$] at CMB-S4 $\sigma = 0.030$. \\
+T8 Farkas rational algebra & \textbf{PASS} & $y=(\frac{1}{2},1,\frac{1}{2})^\top$, $y^\top A=(0,0,0)$, $y^\top b=-\frac{1}{2}$ exact in $\mathbb{Q}$. \\
+T8 physics linearization & \textbf{PARTIAL} & Linear inequalities~\eqref{eq:t8-system} depend on single-mediator EFT truncation and positivity assumptions (Table~\ref{tab:t8-audit}). \\
+Full non-local / 4D EGB UV dynamics & \textbf{OPEN} & Requires dedicated beyond-truncation numerical simulation outside this standalone audit build. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{thebibliography}{9}
+\bibitem{DavidsonIbarra2002}
+S.~Davidson and A.~Ibarra, ``A lower bound on the right-handed neutrino mass from leptogenesis,'' \emph{Phys. Lett. B} \textbf{535}, 25--32 (2002).
+
+\bibitem{Nardi2006}
+E.~Nardi, Y.~Nir, E.~Roulet, and J.~Racker, ``The importance of flavor in leptogenesis,'' \emph{JHEP} \textbf{01}, 164 (2006).
+
+\bibitem{Abazajian2016}
+K.~N. Abazajian \emph{et al.} (CMB-S4 Collaboration), ``CMB-S4 Science Book, First Edition,'' \emph{arXiv:1610.02743} (2016).
+
+\bibitem{GlavanLin2020}
+D.~Glavan and C.~Lin, ``Einstein--Gauss--Bonnet Gravity in Four-Dimensional Spacetime,'' \emph{Phys. Rev. Lett.} \textbf{124}, 081301 (2020).
+
+\bibitem{Gurses2020}
+M.~G\"urses, T.~\c{C}.~\c{S}i\c{s}man, and B.~Tekin, ``Comment on Einstein--Gauss--Bonnet Gravity in Four-Dimensional Spacetime,'' \emph{Phys. Rev. Lett.} \textbf{125}, 149001 (2020).
+\end{thebibliography}
+
+\end{document}

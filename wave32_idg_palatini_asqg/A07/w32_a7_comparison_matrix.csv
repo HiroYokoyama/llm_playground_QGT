@@ -1,0 +1,7 @@
+Candidate,c2_coeff,c4_coeff,beta1_beta2_graviton,Poly_Bounded_UHP,Jin_Martin_Arcs,Caron_Huot_B,Overall_Verdict
+"FQG (Fakeon, W31-A2)",-3.685e-08,1-loop finite (cut-modified),Delta B = -2.51e-8,PASS (tree/1-loop rational+log),PARTIAL (fakeon prescription breaks standard arc),FAIL (Delta B = -2.51e-8 < 0),FAIL
+IDG exp(k^2/M_s^2),-1/(2 M_P^2 M_s^2) = -0.500,0 (tree fwd); loop UV-soft,non-local entire exp(t/M_s^2),"FAIL (log10|M/s^2| = 15.317 at R=50 M_s^2, deg=180.0)",FAIL (exp blow-up),FAIL (c2 < 0 & arc diverges),FAIL
+IDG Tomboulis exp((k^2/M_s^2)^2),0 (tree),0 (tree fwd); c3 = -3/(M_P^2 M_s^4),non-local entire exp(-t^2/M_s^4),"FAIL (log10|M/s^2| = 1079.639 at R=50 M_s^2, deg=90.0)",FAIL (exp(R^2) blow-up),FAIL (arc diverges),FAIL
+Palatini R + alpha R^2 + xi phi^2 R (alpha > 0),+2 alpha / M_P^4 > 0,0 (tree); +(7/40pi) c2^2 s^4 cut > 0 (1-loop),0 / 0 (tree pure hh->hh in 4D),PASS (EFT up to M_P/alpha^{1/4}),PASS (in EFT regime),PASS (B_contact > 0 strictly),PASS (EFT)
+Palatini R + alpha R^2 + xi phi^2 R (alpha < 0),+2 alpha / M_P^4 < 0,0 (tree); +(7/40pi) c2^2 s^4 cut > 0 (1-loop),0 / 0 (tree pure hh->hh in 4D),FAIL (superluminal c_s^2 > 1),FAIL (violates positivity),FAIL (B_contact < 0 strictly),FAIL
+ASQG EFT (EHW weak-gravity bound),w_2 g_* / M_P^4 (sign not forced by EHW),w_4 g_* / M_P^8 (0 <= c4 M_P^4/c2 <= 0.5),form-factor dependent (truncated ghosts),UNVERIFIED / CONDITIONAL (Lorentzian continuation open),CONDITIONAL (needs ghost-free resummation),PARTIAL (PASS iff w_2 > 0),PARTIAL

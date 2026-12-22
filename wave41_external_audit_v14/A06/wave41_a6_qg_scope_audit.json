@@ -1,0 +1,468 @@
+{
+  "meta": {
+    "wave": "Wave 41 Track A6",
+    "title": "QG Candidates Scope Audit \u2014 Honest Pipeline-Compatibility Framing vs Literature Caveats",
+    "date": "2026-12-22",
+    "runtime_seconds": 2.7253
+  },
+  "candidates": {
+    "a_fqg": {
+      "candidate": "Fakeon Quadratic Gravity (FQG)",
+      "propagator_euclidean": "1/(p^2 + p^4/M^2)",
+      "partial_fractions": "-1/(M2 + p2) + 1/p2",
+      "uv_limit_p2_G": "0",
+      "kl_superconvergence_Z0": 1.0,
+      "kl_superconvergence_int_rho_cont_tree": -1.0,
+      "kl_superconvergence_int_rho_tot": 0.0,
+      "bw_dressed_checks": {
+        "Gamma_over_M_0.001": {
+          "int_minus_inf_to_inf": -0.9999999999999996,
+          "int_0_to_inf": -0.9996816902199189,
+          "exact_0_to_inf": -0.9996816902199195,
+          "diff_from_exact": 5.551115123125783e-16
+        },
+        "Gamma_over_M_0.01": {
+          "int_minus_inf_to_inf": -1.0,
+          "int_0_to_inf": -0.9968170072350917,
+          "exact_0_to_inf": -0.9968170072350918,
+          "diff_from_exact": 1.1102230246251565e-16
+        },
+        "Gamma_over_M_0.05": {
+          "int_minus_inf_to_inf": -1.0000000000000002,
+          "int_0_to_inf": -0.9840977487438237,
+          "exact_0_to_inf": -0.9840977487438236,
+          "diff_from_exact": 1.1102230246251565e-16
+        },
+        "Gamma_over_M_0.1": {
+          "int_minus_inf_to_inf": -1.0,
+          "int_0_to_inf": -0.9682744825694464,
+          "exact_0_to_inf": -0.9682744825694465,
+          "diff_from_exact": 1.1102230246251565e-16
+        }
+      },
+      "linear_width_truncated_checks": {
+        "gamma0_0.01": {
+          "linear_width_int_0_to_1e4": -1.026031350598339,
+          "err": 3.96330118195713e-09
+        },
+        "gamma0_0.05": {
+          "linear_width_int_0_to_1e4": -1.127881858017635,
+          "err": 8.579999579824742e-11
+        },
+        "gamma0_0.1": {
+          "linear_width_int_0_to_1e4": -1.2491096860620607,
+          "err": 1.0206239084200791e-08
+        },
+        "gamma0_0.25": {
+          "linear_width_int_0_to_1e4": -1.5598622731639262,
+          "err": 3.007531912092187e-10
+        }
+      },
+      "os_hankel_0p1D_m0_0p2_M_2p0_dtau_0p25": {
+        "N_2": {
+          "lambda_min": -0.005900969154139846,
+          "lambda_max": 4.189017715836979,
+          "ratio": -0.0014086761036676144,
+          "os_violated": true
+        },
+        "N_4": {
+          "lambda_min": -0.025934233267566165,
+          "lambda_max": 7.719870969929648,
+          "ratio": -0.003359412789227293,
+          "os_violated": true
+        },
+        "N_6": {
+          "lambda_min": -0.0450162685648715,
+          "lambda_max": 10.625004569949663,
+          "ratio": -0.004236823454381326,
+          "os_violated": true
+        }
+      },
+      "fakeon_prescription_acausal_L2_fraction_minusT_to_0": 0.5,
+      "fakeon_acausal_characteristic_scale": "1/M",
+      "pipeline_obstruction": "KL superconvergence (int rho_cont = -1) & Euclidean OS reflection positivity (lambda_min < 0)",
+      "literature_loophole": "Anselmi Lorentzian fakeon projection (average of retarded/advanced G_F = (G_R+G_A)/2, removing ghost from asymptotic states while sacrificing OS reflection positivity & microcausality at scale 1/M)",
+      "verdict": "FAIL in standard OS/KL local-QFT pipeline; COMPATIBLE ONLY under non-standard fakeon axiom"
+    },
+    "b_idg": {
+      "candidate": "Non-Local Infinite-Derivative Gravity (IDG)",
+      "propagator_euclidean": "exp(-p^2/Lambda^2) / (p^2 + m^2)",
+      "closed_form_vs_quad_max_abs_err": 6.661338147750939e-16,
+      "exact_d2_lnS_dtau2_at_0_m0p5": -0.2081764103246752,
+      "log_convexity_scan_m0p5": {
+        "tau_0.0": {
+          "S_tau": 0.6156903441929258,
+          "d2_lnS_dtau2": -0.20817644275084035,
+          "violates_complete_monotonicity": true
+        },
+        "tau_0.1": {
+          "S_tau": 0.6150499370931858,
+          "d2_lnS_dtau2": -0.20794126975864913,
+          "violates_complete_monotonicity": true
+        },
+        "tau_0.25": {
+          "S_tau": 0.611702642038795,
+          "d2_lnS_dtau2": -0.2067094273527914,
+          "violates_complete_monotonicity": true
+        },
+        "tau_0.5": {
+          "S_tau": 0.5999487302745566,
+          "d2_lnS_dtau2": -0.20234262043672402,
+          "violates_complete_monotonicity": true
+        },
+        "tau_1.0": {
+          "S_tau": 0.5559016035050095,
+          "d2_lnS_dtau2": -0.18539997315158985,
+          "violates_complete_monotonicity": true
+        },
+        "tau_2.0": {
+          "S_tau": 0.4182689745098914,
+          "d2_lnS_dtau2": -0.12668875948307345,
+          "violates_complete_monotonicity": true
+        },
+        "tau_3.0": {
+          "S_tau": 0.2774305612988747,
+          "d2_lnS_dtau2": -0.06101084082388297,
+          "violates_complete_monotonicity": true
+        }
+      },
+      "os_hankel_matrices": {
+        "m_0.1_dtau_0.2": {
+          "N_2": {
+            "lambda_min": -0.004345885971304142,
+            "lambda_max": 8.876445968373925,
+            "ratio": -0.0004895975243682201,
+            "os_violated": true
+          },
+          "N_4": {
+            "lambda_min": -0.03704282604997612,
+            "lambda_max": 17.44365790482563,
+            "ratio": -0.0021235698528419638,
+            "os_violated": true
+          },
+          "N_6": {
+            "lambda_min": -0.10369416705804385,
+            "lambda_max": 25.540325543312616,
+            "ratio": -0.004060017437216839,
+            "os_violated": true
+          },
+          "N_8": {
+            "lambda_min": -0.19050399041712535,
+            "lambda_max": 33.090446348952526,
+            "ratio": -0.0057570692280237475,
+            "os_violated": true
+          }
+        },
+        "m_0.1_dtau_0.4": {
+          "N_2": {
+            "lambda_min": -0.013376304451298449,
+            "lambda_max": 8.634082888655598,
+            "ratio": -0.0015492443869022498,
+            "os_violated": true
+          },
+          "N_4": {
+            "lambda_min": -0.07664617914150061,
+            "lambda_max": 16.304282641620237,
+            "ratio": -0.004700984448456783,
+            "os_violated": true
+          },
+          "N_6": {
+            "lambda_min": -0.14272065932034797,
+            "lambda_max": 22.876764568913234,
+            "ratio": -0.0062386732568943835,
+            "os_violated": true
+          },
+          "N_8": {
+            "lambda_min": -0.188183382109695,
+            "lambda_max": 28.467389288229626,
+            "ratio": -0.006610489644988378,
+            "os_violated": true
+          }
+        },
+        "m_0.5_dtau_0.2": {
+          "N_2": {
+            "lambda_min": -0.002363298210619036,
+            "lambda_max": 1.1843855258174538,
+            "ratio": -0.0019953791726624705,
+            "os_violated": true
+          },
+          "N_4": {
+            "lambda_min": -0.020234477623512808,
+            "lambda_max": 2.211830587197624,
+            "ratio": -0.009148294512533064,
+            "os_violated": true
+          },
+          "N_6": {
+            "lambda_min": -0.056668368975652764,
+            "lambda_max": 3.024901571801839,
+            "ratio": -0.018733954685969233,
+            "os_violated": true
+          },
+          "N_8": {
+            "lambda_min": -0.10342013260210556,
+            "lambda_max": 3.6265247126913542,
+            "ratio": -0.028517696912467565,
+            "os_violated": true
+          }
+        },
+        "m_0.5_dtau_0.4": {
+          "N_2": {
+            "lambda_min": -0.007383062508952154,
+            "lambda_max": 1.0614201052877499,
+            "ratio": -0.0069558344261347995,
+            "os_violated": true
+          },
+          "N_4": {
+            "lambda_min": -0.04199212250446096,
+            "lambda_max": 1.7074796808676607,
+            "ratio": -0.02459304375623524,
+            "os_violated": true
+          },
+          "N_6": {
+            "lambda_min": -0.0752692300918537,
+            "lambda_max": 2.0280056905205823,
+            "ratio": -0.037114900832715285,
+            "os_violated": true
+          },
+          "N_8": {
+            "lambda_min": -0.09406614293229915,
+            "lambda_max": 2.1756182875989873,
+            "ratio": -0.04323651049840666,
+            "os_violated": true
+          }
+        }
+      },
+      "extra_finite_poles": 0,
+      "essential_singularity": "p^2 -> -infinity (Lorentzian timelike, exp(+omega^2/Lambda^2))",
+      "pipeline_obstruction": "Euclidean OS reflection positivity (lambda_min < 0 in 0+1D Hankel matrix; d^2 ln S/dtau^2 < 0 near tau=0)",
+      "literature_loophole": "Pius-Sen Lorentzian contour prescription (defining loop amplitudes via complex p^0 contour deformation avoiding essential singularity, abandoning Euclidean OS positivity)",
+      "verdict": "FAIL in standard Euclidean OS-positivity pipeline; COMPATIBLE ONLY under Lorentzian Pius-Sen contour axiom"
+    },
+    "c_asqg": {
+      "candidate": "Asymptotically Safe Gravity (ASQG FRG)",
+      "truncation_audited": "d=4 Einstein-Hilbert Litim cutoff (CPR 2009) + R^2 + C^2 quadratic truncation",
+      "ngfp_converged": true,
+      "g_star": 0.5080751659238965,
+      "lambda_star": 0.2204502684665218,
+      "eta_N_star": -1.9999999999977451,
+      "critical_exponents_theta_real": [
+        1.0118015335492925,
+        1.0118015335492925
+      ],
+      "critical_exponents_theta_imag": [
+        -4.057562293070684,
+        4.057562293070684
+      ],
+      "uv_propagator_scaling_p_power": -3.999999999997745,
+      "exact_kl_threshold_identity": "beta_g = (d-2+eta_N)g = 0 => eta_N* = -2 in d=4 => G(p^2) ~ 1/(Z_N(p) p^2) ~ p^(-4)",
+      "quadratic_truncation_spin2_residue": -1.0,
+      "pipeline_obstruction": "Within EH and R^2+C^2 truncations, eta_N* = -2 yields p^(-4) UV falloff triggering KL superconvergence tension / Stelle-like spin-2 ghost pole (residue -1)",
+      "literature_loophole": "Higher-order FRG truncations beyond R^2+C^2 (infinite f(R,C^2,...) towers, fluctuation vs background vertex flows, Lorentzian ADM FRG) could avoid ghost poles or decouple them from physical spectrum",
+      "verdict": "PARTIAL / TRUNCATION-DEPENDENT: NGFP confirmed in EH; ghost/KL obstruction holds in fixed R^2+C^2 truncation, not proven for full infinite theory space"
+    },
+    "d_virasoro_shapiro": {
+      "candidate": "String/Regge Virasoro-Shapiro EFT corrections",
+      "sympy_leading_term": "-2*x*y*(x + y)*zeta(3)",
+      "sympy_next_term": "-2*x*y*(x**3 + 2*x**2*y + 2*x*y**2 + y**3)*zeta(5)",
+      "c_VS_2zeta3": 2.4041138063191885,
+      "c_VS_5_2zeta5": 2.07385551028674,
+      "eft_expansion_checks": {
+        "eps_0.05": {
+          "exact_ln_VS": 7.22418427934903e-05,
+          "leading_2zeta3_xyz": 7.212341418957568e-05,
+          "next_order_plus_2zeta5": 7.224162395366203e-05,
+          "rel_err_leading": 0.0016393353122671674,
+          "rel_err_plus_5": 3.029266970619646e-06
+        },
+        "eps_0.1": {
+          "exact_ln_VS": 0.000580798204443239,
+          "leading_2zeta3_xyz": 0.0005769873135166054,
+          "next_order_plus_2zeta5": 0.0005807700259673684,
+          "rel_err_leading": 0.006561471604904114,
+          "rel_err_plus_5": 4.851680954765295e-05
+        },
+        "eps_0.2": {
+          "exact_ln_VS": 0.004740640380351993,
+          "leading_2zeta3_xyz": 0.004615898508132843,
+          "next_order_plus_2zeta5": 0.00473694530655726,
+          "rel_err_leading": 0.026313295717632034,
+          "rel_err_plus_5": 0.0007794461292714056
+        }
+      },
+      "regge_pole_legendre_coeffs": {
+        "n_1": {
+          "l_0": 0.16666666666666669,
+          "l_2": -0.16666666666666669,
+          "l_4": -2.3418766925686896e-17
+        },
+        "n_2": {
+          "l_0": 0.06666666666666665,
+          "l_2": 0.0476190476190476,
+          "l_4": -0.11428571428571425
+        },
+        "n_3": {
+          "l_0": 0.03392857142857143,
+          "l_2": 0.06249999999999998,
+          "l_4": -0.030681818181818154
+        }
+      },
+      "delta_ns_parametric_scaling": {
+        "Ms_over_Hstar_5": {
+          "c_VS_times_H_over_Ms_pow6": 0.00015386328360442812,
+          "signed_delta_ns_estimate": -0.00015386328360442812
+        },
+        "Ms_over_Hstar_10": {
+          "c_VS_times_H_over_Ms_pow6": 2.4041138063191894e-06,
+          "signed_delta_ns_estimate": -2.4041138063191894e-06
+        },
+        "Ms_over_Hstar_20": {
+          "c_VS_times_H_over_Ms_pow6": 3.7564278223737335e-08,
+          "signed_delta_ns_estimate": -3.7564278223737335e-08
+        },
+        "Ms_over_Hstar_30": {
+          "c_VS_times_H_over_Ms_pow6": 3.2978241513294763e-09,
+          "signed_delta_ns_estimate": -3.2978241513294763e-09
+        },
+        "Ms_over_Hstar_50": {
+          "c_VS_times_H_over_Ms_pow6": 1.538632836044281e-10,
+          "signed_delta_ns_estimate": -1.538632836044281e-10
+        },
+        "Ms_over_Hstar_100": {
+          "c_VS_times_H_over_Ms_pow6": 2.404113806319189e-12,
+          "signed_delta_ns_estimate": -2.404113806319189e-12
+        }
+      },
+      "pipeline_obstruction": "In single-field slow-roll EFT with c_VS = 2*zeta(3) > 0, the leading R^4 correction scales as (H_*/M_s)^6 (observable only if M_s/H_* ~ O(3-5), severely suppressed for M_s/H_* >= 30); tree-level sign constrains Delta n_s sign",
+      "literature_loophole": "Non-minimal string compactifications, warped throats / KK towers, loop-level R^2/R^3 operators (heterotic/type-II), or non-EFT alpha'-resummed backgrounds",
+      "verdict": "PARTIAL / EFT-BOUNDED: Leading tree-level VS operator c_VS = 2*zeta(3) verified; does NOT refute full string landscape or non-minimal compactifications"
+    },
+    "e_egb_4d": {
+      "candidate": "4D Inverted-gamma Einstein-Gauss-Bonnet (EGB)",
+      "gb_cutoff_formula": "Lambda_GB = M_P / |alpha_tilde|^(1/4)",
+      "dim7_cutoff_formula": "Lambda_7 = M_P / |c_7|^(1/3)",
+      "reference_band_Lambda_over_Hstar": [
+        30.0,
+        82.0
+      ],
+      "gb_band_table": {
+        "H_over_MP_1e-06": {
+          "Lambda_over_Hstar_30": {
+            "Lambda_over_MP": 2.9999999999999997e-05,
+            "required_alpha_tilde": 1.2345679012345682e+18,
+            "alpha_GB_Hstar_sq": 1234567.901234568,
+            "requires_sub_planckian_UV_completion": true
+          },
+          "Lambda_over_Hstar_50": {
+            "Lambda_over_MP": 4.9999999999999996e-05,
+            "required_alpha_tilde": 1.6e+17,
+            "alpha_GB_Hstar_sq": 160000.0,
+            "requires_sub_planckian_UV_completion": true
+          },
+          "Lambda_over_Hstar_82": {
+            "Lambda_over_MP": 8.2e-05,
+            "required_alpha_tilde": 2.211793566405652e+16,
+            "alpha_GB_Hstar_sq": 22117.93566405652,
+            "requires_sub_planckian_UV_completion": true
+          }
+        },
+        "H_over_MP_1e-05": {
+          "Lambda_over_Hstar_30": {
+            "Lambda_over_MP": 0.00030000000000000003,
+            "required_alpha_tilde": 123456790123456.75,
+            "alpha_GB_Hstar_sq": 12345.679012345678,
+            "requires_sub_planckian_UV_completion": true
+          },
+          "Lambda_over_Hstar_50": {
+            "Lambda_over_MP": 0.0005,
+            "required_alpha_tilde": 15999999999999.992,
+            "alpha_GB_Hstar_sq": 1599.9999999999995,
+            "requires_sub_planckian_UV_completion": true
+          },
+          "Lambda_over_Hstar_82": {
+            "Lambda_over_MP": 0.0008200000000000001,
+            "required_alpha_tilde": 2211793566405.65,
+            "alpha_GB_Hstar_sq": 221.17935664056503,
+            "requires_sub_planckian_UV_completion": true
+          }
+        },
+        "H_over_MP_3e-05": {
+          "Lambda_over_Hstar_30": {
+            "Lambda_over_MP": 0.0009,
+            "required_alpha_tilde": 1524157902758.7256,
+            "alpha_GB_Hstar_sq": 1371.742112482853,
+            "requires_sub_planckian_UV_completion": true
+          },
+          "Lambda_over_Hstar_50": {
+            "Lambda_over_MP": 0.0015,
+            "required_alpha_tilde": 197530864197.53094,
+            "alpha_GB_Hstar_sq": 177.77777777777786,
+            "requires_sub_planckian_UV_completion": true
+          },
+          "Lambda_over_Hstar_82": {
+            "Lambda_over_MP": 0.00246,
+            "required_alpha_tilde": 27306093412.415462,
+            "alpha_GB_Hstar_sq": 24.575484071173918,
+            "requires_sub_planckian_UV_completion": true
+          }
+        },
+        "H_over_MP_1e-04": {
+          "Lambda_over_Hstar_30": {
+            "Lambda_over_MP": 0.003,
+            "required_alpha_tilde": 12345679012.345676,
+            "alpha_GB_Hstar_sq": 123.45679012345677,
+            "requires_sub_planckian_UV_completion": true
+          },
+          "Lambda_over_Hstar_50": {
+            "Lambda_over_MP": 0.005,
+            "required_alpha_tilde": 1600000000.0,
+            "alpha_GB_Hstar_sq": 16.0,
+            "requires_sub_planckian_UV_completion": true
+          },
+          "Lambda_over_Hstar_82": {
+            "Lambda_over_MP": 0.0082,
+            "required_alpha_tilde": 221179356.64056516,
+            "alpha_GB_Hstar_sq": 2.211793566405652,
+            "requires_sub_planckian_UV_completion": true
+          }
+        }
+      },
+      "dim7_band_table": {
+        "H_over_MP_1e-05": {
+          "Lambda7_over_Hstar_30": {
+            "Lambda7_over_MP": 0.00030000000000000003,
+            "required_c7": 37037037037.037025
+          },
+          "Lambda7_over_Hstar_50": {
+            "Lambda7_over_MP": 0.0005,
+            "required_c7": 7999999999.999997
+          },
+          "Lambda7_over_Hstar_82": {
+            "Lambda7_over_MP": 0.0008200000000000001,
+            "required_c7": 1813670724.4526331
+          }
+        },
+        "H_over_MP_3e-05": {
+          "Lambda7_over_Hstar_30": {
+            "Lambda7_over_MP": 0.0009,
+            "required_c7": 1371742112.4828532
+          },
+          "Lambda7_over_Hstar_50": {
+            "Lambda7_over_MP": 0.0015,
+            "required_c7": 296296296.2962964
+          },
+          "Lambda7_over_Hstar_82": {
+            "Lambda7_over_MP": 0.00246,
+            "required_c7": 67172989.79454203
+          }
+        }
+      },
+      "pipeline_obstruction": "Inverted-gamma / large GB coupling drives tree-level Shapiro time-delay / CEMZ causality violation unless higher-spin UV completion enters at Lambda_7 / H_* ~ 30-82 << M_P / H_* (i.e. Lambda_7 << M_P)",
+      "literature_loophole": "Exact Horndeski / 4D-EGB regularized scalar-tensor completion with higher-spin Regge tower entering at Lambda_7, or non-minimal coupling cancelling the Shapiro time advance at fixed impact parameter",
+      "verdict": "FAIL as standalone local 4D EFT at large |gamma|; COMPATIBLE ONLY with higher-spin UV completion below M_P (Lambda_7 / H_* ~ 30-82)"
+    }
+  },
+  "scope_framing_summary": {
+    "claim_retracted": "Do NOT claim FQG, IDG, ASQG, Regge towers, or 4D EGB were universally refuted.",
+    "claim_supported": "Each candidate exhibits a verified mathematical obstruction inside our explicit standard pipeline (local QFT + Euclidean OS reflection positivity + KL positivity + fixed-order/1-loop EFT truncation), and each requires a specific named non-standard axiom or higher-order completion to remain viable."
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "sm_1loop_rg": [
+    {
+      "m_t_GeV": 171.0,
+      "alpha_s_MZ": 0.118,
+      "lambda_at_mt": 0.12605,
+      "yt_at_mt": 0.93707,
+      "instability_scale_GeV": 84947966.17832983,
+      "lambda_at_1e16_GeV": -0.03395,
+      "lambda_at_MPl": -0.03447,
+      "EW_vacuum_stable_to_MPl": false
+    },
+    {
+      "m_t_GeV": 172.7,
+      "alpha_s_MZ": 0.118,
+      "lambda_at_mt": 0.12605,
+      "yt_at_mt": 0.94644,
+      "instability_scale_GeV": 14486537.546417395,
+      "lambda_at_1e16_GeV": -0.04589,
+      "lambda_at_MPl": -0.04617,
+      "EW_vacuum_stable_to_MPl": false
+    },
+    {
+      "m_t_GeV": 174.0,
+      "alpha_s_MZ": 0.118,
+      "lambda_at_mt": 0.12605,
+      "yt_at_mt": 0.95361,
+      "instability_scale_GeV": 5080775.546266952,
+      "lambda_at_1e16_GeV": -0.05524,
+      "lambda_at_MPl": -0.05529,
+      "EW_vacuum_stable_to_MPl": false
+    }
+  ],
+  "metric_higgs_inflation_audit": [
+    {
+      "lambda_at_inf": 0.01,
+      "N": 55.0,
+      "xi_required": 4502.3,
+      "n_s": 0.96364,
+      "r": 0.003967,
+      "V_star_quarter_GeV": 8114569926770844.0,
+      "H_star_GeV": 15612462969841.344,
+      "phi_star_Jordan_GeV": 3.107643686269908e+17,
+      "Lambda_UV_EW_MPl_over_xi_GeV": 540831581901057.8,
+      "ratio_V_quarter_to_Lambda_EW": 15.0039,
+      "ratio_phi_star_to_Lambda_EW": 574.6,
+      "ratio_H_star_to_Lambda_EW": 0.02887,
+      "EW_cutoff_violated_by_V_quarter": true,
+      "EW_cutoff_violated_by_phi_star": true
+    },
+    {
+      "lambda_at_inf": 0.001,
+      "N": 55.0,
+      "xi_required": 1423.8,
+      "n_s": 0.96364,
+      "r": 0.003967,
+      "V_star_quarter_GeV": 8114569926770844.0,
+      "H_star_GeV": 15612462969841.342,
+      "phi_star_Jordan_GeV": 5.526258781031235e+17,
+      "Lambda_UV_EW_MPl_over_xi_GeV": 1710259629359240.2,
+      "ratio_V_quarter_to_Lambda_EW": 4.7446,
+      "ratio_phi_star_to_Lambda_EW": 323.12,
+      "ratio_H_star_to_Lambda_EW": 0.00913,
+      "EW_cutoff_violated_by_V_quarter": true,
+      "EW_cutoff_violated_by_phi_star": true
+    },
+    {
+      "lambda_at_inf": 1e-05,
+      "N": 55.0,
+      "xi_required": 142.4,
+      "n_s": 0.96364,
+      "r": 0.003967,
+      "V_star_quarter_GeV": 8114569926770844.0,
+      "H_star_GeV": 15612462969841.342,
+      "phi_star_Jordan_GeV": 1.7475564687564413e+18,
+      "Lambda_UV_EW_MPl_over_xi_GeV": 1.7102596293592402e+16,
+      "ratio_V_quarter_to_Lambda_EW": 0.4745,
+      "ratio_phi_star_to_Lambda_EW": 102.18,
+      "ratio_H_star_to_Lambda_EW": 0.00091,
+      "EW_cutoff_violated_by_V_quarter": false,
+      "EW_cutoff_violated_by_phi_star": true
+    },
+    {
+      "lambda_at_inf": 1e-08,
+      "N": 55.0,
+      "xi_required": 4.5,
+      "n_s": 0.96364,
+      "r": 0.003967,
+      "V_star_quarter_GeV": 8114569926770843.0,
+      "H_star_GeV": 15612462969841.34,
+      "phi_star_Jordan_GeV": 9.82723220485464e+18,
+      "Lambda_UV_EW_MPl_over_xi_GeV": 5.408315819010577e+17,
+      "ratio_V_quarter_to_Lambda_EW": 0.015,
+      "ratio_phi_star_to_Lambda_EW": 18.17,
+      "ratio_H_star_to_Lambda_EW": 3e-05,
+      "EW_cutoff_violated_by_V_quarter": false,
+      "EW_cutoff_violated_by_phi_star": true
+    }
+  ],
+  "positivity_curved_space_audit": [
+    {
+      "r_tensor": 0.036,
+      "V_star_quarter_GeV": 1.4084037266170492e+16,
+      "H_star_GeV": 47032139807379.1,
+      "Lambda_min_V_GeV": 1.4084037266170492e+16,
+      "Lambda_min_H_pert_GeV": 470321398073791.0,
+      "H_over_MPl": 1.9315047148820988e-05,
+      "max_c2_Mpl_units_if_Lambda_eq_Vquarter": 893484864.57,
+      "flat_space_Smatrix_valid_in_dS": false,
+      "reason": "Quasi-de Sitter has R=12 H^2 > 0, no asymptotic Minkowski S-matrix, IR graviton t-channel pole 1/t diverges in exact 4D"
+    },
+    {
+      "r_tensor": 0.01,
+      "V_star_quarter_GeV": 1.0224722742539286e+16,
+      "H_star_GeV": 24788114170465.15,
+      "Lambda_min_V_GeV": 1.0224722742539286e+16,
+      "Lambda_min_H_pert_GeV": 247881141704651.5,
+      "H_over_MPl": 1.017992368396926e-05,
+      "max_c2_Mpl_units_if_Lambda_eq_Vquarter": 3216545512.46,
+      "flat_space_Smatrix_valid_in_dS": false,
+      "reason": "Quasi-de Sitter has R=12 H^2 > 0, no asymptotic Minkowski S-matrix, IR graviton t-channel pole 1/t diverges in exact 4D"
+    },
+    {
+      "r_tensor": 0.004,
+      "V_star_quarter_GeV": 8131422706900254.0,
+      "H_star_GeV": 15677379935793.035,
+      "Lambda_min_V_GeV": 8131422706900254.0,
+      "Lambda_min_H_pert_GeV": 156773799357930.34,
+      "H_over_MPl": 6.438349049606996e-06,
+      "max_c2_Mpl_units_if_Lambda_eq_Vquarter": 8041363781.14,
+      "flat_space_Smatrix_valid_in_dS": false,
+      "reason": "Quasi-de Sitter has R=12 H^2 > 0, no asymptotic Minkowski S-matrix, IR graviton t-channel pole 1/t diverges in exact 4D"
+    },
+    {
+      "r_tensor": 0.001,
+      "V_star_quarter_GeV": 5749784136743442.0,
+      "H_star_GeV": 7838689967896.518,
+      "Lambda_min_V_GeV": 5749784136743442.0,
+      "Lambda_min_H_pert_GeV": 78386899678965.17,
+      "H_over_MPl": 3.219174524803498e-06,
+      "max_c2_Mpl_units_if_Lambda_eq_Vquarter": 32165455124.55,
+      "flat_space_Smatrix_valid_in_dS": false,
+      "reason": "Quasi-de Sitter has R=12 H^2 > 0, no asymptotic Minkowski S-matrix, IR graviton t-channel pole 1/t diverges in exact 4D"
+    },
+    {
+      "r_tensor": 0.0001,
+      "V_star_quarter_GeV": 3233341231014754.5,
+      "H_star_GeV": 2478811417046.515,
+      "Lambda_min_V_GeV": 3233341231014754.5,
+      "Lambda_min_H_pert_GeV": 24788114170465.152,
+      "H_over_MPl": 1.017992368396926e-06,
+      "max_c2_Mpl_units_if_Lambda_eq_Vquarter": 321654551245.52,
+      "flat_space_Smatrix_valid_in_dS": false,
+      "reason": "Quasi-de Sitter has R=12 H^2 > 0, no asymptotic Minkowski S-matrix, IR graviton t-channel pole 1/t diverges in exact 4D"
+    }
+  ],
+  "bh_core_curvature_vs_eft": [
+    {
+      "bounce_scale_a_in_lPl": 1.0,
+      "core_curvature_scale_GeV": 2.435e+18,
+      "perturbative_EFT_valid_if_Lambda_eq_0.01_MPl": false
+    },
+    {
+      "bounce_scale_a_in_lPl": 10.0,
+      "core_curvature_scale_GeV": 2.435e+17,
+      "perturbative_EFT_valid_if_Lambda_eq_0.01_MPl": false
+    },
+    {
+      "bounce_scale_a_in_lPl": 100.0,
+      "core_curvature_scale_GeV": 2.435e+16,
+      "perturbative_EFT_valid_if_Lambda_eq_0.01_MPl": false
+    },
+    {
+      "bounce_scale_a_in_lPl": 1000000.0,
+      "core_curvature_scale_GeV": 2435000000000.0,
+      "perturbative_EFT_valid_if_Lambda_eq_0.01_MPl": true
+    }
+  ]
+}

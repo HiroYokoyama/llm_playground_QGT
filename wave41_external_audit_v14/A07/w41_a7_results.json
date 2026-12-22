@@ -1,0 +1,749 @@
+{
+  "audit_id": "W41-A7",
+  "date": "2026-12-22",
+  "part1_dneff_tiering": {
+    "prefactor_1075_10675": 0.02677212,
+    "n_eff_sm_exact": 3.044,
+    "scale_3044_over_3": 1.014667,
+    "relics": [
+      {
+        "id": "real_scalar",
+        "name": "1 real scalar (Goldstone/axion)",
+        "g_eff": 1.0,
+        "is_upper_bound": false,
+        "dneff_exact_1075": 0.026772,
+        "dneff_paper_ref": 0.0268,
+        "dneff_3044_div": 0.026385,
+        "dneff_3044_mul": 0.027165,
+        "experiments": {
+          "Planck18": {
+            "sigma": 0.17,
+            "z_exact_1075": 0.1575,
+            "z_paper_ref": 0.1576,
+            "z_3044_div": 0.1552,
+            "z_3044_mul": 0.1598,
+            "p_one_sided_1075": 0.43743208456693794,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "SO_Base": {
+            "sigma": 0.07,
+            "z_exact_1075": 0.3825,
+            "z_paper_ref": 0.3829,
+            "z_3044_div": 0.3769,
+            "z_3044_mul": 0.3881,
+            "p_one_sided_1075": 0.35106053262303644,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "SO_Goal": {
+            "sigma": 0.05,
+            "z_exact_1075": 0.5354,
+            "z_paper_ref": 0.536,
+            "z_3044_div": 0.5277,
+            "z_3044_mul": 0.5433,
+            "p_one_sided_1075": 0.2961720047546823,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "CMB_S4": {
+            "sigma": 0.03,
+            "z_exact_1075": 0.8924,
+            "z_paper_ref": 0.8933,
+            "z_3044_div": 0.8795,
+            "z_3044_mul": 0.9055,
+            "p_one_sided_1075": 0.18608823463460555,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "CMB_HD": {
+            "sigma": 0.014,
+            "z_exact_1075": 1.9123,
+            "z_paper_ref": 1.9143,
+            "z_3044_div": 1.8847,
+            "z_3044_mul": 1.9403,
+            "p_one_sided_1075": 0.02791923978502838,
+            "tier_1075": "1\u20132\u03c3 marginal",
+            "tier_paper_ref": "1\u20132\u03c3 marginal",
+            "tier_3044_div": "1\u20132\u03c3 marginal",
+            "tier_3044_mul": "1\u20132\u03c3 marginal"
+          }
+        }
+      },
+      {
+        "id": "weyl_fermion",
+        "name": "1 Weyl fermion (majorana/sterile)",
+        "g_eff": 1.75,
+        "is_upper_bound": false,
+        "dneff_exact_1075": 0.046851,
+        "dneff_paper_ref": 0.0469,
+        "dneff_3044_div": 0.046174,
+        "dneff_3044_mul": 0.047538,
+        "experiments": {
+          "Planck18": {
+            "sigma": 0.17,
+            "z_exact_1075": 0.2756,
+            "z_paper_ref": 0.2759,
+            "z_3044_div": 0.2716,
+            "z_3044_mul": 0.2796,
+            "p_one_sided_1075": 0.39142944881297137,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "SO_Base": {
+            "sigma": 0.07,
+            "z_exact_1075": 0.6693,
+            "z_paper_ref": 0.67,
+            "z_3044_div": 0.6596,
+            "z_3044_mul": 0.6791,
+            "p_one_sided_1075": 0.25165112521089406,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "SO_Goal": {
+            "sigma": 0.05,
+            "z_exact_1075": 0.937,
+            "z_paper_ref": 0.938,
+            "z_3044_div": 0.9235,
+            "z_3044_mul": 0.9508,
+            "p_one_sided_1075": 0.17437307577675693,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "CMB_S4": {
+            "sigma": 0.03,
+            "z_exact_1075": 1.5617,
+            "z_paper_ref": 1.5633,
+            "z_3044_div": 1.5391,
+            "z_3044_mul": 1.5846,
+            "p_one_sided_1075": 0.059178530423242774,
+            "tier_1075": "1\u20132\u03c3 marginal",
+            "tier_paper_ref": "1\u20132\u03c3 marginal",
+            "tier_3044_div": "1\u20132\u03c3 marginal",
+            "tier_3044_mul": "1\u20132\u03c3 marginal"
+          },
+          "CMB_HD": {
+            "sigma": 0.014,
+            "z_exact_1075": 3.3465,
+            "z_paper_ref": 3.35,
+            "z_3044_div": 3.2981,
+            "z_3044_mul": 3.3956,
+            "p_one_sided_1075": 0.0004091716868228883,
+            "tier_1075": ">=3\u03c3 evidence",
+            "tier_paper_ref": ">=3\u03c3 evidence",
+            "tier_3044_div": ">=3\u03c3 evidence",
+            "tier_3044_mul": ">=3\u03c3 evidence"
+          }
+        }
+      },
+      {
+        "id": "complex_scalar_vec",
+        "name": "1 complex scalar / massless vector",
+        "g_eff": 2.0,
+        "is_upper_bound": false,
+        "dneff_exact_1075": 0.053544,
+        "dneff_paper_ref": 0.0535,
+        "dneff_3044_div": 0.05277,
+        "dneff_3044_mul": 0.05433,
+        "experiments": {
+          "Planck18": {
+            "sigma": 0.17,
+            "z_exact_1075": 0.315,
+            "z_paper_ref": 0.3147,
+            "z_3044_div": 0.3104,
+            "z_3044_mul": 0.3196,
+            "p_one_sided_1075": 0.37639370019665364,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "SO_Base": {
+            "sigma": 0.07,
+            "z_exact_1075": 0.7649,
+            "z_paper_ref": 0.7643,
+            "z_3044_div": 0.7539,
+            "z_3044_mul": 0.7761,
+            "p_one_sided_1075": 0.2221602921370716,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "SO_Goal": {
+            "sigma": 0.05,
+            "z_exact_1075": 1.0709,
+            "z_paper_ref": 1.07,
+            "z_3044_div": 1.0554,
+            "z_3044_mul": 1.0866,
+            "p_one_sided_1075": 0.1421106364181537,
+            "tier_1075": "1\u20132\u03c3 marginal",
+            "tier_paper_ref": "1\u20132\u03c3 marginal",
+            "tier_3044_div": "1\u20132\u03c3 marginal",
+            "tier_3044_mul": "1\u20132\u03c3 marginal"
+          },
+          "CMB_S4": {
+            "sigma": 0.03,
+            "z_exact_1075": 1.7848,
+            "z_paper_ref": 1.7833,
+            "z_3044_div": 1.759,
+            "z_3044_mul": 1.811,
+            "p_one_sided_1075": 0.03714624516926354,
+            "tier_1075": "1\u20132\u03c3 marginal",
+            "tier_paper_ref": "1\u20132\u03c3 marginal",
+            "tier_3044_div": "1\u20132\u03c3 marginal",
+            "tier_3044_mul": "1\u20132\u03c3 marginal"
+          },
+          "CMB_HD": {
+            "sigma": 0.014,
+            "z_exact_1075": 3.8246,
+            "z_paper_ref": 3.8214,
+            "z_3044_div": 3.7693,
+            "z_3044_mul": 3.8807,
+            "p_one_sided_1075": 6.549541265126462e-05,
+            "tier_1075": ">=3\u03c3 evidence",
+            "tier_paper_ref": ">=3\u03c3 evidence",
+            "tier_3044_div": ">=3\u03c3 evidence",
+            "tier_3044_mul": ">=3\u03c3 evidence"
+          }
+        }
+      },
+      {
+        "id": "dirac_fermion",
+        "name": "1 Dirac fermion",
+        "g_eff": 3.5,
+        "is_upper_bound": false,
+        "dneff_exact_1075": 0.093702,
+        "dneff_paper_ref": 0.0937,
+        "dneff_3044_div": 0.092348,
+        "dneff_3044_mul": 0.095077,
+        "experiments": {
+          "Planck18": {
+            "sigma": 0.17,
+            "z_exact_1075": 0.5512,
+            "z_paper_ref": 0.5512,
+            "z_3044_div": 0.5432,
+            "z_3044_mul": 0.5593,
+            "p_one_sided_1075": 0.2907514916449373,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "SO_Base": {
+            "sigma": 0.07,
+            "z_exact_1075": 1.3386,
+            "z_paper_ref": 1.3386,
+            "z_3044_div": 1.3193,
+            "z_3044_mul": 1.3582,
+            "p_one_sided_1075": 0.09034950477369796,
+            "tier_1075": "1\u20132\u03c3 marginal",
+            "tier_paper_ref": "1\u20132\u03c3 marginal",
+            "tier_3044_div": "1\u20132\u03c3 marginal",
+            "tier_3044_mul": "1\u20132\u03c3 marginal"
+          },
+          "SO_Goal": {
+            "sigma": 0.05,
+            "z_exact_1075": 1.874,
+            "z_paper_ref": 1.874,
+            "z_3044_div": 1.847,
+            "z_3044_mul": 1.9015,
+            "p_one_sided_1075": 0.030461888379569327,
+            "tier_1075": "1\u20132\u03c3 marginal",
+            "tier_paper_ref": "1\u20132\u03c3 marginal",
+            "tier_3044_div": "1\u20132\u03c3 marginal",
+            "tier_3044_mul": "1\u20132\u03c3 marginal"
+          },
+          "CMB_S4": {
+            "sigma": 0.03,
+            "z_exact_1075": 3.1234,
+            "z_paper_ref": 3.1233,
+            "z_3044_div": 3.0783,
+            "z_3044_mul": 3.1692,
+            "p_one_sided_1075": 0.0008938313172003902,
+            "tier_1075": ">=3\u03c3 evidence",
+            "tier_paper_ref": ">=3\u03c3 evidence",
+            "tier_3044_div": ">=3\u03c3 evidence",
+            "tier_3044_mul": ">=3\u03c3 evidence"
+          },
+          "CMB_HD": {
+            "sigma": 0.014,
+            "z_exact_1075": 6.693,
+            "z_paper_ref": 6.6929,
+            "z_3044_div": 6.5963,
+            "z_3044_mul": 6.7912,
+            "p_one_sided_1075": 1.0929858404644692e-11,
+            "tier_1075": ">=5\u03c3 discovery",
+            "tier_paper_ref": ">=5\u03c3 discovery",
+            "tier_3044_div": ">=5\u03c3 discovery",
+            "tier_3044_mul": ">=5\u03c3 discovery"
+          }
+        }
+      },
+      {
+        "id": "three_weyl_rhns",
+        "name": "3 Weyl RHNs (thermalized)",
+        "g_eff": 5.25,
+        "is_upper_bound": false,
+        "dneff_exact_1075": 0.140554,
+        "dneff_paper_ref": 0.1406,
+        "dneff_3044_div": 0.138522,
+        "dneff_3044_mul": 0.142615,
+        "experiments": {
+          "Planck18": {
+            "sigma": 0.17,
+            "z_exact_1075": 0.8268,
+            "z_paper_ref": 0.8271,
+            "z_3044_div": 0.8148,
+            "z_3044_mul": 0.8389,
+            "p_one_sided_1075": 0.20417918688092523,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "SO_Base": {
+            "sigma": 0.07,
+            "z_exact_1075": 2.0079,
+            "z_paper_ref": 2.0086,
+            "z_3044_div": 1.9789,
+            "z_3044_mul": 2.0374,
+            "p_one_sided_1075": 0.022326490546852467,
+            "tier_1075": "2\u20133\u03c3 exclusion",
+            "tier_paper_ref": "2\u20133\u03c3 exclusion",
+            "tier_3044_div": "1\u20132\u03c3 marginal",
+            "tier_3044_mul": "2\u20133\u03c3 exclusion"
+          },
+          "SO_Goal": {
+            "sigma": 0.05,
+            "z_exact_1075": 2.8111,
+            "z_paper_ref": 2.812,
+            "z_3044_div": 2.7704,
+            "z_3044_mul": 2.8523,
+            "p_one_sided_1075": 0.0024688340202380604,
+            "tier_1075": "2\u20133\u03c3 exclusion",
+            "tier_paper_ref": "2\u20133\u03c3 exclusion",
+            "tier_3044_div": "2\u20133\u03c3 exclusion",
+            "tier_3044_mul": "2\u20133\u03c3 exclusion"
+          },
+          "CMB_S4": {
+            "sigma": 0.03,
+            "z_exact_1075": 4.6851,
+            "z_paper_ref": 4.6867,
+            "z_3044_div": 4.6174,
+            "z_3044_mul": 4.7538,
+            "p_one_sided_1075": 1.398975711236233e-06,
+            "tier_1075": ">=3\u03c3 evidence",
+            "tier_paper_ref": ">=3\u03c3 evidence",
+            "tier_3044_div": ">=3\u03c3 evidence",
+            "tier_3044_mul": ">=3\u03c3 evidence"
+          },
+          "CMB_HD": {
+            "sigma": 0.014,
+            "z_exact_1075": 10.0395,
+            "z_paper_ref": 10.0429,
+            "z_3044_div": 9.8944,
+            "z_3044_mul": 10.1868,
+            "p_one_sided_1075": 5.107255897885552e-24,
+            "tier_1075": ">=5\u03c3 discovery",
+            "tier_paper_ref": ">=5\u03c3 discovery",
+            "tier_3044_div": ">=5\u03c3 discovery",
+            "tier_3044_mul": ">=5\u03c3 discovery"
+          }
+        }
+      },
+      {
+        "id": "freeze_in_fimp",
+        "name": "Freeze-in FIMP (non-thermal)",
+        "g_eff": 0.0,
+        "is_upper_bound": true,
+        "dneff_exact_1075": 0.001,
+        "dneff_paper_ref": 0.001,
+        "dneff_3044_div": 0.000986,
+        "dneff_3044_mul": 0.001015,
+        "experiments": {
+          "Planck18": {
+            "sigma": 0.17,
+            "z_exact_1075": 0.0059,
+            "z_paper_ref": 0.0059,
+            "z_3044_div": 0.0058,
+            "z_3044_mul": 0.006,
+            "p_one_sided_1075": 0.4976532942370107,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "SO_Base": {
+            "sigma": 0.07,
+            "z_exact_1075": 0.0143,
+            "z_paper_ref": 0.0143,
+            "z_3044_div": 0.0141,
+            "z_3044_mul": 0.0145,
+            "p_one_sided_1075": 0.4943010184092644,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "SO_Goal": {
+            "sigma": 0.05,
+            "z_exact_1075": 0.02,
+            "z_paper_ref": 0.02,
+            "z_3044_div": 0.0197,
+            "z_3044_mul": 0.0203,
+            "p_one_sided_1075": 0.492021686283098,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "CMB_S4": {
+            "sigma": 0.03,
+            "z_exact_1075": 0.0333,
+            "z_paper_ref": 0.0333,
+            "z_3044_div": 0.0329,
+            "z_3044_mul": 0.0338,
+            "p_one_sided_1075": 0.4867043861829079,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          },
+          "CMB_HD": {
+            "sigma": 0.014,
+            "z_exact_1075": 0.0714,
+            "z_paper_ref": 0.0714,
+            "z_3044_div": 0.0704,
+            "z_3044_mul": 0.0725,
+            "p_one_sided_1075": 0.47152833548352147,
+            "tier_1075": "<1\u03c3 undetectable",
+            "tier_paper_ref": "<1\u03c3 undetectable",
+            "tier_3044_div": "<1\u03c3 undetectable",
+            "tier_3044_mul": "<1\u03c3 undetectable"
+          }
+        }
+      }
+    ],
+    "defect3_audit": {
+      "claimed_hook": "\u0394N_eff = 0.027\u20130.141 (CMB-S4 4.7\u03c3 hook)",
+      "lower_edge_dneff": 0.0268,
+      "lower_edge_cmb_s4_sigma": 0.892,
+      "lower_edge_cmb_s4_tier": "<1\u03c3 undetectable",
+      "lower_edge_cmb_hd_sigma": 1.912,
+      "lower_edge_cmb_hd_tier": "1\u20132\u03c3 marginal",
+      "upper_edge_dneff": 0.1406,
+      "upper_edge_cmb_s4_sigma": 4.685,
+      "upper_edge_cmb_s4_tier": ">=3\u03c3 evidence",
+      "upper_edge_cmb_hd_sigma": 10.04,
+      "upper_edge_cmb_hd_tier": ">=5\u03c3 discovery"
+    }
+  },
+  "part2_stealth_floor_9d": {
+    "params": [
+      "n_s",
+      "dN_eff",
+      "r",
+      "n_T",
+      "alpha_s",
+      "sum_m_nu",
+      "log10_sig_SI",
+      "log10_OmGW",
+      "f_NL_loc"
+    ],
+    "channel_provenance": [
+      {
+        "param": "n_s",
+        "tag": "[Literature Benchmark]",
+        "basis": "Planck18 -> SO -> CMB-S4 -> CMB-HD 1D marginalized forecasts"
+      },
+      {
+        "param": "dN_eff",
+        "tag": "[Literature Benchmark]",
+        "basis": "Planck18 (0.17) -> SO (0.05) -> CMB-S4 (0.030) -> CMB-HD (0.014)"
+      },
+      {
+        "param": "r",
+        "tag": "[Literature Benchmark]",
+        "basis": "BK18/Planck -> SO/BICEP -> LiteBIRD/CMB-S4 -> CMB-HD/PICO"
+      },
+      {
+        "param": "n_T",
+        "tag": "[Literature Benchmark]",
+        "basis": "Single-band CMB/GW tilt limits (k_* = 0.05 Mpc^-1)"
+      },
+      {
+        "param": "alpha_s",
+        "tag": "[Literature Benchmark]",
+        "basis": "Planck18 -> Euclid/DESI -> CMB-S4 -> CMB-HD/21cm"
+      },
+      {
+        "param": "sum_m_nu",
+        "tag": "[Literature Benchmark]",
+        "basis": "Planck+BAO -> Euclid/DESI -> CMB-S4+DESI-II -> CMB-HD+MegaMapper"
+      },
+      {
+        "param": "log10_sig_SI",
+        "tag": "[Literature Benchmark]",
+        "basis": "LZ/XENONnT -> XLZD/Darwin -> neutrino fog floor (~10^-48 cm^2)"
+      },
+      {
+        "param": "log10_OmGW",
+        "tag": "[Literature Benchmark]",
+        "basis": "PTA/LVK O4 -> O5/PTA20 -> ET/CE/SKA -> LISA/DECIGO-class"
+      },
+      {
+        "param": "f_NL_loc",
+        "tag": "[Literature Benchmark]",
+        "basis": "Planck18 -> SPHEREx/Rubin -> MegaMapper/DESI-II -> 21cm/CMB-HD"
+      },
+      {
+        "param": "(n_s, dN_eff) corr",
+        "tag": "[Coupled Multi-Sector Synthesis]",
+        "basis": "Off-diagonal damping-tail correlation across CMB+BAO+LSS epochs"
+      },
+      {
+        "param": "(r, n_T) corr",
+        "tag": "[Coupled Multi-Sector Synthesis]",
+        "basis": "Multi-scale lever-arm correlation (CMB B-mode + LISA/ET/PTA)"
+      },
+      {
+        "param": "9D joint Stealth Floor",
+        "tag": "[Coupled Multi-Sector Synthesis]",
+        "basis": "Joint correlated 9D Fisher ellipsoid volume & shrinkage over 1D product"
+      }
+    ],
+    "epochs": {
+      "E1_2028": {
+        "year": 2028,
+        "is_positive_definite": true,
+        "min_eigenvalue_R": 0.056113,
+        "det_R_full": 0.030552,
+        "sqrt_det_R_full": 0.17479,
+        "rho_ns_dNeff": 0.72,
+        "rho_r_nT": -0.82,
+        "shrink_2d_ns_dNeff": 0.306026,
+        "shrink_2d_r_nT": 0.427636,
+        "shrink_9d_two_pairs_only": 0.602795,
+        "shrink_9d_full_vs_1D_marg": 0.82521,
+        "shrink_9d_secondary_incremental": 0.222415,
+        "linear_shrink_per_axis": 0.176174,
+        "vol_1d_marg_over_e1": 1.0,
+        "vol_corr_over_e1": 1.0,
+        "elim_vs_e1_1d_only": 0.0,
+        "elim_vs_e1_corr_9d": 0.0,
+        "elim_corr_vs_e1_1d": 0.8252097176,
+        "cond_to_marg_volume_inflation": 5.7211,
+        "marginal_errors": {
+          "n_s": 0.004,
+          "dN_eff": 0.07,
+          "r": 0.02,
+          "n_T": 0.35,
+          "alpha_s": 0.0065,
+          "sum_m_nu": 0.08,
+          "log10_sig_SI": 0.6,
+          "log10_OmGW": 0.5,
+          "f_NL_loc": 5.0
+        },
+        "conditional_errors": {
+          "n_s": 0.002001,
+          "dN_eff": 0.032528,
+          "r": 0.007904,
+          "n_T": 0.127999,
+          "alpha_s": 0.005574,
+          "sum_m_nu": 0.063902,
+          "log10_sig_SI": 0.6,
+          "log10_OmGW": 0.303916,
+          "f_NL_loc": 4.550221
+        },
+        "degradation_factors": {
+          "n_s": 1.9995,
+          "dN_eff": 2.152,
+          "r": 2.5305,
+          "n_T": 2.7344,
+          "alpha_s": 1.1661,
+          "sum_m_nu": 1.2519,
+          "log10_sig_SI": 1.0,
+          "log10_OmGW": 1.6452,
+          "f_NL_loc": 1.0988
+        }
+      },
+      "E2_2034": {
+        "year": 2034,
+        "is_positive_definite": true,
+        "min_eigenvalue_R": 0.131463,
+        "det_R_full": 0.098941,
+        "sqrt_det_R_full": 0.314549,
+        "rho_ns_dNeff": 0.65,
+        "rho_r_nT": -0.76,
+        "shrink_2d_ns_dNeff": 0.240066,
+        "shrink_2d_r_nT": 0.350077,
+        "shrink_9d_two_pairs_only": 0.506101,
+        "shrink_9d_full_vs_1D_marg": 0.685451,
+        "shrink_9d_secondary_incremental": 0.17935,
+        "linear_shrink_per_axis": 0.120598,
+        "vol_1d_marg_over_e1": 0.0063461538,
+        "vol_corr_over_e1": 0.0114203967,
+        "elim_vs_e1_1d_only": 0.9936538462,
+        "elim_vs_e1_corr_9d": 0.9885796033,
+        "elim_corr_vs_e1_1d": 0.9980038256,
+        "cond_to_marg_volume_inflation": 3.1792,
+        "marginal_errors": {
+          "n_s": 0.0028,
+          "dN_eff": 0.05,
+          "r": 0.005,
+          "n_T": 0.22,
+          "alpha_s": 0.004,
+          "sum_m_nu": 0.045,
+          "log10_sig_SI": 0.4,
+          "log10_OmGW": 0.35,
+          "f_NL_loc": 2.5
+        },
+        "conditional_errors": {
+          "n_s": 0.001824,
+          "dN_eff": 0.031011,
+          "r": 0.00277,
+          "n_T": 0.11485,
+          "alpha_s": 0.003695,
+          "sum_m_nu": 0.039991,
+          "log10_sig_SI": 0.4,
+          "log10_OmGW": 0.273058,
+          "f_NL_loc": 2.401829
+        },
+        "degradation_factors": {
+          "n_s": 1.5351,
+          "dN_eff": 1.6123,
+          "r": 1.8051,
+          "n_T": 1.9155,
+          "alpha_s": 1.0825,
+          "sum_m_nu": 1.1253,
+          "log10_sig_SI": 1.0,
+          "log10_OmGW": 1.2818,
+          "f_NL_loc": 1.0409
+        }
+      },
+      "E3_2041": {
+        "year": 2041,
+        "is_positive_definite": true,
+        "min_eigenvalue_R": 0.297029,
+        "det_R_full": 0.308551,
+        "sqrt_det_R_full": 0.555474,
+        "rho_ns_dNeff": 0.52,
+        "rho_r_nT": -0.62,
+        "shrink_2d_ns_dNeff": 0.145834,
+        "shrink_2d_r_nT": 0.215398,
+        "shrink_9d_two_pairs_only": 0.32982,
+        "shrink_9d_full_vs_1D_marg": 0.444526,
+        "shrink_9d_secondary_incremental": 0.114707,
+        "linear_shrink_per_axis": 0.063238,
+        "vol_1d_marg_over_e1": 1.12785e-05,
+        "vol_corr_over_e1": 3.58423e-05,
+        "elim_vs_e1_1d_only": 0.9999887215,
+        "elim_vs_e1_corr_9d": 0.9999641577,
+        "elim_corr_vs_e1_1d": 0.9999937351,
+        "cond_to_marg_volume_inflation": 1.8003,
+        "marginal_errors": {
+          "n_s": 0.0019,
+          "dN_eff": 0.03,
+          "r": 0.001,
+          "n_T": 0.11,
+          "alpha_s": 0.0025,
+          "sum_m_nu": 0.02,
+          "log10_sig_SI": 0.25,
+          "log10_OmGW": 0.22,
+          "f_NL_loc": 1.0
+        },
+        "conditional_errors": {
+          "n_s": 0.001534,
+          "dN_eff": 0.023601,
+          "r": 0.000753,
+          "n_T": 0.079957,
+          "alpha_s": 0.002412,
+          "sum_m_nu": 0.01899,
+          "log10_sig_SI": 0.25,
+          "log10_OmGW": 0.200669,
+          "f_NL_loc": 0.987539
+        },
+        "degradation_factors": {
+          "n_s": 1.2383,
+          "dN_eff": 1.2712,
+          "r": 1.328,
+          "n_T": 1.3757,
+          "alpha_s": 1.0364,
+          "sum_m_nu": 1.0532,
+          "log10_sig_SI": 1.0,
+          "log10_OmGW": 1.0963,
+          "f_NL_loc": 1.0126
+        }
+      },
+      "E4_2050": {
+        "year": 2050,
+        "is_positive_definite": true,
+        "min_eigenvalue_R": 0.459018,
+        "det_R_full": 0.55496,
+        "sqrt_det_R_full": 0.744957,
+        "rho_ns_dNeff": 0.38,
+        "rho_r_nT": -0.48,
+        "shrink_2d_ns_dNeff": 0.075014,
+        "shrink_2d_r_nT": 0.122732,
+        "shrink_9d_two_pairs_only": 0.188539,
+        "shrink_9d_full_vs_1D_marg": 0.255043,
+        "shrink_9d_secondary_incremental": 0.066505,
+        "linear_shrink_per_axis": 0.032185,
+        "vol_1d_marg_over_e1": 4.7e-08,
+        "vol_corr_over_e1": 2.003e-07,
+        "elim_vs_e1_1d_only": 0.999999953,
+        "elim_vs_e1_corr_9d": 0.9999997997,
+        "elim_corr_vs_e1_1d": 0.999999965,
+        "cond_to_marg_volume_inflation": 1.3424,
+        "marginal_errors": {
+          "n_s": 0.0012,
+          "dN_eff": 0.014,
+          "r": 0.0005,
+          "n_T": 0.055,
+          "alpha_s": 0.0015,
+          "sum_m_nu": 0.012,
+          "log10_sig_SI": 0.18,
+          "log10_OmGW": 0.12,
+          "f_NL_loc": 0.4
+        },
+        "conditional_errors": {
+          "n_s": 0.001088,
+          "dN_eff": 0.012494,
+          "r": 0.000433,
+          "n_T": 0.046631,
+          "alpha_s": 0.001477,
+          "sum_m_nu": 0.01171,
+          "log10_sig_SI": 0.18,
+          "log10_OmGW": 0.115053,
+          "f_NL_loc": 0.398307
+        },
+        "degradation_factors": {
+          "n_s": 1.1033,
+          "dN_eff": 1.1205,
+          "r": 1.1537,
+          "n_T": 1.1795,
+          "alpha_s": 1.0155,
+          "sum_m_nu": 1.0248,
+          "log10_sig_SI": 1.0,
+          "log10_OmGW": 1.043,
+          "f_NL_loc": 1.0043
+        }
+      }
+    }
+  }
+}

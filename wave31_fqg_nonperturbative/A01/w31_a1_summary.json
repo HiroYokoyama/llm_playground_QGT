@@ -1,0 +1,424 @@
+{
+  "track": "W31-A1",
+  "date": "2026-12-22",
+  "massless_benchmark_rel_err": 2.5897650657018736e-51,
+  "feynman_param_crosschecks": {
+    "a_1phys_2fakeon": {
+      "max_rel_diff": 1.4595092000324822e-09,
+      "points": [
+        {
+          "s": 5.0,
+          "im_cutkosky": 3.196145211266498e-06,
+          "im_feynman_param": 3.196145211445733e-06,
+          "rel_diff": 5.6078400976915725e-11
+        },
+        {
+          "s": 8.0,
+          "im_cutkosky": 5.678365797256753e-05,
+          "im_feynman_param": 5.6783657982798944e-05,
+          "rel_diff": 1.801823443424728e-10
+        },
+        {
+          "s": 12.0,
+          "im_cutkosky": 0.0001905718820125432,
+          "im_feynman_param": 0.00019057188173440178,
+          "rel_diff": 1.4595092000324822e-09
+        },
+        {
+          "s": 16.0,
+          "im_cutkosky": 0.00035976038895535613,
+          "im_feynman_param": 0.0003597603891162574,
+          "rel_diff": 4.472455700733428e-10
+        }
+      ]
+    },
+    "b_2phys_1fakeon": {
+      "max_rel_diff": 0.0021733307992477598,
+      "points": [
+        {
+          "s": 2.0,
+          "im_cutkosky": -7.16246353045077e-06,
+          "im_feynman_param": -7.146897127861552e-06,
+          "rel_diff": 0.0021733307992477598
+        },
+        {
+          "s": 4.0,
+          "im_cutkosky": -6.15683857032836e-05,
+          "im_feynman_param": -6.156838542567528e-05,
+          "rel_diff": 4.50894275102493e-09
+        },
+        {
+          "s": 8.0,
+          "im_cutkosky": -0.0002340829544820716,
+          "im_feynman_param": -0.00023401030622600028,
+          "rel_diff": 0.00031035261081723274
+        },
+        {
+          "s": 16.0,
+          "im_cutkosky": -0.0006546256811333655,
+          "im_feynman_param": -0.0006545308830539345,
+          "rel_diff": 0.00014481264967611482
+        }
+      ]
+    },
+    "c_3fakeon": {
+      "max_rel_diff": 4.988449615230114e-09,
+      "points": [
+        {
+          "s": 10.0,
+          "im_cutkosky": -3.908082754742773e-06,
+          "im_feynman_param": -3.908082755129905e-06,
+          "rel_diff": 9.905935919806857e-11
+        },
+        {
+          "s": 12.0,
+          "im_cutkosky": -3.05772456698409e-05,
+          "im_feynman_param": -3.057724551730785e-05,
+          "rel_diff": 4.988449615230114e-09
+        },
+        {
+          "s": 14.0,
+          "im_cutkosky": -7.528280967705688e-05,
+          "im_feynman_param": -7.528280951083346e-05,
+          "rel_diff": 2.207986301827444e-09
+        },
+        {
+          "s": 16.0,
+          "im_cutkosky": -0.00013269536520908737,
+          "im_feynman_param": -0.00013269536516256469,
+          "rel_diff": 3.505976374320118e-10
+        }
+      ]
+    }
+  },
+  "cases": {
+    "a_1phys_2fakeon": {
+      "label": "1 physical massless + 2 fakeon (m_chi)",
+      "masses": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "residue_prod": 1,
+      "s_th": 4.0,
+      "n_points": 370,
+      "n_above_threshold": 264,
+      "feynman_negative_points": 0,
+      "feynman_max_abs_im": 0.00035976038895535613,
+      "feynman_optical_residual_max": 0.00035976038895535613,
+      "anselmi_avg_negative_points": 0,
+      "anselmi_avg_max_abs_im": 0.0,
+      "anselmi_avg_optical_residual_max": 0.0,
+      "max_abs_re_sigma": 0.00023101811497002345
+    },
+    "b_2phys_1fakeon": {
+      "label": "2 physical massless + 1 fakeon (m_chi)",
+      "masses": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "residue_prod": -1,
+      "s_th": 1.0,
+      "n_points": 370,
+      "n_above_threshold": 341,
+      "feynman_negative_points": 341,
+      "feynman_max_abs_im": 0.0006546256811333655,
+      "feynman_optical_residual_max": 0.0006546256811333655,
+      "anselmi_avg_negative_points": 0,
+      "anselmi_avg_max_abs_im": 0.0,
+      "anselmi_avg_optical_residual_max": 0.0,
+      "max_abs_re_sigma": 7.478923854220703e-05
+    },
+    "c_3fakeon": {
+      "label": "3 fakeon (m_chi)",
+      "masses": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "residue_prod": -1,
+      "s_th": 9.0,
+      "n_points": 370,
+      "n_above_threshold": 148,
+      "feynman_negative_points": 148,
+      "feynman_max_abs_im": 0.00013269536520908737,
+      "feynman_optical_residual_max": 0.00013269536520908737,
+      "anselmi_avg_negative_points": 0,
+      "anselmi_avg_max_abs_im": 0.0,
+      "anselmi_avg_optical_residual_max": 0.0,
+      "max_abs_re_sigma": 0.0002573251768529484
+    }
+  },
+  "resummation_test": {
+    "b_2phys_1fakeon": {
+      "gamma_0.01": [
+        {
+          "s": 0.5,
+          "im_bare_feynman": -0.0,
+          "im_bw_naive_feynman": -1.0179558823590742e-08,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": -1.0179558823590742e-08
+        },
+        {
+          "s": 0.9,
+          "im_bare_feynman": -0.0,
+          "im_bw_naive_feynman": -4.232076843647102e-08,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": -4.232076843647102e-08
+        },
+        {
+          "s": 1.0,
+          "im_bare_feynman": -0.0,
+          "im_bw_naive_feynman": -5.808442925568652e-08,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 1.1,
+          "im_bare_feynman": -1.818755366820605e-08,
+          "im_bw_naive_feynman": -9.888194787731263e-08,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 2.0,
+          "im_bare_feynman": -7.16246353045077e-06,
+          "im_bw_naive_feynman": -7.346762257942184e-06,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 4.0,
+          "im_bare_feynman": -6.15683857032836e-05,
+          "im_bw_naive_feynman": -6.151768656606794e-05,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        }
+      ],
+      "gamma_0.05": [
+        {
+          "s": 0.5,
+          "im_bare_feynman": -0.0,
+          "im_bw_naive_feynman": -5.074342045936852e-08,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": -5.074342045936852e-08
+        },
+        {
+          "s": 0.9,
+          "im_bare_feynman": -0.0,
+          "im_bw_naive_feynman": -2.1049284829801463e-07,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": -2.1049284829801463e-07
+        },
+        {
+          "s": 1.0,
+          "im_bare_feynman": -0.0,
+          "im_bw_naive_feynman": -2.8743800869385134e-07,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 1.1,
+          "im_bare_feynman": -1.818755366820605e-08,
+          "im_bw_naive_feynman": -4.0931261091096286e-07,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 2.0,
+          "im_bare_feynman": -7.16246353045077e-06,
+          "im_bw_naive_feynman": -8.02263164451515e-06,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 4.0,
+          "im_bare_feynman": -6.15683857032836e-05,
+          "im_bw_naive_feynman": -6.122455103544225e-05,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        }
+      ],
+      "gamma_0.10": [
+        {
+          "s": 0.5,
+          "im_bare_feynman": -0.0,
+          "im_bw_naive_feynman": -1.0053457861085747e-07,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": -1.0053457861085747e-07
+        },
+        {
+          "s": 0.9,
+          "im_bare_feynman": -0.0,
+          "im_bw_naive_feynman": -4.1433704538752516e-07,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": -4.1433704538752516e-07
+        },
+        {
+          "s": 1.0,
+          "im_bare_feynman": -0.0,
+          "im_bw_naive_feynman": -5.607761229684572e-07,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 1.1,
+          "im_bare_feynman": -1.818755366820605e-08,
+          "im_bw_naive_feynman": -7.668373067682265e-07,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 2.0,
+          "im_bare_feynman": -7.16246353045077e-06,
+          "im_bw_naive_feynman": -8.736161993222299e-06,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 4.0,
+          "im_bare_feynman": -6.15683857032836e-05,
+          "im_bw_naive_feynman": -6.067078223494741e-05,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        }
+      ]
+    },
+    "a_1phys_2fakeon": {
+      "gamma_0.01": [
+        {
+          "s": 2.0,
+          "im_bare_feynman": 0.0,
+          "im_bw_naive_feynman": 1.5466601099645292e-10,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 1.5466601099645292e-10
+        },
+        {
+          "s": 3.5,
+          "im_bare_feynman": 0.0,
+          "im_bw_naive_feynman": 5.85626895284507e-08,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 5.85626895284507e-08
+        },
+        {
+          "s": 4.0,
+          "im_bare_feynman": 0.0,
+          "im_bw_naive_feynman": 1.4884089330897166e-07,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 4.5,
+          "im_bare_feynman": 6.430635712829615e-07,
+          "im_bw_naive_feynman": 9.303370476644351e-07,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 6.0,
+          "im_bare_feynman": 1.4421380524363236e-05,
+          "im_bw_naive_feynman": 1.4737090653667286e-05,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 9.0,
+          "im_bare_feynman": 8.535408937064127e-05,
+          "im_bw_naive_feynman": 8.495144685497188e-05,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        }
+      ],
+      "gamma_0.05": [
+        {
+          "s": 2.0,
+          "im_bare_feynman": 0.0,
+          "im_bw_naive_feynman": 1.2818923540570371e-08,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 1.2818923540570371e-08
+        },
+        {
+          "s": 3.5,
+          "im_bare_feynman": 0.0,
+          "im_bw_naive_feynman": 3.3689305203084206e-07,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 3.3689305203084206e-07
+        },
+        {
+          "s": 4.0,
+          "im_bare_feynman": 0.0,
+          "im_bw_naive_feynman": 7.637099700718602e-07,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 4.5,
+          "im_bare_feynman": 6.430635712829615e-07,
+          "im_bw_naive_feynman": 1.994060652713016e-06,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 6.0,
+          "im_bare_feynman": 1.4421380524363236e-05,
+          "im_bw_naive_feynman": 1.5846661241979117e-05,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 9.0,
+          "im_bare_feynman": 8.535408937064127e-05,
+          "im_bw_naive_feynman": 8.321486842642481e-05,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        }
+      ],
+      "gamma_0.10": [
+        {
+          "s": 2.0,
+          "im_bare_feynman": 0.0,
+          "im_bw_naive_feynman": 3.480203512447426e-08,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 3.480203512447426e-08
+        },
+        {
+          "s": 3.5,
+          "im_bare_feynman": 0.0,
+          "im_bw_naive_feynman": 6.87551390748337e-07,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 6.87551390748337e-07
+        },
+        {
+          "s": 4.0,
+          "im_bare_feynman": 0.0,
+          "im_bw_naive_feynman": 1.4554106565703236e-06,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 4.5,
+          "im_bare_feynman": 6.430635712829615e-07,
+          "im_bw_naive_feynman": 3.0728923212623916e-06,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 6.0,
+          "im_bare_feynman": 1.4421380524363236e-05,
+          "im_bw_naive_feynman": 1.683914465241312e-05,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        },
+        {
+          "s": 9.0,
+          "im_bare_feynman": 8.535408937064127e-05,
+          "im_bw_naive_feynman": 8.069382880525664e-05,
+          "im_bw_anselmi_avg": 0.0,
+          "subthreshold_leakage": 0.0
+        }
+      ]
+    }
+  },
+  "verdict_note": "PASS on unresummed (fixed-order) 2-loop sunset optical theorem: all fakeon-containing cuts vanish identically (0.000000e+00 residual, 0/363 negative points per case) under Anselmi-Piva symmetric average continuation, verified against both 50-digit Kallen-Lehmann dispersion and independent D=4 Symanzik Feynman-parameter integration. PARTIAL/CONDITIONAL caveat on peak-region resummation: naive Breit-Wigner insertion of Gamma_chi > 0 generates non-zero sub-threshold leakage and negative-norm peak residuals in cases (b) and (c) (and unphysical positive fakeon-pair cut in case (a)); exact cancellation requires averaging over the +/- i*Gamma_chi branches before taking the imaginary part, and full non-perturbative multi-loop pinch-singularity proof with physical-loop dressing remains open."
+}

@@ -1,0 +1,273 @@
+{
+  "n_data_sensitivity": [
+    100,
+    1000,
+    3000
+  ],
+  "models": [
+    {
+      "name": "Baseline: GR + SM + Starobinsky R^2",
+      "single_action": true,
+      "covers_gravity_uv": false,
+      "covers_ew_stability": false,
+      "covers_inflation_pactlb": true,
+      "covers_regular_bh": false,
+      "new_dofs": 1,
+      "k_eff_new": 1,
+      "k_eff_details": "1 (alpha R^2); fails SM vacuum stability without portal & keeps GR BH singularity",
+      "delta_chi2_cmb_benchmark": 0.0,
+      "metrics_by_N": {
+        "100": {
+          "AIC": 2.0,
+          "Delta_AIC_vs_R2": 0.0,
+          "BIC": 4.61,
+          "Delta_BIC_vs_R2": 0.0
+        },
+        "1000": {
+          "AIC": 2.0,
+          "Delta_AIC_vs_R2": 0.0,
+          "BIC": 6.91,
+          "Delta_BIC_vs_R2": 0.0
+        },
+        "3000": {
+          "AIC": 2.0,
+          "Delta_AIC_vs_R2": 0.0,
+          "BIC": 8.01,
+          "Delta_BIC_vs_R2": 0.0
+        }
+      },
+      "passes_k_eff_le_5": true
+    },
+    {
+      "name": "Metric mu=phi Higgs-Inflation (pure, no R^2)",
+      "single_action": true,
+      "covers_gravity_uv": false,
+      "covers_ew_stability": false,
+      "covers_inflation_pactlb": false,
+      "covers_regular_bh": false,
+      "new_dofs": 0,
+      "k_eff_new": 1,
+      "k_eff_details": "1 (xi); n_s~0.965 tension, lambda<0 instability, unitarity cutoff M_Pl/xi",
+      "delta_chi2_cmb_benchmark": 9.0,
+      "metrics_by_N": {
+        "100": {
+          "AIC": 11.0,
+          "Delta_AIC_vs_R2": 9.0,
+          "BIC": 13.61,
+          "Delta_BIC_vs_R2": 9.0
+        },
+        "1000": {
+          "AIC": 11.0,
+          "Delta_AIC_vs_R2": 9.0,
+          "BIC": 15.91,
+          "Delta_BIC_vs_R2": 9.0
+        },
+        "3000": {
+          "AIC": 11.0,
+          "Delta_AIC_vs_R2": 9.0,
+          "BIC": 17.01,
+          "Delta_BIC_vs_R2": 9.0
+        }
+      },
+      "passes_k_eff_le_5": true
+    },
+    {
+      "name": "Metric mu=phi + R^2 Portal (Higgs-R^2)",
+      "single_action": true,
+      "covers_gravity_uv": false,
+      "covers_ew_stability": true,
+      "covers_inflation_pactlb": true,
+      "covers_regular_bh": false,
+      "new_dofs": 1,
+      "k_eff_new": 3,
+      "k_eff_details": "3 (xi, alpha_R2, delta_lambda/threshold); still singular BH, no UV completion",
+      "delta_chi2_cmb_benchmark": 0.5,
+      "metrics_by_N": {
+        "100": {
+          "AIC": 6.5,
+          "Delta_AIC_vs_R2": 4.5,
+          "BIC": 14.32,
+          "Delta_BIC_vs_R2": 9.71
+        },
+        "1000": {
+          "AIC": 6.5,
+          "Delta_AIC_vs_R2": 4.5,
+          "BIC": 21.22,
+          "Delta_BIC_vs_R2": 14.32
+        },
+        "3000": {
+          "AIC": 6.5,
+          "Delta_AIC_vs_R2": 4.5,
+          "BIC": 24.52,
+          "Delta_BIC_vs_R2": 16.51
+        }
+      },
+      "passes_k_eff_le_5": true
+    },
+    {
+      "name": "IPL Hilltop (q=1 or 2) standalone",
+      "single_action": true,
+      "covers_gravity_uv": false,
+      "covers_ew_stability": false,
+      "covers_inflation_pactlb": true,
+      "covers_regular_bh": false,
+      "new_dofs": 1,
+      "k_eff_new": 3,
+      "k_eff_details": "3 (V_0, mu, q) + uncounted tuned c_H; disconnected from SM EW & BH",
+      "delta_chi2_cmb_benchmark": 0.2,
+      "metrics_by_N": {
+        "100": {
+          "AIC": 6.2,
+          "Delta_AIC_vs_R2": 4.2,
+          "BIC": 14.02,
+          "Delta_BIC_vs_R2": 9.41
+        },
+        "1000": {
+          "AIC": 6.2,
+          "Delta_AIC_vs_R2": 4.2,
+          "BIC": 20.92,
+          "Delta_BIC_vs_R2": 14.02
+        },
+        "3000": {
+          "AIC": 6.2,
+          "Delta_AIC_vs_R2": 4.2,
+          "BIC": 24.22,
+          "Delta_BIC_vs_R2": 16.21
+        }
+      },
+      "passes_k_eff_le_5": true
+    },
+    {
+      "name": "Linear Warm Little Inflaton (c=1)",
+      "single_action": true,
+      "covers_gravity_uv": false,
+      "covers_ew_stability": false,
+      "covers_inflation_pactlb": true,
+      "covers_regular_bh": false,
+      "new_dofs": 5,
+      "k_eff_new": 4,
+      "k_eff_details": "4 (lambda_phi, g, h, M_sigma/T_ratio); discrete Z_2 exchange symmetry required",
+      "delta_chi2_cmb_benchmark": 0.3,
+      "metrics_by_N": {
+        "100": {
+          "AIC": 8.3,
+          "Delta_AIC_vs_R2": 6.3,
+          "BIC": 18.72,
+          "Delta_BIC_vs_R2": 14.12
+        },
+        "1000": {
+          "AIC": 8.3,
+          "Delta_AIC_vs_R2": 6.3,
+          "BIC": 27.93,
+          "Delta_BIC_vs_R2": 21.02
+        },
+        "3000": {
+          "AIC": 8.3,
+          "Delta_AIC_vs_R2": 6.3,
+          "BIC": 32.33,
+          "Delta_BIC_vs_R2": 24.32
+        }
+      },
+      "passes_k_eff_le_5": true
+    },
+    {
+      "name": "Wave 34 Full Patchwork (Stacked Modules)",
+      "single_action": false,
+      "covers_gravity_uv": true,
+      "covers_ew_stability": true,
+      "covers_inflation_pactlb": true,
+      "covers_regular_bh": true,
+      "new_dofs": 1000,
+      "k_eff_new": 15,
+      "k_eff_details": "4 (EFT: c2,c3,a3,g2) + 3 (IPL: V0,mu,q) + 2 (EW portal: xi,dl) + 4 (WLI: g,h,M,c) + 2 (BH: a,p/l) + 2 (Regge: Ms,gs) - 2 overlap = 15",
+      "delta_chi2_cmb_benchmark": 0.0,
+      "metrics_by_N": {
+        "100": {
+          "AIC": 30.0,
+          "Delta_AIC_vs_R2": 28.0,
+          "BIC": 69.08,
+          "Delta_BIC_vs_R2": 64.47
+        },
+        "1000": {
+          "AIC": 30.0,
+          "Delta_AIC_vs_R2": 28.0,
+          "BIC": 103.62,
+          "Delta_BIC_vs_R2": 96.71
+        },
+        "3000": {
+          "AIC": 30.0,
+          "Delta_AIC_vs_R2": 28.0,
+          "BIC": 120.1,
+          "Delta_BIC_vs_R2": 112.09
+        }
+      },
+      "passes_k_eff_le_5": false
+    },
+    {
+      "name": "Wave 34 Lean Patchwork (IPL + BH + EFT, no WLI)",
+      "single_action": false,
+      "covers_gravity_uv": true,
+      "covers_ew_stability": false,
+      "covers_inflation_pactlb": true,
+      "covers_regular_bh": true,
+      "new_dofs": 1000,
+      "k_eff_new": 11,
+      "k_eff_details": "4 (EFT) + 3 (IPL) + 2 (BH: a,l) + 2 (Regge: Ms,gs) = 11",
+      "delta_chi2_cmb_benchmark": 0.2,
+      "metrics_by_N": {
+        "100": {
+          "AIC": 22.2,
+          "Delta_AIC_vs_R2": 20.2,
+          "BIC": 50.86,
+          "Delta_BIC_vs_R2": 46.25
+        },
+        "1000": {
+          "AIC": 22.2,
+          "Delta_AIC_vs_R2": 20.2,
+          "BIC": 76.19,
+          "Delta_BIC_vs_R2": 69.28
+        },
+        "3000": {
+          "AIC": 22.2,
+          "Delta_AIC_vs_R2": 20.2,
+          "BIC": 88.27,
+          "Delta_BIC_vs_R2": 80.26
+        }
+      },
+      "passes_k_eff_le_5": false
+    },
+    {
+      "name": "Ideal Wave 35 Target (k_eff <= 5 Single Action)",
+      "single_action": true,
+      "covers_gravity_uv": true,
+      "covers_ew_stability": true,
+      "covers_inflation_pactlb": true,
+      "covers_regular_bh": true,
+      "new_dofs": 1,
+      "k_eff_new": 5,
+      "k_eff_details": "Target upper bound k_eff <= 5 from one covariant action",
+      "delta_chi2_cmb_benchmark": 0.0,
+      "metrics_by_N": {
+        "100": {
+          "AIC": 10.0,
+          "Delta_AIC_vs_R2": 8.0,
+          "BIC": 23.03,
+          "Delta_BIC_vs_R2": 18.42
+        },
+        "1000": {
+          "AIC": 10.0,
+          "Delta_AIC_vs_R2": 8.0,
+          "BIC": 34.54,
+          "Delta_BIC_vs_R2": 27.63
+        },
+        "3000": {
+          "AIC": 10.0,
+          "Delta_AIC_vs_R2": 8.0,
+          "BIC": 40.03,
+          "Delta_BIC_vs_R2": 32.03
+        }
+      },
+      "passes_k_eff_le_5": true
+    }
+  ]
+}

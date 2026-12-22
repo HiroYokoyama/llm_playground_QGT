@@ -1,0 +1,3604 @@
+{
+  "metadata": {
+    "track": "Wave 41 Track A2",
+    "version": "farkas_v4_external_audit",
+    "date": "2026-12-22",
+    "runtime_seconds": 27.155,
+    "all_sympy_verified": true,
+    "verified_farkas_duals": 11,
+    "total_farkas_duals": 11,
+    "variables": [
+      "lambda_HS(m_t)",
+      "min_lambda_H",
+      "log10(M1/GeV)",
+      "log10(T_reh/GeV)",
+      "N_star",
+      "n_s"
+    ]
+  },
+  "physics_envelopes": {
+    "rge_M_Pl": {
+      "mu_end_GeV": 2.435e+18,
+      "lambda_HS_max_raw": 0.6274549678899349,
+      "lambda_HS_max_rat": "633/1000",
+      "lambda_HS_stab_raw": 0.28965914045864105,
+      "pure_SM_min_lH_raw": -0.015581127995637578,
+      "pure_SM_min_lH_upper_rat": "-13/1000",
+      "grid_points_checked": 80,
+      "plane_a0_rat": "15/152",
+      "plane_a2_rat": "0/1",
+      "plane_c_upper_rat": "-13/1000",
+      "max_grid_violation": -0.00258113054741169,
+      "safety_margin": 0.002,
+      "zero_false_exclusions": true
+    },
+    "rge_1e15": {
+      "mu_end_GeV": 1000000000000000.0,
+      "lambda_HS_max_raw": 0.7934683293104172,
+      "lambda_HS_max_rat": "799/1000",
+      "lambda_HS_stab_raw": 0.28965914152717626,
+      "pure_SM_min_lH_raw": -0.014518888184367737,
+      "pure_SM_min_lH_upper_rat": "-3/250",
+      "grid_points_checked": 80,
+      "plane_a0_rat": "3/29",
+      "plane_a2_rat": "0/1",
+      "plane_c_upper_rat": "-3/250",
+      "max_grid_violation": -0.0025188898010482,
+      "safety_margin": 0.002,
+      "zero_false_exclusions": true
+    },
+    "thermal_dm_lz2024": {
+      "sigmav_relic_cm3s": 2.2e-26,
+      "f_N": 0.308,
+      "sigma_SI_relic_cm2": 8.7928446816427e-46,
+      "sigma_LZ_100GeV_cm2": 4.2e-48,
+      "m_S_min_TeV": 20.935344480101666,
+      "lambda_HS_min_raw": 6.443614587265426,
+      "lambda_HS_min_conservative_3pct": 6.250306149647463,
+      "lambda_HS_min_rat": "25/4"
+    },
+    "starobinsky_reheating": {
+      "phi_end": 0.9401775470003012,
+      "V_star_14_GeV": 7925202226290744.0,
+      "rho_end_14_GeV": 6462204335283201.0,
+      "log10_T_max_rat": "791/50",
+      "N_at_max_T": 56.072745268217695,
+      "ns_at_max_T": 0.9650832221049868,
+      "N_range": [
+        46.24041473358773,
+        56.218283469895255
+      ],
+      "ns_range": [
+        0.9577728067798617,
+        0.9651724081407944
+      ],
+      "slope_N_rat": "208/271",
+      "cN_upper_rat": "2207/50",
+      "cN_lower_rat": "4373/100",
+      "m_ns_rat": "1/1353",
+      "dns_upper_rat": "4621/5000",
+      "dns_lower_rat": "9233/10000",
+      "zero_false_exclusions": true
+    }
+  },
+  "eft_classes": {
+    "E1": {
+      "label": "nuSM + Thermal Singlet (k_eff=5)",
+      "k_eff": 5
+    },
+    "E2": {
+      "label": "nuSM + Higgs-Portal Only (lam_S=0, k_eff=4)",
+      "k_eff": 4
+    },
+    "E3": {
+      "label": "Starobinsky + Seesaw Only (lam_HS=0, k_eff=2)",
+      "k_eff": 2
+    },
+    "E4": {
+      "label": "Starobinsky + Singlet Stab. (Non-thermal DM, k_eff=3)",
+      "k_eff": 3
+    }
+  },
+  "assumption_sets": {
+    "S_A": "Strict Planck no-LP + Planck18 1-sigma",
+    "S_B": "Strict Planck no-LP + P-ACT-LB 1-sigma",
+    "S_C": "Relaxed UV cutoff Lambda_UV=1e15 GeV + Planck18 1-sigma",
+    "S_D": "Non-thermal DM bypass + Strict Planck no-LP + Planck18 1-sigma"
+  },
+  "ablation_results": {
+    "E1": {
+      "S_A": {
+        "status": "INFEASIBLE",
+        "iterations": 8,
+        "n_constraints": 13,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "633/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=2.435e+18 GeV)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-15/152",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-13/1000",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "DM_thermal_LZ2024_lamHS_min",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-25/4",
+            "physics_source": "Goldstone thermal relic + LZ 2024 (m_S >= 20.94 TeV)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9607/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9691/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          }
+        ],
+        "farkas_y": [
+          "1/1",
+          "0/1",
+          "0/1",
+          "1/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "phase1_opt": "5617/1000",
+        "sympy_verification": {
+          "sympy_verified": true,
+          "y_nonnegative": true,
+          "AT_y_is_zero": true,
+          "AT_y": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "neg_bT_y": "5617/1000",
+          "neg_bT_y_float": 5.617,
+          "active_constraints": [
+            "RGE_no_LP_lamHS_max",
+            "DM_thermal_LZ2024_lamHS_min"
+          ]
+        },
+        "minimal_core": [
+          "RGE_no_LP_lamHS_max",
+          "DM_thermal_LZ2024_lamHS_min"
+        ]
+      },
+      "S_B": {
+        "status": "INFEASIBLE",
+        "iterations": 10,
+        "n_constraints": 13,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "633/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=2.435e+18 GeV)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-15/152",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-13/1000",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "DM_thermal_LZ2024_lamHS_min",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-25/4",
+            "physics_source": "Goldstone thermal relic + LZ 2024 (m_S >= 20.94 TeV)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9709/10000",
+            "physics_source": "P-ACT-LB 1-sigma (0.9743 +/- 0.0034)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9777/10000",
+            "physics_source": "P-ACT-LB 1-sigma (0.9743 +/- 0.0034)"
+          }
+        ],
+        "farkas_y": [
+          "1/1",
+          "0/1",
+          "0/1",
+          "1/1",
+          "0/1",
+          "0/1",
+          "208/366663",
+          "1/1353",
+          "0/1",
+          "1/1",
+          "0/1",
+          "1/1",
+          "0/1"
+        ],
+        "phase1_opt": "20614167331/3666630000",
+        "sympy_verification": {
+          "sympy_verified": true,
+          "y_nonnegative": true,
+          "AT_y_is_zero": true,
+          "AT_y": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "neg_bT_y": "20614167331/3666630000",
+          "neg_bT_y_float": 5.62210185674584,
+          "active_constraints": [
+            "RGE_no_LP_lamHS_max",
+            "DM_thermal_LZ2024_lamHS_min",
+            "Inflation_Treh_max",
+            "Starobinsky_Nstar_upper",
+            "Starobinsky_ns_upper",
+            "CMB_ns_lower"
+          ]
+        },
+        "minimal_core": [
+          "Inflation_Treh_max",
+          "Starobinsky_Nstar_upper",
+          "Starobinsky_ns_upper",
+          "CMB_ns_lower"
+        ]
+      },
+      "S_C": {
+        "status": "INFEASIBLE",
+        "iterations": 8,
+        "n_constraints": 13,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "799/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=1.000e+15 GeV)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-3/29",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-3/250",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "DM_thermal_LZ2024_lamHS_min",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-25/4",
+            "physics_source": "Goldstone thermal relic + LZ 2024 (m_S >= 20.94 TeV)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9607/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9691/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          }
+        ],
+        "farkas_y": [
+          "1/1",
+          "0/1",
+          "0/1",
+          "1/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "phase1_opt": "5451/1000",
+        "sympy_verification": {
+          "sympy_verified": true,
+          "y_nonnegative": true,
+          "AT_y_is_zero": true,
+          "AT_y": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "neg_bT_y": "5451/1000",
+          "neg_bT_y_float": 5.451,
+          "active_constraints": [
+            "RGE_no_LP_lamHS_max",
+            "DM_thermal_LZ2024_lamHS_min"
+          ]
+        },
+        "minimal_core": [
+          "RGE_no_LP_lamHS_max",
+          "DM_thermal_LZ2024_lamHS_min"
+        ]
+      },
+      "S_D": {
+        "status": "FEASIBLE",
+        "iterations": 7,
+        "n_constraints": 13,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "633/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=2.435e+18 GeV)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-15/152",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-13/1000",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "lamHS_nonneg",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Non-negative Higgs-singlet portal coupling (DM bypassed or absent)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9607/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9691/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          }
+        ],
+        "primal_x": [
+          "247/1875",
+          "0/1",
+          "9311831/1040000",
+          "9311831/1040000",
+          "253011/5000",
+          "9607/10000"
+        ],
+        "primal_x_float": [
+          0.13173333333333334,
+          0.0,
+          8.953683653846154,
+          8.953683653846154,
+          50.6022,
+          0.9607
+        ],
+        "sympy_verification": {
+          "sympy_verified": true,
+          "min_slack_float": 0.0
+        }
+      }
+    },
+    "E2": {
+      "S_A": {
+        "status": "INFEASIBLE",
+        "iterations": 8,
+        "n_constraints": 13,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "633/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=2.435e+18 GeV)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-15/152",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-13/1000",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "DM_thermal_LZ2024_lamHS_min",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-25/4",
+            "physics_source": "Goldstone thermal relic + LZ 2024 (m_S >= 20.94 TeV)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9607/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9691/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          }
+        ],
+        "farkas_y": [
+          "1/1",
+          "0/1",
+          "0/1",
+          "1/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "phase1_opt": "5617/1000",
+        "sympy_verification": {
+          "sympy_verified": true,
+          "y_nonnegative": true,
+          "AT_y_is_zero": true,
+          "AT_y": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "neg_bT_y": "5617/1000",
+          "neg_bT_y_float": 5.617,
+          "active_constraints": [
+            "RGE_no_LP_lamHS_max",
+            "DM_thermal_LZ2024_lamHS_min"
+          ]
+        },
+        "minimal_core": [
+          "RGE_no_LP_lamHS_max",
+          "DM_thermal_LZ2024_lamHS_min"
+        ]
+      },
+      "S_B": {
+        "status": "INFEASIBLE",
+        "iterations": 10,
+        "n_constraints": 13,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "633/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=2.435e+18 GeV)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-15/152",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-13/1000",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "DM_thermal_LZ2024_lamHS_min",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-25/4",
+            "physics_source": "Goldstone thermal relic + LZ 2024 (m_S >= 20.94 TeV)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9709/10000",
+            "physics_source": "P-ACT-LB 1-sigma (0.9743 +/- 0.0034)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9777/10000",
+            "physics_source": "P-ACT-LB 1-sigma (0.9743 +/- 0.0034)"
+          }
+        ],
+        "farkas_y": [
+          "1/1",
+          "0/1",
+          "0/1",
+          "1/1",
+          "0/1",
+          "0/1",
+          "208/366663",
+          "1/1353",
+          "0/1",
+          "1/1",
+          "0/1",
+          "1/1",
+          "0/1"
+        ],
+        "phase1_opt": "20614167331/3666630000",
+        "sympy_verification": {
+          "sympy_verified": true,
+          "y_nonnegative": true,
+          "AT_y_is_zero": true,
+          "AT_y": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "neg_bT_y": "20614167331/3666630000",
+          "neg_bT_y_float": 5.62210185674584,
+          "active_constraints": [
+            "RGE_no_LP_lamHS_max",
+            "DM_thermal_LZ2024_lamHS_min",
+            "Inflation_Treh_max",
+            "Starobinsky_Nstar_upper",
+            "Starobinsky_ns_upper",
+            "CMB_ns_lower"
+          ]
+        },
+        "minimal_core": [
+          "Inflation_Treh_max",
+          "Starobinsky_Nstar_upper",
+          "Starobinsky_ns_upper",
+          "CMB_ns_lower"
+        ]
+      },
+      "S_C": {
+        "status": "INFEASIBLE",
+        "iterations": 8,
+        "n_constraints": 13,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "799/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=1.000e+15 GeV)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-3/29",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-3/250",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "DM_thermal_LZ2024_lamHS_min",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-25/4",
+            "physics_source": "Goldstone thermal relic + LZ 2024 (m_S >= 20.94 TeV)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9607/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9691/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          }
+        ],
+        "farkas_y": [
+          "1/1",
+          "0/1",
+          "0/1",
+          "1/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "phase1_opt": "5451/1000",
+        "sympy_verification": {
+          "sympy_verified": true,
+          "y_nonnegative": true,
+          "AT_y_is_zero": true,
+          "AT_y": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "neg_bT_y": "5451/1000",
+          "neg_bT_y_float": 5.451,
+          "active_constraints": [
+            "RGE_no_LP_lamHS_max",
+            "DM_thermal_LZ2024_lamHS_min"
+          ]
+        },
+        "minimal_core": [
+          "RGE_no_LP_lamHS_max",
+          "DM_thermal_LZ2024_lamHS_min"
+        ]
+      },
+      "S_D": {
+        "status": "FEASIBLE",
+        "iterations": 7,
+        "n_constraints": 13,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "633/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=2.435e+18 GeV)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-15/152",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-13/1000",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "lamHS_nonneg",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Non-negative Higgs-singlet portal coupling (DM bypassed or absent)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9607/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9691/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          }
+        ],
+        "primal_x": [
+          "247/1875",
+          "0/1",
+          "9311831/1040000",
+          "9311831/1040000",
+          "253011/5000",
+          "9607/10000"
+        ],
+        "primal_x_float": [
+          0.13173333333333334,
+          0.0,
+          8.953683653846154,
+          8.953683653846154,
+          50.6022,
+          0.9607
+        ],
+        "sympy_verification": {
+          "sympy_verified": true,
+          "min_slack_float": 0.0
+        }
+      }
+    },
+    "E3": {
+      "S_A": {
+        "status": "INFEASIBLE",
+        "iterations": 8,
+        "n_constraints": 15,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "633/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=2.435e+18 GeV)"
+          },
+          {
+            "name": "E3_no_singlet_lamHS_zero",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Class definition E3 (lambda_HS = 0)"
+          },
+          {
+            "name": "E3_lamHS_nonneg",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Class definition E3 (lambda_HS = 0)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-15/152",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-13/1000",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "lamHS_nonneg",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Non-negative Higgs-singlet portal coupling (DM bypassed or absent)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9607/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9691/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          }
+        ],
+        "farkas_y": [
+          "0/1",
+          "15/152",
+          "0/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "phase1_opt": "13/1000",
+        "sympy_verification": {
+          "sympy_verified": true,
+          "y_nonnegative": true,
+          "AT_y_is_zero": true,
+          "AT_y": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "neg_bT_y": "13/1000",
+          "neg_bT_y_float": 0.013,
+          "active_constraints": [
+            "E3_no_singlet_lamHS_zero",
+            "RGE_min_lamH_envelope",
+            "EW_vacuum_stability"
+          ]
+        },
+        "minimal_core": [
+          "E3_no_singlet_lamHS_zero",
+          "RGE_min_lamH_envelope",
+          "EW_vacuum_stability"
+        ]
+      },
+      "S_B": {
+        "status": "INFEASIBLE",
+        "iterations": 10,
+        "n_constraints": 15,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "633/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=2.435e+18 GeV)"
+          },
+          {
+            "name": "E3_no_singlet_lamHS_zero",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Class definition E3 (lambda_HS = 0)"
+          },
+          {
+            "name": "E3_lamHS_nonneg",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Class definition E3 (lambda_HS = 0)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-15/152",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-13/1000",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "lamHS_nonneg",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Non-negative Higgs-singlet portal coupling (DM bypassed or absent)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9709/10000",
+            "physics_source": "P-ACT-LB 1-sigma (0.9743 +/- 0.0034)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9777/10000",
+            "physics_source": "P-ACT-LB 1-sigma (0.9743 +/- 0.0034)"
+          }
+        ],
+        "farkas_y": [
+          "0/1",
+          "15/152",
+          "0/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "208/366663",
+          "1/1353",
+          "0/1",
+          "1/1",
+          "0/1",
+          "1/1",
+          "0/1"
+        ],
+        "phase1_opt": "66372811/3666630000",
+        "sympy_verification": {
+          "sympy_verified": true,
+          "y_nonnegative": true,
+          "AT_y_is_zero": true,
+          "AT_y": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "neg_bT_y": "66372811/3666630000",
+          "neg_bT_y_float": 0.018101856745840184,
+          "active_constraints": [
+            "E3_no_singlet_lamHS_zero",
+            "RGE_min_lamH_envelope",
+            "EW_vacuum_stability",
+            "Inflation_Treh_max",
+            "Starobinsky_Nstar_upper",
+            "Starobinsky_ns_upper",
+            "CMB_ns_lower"
+          ]
+        },
+        "minimal_core": [
+          "Inflation_Treh_max",
+          "Starobinsky_Nstar_upper",
+          "Starobinsky_ns_upper",
+          "CMB_ns_lower"
+        ]
+      },
+      "S_C": {
+        "status": "INFEASIBLE",
+        "iterations": 8,
+        "n_constraints": 15,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "799/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=1.000e+15 GeV)"
+          },
+          {
+            "name": "E3_no_singlet_lamHS_zero",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Class definition E3 (lambda_HS = 0)"
+          },
+          {
+            "name": "E3_lamHS_nonneg",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Class definition E3 (lambda_HS = 0)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-3/29",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-3/250",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "lamHS_nonneg",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Non-negative Higgs-singlet portal coupling (DM bypassed or absent)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9607/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9691/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          }
+        ],
+        "farkas_y": [
+          "0/1",
+          "3/29",
+          "0/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "phase1_opt": "3/250",
+        "sympy_verification": {
+          "sympy_verified": true,
+          "y_nonnegative": true,
+          "AT_y_is_zero": true,
+          "AT_y": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "neg_bT_y": "3/250",
+          "neg_bT_y_float": 0.012,
+          "active_constraints": [
+            "E3_no_singlet_lamHS_zero",
+            "RGE_min_lamH_envelope",
+            "EW_vacuum_stability"
+          ]
+        },
+        "minimal_core": [
+          "E3_no_singlet_lamHS_zero",
+          "RGE_min_lamH_envelope",
+          "EW_vacuum_stability"
+        ]
+      },
+      "S_D": {
+        "status": "INFEASIBLE",
+        "iterations": 8,
+        "n_constraints": 15,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "633/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=2.435e+18 GeV)"
+          },
+          {
+            "name": "E3_no_singlet_lamHS_zero",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Class definition E3 (lambda_HS = 0)"
+          },
+          {
+            "name": "E3_lamHS_nonneg",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Class definition E3 (lambda_HS = 0)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-15/152",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-13/1000",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "lamHS_nonneg",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Non-negative Higgs-singlet portal coupling (DM bypassed or absent)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9607/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9691/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          }
+        ],
+        "farkas_y": [
+          "0/1",
+          "15/152",
+          "0/1",
+          "1/1",
+          "1/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1"
+        ],
+        "phase1_opt": "13/1000",
+        "sympy_verification": {
+          "sympy_verified": true,
+          "y_nonnegative": true,
+          "AT_y_is_zero": true,
+          "AT_y": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "neg_bT_y": "13/1000",
+          "neg_bT_y_float": 0.013,
+          "active_constraints": [
+            "E3_no_singlet_lamHS_zero",
+            "RGE_min_lamH_envelope",
+            "EW_vacuum_stability"
+          ]
+        },
+        "minimal_core": [
+          "E3_no_singlet_lamHS_zero",
+          "RGE_min_lamH_envelope",
+          "EW_vacuum_stability"
+        ]
+      }
+    },
+    "E4": {
+      "S_A": {
+        "status": "FEASIBLE",
+        "iterations": 7,
+        "n_constraints": 13,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "633/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=2.435e+18 GeV)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-15/152",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-13/1000",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "lamHS_nonneg",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Non-negative Higgs-singlet portal coupling (DM bypassed or absent)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9607/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9691/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          }
+        ],
+        "primal_x": [
+          "247/1875",
+          "0/1",
+          "9311831/1040000",
+          "9311831/1040000",
+          "253011/5000",
+          "9607/10000"
+        ],
+        "primal_x_float": [
+          0.13173333333333334,
+          0.0,
+          8.953683653846154,
+          8.953683653846154,
+          50.6022,
+          0.9607
+        ],
+        "sympy_verification": {
+          "sympy_verified": true,
+          "min_slack_float": 0.0
+        }
+      },
+      "S_B": {
+        "status": "INFEASIBLE",
+        "iterations": 9,
+        "n_constraints": 13,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "633/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=2.435e+18 GeV)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-15/152",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-13/1000",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "lamHS_nonneg",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Non-negative Higgs-singlet portal coupling (DM bypassed or absent)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9709/10000",
+            "physics_source": "P-ACT-LB 1-sigma (0.9743 +/- 0.0034)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9777/10000",
+            "physics_source": "P-ACT-LB 1-sigma (0.9743 +/- 0.0034)"
+          }
+        ],
+        "farkas_y": [
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "0/1",
+          "208/366663",
+          "1/1353",
+          "0/1",
+          "1/1",
+          "0/1",
+          "1/1",
+          "0/1"
+        ],
+        "phase1_opt": "18706621/3666630000",
+        "sympy_verification": {
+          "sympy_verified": true,
+          "y_nonnegative": true,
+          "AT_y_is_zero": true,
+          "AT_y": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "neg_bT_y": "18706621/3666630000",
+          "neg_bT_y_float": 0.005101856745840186,
+          "active_constraints": [
+            "Inflation_Treh_max",
+            "Starobinsky_Nstar_upper",
+            "Starobinsky_ns_upper",
+            "CMB_ns_lower"
+          ]
+        },
+        "minimal_core": [
+          "Inflation_Treh_max",
+          "Starobinsky_Nstar_upper",
+          "Starobinsky_ns_upper",
+          "CMB_ns_lower"
+        ]
+      },
+      "S_C": {
+        "status": "FEASIBLE",
+        "iterations": 7,
+        "n_constraints": 13,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "799/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=1.000e+15 GeV)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-3/29",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-3/250",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "lamHS_nonneg",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Non-negative Higgs-singlet portal coupling (DM bypassed or absent)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9607/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9691/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          }
+        ],
+        "primal_x": [
+          "29/250",
+          "0/1",
+          "9311831/1040000",
+          "9311831/1040000",
+          "253011/5000",
+          "9607/10000"
+        ],
+        "primal_x_float": [
+          0.116,
+          0.0,
+          8.953683653846154,
+          8.953683653846154,
+          50.6022,
+          0.9607
+        ],
+        "sympy_verification": {
+          "sympy_verified": true,
+          "min_slack_float": 0.0
+        }
+      },
+      "S_D": {
+        "status": "FEASIBLE",
+        "iterations": 7,
+        "n_constraints": 13,
+        "constraints": [
+          {
+            "name": "RGE_no_LP_lamHS_max",
+            "a": [
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "633/1000",
+            "physics_source": "2-loop SM+S+N1 RGE (Lambda_UV=2.435e+18 GeV)"
+          },
+          {
+            "name": "RGE_min_lamH_envelope",
+            "a": [
+              "-15/152",
+              "1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-13/1000",
+            "physics_source": "2-loop RGE outer hyperplane (0 false exclusions over 80 pts)"
+          },
+          {
+            "name": "EW_vacuum_stability",
+            "a": [
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Absolute EW vacuum stability min_mu lambda_H(mu) >= 0"
+          },
+          {
+            "name": "lamHS_nonneg",
+            "a": [
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Non-negative Higgs-singlet portal coupling (DM bypassed or absent)"
+          },
+          {
+            "name": "Lepto_flavored_M1_floor",
+            "a": [
+              "0/1",
+              "0/1",
+              "-1/1",
+              "0/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "-44/5",
+            "physics_source": "Flavored Davidson-Ibarra leptogenesis floor log10(M1/GeV) >= 8.8"
+          },
+          {
+            "name": "Lepto_Treh_ge_M1",
+            "a": [
+              "0/1",
+              "0/1",
+              "1/1",
+              "-1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "0/1",
+            "physics_source": "Thermal leptogenesis requires T_reh >= M_1"
+          },
+          {
+            "name": "Inflation_Treh_max",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1",
+              "0/1",
+              "0/1"
+            ],
+            "b": "791/50",
+            "physics_source": "Instantaneous reheating bound T_reh <= rho_end^(1/4) = 6.46e+15 GeV"
+          },
+          {
+            "name": "Starobinsky_Nstar_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "-208/271",
+              "1/1",
+              "0/1"
+            ],
+            "b": "2207/50",
+            "physics_source": "Liddle-Leach Starobinsky reheating upper outer envelope"
+          },
+          {
+            "name": "Starobinsky_Nstar_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "208/271",
+              "-1/1",
+              "0/1"
+            ],
+            "b": "-4373/100",
+            "physics_source": "Liddle-Leach Starobinsky reheating lower outer envelope"
+          },
+          {
+            "name": "Starobinsky_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1353",
+              "1/1"
+            ],
+            "b": "4621/5000",
+            "physics_source": "Starobinsky n_s(N_*) outer upper linear bound"
+          },
+          {
+            "name": "Starobinsky_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1353",
+              "-1/1"
+            ],
+            "b": "-9233/10000",
+            "physics_source": "Starobinsky n_s(N_*) outer lower linear bound"
+          },
+          {
+            "name": "CMB_ns_lower",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "-1/1"
+            ],
+            "b": "-9607/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          },
+          {
+            "name": "CMB_ns_upper",
+            "a": [
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "0/1",
+              "1/1"
+            ],
+            "b": "9691/10000",
+            "physics_source": "Planck 2018 1-sigma (0.9649 +/- 0.0042)"
+          }
+        ],
+        "primal_x": [
+          "247/1875",
+          "0/1",
+          "9311831/1040000",
+          "9311831/1040000",
+          "253011/5000",
+          "9607/10000"
+        ],
+        "primal_x_float": [
+          0.13173333333333334,
+          0.0,
+          8.953683653846154,
+          8.953683653846154,
+          50.6022,
+          0.9607
+        ],
+        "sympy_verification": {
+          "sympy_verified": true,
+          "min_slack_float": 0.0
+        }
+      }
+    }
+  }
+}

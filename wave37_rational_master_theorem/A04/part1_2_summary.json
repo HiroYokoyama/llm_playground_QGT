@@ -1,0 +1,249 @@
+{
+  "fields_table": [
+    {
+      "name": "Real scalar (s=0, xi=1/6 or 0)",
+      "spin": "0",
+      "order": "2nd (Laplace)",
+      "dof": 1,
+      "unitary": true,
+      "c": "1/120",
+      "120c": "1",
+      "a": "1/360",
+      "note": "Gilkey-DeWitt a2 (exact)"
+    },
+    {
+      "name": "Complex scalar (s=0, 2 real)",
+      "spin": "0",
+      "order": "2nd (Laplace)",
+      "dof": 2,
+      "unitary": true,
+      "c": "1/60",
+      "120c": "2",
+      "a": "1/180",
+      "note": "2 x real scalar"
+    },
+    {
+      "name": "Weyl/Majorana fermion (s=1/2)",
+      "spin": "1/2",
+      "order": "1st (Dirac)",
+      "dof": 2,
+      "unitary": true,
+      "c": "1/40",
+      "120c": "3",
+      "a": "11/720",
+      "note": "Gilkey-DeWitt a2 (exact)"
+    },
+    {
+      "name": "Dirac fermion (s=1/2, 2 Weyl)",
+      "spin": "1/2",
+      "order": "1st (Dirac)",
+      "dof": 4,
+      "unitary": true,
+      "c": "1/20",
+      "120c": "6",
+      "a": "11/360",
+      "note": "2 x Weyl fermion"
+    },
+    {
+      "name": "Massless vector (s=1, A_mu)",
+      "spin": "1",
+      "order": "2nd (Maxwell/YM)",
+      "dof": 2,
+      "unitary": true,
+      "c": "1/10",
+      "120c": "12",
+      "a": "31/180",
+      "note": "Gilkey-DeWitt a2 (exact)"
+    },
+    {
+      "name": "Antisym. 2-form (B_{mu nu})",
+      "spin": "0 (dual)",
+      "order": "2nd (Hodge-de Rham)",
+      "dof": 1,
+      "unitary": true,
+      "c": "1/120",
+      "120c": "1",
+      "a": "-179/360",
+      "note": "Gilkey-DeWitt a2 (exact); c_B = c_0"
+    },
+    {
+      "name": "Antisym. 3-form (C_{mu nu rho})",
+      "spin": "none",
+      "order": "2nd (Hodge-de Rham)",
+      "dof": 0,
+      "unitary": true,
+      "c": "0",
+      "120c": "0",
+      "a": "1",
+      "note": "Pure topological in 4D (c_C = 0)"
+    },
+    {
+      "name": "Einstein graviton (s=2, Ricci-flat)",
+      "spin": "2",
+      "order": "2nd (Lichnerowicz)",
+      "dof": 2,
+      "unitary": true,
+      "c": "53/45",
+      "120c": "424/3",
+      "a": null,
+      "note": "On-shell c-a = 53/45 ('t Hooft-Veltman / CD78)"
+    },
+    {
+      "name": "Weyl graviton (pure C^2, N=0 CSG)",
+      "spin": "2",
+      "order": "4th (Box^2)",
+      "dof": 6,
+      "unitary": false,
+      "c": "199/30",
+      "120c": "796",
+      "a": "87/20",
+      "note": "Fradkin-Tseytlin (1982); ghosts included"
+    },
+    {
+      "name": "Stelle gravity (R + C^2 + R^2)",
+      "spin": "2+0",
+      "order": "4th (Box^2)",
+      "dof": 8,
+      "unitary": false,
+      "c": "133/20",
+      "120c": "798",
+      "a": null,
+      "note": "Avramidi-Barvinsky (1985) / W36-A10"
+    },
+    {
+      "name": "N=4 SYM multiplet (1V+4W+6S)",
+      "spin": "0,1/2,1",
+      "order": "1st/2nd",
+      "dof": 16,
+      "unitary": true,
+      "c": "1/4",
+      "120c": "30",
+      "a": "1/4",
+      "note": "Exact superconformal identity a=c=1/4"
+    },
+    {
+      "name": "N=4 CSG (minimal, pure)",
+      "spin": "0..2",
+      "order": "4th/3rd/2nd",
+      "dof": null,
+      "unitary": false,
+      "c": "-1",
+      "120c": "-120",
+      "a": null,
+      "note": "Fradkin-Tseytlin (1982, PLB 110, 117)"
+    }
+  ],
+  "SM_1loop": {
+    "N0": 4,
+    "NW": 45,
+    "N1": 12,
+    "120c_matter": 283,
+    "c_matter": "283/120",
+    "beta1_matter": 0.014934320297282078,
+    "120c_SM_Stelle": 1081,
+    "c_SM_Stelle": "1081/120",
+    "beta1_SM_Stelle": 0.05704593724862871,
+    "120c_nuSM_matter": 292,
+    "c_nuSM_matter": "73/30",
+    "beta1_nuSM_matter": 0.015409263345605535
+  },
+  "fradkin_tseytlin_N4_CSG": {
+    "c_CSG": "-1",
+    "120c_CSG": -120,
+    "c_N4_SYM": "1/4",
+    "120c_N4_SYM": 30,
+    "unique_integer_solution_nv": [
+      4
+    ],
+    "note": "Requires exact N=4 CSG + 4 N=4 SYM multiplets; contains tree-level 4th-order spin-2, 3rd-order spin-3/2, and 4th-order scalar ghosts and is strictly non-chiral."
+  },
+  "poincare_sugra_ricci_flat": {
+    "N=1": {
+      "content": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "c_minus_a_exact": "191/360",
+      "c_minus_a_float": 0.5305555555555556
+    },
+    "N=2": {
+      "content": [
+        1,
+        2,
+        1,
+        0,
+        0
+      ],
+      "c_minus_a_exact": "-17/90",
+      "c_minus_a_float": -0.18888888888888888
+    },
+    "N=3": {
+      "content": [
+        1,
+        3,
+        3,
+        1,
+        0
+      ],
+      "c_minus_a_exact": "-233/240",
+      "c_minus_a_float": -0.9708333333333333
+    },
+    "N=4": {
+      "content": [
+        1,
+        4,
+        6,
+        4,
+        2
+      ],
+      "c_minus_a_exact": "-323/180",
+      "c_minus_a_float": -1.7944444444444445
+    },
+    "N=5": {
+      "content": [
+        1,
+        5,
+        10,
+        11,
+        10
+      ],
+      "c_minus_a_exact": "-377/144",
+      "c_minus_a_float": -2.6180555555555554
+    },
+    "N=6": {
+      "content": [
+        1,
+        6,
+        16,
+        26,
+        30
+      ],
+      "c_minus_a_exact": "-413/120",
+      "c_minus_a_float": -3.441666666666667
+    },
+    "N=8": {
+      "content": [
+        1,
+        8,
+        28,
+        56,
+        70
+      ],
+      "c_minus_a_exact": "-229/45",
+      "c_minus_a_float": -5.088888888888889
+    }
+  },
+  "regeneration": {
+    "M_P_GeV": 2.43536e+18,
+    "M_GUT_GeV": 2e+16,
+    "M_t_GeV": 172.76,
+    "N_e_SM_Stelle_to_cW_025": 4.382433036561418,
+    "N_e_SM_Stelle_to_cW_050": 8.764866073122835,
+    "N_e_SM_matter_to_cW_025": 16.739965061918348,
+    "cW_at_876_efolds_SM_Stelle": 0.49972241029798753,
+    "m2_over_MP_at_876_efolds": 0.7073031485153344
+  }
+}

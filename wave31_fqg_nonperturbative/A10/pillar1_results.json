@@ -1,0 +1,219 @@
+{
+  "parameter_inflation": [
+    {
+      "model": "GR + SM (baseline)",
+      "new_bosonic_dof": 0,
+      "new_params_k_eff": 0,
+      "added_parameters": "none",
+      "solves_inflation": false,
+      "solves_ew_stability": false,
+      "solves_pact_lb": false
+    },
+    {
+      "model": "Starobinsky (R + R^2)",
+      "new_bosonic_dof": 1,
+      "new_params_k_eff": 1,
+      "added_parameters": "m_phi (or beta_R)",
+      "solves_inflation": true,
+      "solves_ew_stability": false,
+      "solves_pact_lb": false
+    },
+    {
+      "model": "Pure Anselmi-Piva FQG (R + R^2 + C^2)",
+      "new_bosonic_dof": 6,
+      "new_params_k_eff": 2,
+      "added_parameters": "m_phi, m_chi (fakeon mass)",
+      "solves_inflation": true,
+      "solves_ew_stability": false,
+      "solves_pact_lb": false
+    },
+    {
+      "model": "Wave 31: FQG + Kination",
+      "new_bosonic_dof": 7,
+      "new_params_k_eff": 4,
+      "added_parameters": "m_phi, m_chi, T_reh (or N_kin), w_kin",
+      "solves_inflation": true,
+      "solves_ew_stability": false,
+      "solves_pact_lb": true
+    },
+    {
+      "model": "Wave 31: FQG + Kination + Singlet S",
+      "new_bosonic_dof": 8,
+      "new_params_k_eff": 8,
+      "added_parameters": "m_phi, m_chi, T_reh/N_kin, w_kin, m_S, lambda_S, lambda_HS, xi_S (and optionally xi_H -> 9)",
+      "solves_inflation": true,
+      "solves_ew_stability": true,
+      "solves_pact_lb": true
+    }
+  ],
+  "slow_roll_grid": [
+    {
+      "N_star": 45,
+      "n_s": 0.95742,
+      "r_staro": 0.005117,
+      "tension_planck_sigma": -1.78,
+      "tension_pact_lb_sigma": -4.96
+    },
+    {
+      "N_star": 50,
+      "n_s": 0.96157,
+      "r_staro": 0.004192,
+      "tension_planck_sigma": -0.79,
+      "tension_pact_lb_sigma": -3.74
+    },
+    {
+      "N_star": 52,
+      "n_s": 0.96301,
+      "r_staro": 0.003892,
+      "tension_planck_sigma": -0.45,
+      "tension_pact_lb_sigma": -3.32
+    },
+    {
+      "N_star": 55,
+      "n_s": 0.96498,
+      "r_staro": 0.003498,
+      "tension_planck_sigma": 0.02,
+      "tension_pact_lb_sigma": -2.74
+    },
+    {
+      "N_star": 58,
+      "n_s": 0.96675,
+      "r_staro": 0.003162,
+      "tension_planck_sigma": 0.44,
+      "tension_pact_lb_sigma": -2.22
+    },
+    {
+      "N_star": 60,
+      "n_s": 0.96783,
+      "r_staro": 0.002964,
+      "tension_planck_sigma": 0.7,
+      "tension_pact_lb_sigma": -1.9
+    },
+    {
+      "N_star": 62,
+      "n_s": 0.96884,
+      "r_staro": 0.002784,
+      "tension_planck_sigma": 0.94,
+      "tension_pact_lb_sigma": -1.61
+    },
+    {
+      "N_star": 65,
+      "n_s": 0.97025,
+      "r_staro": 0.002544,
+      "tension_planck_sigma": 1.27,
+      "tension_pact_lb_sigma": -1.19
+    },
+    {
+      "N_star": 68,
+      "n_s": 0.97153,
+      "r_staro": 0.002333,
+      "tension_planck_sigma": 1.58,
+      "tension_pact_lb_sigma": -0.81
+    },
+    {
+      "N_star": 70,
+      "n_s": 0.97233,
+      "r_staro": 0.002207,
+      "tension_planck_sigma": 1.77,
+      "tension_pact_lb_sigma": -0.58
+    }
+  ],
+  "observational_benchmarks": {
+    "Planck_2018_ns": [
+      0.9649,
+      0.0042
+    ],
+    "P_ACT_LB_ns_Wave30_ref": [
+      0.9743,
+      0.0034
+    ]
+  },
+  "reheating_analysis": {
+    "N_inst_ref": 55.5,
+    "T_end_eff_GeV": 6000000000000000.0,
+    "T_reh_pert_GeV": 3100000000.0,
+    "N_pert": 50.675,
+    "n_s_pert": 0.96207,
+    "r_pert": 0.004087,
+    "tension_pert_vs_PACT_sigma": -3.6,
+    "N_star_needed_PACT_minus_2sig": 59.38,
+    "N_star_needed_PACT_minus_1sig": 66.49,
+    "N_star_needed_PACT_central": 75.5,
+    "N_kin_from_inst_for_PACT_m1sig": 21.99,
+    "T_reh_kin_from_inst_for_PACT_m1sig_GeV": 28.41,
+    "N_kin_from_inst_for_PACT_central": 40.0,
+    "T_reh_kin_from_inst_for_PACT_central_GeV": 5.251e-11,
+    "N_kin_from_pert_for_PACT_m1sig": 31.64
+  },
+  "ew_stability_1loop_toy": {
+    "sm_baseline": {
+      "lambda_HS_in": 0.0,
+      "lambda_S_in": 0.0,
+      "m_S_GeV": 1000.0,
+      "min_lambda_H": -0.03413581710339544,
+      "instability_scale_GeV": 88312183.41846897,
+      "max_lambda_S": 0.0,
+      "landau_scale_GeV": null,
+      "stable_to_MP": false
+    },
+    "lambda_HS_scan_stable_range": [
+      0.45,
+      0.55
+    ],
+    "lambda_HS_landau_onset": 0.5750000000000001,
+    "note": "1-loop MS-bar toy RG (does not include 2-loop/NNLO threshold matching); qualitatively confirms SM metastability (min lambda_H < 0 around 1e9-1e10 GeV) and narrow portal window avoiding both vacuum instability and Landau pole."
+  },
+  "barbieri_giudice_tuning": {
+    "r_FQG_vs_m_chi": [
+      {
+        "xi": 0.01,
+        "m_chi_over_m_phi": 7.0711,
+        "BG_dlnr_dlnmchi": 0.0198
+      },
+      {
+        "xi": 0.1,
+        "m_chi_over_m_phi": 2.2361,
+        "BG_dlnr_dlnmchi": 0.1818
+      },
+      {
+        "xi": 1.0,
+        "m_chi_over_m_phi": 0.7071,
+        "BG_dlnr_dlnmchi": 1.0
+      },
+      {
+        "xi": 10.0,
+        "m_chi_over_m_phi": 0.2236,
+        "BG_dlnr_dlnmchi": 1.8182
+      },
+      {
+        "xi": 100.0,
+        "m_chi_over_m_phi": 0.0707,
+        "BG_dlnr_dlnmchi": 1.9802
+      }
+    ],
+    "min_lambda_H_vs_lambda_HS_at_crit": 56.21,
+    "Higgs_mass_vs_singlet_m_S": [
+      {
+        "m_S_GeV": 1000.0,
+        "lambda_HS": 0.45,
+        "BG_mH2_vs_mS2": 0.182
+      },
+      {
+        "m_S_GeV": 1000000.0,
+        "lambda_HS": 0.45,
+        "BG_mH2_vs_mS2": 181650.801
+      },
+      {
+        "m_S_GeV": 1000000000.0,
+        "lambda_HS": 0.45,
+        "BG_mH2_vs_mS2": 181650800750.005
+      },
+      {
+        "m_S_GeV": 1000000000000.0,
+        "lambda_HS": 0.45,
+        "BG_mH2_vs_mS2": 1.8165080075000496e+17
+      }
+    ],
+    "d_ln_1mns_d_ln_Treh_kination": 0.00501
+  }
+}

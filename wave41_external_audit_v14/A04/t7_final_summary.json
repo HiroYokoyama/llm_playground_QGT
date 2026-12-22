@@ -1,0 +1,39 @@
+{
+  "m_S_100TeV": {
+    "sv_sw": 2.2478563104040403e-26,
+    "sv_rel": 2.3623828766477977e-26,
+    "sig_SI_rel": 9.442432069646267e-46,
+    "lam_rel": 31.89431279215302
+  },
+  "LZ2024_crossings_TeV": {
+    "C_LZ=5.2e-47/TeV": {
+      "full_rel_TeV": 17.049,
+      "full_swave_TeV": 16.134,
+      "W39_2.6027e-26_TeV": 20.004,
+      "W40_2.1746e-26_TeV": 16.714
+    },
+    "C_LZ=5.6e-47/TeV": {
+      "full_rel_TeV": 15.786,
+      "full_swave_TeV": 14.936,
+      "W39_2.6027e-26_TeV": 18.575,
+      "W40_2.1746e-26_TeV": 15.52
+    },
+    "C_LZ=6.0e-47/TeV": {
+      "full_rel_TeV": 14.694,
+      "full_swave_TeV": 13.898,
+      "W39_2.6027e-26_TeV": 17.337,
+      "W40_2.1746e-26_TeV": 14.485
+    }
+  },
+  "unitarity_ceilings_TeV": {
+    "lambda_4pi": {
+      "full_rel_TeV": 40.038,
+      "full_swave_TeV": 41.06
+    },
+    "lambda_8pi": {
+      "full_rel_TeV": 79.119,
+      "full_swave_TeV": 81.091
+    }
+  },
+  "GK_unitarity_TeV": 120.28
+}

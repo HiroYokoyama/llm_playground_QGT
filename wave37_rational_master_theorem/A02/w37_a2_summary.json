@@ -1,0 +1,390 @@
+{
+  "small_Q_scan_N60": [
+    {
+      "Q_star": 1e-05,
+      "th": {
+        "Q_star": 1e-05,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.977142955409025,
+        "H_star_Mp": 1.1693103000439468e-05,
+        "T_star_Mp": 2.906442574488139e-05,
+        "T_over_H": 2.4856041842605037,
+        "mu_Mp": 0.00033432113179862795,
+        "C_diss": 1.2069500119917667e-05,
+        "n_s": 0.9831829939598293,
+        "r": 0.013193818518080868,
+        "G_Q": 0.998742545798328,
+        "in_PACTLB_1sig": false
+      },
+      "nt": {
+        "Q_star": 1e-05,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.977142955409025,
+        "H_star_Mp": 2.624499186561653e-05,
+        "T_star_Mp": 4.3543173724249775e-05,
+        "T_over_H": 1.6591041044023158,
+        "mu_Mp": 0.0005731147773237944,
+        "C_diss": 1.808204796817579e-05,
+        "n_s": 0.9751053974179626,
+        "r": 0.06646665768037041,
+        "G_Q": 0.998742545798328,
+        "in_PACTLB_1sig": false
+      }
+    },
+    {
+      "Q_star": 0.0001,
+      "th": {
+        "Q_star": 0.0001,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.976187027674658,
+        "H_star_Mp": 8.020539778401554e-06,
+        "T_star_Mp": 4.2805347402816415e-05,
+        "T_over_H": 5.336965913202823,
+        "mu_Mp": 0.000260031313716846,
+        "C_diss": 5.621171371131427e-05,
+        "n_s": 0.9833562938391651,
+        "r": 0.006207520317422761,
+        "G_Q": 0.998742545798328,
+        "in_PACTLB_1sig": false
+      },
+      "nt": {
+        "Q_star": 0.0001,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.976187027674658,
+        "H_star_Mp": 2.622198453910556e-05,
+        "T_star_Mp": 7.739786947125119e-05,
+        "T_over_H": 2.95164042049623,
+        "mu_Mp": 0.0005727964135356568,
+        "C_diss": 0.00010163839670875763,
+        "n_s": 0.9751337807012419,
+        "r": 0.06635017451909969,
+        "G_Q": 0.998742545798328,
+        "in_PACTLB_1sig": false
+      }
+    },
+    {
+      "Q_star": 0.0005,
+      "th": {
+        "Q_star": 0.0005,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.971944643442843,
+        "H_star_Mp": 6.136146206210065e-06,
+        "T_star_Mp": 5.598654799033438e-05,
+        "T_over_H": 9.124057039852374,
+        "mu_Mp": 0.0002175419489213077,
+        "C_diss": 0.00016440055048409362,
+        "n_s": 0.9833966795801388,
+        "r": 0.0036333091584685234,
+        "G_Q": 0.998742545798328,
+        "in_PACTLB_1sig": false
+      },
+      "nt": {
+        "Q_star": 0.0005,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.971944643442843,
+        "H_star_Mp": 2.6065494038171547e-05,
+        "T_star_Mp": 0.00011539017222901412,
+        "T_over_H": 4.426932098813523,
+        "mu_Mp": 0.0005705887301403047,
+        "C_diss": 0.0003388351044286449,
+        "n_s": 0.9753277476379765,
+        "r": 0.06556059361589643,
+        "G_Q": 0.998742545798328,
+        "in_PACTLB_1sig": false
+      }
+    },
+    {
+      "Q_star": 0.001,
+      "th": {
+        "Q_star": 0.001,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.966654884397439,
+        "H_star_Mp": 5.462249835589098e-06,
+        "T_star_Mp": 6.281673269042353e-05,
+        "T_over_H": 11.500157367600305,
+        "mu_Mp": 0.0002013400008970365,
+        "C_diss": 0.00026086599549080767,
+        "n_s": 0.983408301805099,
+        "r": 0.00287908227686555,
+        "G_Q": 0.998742545798328,
+        "in_PACTLB_1sig": false
+      },
+      "nt": {
+        "Q_star": 0.001,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.966654884397439,
+        "H_star_Mp": 2.582079996627057e-05,
+        "T_star_Mp": 0.00013657600658305055,
+        "T_over_H": 5.289379367078413,
+        "mu_Mp": 0.0005671032743640176,
+        "C_diss": 0.0005671742924457788,
+        "n_s": 0.9756242555708496,
+        "r": 0.06433544984645409,
+        "G_Q": 0.998742545798328,
+        "in_PACTLB_1sig": false
+      }
+    },
+    {
+      "Q_star": 0.005,
+      "th": {
+        "Q_star": 0.005,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.924849447647281,
+        "H_star_Mp": 4.157098653049196e-06,
+        "T_star_Mp": 8.193898798475778e-05,
+        "T_over_H": 19.710619069541742,
+        "mu_Mp": 0.00016804624733555504,
+        "C_diss": 0.0007610111050839124,
+        "n_s": 0.9834534300191535,
+        "r": 0.0016675989671959273,
+        "G_Q": 0.9938337645453748,
+        "in_PACTLB_1sig": false
+      },
+      "nt": {
+        "Q_star": 0.005,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.924849447647281,
+        "H_star_Mp": 2.3453557040778647e-05,
+        "T_star_Mp": 0.00019462552161403143,
+        "T_over_H": 8.298337061437481,
+        "mu_Mp": 0.0005325671937856538,
+        "C_diss": 0.0018075910738436095,
+        "n_s": 0.9784126778124005,
+        "r": 0.053079691807471095,
+        "G_Q": 0.9938337645453748,
+        "in_PACTLB_1sig": false
+      }
+    },
+    {
+      "Q_star": 0.01,
+      "th": {
+        "Q_star": 0.01,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.87380468447731,
+        "H_star_Mp": 3.680662245565207e-06,
+        "T_star_Mp": 9.167590857110513e-05,
+        "T_over_H": 24.90744938130754,
+        "mu_Mp": 0.000155190054821798,
+        "C_diss": 0.001204458936791589,
+        "n_s": 0.9835072216942677,
+        "r": 0.001307262756331119,
+        "G_Q": 0.9879622314055785,
+        "in_PACTLB_1sig": false
+      },
+      "nt": {
+        "Q_star": 0.01,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.87380468447731,
+        "H_star_Mp": 2.0540125402364287e-05,
+        "T_star_Mp": 0.00021656775022610794,
+        "T_over_H": 10.543643039354556,
+        "mu_Mp": 0.0004882571773300978,
+        "C_diss": 0.0028453163567871025,
+        "n_s": 0.9814296506013278,
+        "r": 0.04071150308703007,
+        "G_Q": 0.9879622314055785,
+        "in_PACTLB_1sig": false
+      }
+    },
+    {
+      "Q_star": 0.02,
+      "th": {
+        "Q_star": 0.02,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.775367423842237,
+        "H_star_Mp": 3.2393895818786456e-06,
+        "T_star_Mp": 0.00010223901344662358,
+        "T_over_H": 31.561197213992173,
+        "mu_Mp": 0.0001429569179018594,
+        "C_diss": 0.001901068568254436,
+        "n_s": 0.9836081629656093,
+        "r": 0.0010125985888191722,
+        "G_Q": 0.9770556737847773,
+        "in_PACTLB_1sig": false
+      },
+      "nt": {
+        "Q_star": 0.02,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.775367423842237,
+        "H_star_Mp": 1.610337272505025e-05,
+        "T_star_Mp": 0.0002279520394493766,
+        "T_over_H": 14.15554637785764,
+        "mu_Mp": 0.000416397026012348,
+        "C_diss": 0.004238621272425985,
+        "n_s": 0.9851309405887179,
+        "r": 0.025023303639999613,
+        "G_Q": 0.9770556737847773,
+        "in_PACTLB_1sig": false
+      }
+    },
+    {
+      "Q_star": 0.05,
+      "th": {
+        "Q_star": 0.05,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.504137366226926,
+        "H_star_Mp": 2.6853345230102287e-06,
+        "T_star_Mp": 0.00011684511042632233,
+        "T_over_H": 43.51231082202016,
+        "mu_Mp": 0.00012722893276908567,
+        "C_diss": 0.003447300250578508,
+        "n_s": 0.9838876774571617,
+        "r": 0.0006958373654266904,
+        "G_Q": 0.9502575098522897,
+        "in_PACTLB_1sig": false
+      },
+      "nt": {
+        "Q_star": 0.05,
+        "N_star": 60.0,
+        "phi_star_Mp": 10.504137366226926,
+        "H_star_Mp": 9.76751704119286e-06,
+        "T_star_Mp": 0.00022284527724972039,
+        "T_over_H": 22.81493611016064,
+        "mu_Mp": 0.0003009144702829904,
+        "C_diss": 0.006574640370489464,
+        "n_s": 0.9884455183138954,
+        "r": 0.009206176793668086,
+        "G_Q": 0.9502575098522897,
+        "in_PACTLB_1sig": false
+      }
+    }
+  ],
+  "option1_higgs_funnel_lhs0p28": [
+    {
+      "M_S_GeV": 61.5,
+      "lambda_HS": 0.28,
+      "Omega_h2": 0.00016974796431779468,
+      "f_DM": 0.0014145663693149557,
+      "sigma_SI_cm2": 1.779339681653586e-43,
+      "sigma_SI_eff_cm2": 2.516994073254742e-46,
+      "LZ_2024_bound_cm2": 3.5874999999999996e-48,
+      "BR_h_inv": 0.9442663305000546,
+      "passes_LZ": false,
+      "passes_Omega": true,
+      "passes_Hinv": false
+    },
+    {
+      "M_S_GeV": 62.0,
+      "lambda_HS": 0.28,
+      "Omega_h2": 4.697764927952848e-05,
+      "f_DM": 0.00039148041066273736,
+      "sigma_SI_cm2": 1.7511810713930265e-43,
+      "sigma_SI_eff_cm2": 6.855530849737544e-47,
+      "LZ_2024_bound_cm2": 3.6166666666666666e-48,
+      "BR_h_inv": 0.9247370535354892,
+      "passes_LZ": false,
+      "passes_Omega": true,
+      "passes_Hinv": false
+    },
+    {
+      "M_S_GeV": 62.4,
+      "lambda_HS": 0.28,
+      "Omega_h2": 3.524228548948368e-06,
+      "f_DM": 2.9368571241236402e-05,
+      "sigma_SI_cm2": 1.7291326744436185e-43,
+      "sigma_SI_eff_cm2": 5.078215613494704e-48,
+      "LZ_2024_bound_cm2": 3.64e-48,
+      "BR_h_inv": 0.8653532603408165,
+      "passes_LZ": false,
+      "passes_Omega": true,
+      "passes_Hinv": false
+    },
+    {
+      "M_S_GeV": 62.55,
+      "lambda_HS": 0.28,
+      "Omega_h2": 1.6215239028239153e-10,
+      "f_DM": 1.3512699190199294e-09,
+      "sigma_SI_cm2": 1.7209717674124806e-43,
+      "sigma_SI_eff_cm2": 2.3254973807870474e-52,
+      "LZ_2024_bound_cm2": 3.6487499999999997e-48,
+      "BR_h_inv": 0.0,
+      "passes_LZ": true,
+      "passes_Omega": true,
+      "passes_Hinv": true
+    },
+    {
+      "M_S_GeV": 62.7,
+      "lambda_HS": 0.28,
+      "Omega_h2": 3.532906694708551e-06,
+      "f_DM": 2.944088912257126e-05,
+      "sigma_SI_cm2": 1.7128684993165674e-43,
+      "sigma_SI_eff_cm2": 5.042837156992409e-48,
+      "LZ_2024_bound_cm2": 3.6575e-48,
+      "BR_h_inv": 0.0,
+      "passes_LZ": false,
+      "passes_Omega": true,
+      "passes_Hinv": true
+    },
+    {
+      "M_S_GeV": 63.0,
+      "lambda_HS": 0.28,
+      "Omega_h2": 3.1952404125339314e-05,
+      "f_DM": 0.0002662700343778276,
+      "sigma_SI_cm2": 1.6968327202135623e-43,
+      "sigma_SI_eff_cm2": 4.51815706744688e-47,
+      "LZ_2024_bound_cm2": 3.675e-48,
+      "BR_h_inv": 0.0,
+      "passes_LZ": false,
+      "passes_Omega": true,
+      "passes_Hinv": true
+    },
+    {
+      "M_S_GeV": 63.5,
+      "lambda_HS": 0.28,
+      "Omega_h2": 0.00014357884848006862,
+      "f_DM": 0.0011964904040005719,
+      "sigma_SI_cm2": 1.6706024522680444e-43,
+      "sigma_SI_eff_cm2": 1.9988598030385384e-46,
+      "LZ_2024_bound_cm2": 3.704166666666666e-48,
+      "BR_h_inv": 0.0,
+      "passes_LZ": false,
+      "passes_Omega": true,
+      "passes_Hinv": true
+    },
+    {
+      "M_S_GeV": 64.0,
+      "lambda_HS": 0.28,
+      "Omega_h2": 0.0003372341270417634,
+      "f_DM": 0.002810284392014695,
+      "sigma_SI_cm2": 1.6449757321870508e-43,
+      "sigma_SI_eff_cm2": 4.622849625408214e-46,
+      "LZ_2024_bound_cm2": 3.733333333333333e-48,
+      "BR_h_inv": 0.0,
+      "passes_LZ": false,
+      "passes_Omega": true,
+      "passes_Hinv": true
+    }
+  ],
+  "axiom_matrix": [
+    {
+      "Model": "Baseline C7 (Warm Linear c=1, pure SM)",
+      "A1_Perturbativity_Unitarity": "PASS (g,h in [0.05,0.15], m_max/T<=0.10)",
+      "A2_Reheating_BBN": "PASS (graceful warm exit; rho_R dominates naturally)",
+      "A3_PACTLB_1sig_Thermal": "FAIL (exact num G(Q): n_s in [0.9839, 1.0039] at N*=60, [0.9807, 1.0023] at N*=50; r<=8.3e-4; thermal Q<<1e-3 required to dip into [0.9709,0.9777])",
+      "A4_2loop_EW_Stability_MP": "FAIL (pure SM: mu_inst=9.30e9 GeV, lambda_H(M_P)=-0.01383)",
+      "A5_DM_LZ2024_Relic": "PASS (no extra stable DM claimed; or N/A if external DM needed)",
+      "A6_Parsimony_keff": "k_eff=2 (EFT: mu, C) / 5-6 (UV: mu, g, h, N_chi, N_psi, [M])",
+      "K_max_score": "3/6 to 4/6 (exact ODE; W36-A7 cited 5/6)"
+    },
+    {
+      "Model": "Option 1 (C7 + Real Singlet S, lHS>=0.2613)",
+      "A1_Perturbativity_Unitarity": "PASS (lHS=0.28, lS=0.10: no Landau poles to M_P)",
+      "A2_Reheating_BBN": "PASS (warm exit preserved; S decoupled from inflaton)",
+      "A3_PACTLB_1sig_Thermal": "FAIL (same C7 n_s blueshift vs P-ACT-LB 1-sigma; thermal backreaction avoided since S not in bath)",
+      "A4_2loop_EW_Stability_MP": "PASS (min lH=+0.00206 at lHS=0.28, lS=0.10; zero Landau poles to M_P)",
+      "A5_DM_LZ2024_Relic": "FAIL (at Omega h^2=0.120, M_S=987.9 GeV, sigma_SI=6.12e-46 vs LZ24 5.76e-47 = 10.6x over; only fine-tuned M_S=62.55 GeV funnel survives w/ subdominant DM)",
+      "A6_Parsimony_keff": "FAIL (adds +3 params: lHS, lS, M_S => k_eff=5 EFT / 8-9 UV)",
+      "K_max_score": "3/6 (strict) or 4/6 (fine-tuned funnel + ignoring A3)"
+    },
+    {
+      "Model": "Option 2 (C7 + Bath Portal lHchi>=0.26, N_chi>=1)",
+      "A1_Perturbativity_Unitarity": "FAIL at N_chi>=20 (lS Landau pole < M_P); PASS for N_chi<=12",
+      "A2_Reheating_BBN": "PARTIAL (chi decays to light psi via h -> risk of Delta N_eff if psi relativistic)",
+      "A3_PACTLB_1sig_Thermal": "FAIL (thermal mass Delta m_chi/T=0.208>0.10 at lHchi=0.26 [0.147 alt]; ALSO inherits C7 n_s blueshift)",
+      "A4_2loop_EW_Stability_MP": "PASS for N_chi in [2,8] (lHchi_min=0.187 to 0.084, zero Landau); FAIL for N_chi=1 (at 0.2603) and N_chi>=20 (Landau pole)",
+      "A5_DM_LZ2024_Relic": "FAIL/N/A (unstable chi decays to psi via h; if Z2-stabilized, excluded by LZ 2024 by >10x)",
+      "A6_Parsimony_keff": "FAIL (adds +2 params: lHchi, lchi => k_eff=4 EFT / 7-8 UV)",
+      "K_max_score": "2/6 to 3/6"
+    }
+  ]
+}

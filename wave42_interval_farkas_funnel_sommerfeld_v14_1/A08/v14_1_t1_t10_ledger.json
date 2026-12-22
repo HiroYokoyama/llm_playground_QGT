@@ -1,0 +1,186 @@
+{
+  "suite": "verify_v14_1_t1_t10",
+  "version": "v3 (Wave 42 Track A8)",
+  "pdg_inputs": "PDG 2024",
+  "passed_count": 10,
+  "total_count": 10,
+  "all_passed": true,
+  "total_runtime_s": 23.680200392000188,
+  "runtime_budget_s": 30.0,
+  "within_budget": true,
+  "results": [
+    {
+      "theorem": "T1",
+      "name": "Starobinsky c_H & Bessel 4/pi PGW Kination Bound",
+      "passed": true,
+      "runtime_s": 0.0001730619987938553,
+      "y_end": 0.4641016151377544,
+      "y_star_55": 0.012643666670671894,
+      "c_H_N50": 0.6655105269274538,
+      "c_H_N55": 0.6647193707736718,
+      "c_H_N60": 0.6640545337447836,
+      "H_star_GeV": 14663468381493.037,
+      "H_end_GeV": 9747091475905.684,
+      "bessel_4_over_pi": 1.2732395447351628,
+      "I_GW_max": 1.6005342790641809e-06,
+      "Omega_GW_plateau_h2": 1.0916828742862438e-18,
+      "R_max_fend_over_freh": 1151485209525.3743,
+      "N_kin_max": 13.886036855798055,
+      "N_star_max": 62.44301842789903,
+      "quad_vs_analytic_rel_err_pct": 2.513789646423805e-13
+    },
+    {
+      "theorem": "T2",
+      "name": "50-digit Starobinsky Slow-Roll Identity (mpmath + SymPy)",
+      "passed": true,
+      "runtime_s": 2.3710405380006705,
+      "ns_series": "1 - 2/N - 9/(2*N**2) - 45/(8*N**3)",
+      "r_series": "12/N**2 + 18/N**3",
+      "y_55_50d": "0.012643666670671900923444288021579913202186833978288",
+      "ns_55_50d": "0.96497722222579630674992878758823225182165329836484",
+      "r_55_50d": "0.0034982992942733439595026905309014735966146742233699",
+      "alpha_s_55_50d": "-0.00060563997158744129245317235543164434010646155998725"
+    },
+    {
+      "theorem": "T3",
+      "name": "Higgs-Portal DM Decoupling Ratio Invariant (mpmath + SymPy)",
+      "passed": true,
+      "runtime_s": 0.0703944329998194,
+      "R_symbolic": "4*fN**2*mN**2*muN**2/mH**4",
+      "R_s_per_cm_50d": "4.0030838324590179433284312677217194617829965915742e-20",
+      "sig_si_at_20TeV_fN0308_cm2": "8.961303467342757567935026235921841187147416169898e-46"
+    },
+    {
+      "theorem": "T4",
+      "name": "Goldstone Equivalence 2:1:1 Sum Rule (mpmath + SymPy)",
+      "passed": true,
+      "runtime_s": 0.055153495999547886,
+      "sv_tot_symbolic": "lam**2/(16*pi*mS**2)",
+      "BR_WW_ZZ_hh": [
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      "sum_rule_residual_50d": "0.0"
+    },
+    {
+      "theorem": "T5",
+      "name": "Bessel 4/pi Sudden Kination Transfer Factor (mpmath + SymPy)",
+      "passed": true,
+      "runtime_s": 0.2808670009999332,
+      "four_over_pi_50d": "1.2732395447351626861510701069801148962756771659237",
+      "gamma_identity_residual": "2.039157646e-56",
+      "hankel_wronskian_rel_err": "0.0"
+    },
+    {
+      "theorem": "T6",
+      "name": "Boltzmann Freeze-Out Entropy & Scaling Proof (mpmath + SymPy)",
+      "passed": true,
+      "runtime_s": 0.013006292001591646,
+      "prefac_symbolic": "3*sqrt(10)/(4*pi)",
+      "canonical_sv_at_xf27_cm3s": "2.1622258827454674416e-26",
+      "scaling_factor_GeV_inv": "207144089.4512094273"
+    },
+    {
+      "theorem": "T7",
+      "name": "Converged Relativistic K1/K2 Gondolo-Gelmini Freeze-Out (x_end=1e5)",
+      "passed": true,
+      "runtime_s": 19.321169324999573,
+      "m_S_GeV": 20000.0,
+      "x_end": 100000.0,
+      "lambda_hs": 6.25089991979923,
+      "Omega_h2": 0.11999994005752047,
+      "conv_1e4_vs_1e5_pct": 0.22416050573462945,
+      "sv_0_cm3s": 2.268689842923771e-26,
+      "W41_A4_sv_0_ref_cm3s": 2.2386e-26,
+      "sig_SI_fN028_cm2": 7.505129714329552e-46,
+      "sig_SI_fN0308_cm2": 9.081206954338755e-46,
+      "sig_SI_fN032_cm2": 9.802618402389615e-46,
+      "sig_SI_fN0308_mH12525_cm2": 9.066714705950866e-46,
+      "W41_A4_sig_SI_ref_cm2": 8.9468e-46
+    },
+    {
+      "theorem": "T8",
+      "name": "Exact Interval-Robust Farkas Dual Certificate (f_N = 0.28)",
+      "passed": true,
+      "runtime_s": 0.0008216450005420484,
+      "f_N_worst_case": "7/25",
+      "f_N_ratio_sq_exact": "100/121",
+      "dual_y": [
+        "1",
+        "1",
+        "0"
+      ],
+      "ATy_exact": [
+        "0",
+        "0"
+      ],
+      "bTy_exact": "-4/25",
+      "sympy_bTy_exact": "-4/25",
+      "infeasibility_margin": -0.16
+    },
+    {
+      "theorem": "T9",
+      "name": "2-Loop SM+Singlet+Seesaw RGE & 1-Loop Lepton Equilibration",
+      "passed": true,
+      "runtime_s": 1.5533631610014709,
+      "SM_2loop_lamH_MP": -0.013914966637881034,
+      "SM_2loop_lamH_min": -0.014027062070256413,
+      "M_R_max_stability_GeV": 115520581711738.66,
+      "M_R_max_metastability_GeV": 486094042680332.7,
+      "lamH_metastability_threshold": -0.0658,
+      "singlet_portal_benchmark": 0.4,
+      "T_tau_1loop_GeV": 371737659268.55725,
+      "T_mu_1loop_GeV": 1359416066.631727,
+      "T_tau_W41_A1_ref_GeV": 353000000000.0,
+      "T_mu_W41_A1_ref_GeV": 1267000000.0,
+      "M_R_yn_0p1yt_GeV": 1489138015058.208,
+      "M_R_yn_1p58yt_GeV": 371748414079131.0,
+      "W41_A1_yn_0p1yt_ref_GeV": 1160000000000.0,
+      "W41_A1_yn_1p58yt_ref_GeV": 290000000000000.0
+    },
+    {
+      "theorem": "T10",
+      "name": "Tiered Delta N_eff & 9D Correlated Stealth Floor",
+      "passed": true,
+      "runtime_s": 0.0006435840004996862,
+      "sigma_Delta_Neff_CMBS4": 0.03,
+      "tiers": [
+        {
+          "tier": "T0_SM_floor",
+          "Delta_Neff": 0.0268,
+          "ref_sigma": 0.89,
+          "computed_sigma": 0.8933333333333334,
+          "sigma_diff": 0.0033333333333334103
+        },
+        {
+          "tier": "T1_low_reheat",
+          "Delta_Neff": 0.045,
+          "ref_sigma": 1.5,
+          "computed_sigma": 1.5,
+          "sigma_diff": 0.0
+        },
+        {
+          "tier": "T2_EW_threshold",
+          "Delta_Neff": 0.072,
+          "ref_sigma": 2.4,
+          "computed_sigma": 2.4,
+          "sigma_diff": 0.0
+        },
+        {
+          "tier": "T3_high_scale",
+          "Delta_Neff": 0.1406,
+          "ref_sigma": 4.69,
+          "computed_sigma": 4.6866666666666665,
+          "sigma_diff": 0.0033333333333338544
+        }
+      ],
+      "dim_9D": 9,
+      "corr_min_eigenvalue": 0.4917475472044119,
+      "corr_condition_number": 3.959379610150842,
+      "chi2_9D_stealth_floor": 1.6267008547008546,
+      "p_value_9D": 0.9960931539096006,
+      "equivalent_sigma_9D": 0.004896525003821874
+    }
+  ]
+}

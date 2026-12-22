@@ -1,0 +1,148 @@
+{
+  "resum_c_3fakeon": {
+    "gamma_0.01": [
+      {
+        "s": 7.0,
+        "im_bw_naive_feynman": -9.74752765258462e-10,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": -9.74752765258462e-10
+      },
+      {
+        "s": 8.5,
+        "im_bw_naive_feynman": -1.2778166780492097e-07,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": -1.2778166780492097e-07
+      },
+      {
+        "s": 9.0,
+        "im_bw_naive_feynman": -3.4814915724918626e-07,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": 0.0
+      },
+      {
+        "s": 9.5,
+        "im_bw_naive_feynman": -1.5539479453599098e-06,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": 0.0
+      },
+      {
+        "s": 11.0,
+        "im_bw_naive_feynman": -1.4930169112469485e-05,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": 0.0
+      },
+      {
+        "s": 14.0,
+        "im_bw_naive_feynman": -7.462760024643726e-05,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": 0.0
+      }
+    ],
+    "gamma_0.05": [
+      {
+        "s": 7.0,
+        "im_bw_naive_feynman": -2.0621568535734194e-07,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": -2.0621568535734194e-07
+      },
+      {
+        "s": 8.5,
+        "im_bw_naive_feynman": -1.2180631400725873e-06,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": -1.2180631400725873e-06
+      },
+      {
+        "s": 9.0,
+        "im_bw_naive_feynman": -2.141889942129211e-06,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": 0.0
+      },
+      {
+        "s": 9.5,
+        "im_bw_naive_feynman": -3.940143285320109e-06,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": 0.0
+      },
+      {
+        "s": 11.0,
+        "im_bw_naive_feynman": -1.7046595172867143e-05,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": 0.0
+      },
+      {
+        "s": 14.0,
+        "im_bw_naive_feynman": -7.288825237341188e-05,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": 0.0
+      }
+    ],
+    "gamma_0.10": [
+      {
+        "s": 7.0,
+        "im_bw_naive_feynman": -5.338666301553236e-07,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": -5.338666301553236e-07
+      },
+      {
+        "s": 8.5,
+        "im_bw_naive_feynman": -2.406835618533897e-06,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": -2.406835618533897e-06
+      },
+      {
+        "s": 9.0,
+        "im_bw_naive_feynman": -3.823661611695551e-06,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": 0.0
+      },
+      {
+        "s": 9.5,
+        "im_bw_naive_feynman": -6.004690232520673e-06,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": 0.0
+      },
+      {
+        "s": 11.0,
+        "im_bw_naive_feynman": -1.8686603018495432e-05,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": 0.0
+      },
+      {
+        "s": 14.0,
+        "im_bw_naive_feynman": -6.988203393530775e-05,
+        "im_bw_anselmi_avg": 0.0,
+        "subthreshold_leakage": 0.0
+      }
+    ]
+  },
+  "complex_continuation_check_case_b_s4": [
+    {
+      "eps": 0.01,
+      "im_feynman_plus": -6.141886634325426e-05,
+      "im_antifeynman_minus": 6.141886634325426e-05,
+      "im_anselmi_avg": 0.0,
+      "re_feynman_plus": -5.264643510968999e-05
+    },
+    {
+      "eps": 0.0001,
+      "im_feynman_plus": -6.15668873234114e-05,
+      "im_antifeynman_minus": 6.15668873234114e-05,
+      "im_anselmi_avg": 0.0,
+      "re_feynman_plus": -5.2692627859977506e-05
+    },
+    {
+      "eps": 1e-06,
+      "im_feynman_plus": -6.156837071916616e-05,
+      "im_antifeynman_minus": 6.156837071916616e-05,
+      "im_anselmi_avg": 0.0,
+      "re_feynman_plus": -5.2693088069137166e-05
+    },
+    {
+      "eps": 1e-08,
+      "im_feynman_plus": -6.156838555344241e-05,
+      "im_antifeynman_minus": 6.156838555344241e-05,
+      "im_anselmi_avg": 0.0,
+      "re_feynman_plus": -5.269309267105603e-05
+    }
+  ]
+}

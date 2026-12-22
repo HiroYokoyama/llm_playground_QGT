@@ -1,0 +1,500 @@
+{
+  "verifier": "sympy.Rational (independent)",
+  "infeasible_certificates_checked": 207,
+  "infeasible_certificates_passed": 207,
+  "feasible_witnesses_checked": 138,
+  "feasible_witnesses_passed": 138,
+  "structurally_coupled_support_ge2": 15,
+  "structurally_coupled_support_ge3": 9,
+  "max_structurally_coupled_support": 3,
+  "failures": [],
+  "overall_pass": true,
+  "exemplar_cores_ge3": [
+    {
+      "model_id": "M09_Starobinsky_Seesaw_Only",
+      "group": "baseline",
+      "regime_id": "R1_PACTLB_1sig",
+      "k_max": 4,
+      "branch": "single",
+      "delta": "7/21008",
+      "delta_float": 0.0003332063975628332,
+      "sum_y": "1",
+      "struct_coupled_count": 3,
+      "struct_coupled_rows": [
+        [
+          "CS_reh_MR_window",
+          "1/2626",
+          2
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313",
+          2
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313",
+          3
+        ]
+      ],
+      "all_active_rows": [
+        [
+          "obs_ns_min",
+          "625/1313"
+        ],
+        [
+          "ew_lamH_floor",
+          "25/1313"
+        ],
+        [
+          "CS_reh_MR_window",
+          "1/2626"
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313"
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313"
+        ],
+        [
+          "model_lam_HS_max",
+          "25/2626"
+        ]
+      ]
+    },
+    {
+      "model_id": "M09_Starobinsky_Seesaw_Only",
+      "group": "baseline",
+      "regime_id": "R1_PACTLB_1sig",
+      "k_max": 5,
+      "branch": "single",
+      "delta": "7/21008",
+      "delta_float": 0.0003332063975628332,
+      "sum_y": "1",
+      "struct_coupled_count": 3,
+      "struct_coupled_rows": [
+        [
+          "CS_reh_MR_window",
+          "1/2626",
+          2
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313",
+          2
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313",
+          3
+        ]
+      ],
+      "all_active_rows": [
+        [
+          "obs_ns_min",
+          "625/1313"
+        ],
+        [
+          "ew_lamH_floor",
+          "25/1313"
+        ],
+        [
+          "CS_reh_MR_window",
+          "1/2626"
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313"
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313"
+        ],
+        [
+          "model_lam_HS_max",
+          "25/2626"
+        ]
+      ]
+    },
+    {
+      "model_id": "M09_Starobinsky_Seesaw_Only",
+      "group": "baseline",
+      "regime_id": "R1_PACTLB_1sig",
+      "k_max": 6,
+      "branch": "single",
+      "delta": "7/21008",
+      "delta_float": 0.0003332063975628332,
+      "sum_y": "1",
+      "struct_coupled_count": 3,
+      "struct_coupled_rows": [
+        [
+          "CS_reh_MR_window",
+          "1/2626",
+          2
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313",
+          2
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313",
+          3
+        ]
+      ],
+      "all_active_rows": [
+        [
+          "obs_ns_min",
+          "625/1313"
+        ],
+        [
+          "ew_lamH_floor",
+          "25/1313"
+        ],
+        [
+          "CS_reh_MR_window",
+          "1/2626"
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313"
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313"
+        ],
+        [
+          "model_lam_HS_max",
+          "25/2626"
+        ]
+      ]
+    },
+    {
+      "model_id": "M09_Starobinsky_Seesaw_Only",
+      "group": "baseline",
+      "regime_id": "R1_PACTLB_1sig",
+      "k_max": 7,
+      "branch": "single",
+      "delta": "7/21008",
+      "delta_float": 0.0003332063975628332,
+      "sum_y": "1",
+      "struct_coupled_count": 3,
+      "struct_coupled_rows": [
+        [
+          "CS_reh_MR_window",
+          "1/2626",
+          2
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313",
+          2
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313",
+          3
+        ]
+      ],
+      "all_active_rows": [
+        [
+          "obs_ns_min",
+          "625/1313"
+        ],
+        [
+          "ew_lamH_floor",
+          "25/1313"
+        ],
+        [
+          "CS_reh_MR_window",
+          "1/2626"
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313"
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313"
+        ],
+        [
+          "model_lam_HS_max",
+          "25/2626"
+        ]
+      ]
+    },
+    {
+      "model_id": "M09_Starobinsky_Seesaw_Only",
+      "group": "baseline",
+      "regime_id": "R1_PACTLB_1sig",
+      "k_max": 8,
+      "branch": "single",
+      "delta": "7/21008",
+      "delta_float": 0.0003332063975628332,
+      "sum_y": "1",
+      "struct_coupled_count": 3,
+      "struct_coupled_rows": [
+        [
+          "CS_reh_MR_window",
+          "1/2626",
+          2
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313",
+          2
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313",
+          3
+        ]
+      ],
+      "all_active_rows": [
+        [
+          "obs_ns_min",
+          "625/1313"
+        ],
+        [
+          "ew_lamH_floor",
+          "25/1313"
+        ],
+        [
+          "CS_reh_MR_window",
+          "1/2626"
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313"
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313"
+        ],
+        [
+          "model_lam_HS_max",
+          "25/2626"
+        ]
+      ]
+    },
+    {
+      "model_id": "S1_Starobinsky_Singlet_Seesaw",
+      "group": "new_S",
+      "regime_id": "R1_PACTLB_1sig",
+      "k_max": 5,
+      "branch": "A_WIMP_thermal",
+      "delta": "1/10504",
+      "delta_float": 9.52018278750952e-05,
+      "sum_y": "1",
+      "struct_coupled_count": 3,
+      "struct_coupled_rows": [
+        [
+          "CS_reh_MR_window",
+          "1/2626",
+          2
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313",
+          2
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313",
+          3
+        ]
+      ],
+      "all_active_rows": [
+        [
+          "obs_ns_min",
+          "625/1313"
+        ],
+        [
+          "ew_lamH_floor",
+          "25/1313"
+        ],
+        [
+          "CS_reh_MR_window",
+          "1/2626"
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313"
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313"
+        ],
+        [
+          "CS_portal_LZ_cap",
+          "25/2626"
+        ]
+      ]
+    },
+    {
+      "model_id": "S1_Starobinsky_Singlet_Seesaw",
+      "group": "new_S",
+      "regime_id": "R1_PACTLB_1sig",
+      "k_max": 6,
+      "branch": "A_WIMP_thermal",
+      "delta": "1/10504",
+      "delta_float": 9.52018278750952e-05,
+      "sum_y": "1",
+      "struct_coupled_count": 3,
+      "struct_coupled_rows": [
+        [
+          "CS_reh_MR_window",
+          "1/2626",
+          2
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313",
+          2
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313",
+          3
+        ]
+      ],
+      "all_active_rows": [
+        [
+          "obs_ns_min",
+          "625/1313"
+        ],
+        [
+          "ew_lamH_floor",
+          "25/1313"
+        ],
+        [
+          "CS_reh_MR_window",
+          "1/2626"
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313"
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313"
+        ],
+        [
+          "CS_portal_LZ_cap",
+          "25/2626"
+        ]
+      ]
+    },
+    {
+      "model_id": "S1_Starobinsky_Singlet_Seesaw",
+      "group": "new_S",
+      "regime_id": "R1_PACTLB_1sig",
+      "k_max": 7,
+      "branch": "A_WIMP_thermal",
+      "delta": "1/10504",
+      "delta_float": 9.52018278750952e-05,
+      "sum_y": "1",
+      "struct_coupled_count": 3,
+      "struct_coupled_rows": [
+        [
+          "CS_reh_MR_window",
+          "1/2626",
+          2
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313",
+          2
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313",
+          3
+        ]
+      ],
+      "all_active_rows": [
+        [
+          "obs_ns_min",
+          "625/1313"
+        ],
+        [
+          "ew_lamH_floor",
+          "25/1313"
+        ],
+        [
+          "CS_reh_MR_window",
+          "1/2626"
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313"
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313"
+        ],
+        [
+          "CS_portal_LZ_cap",
+          "25/2626"
+        ]
+      ]
+    },
+    {
+      "model_id": "S1_Starobinsky_Singlet_Seesaw",
+      "group": "new_S",
+      "regime_id": "R1_PACTLB_1sig",
+      "k_max": 8,
+      "branch": "A_WIMP_thermal",
+      "delta": "1/10504",
+      "delta_float": 9.52018278750952e-05,
+      "sum_y": "1",
+      "struct_coupled_count": 3,
+      "struct_coupled_rows": [
+        [
+          "CS_reh_MR_window",
+          "1/2626",
+          2
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313",
+          2
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313",
+          3
+        ]
+      ],
+      "all_active_rows": [
+        [
+          "obs_ns_min",
+          "625/1313"
+        ],
+        [
+          "ew_lamH_floor",
+          "25/1313"
+        ],
+        [
+          "CS_reh_MR_window",
+          "1/2626"
+        ],
+        [
+          "CS_cmb_reh_slope",
+          "625/1313"
+        ],
+        [
+          "CS_ew_seesaw_portal",
+          "25/1313"
+        ],
+        [
+          "CS_portal_LZ_cap",
+          "25/2626"
+        ]
+      ]
+    }
+  ]
+}

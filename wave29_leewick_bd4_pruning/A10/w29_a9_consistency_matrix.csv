@@ -1,0 +1,9 @@
+id,name,k_eff,G1_single_action,G2_unitarity_to_MP,G3_classical_GR_SM,G4_CMB_inflation,G5_nonpert_continuum,G6_falsifiable_vs_Star,score_total_6,verdict
+B0_STAR,GR + Starobinsky R^2 (Baseline),1,PASS,PASS,PASS,PASS,PARTIAL,FAIL,4.5,"PASS (Baseline Reference, 4.5/6.0; 4.5/5.0 non-circular)"
+A1_BD4_MIN,Cand A (min): Pure Causal-Set BD4 (eps_BD fixed),1,PASS,PARTIAL,PASS,FAIL,PARTIAL,PARTIAL,3.5,FAIL (3.5/6.0 — fails G4 inflation; cannot replace Starobinsky)
+A2_BD4_FULL,"Cand A (full): Pure Causal-Set BD4 (ell_0, eps_BD)",2,PASS,PARTIAL,PASS,FAIL,PARTIAL,PARTIAL,3.5,FAIL (3.5/6.0 — fails G4 inflation + pays extra k=2 penalty)
+B1_BD4_HIGGS_MIN,Cand B (min): BD4 + Non-Minimal Higgs (eps_BD fixed),2,PASS,PARTIAL,PASS,PASS,PARTIAL,PARTIAL,4.5,PARTIAL (4.5/6.0 — matches Starobinsky physics but fails parsimony & Lambda_U < M_P)
+B2_BD4_HIGGS_FULL,"Cand B (full): BD4 + Non-Minimal Higgs (ell_0, eps_BD, xi)",3,PASS,PARTIAL,PASS,PASS,PARTIAL,PARTIAL,4.5,PARTIAL (4.5/6.0 — k_eff=3 exceeds parsimony target vs Starobinsky)
+C1_LW_FAKEON_MIN,Cand C (min): Non-Local Lee-Wick / Fakeon (alpha_R fixed by A_s),2,PASS,PASS,PASS,PASS,PARTIAL,PASS,5.5,PASS-PHYSICS / PARTIAL-PARSIMONY (5.5/6.0 — strongest pruned candidate)
+C2_LW_FAKEON_FULL,"Cand C (full): Non-Local Lee-Wick / Fakeon (alpha_R, alpha_C, M_LW)",3,PASS,PASS,PASS,PASS,PARTIAL,PASS,5.5,PASS-PHYSICS / FAIL-PARSIMONY (5.5/6.0 — k_eff=3 penalized by BIC/Occam)
+W28_PATCHWORK,W28 Composite Ref: BD4 + Higgs-R^2 + SJ + EP-Lambda,6,FAIL,PARTIAL,PARTIAL,PASS,FAIL,PARTIAL,2.5,FAIL (2.5/6.0 — W28 'New Patchwork' baseline to beat)

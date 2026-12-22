@@ -1,0 +1,10 @@
+case,c_run_lam,c_run_xi,n_s_Presc_I,r_Presc_I,n_s_Presc_II,r_Presc_II,delta_n_s_I_minus_II,delta_r_I_minus_II,I_within_PACTLB_1sig,II_within_PACTLB_1sig
+tree (no running),0.0,0.0,0.96498,0.0035,0.96498,0.0035,0.0,0.0,False,False
+weak +lam running (c=+0.02),0.02,0.0,0.96741,0.00407,0.96498,0.0035,0.00243,0.00057,False,False
+moderate +lam running (c=+0.05),0.05,0.0,0.97052,0.00503,0.96497,0.0035,0.00555,0.00153,False,False
+"portal-driven +lam (c=+0.155, lam_Hp=0.35)",0.1551,0.0,0.97648,0.00904,0.96496,0.0035,0.01152,0.00554,True,False
+weak -lam running (c=-0.02),-0.02,0.0,0.96226,0.00299,0.96498,0.0035,-0.00272,-0.00051,False,False
+"mixed +lam,+xi (c_lam=+0.05, c_xi=+0.05)",0.05,0.05,0.95816,0.00235,0.96498,0.0035,-0.00682,-0.00115,False,False
+mixed -xi running (c_xi=-0.05),0.0,-0.05,0.97587,0.00718,0.96497,0.0035,0.0109,0.00368,True,False
+tuned Presc I -> P-ACT-LB (c_lam=+0.08),0.08,0.0,0.97296,0.0061,0.96497,0.0035,0.00799,0.0026,True,False
+tuned Presc I -> P-ACT-LB (c_lam=-0.03),-0.03,0.0,0.96081,0.00275,0.96498,0.0035,-0.00417,-0.00075,False,False

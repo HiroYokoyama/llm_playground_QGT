@@ -1,0 +1,28 @@
+{
+  "sm_baseline": [
+    {
+      "case": "yt0=0.930 (~m_t-0.5 GeV)",
+      "yt0": 0.93,
+      "min_lambda_H": -0.0268,
+      "lambda_H_at_MP": -0.02675,
+      "instability_scale_GeV": 425376722.7321362
+    },
+    {
+      "case": "yt0=0.935 (central m_t=172.57)",
+      "yt0": 0.935,
+      "min_lambda_H": -0.03277,
+      "lambda_H_at_MP": -0.03268,
+      "instability_scale_GeV": 119881726.80768444
+    },
+    {
+      "case": "yt0=0.940 (~m_t+0.5 GeV)",
+      "yt0": 0.94,
+      "min_lambda_H": -0.03882,
+      "lambda_H_at_MP": -0.03867,
+      "instability_scale_GeV": 42009345.31064636
+    }
+  ],
+  "lambda_HS_min_1loop_yt0935": 0.4106,
+  "delta_lambda_H_UV_bypass": 0.03277,
+  "instability_scale_central_GeV": 119900000.0
+}

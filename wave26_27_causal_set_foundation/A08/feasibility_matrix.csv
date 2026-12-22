@@ -1,0 +1,6 @@
+mechanism,k_eff,CMB_As,CMB_ns_r,unitarity,EotWash_50um,GW170817,verdict
+"Pure BD4 non-locality (no tuning, W26-A1)",0,"FAIL (alpha=0.172, 9.47 dex short)",FAIL (no Starobinsky plateau),PASS (cutoff ~ M_P),PASS,PASS (c_T = c),FAIL
+2(a) Pure Higgs xi R H^dag H (lambda=0.129),1,PASS (xi=1.62e4),PARTIAL (n_s=0.964 at N*=55 vs ACT DR6 ~0.974),FAIL (Lambda=M_P/xi=1.51e14 GeV < H_inf? ~ M_inf),PASS (sub-micron),PASS (c_T = c),PARTIAL (unitarity tension)
+2(a') Higgs-R^2 mixed (xi + alpha_R2 >= xi^2/12),2,PASS (alpha_eff = alpha_R2 + xi^2/(4*lambda)),PARTIAL (ACT DR6 n_s shift possible),PASS (scalaron restores unitarity to M_P),PASS (lambda_S ~ 6.3e-30 m),PASS (c_T = c),PASS (minimal UV-complete)
+2(b) SM 1-loop R^2 running (c_SM=283/120 proxy),1,FAIL (needs N_eff ~ 3.0e9 or ln ~ 3.4e10),FAIL (without huge N_eff),FAIL (species bound Lambda_sp=M_P/sqrt(N_eff)~4.4e13 GeV),PASS,PASS,FAIL (10^9 species / conformal trap)
+2(c) Tuned BD4 smearing scale ell_smear/ell_P,1,PASS if ell_smear/ell_P = 5.43e4 (n=2) or 233 (n=4),"PARTIAL (n_s~0.964, ACT DR6 tension)",PASS (E_smear ~ 4.5e13-1.0e16 GeV),PASS (margin ~ 1e25-1e27x),PASS ((E/E_s)^2 ~ 1e-72-1e-77),PARTIAL (relocates tuning to eps ~ 1e-19 or 3e-10)

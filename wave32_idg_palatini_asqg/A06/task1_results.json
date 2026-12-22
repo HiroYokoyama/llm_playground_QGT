@@ -1,0 +1,193 @@
+[
+  {
+    "label": "EH_pure_grav_litim",
+    "converged": true,
+    "residual": 9.681476265476684e-16,
+    "fp": [
+      0.7073208809868446,
+      0.19320050715078568
+    ],
+    "thetas": [
+      {
+        "re": 1.4753024258572127,
+        "im": -3.043205846465327
+      },
+      {
+        "re": 1.4753024258572127,
+        "im": 3.043205846465327
+      }
+    ],
+    "n_relevant": 2,
+    "truncation": "EH",
+    "matter": "pure_gravity",
+    "cutoff": "litim"
+  },
+  {
+    "label": "EH_pure_grav_exp",
+    "converged": true,
+    "residual": 3.2832130103707963e-16,
+    "fp": [
+      0.2722980722827338,
+      0.3590402416515213
+    ],
+    "thetas": [
+      {
+        "re": 1.4215332155976699,
+        "im": -4.306688177265576
+      },
+      {
+        "re": 1.4215332155976699,
+        "im": 4.306688177265576
+      }
+    ],
+    "n_relevant": 2,
+    "truncation": "EH",
+    "matter": "pure_gravity",
+    "cutoff": "exp"
+  },
+  {
+    "label": "EH_SM_litim",
+    "converged": true,
+    "residual": 3.552713678800501e-15,
+    "fp": [
+      3.217240742204445,
+      -4.393144362872777
+    ],
+    "thetas": [
+      {
+        "re": 3.926050121025227,
+        "im": 0.0
+      },
+      {
+        "re": 2.082734603750518,
+        "im": 0.0
+      }
+    ],
+    "n_relevant": 2,
+    "truncation": "EH",
+    "matter": "SM",
+    "cutoff": "litim"
+  },
+  {
+    "label": "EH_SM_exp",
+    "converged": true,
+    "residual": 0.0,
+    "fp": [
+      1.7106435733978915,
+      -11.201504415319842
+    ],
+    "thetas": [
+      {
+        "re": 3.9200626368287605,
+        "im": 0.0
+      },
+      {
+        "re": 2.03483175522171,
+        "im": 0.0
+      }
+    ],
+    "n_relevant": 2,
+    "truncation": "EH",
+    "matter": "SM",
+    "cutoff": "exp"
+  },
+  {
+    "label": "EH_R2_pure_grav_litim",
+    "converged": true,
+    "residual": 7.940694823345895e-16,
+    "fp": [
+      0.714004310512187,
+      0.1914876976890151,
+      0.03342877338551963
+    ],
+    "thetas": [
+      {
+        "re": 1.4500216255184069,
+        "im": -3.039871679007175
+      },
+      {
+        "re": 1.4500216255184069,
+        "im": 3.039871679007175
+      },
+      {
+        "re": 1.130981203610296,
+        "im": -0.0
+      }
+    ],
+    "n_relevant": 3,
+    "truncation": "EH+R2",
+    "matter": "pure_gravity",
+    "cutoff": "litim"
+  },
+  {
+    "label": "EH_R2_pure_grav_exp",
+    "converged": true,
+    "residual": 7.555142295560152e-16,
+    "fp": [
+      0.275781090157277,
+      0.3563361885139225,
+      0.03172461677724797
+    ],
+    "thetas": [
+      {
+        "re": 1.4076810233013293,
+        "im": -0.0
+      },
+      {
+        "re": 1.3854244664249034,
+        "im": -4.277872639736092
+      },
+      {
+        "re": 1.3854244664249034,
+        "im": 4.277872639736092
+      }
+    ],
+    "n_relevant": 3,
+    "truncation": "EH+R2",
+    "matter": "pure_gravity",
+    "cutoff": "exp"
+  },
+  {
+    "label": "EH_R2_SM_litim",
+    "converged": true,
+    "residual": 3.9252297506391266e-15,
+    "fp": [
+      0.8630824995673713,
+      -1.8681756585051985,
+      -0.023775526568119973
+    ],
+    "thetas": [
+      {
+        "re": 2.242894825026069,
+        "im": 0.0
+      },
+      {
+        "re": 0.24405536522143687,
+        "im": 0.0
+      },
+      {
+        "re": -45.86894653130792,
+        "im": 0.0
+      }
+    ],
+    "n_relevant": 2,
+    "truncation": "EH+R2",
+    "matter": "SM",
+    "cutoff": "litim"
+  },
+  {
+    "label": "EH_R2_SM_exp",
+    "converged": false,
+    "residual": 6.560886384171064e-06,
+    "fp": [
+      3.2790104858290937e-06,
+      -3.786680205726134e-05,
+      1374.7617679801153
+    ],
+    "thetas": [],
+    "n_relevant": 0,
+    "truncation": "EH+R2",
+    "matter": "SM",
+    "cutoff": "exp"
+  }
+]

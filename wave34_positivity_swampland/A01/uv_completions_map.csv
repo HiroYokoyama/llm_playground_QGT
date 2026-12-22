@@ -1,0 +1,6 @@
+id,name,alpha3_Mcut4,g2_plus_Mcut6,g2_minus_over_g2_plus,scalar_g3_over_g2,status_gravity_island
+(a),"Tree-level massive scalar exchange (dilaton / phi R^2, J=0, m=M_cut)",0.0,1.0,1.0,3.0,PASS (BOUNDARY: g_2^-/g_2^+ = +1)
+(b),"Tree-level massive spin-2 KK/string state (J=2, m=M_cut)",0.0,1.0,0.0,-4.5,PASS (INTERIOR)
+(c),"Virasoro-Shapiro closed superstring tree amplitude (Type II, M_cut=M_s)",0.0,2.4041138063191885,0.0,0.0,"PASS (INTERIOR: alpha_3=0, g_2^+=2*zeta(3), g_2^-=0)"
+(d),"1-loop minimally coupled SM matter (N_S=4, N_D=22.5, N_V=12)",-0.006543659776900982,0.004151354052012451,-0.5254237288135594,,"PASS (INTERIOR: N_B-N_F=-62, ratio=-62/118=-0.5254)"
+(e),"Local curvature-squared gravity (R^2 + C^2, Stelle gravity)",0.0,-1.0,1.0,,FAIL / EXCLUDED (C^2 spin-2 ghost violates optical theorem g_2^+ >= 0)

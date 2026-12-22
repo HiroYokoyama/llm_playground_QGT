@@ -1,0 +1,4 @@
+track_or_convention,V_portal_H_phi,V_portal_h_phi,map_to_canonical,map_from_canonical,M_phi2_relation,vertex_hhh_or_hhpp,status
+Canonical / W35-A2,(1/2) * lHp_canon * |H|^2 * phi^2,(1/4) * lHp_canon * h^2 * phi^2,lHp_canon = 1 * lHp_A2,lHp_A2 = 1 * lHp_canon,m_phi^2 + (1/2) * lHp_A2 * v^2,lambda_{hhpp} = lHp_A2,Verified (W35-A2 cited in brief)
+W35-A9,1 * lHp_A9 * |H|^2 * phi^2,(1/2) * lHp_A9 * h^2 * phi^2,lHp_canon = 2 * lHp_A9,lHp_A9 = (1/2) * lHp_canon,m_phi^2 + lHp_A9 * v^2,lambda_{hhpp} = 2 * lHp_A9,Verified (W35-A9 cited in brief)
+Quarter-norm (template for A3/A5/A10 if 1/4),(1/4) * lHp_Q * |H|^2 * phi^2,(1/8) * lHp_Q * h^2 * phi^2,lHp_canon = (1/2) * lHp_Q,lHp_Q = 2 * lHp_canon,m_phi^2 + (1/4) * lHp_Q * v^2,lambda_{hhpp} = (1/2) * lHp_Q,Algebraic template (source files not in sandbox)

@@ -1,0 +1,486 @@
+{
+  "audit_title": "Wave 36 Track A10 \u2014 Adversarial First-Principles Referee Report",
+  "date": "2026-12-22",
+  "overall_verdict": "PARTIAL / FAIL ON ORIGINALITY & k_eff<=5; PASS ON UNIFIED NO-GO TRICHOTOMY PIVOT",
+  "pillar_1_keff_and_bic": {
+    "N_eff_cosmo": 8,
+    "ln_N_eff": 2.0794,
+    "N_CMB_full": 2500,
+    "ln_N_full": 7.824,
+    "candidates": [
+      {
+        "name": "Baseline: Starobinsky R^2 (pure infl., no DM)",
+        "k_advertised": 1,
+        "k_true_closed_no_DM": 3,
+        "k_true_closed_with_DM": 5,
+        "passes_keff_le_5": true,
+        "delta_k_vs_R2_no_DM": 0,
+        "delta_BIC_Neff8_no_DM": 0.0,
+        "delta_BIC_N2500_no_DM": 0.0,
+        "delta_BIC_Neff8_with_DM": 0.0,
+        "delta_BIC_N2500_with_DM": 0.0,
+        "k_breakdown": {
+          "grav_R2_coeff": 1,
+          "weyl_C2_counterterm": 1,
+          "xi_H_nonmin_coupling": 1,
+          "finite_renorm_scheme": 0,
+          "DM_sector": 0,
+          "reheating_portal": 0
+        }
+      },
+      {
+        "name": "Vilkovisky-DeWitt S_W35 (Higgs-scalaron/singlet)",
+        "k_advertised": 3,
+        "k_true_closed_no_DM": 8,
+        "k_true_closed_with_DM": 11,
+        "passes_keff_le_5": false,
+        "delta_k_vs_R2_no_DM": 5,
+        "delta_BIC_Neff8_no_DM": 10.4,
+        "delta_BIC_N2500_no_DM": 39.12,
+        "delta_BIC_Neff8_with_DM": 12.48,
+        "delta_BIC_N2500_with_DM": 46.94,
+        "k_breakdown": {
+          "tree_params_xiH_alpha_lam": 3,
+          "weyl_C2_counterterm": 1,
+          "xi_sigma_and_portal": 2,
+          "VD_metric_and_prescr": 2,
+          "DM_sector": 2,
+          "reheating_portal": 1
+        }
+      },
+      {
+        "name": "Scale-Invariant Quadratic Gravity + Singlet (global)",
+        "k_advertised": 3,
+        "k_true_closed_no_DM": 7,
+        "k_true_closed_with_DM": 10,
+        "passes_keff_le_5": false,
+        "delta_k_vs_R2_no_DM": 4,
+        "delta_BIC_Neff8_no_DM": 8.32,
+        "delta_BIC_N2500_no_DM": 31.3,
+        "delta_BIC_Neff8_with_DM": 10.4,
+        "delta_BIC_N2500_with_DM": 39.12,
+        "k_breakdown": {
+          "alpha_R2_and_xi_chi_xi_H": 3,
+          "weyl_C2_counterterm": 1,
+          "singlet_quartic_portal": 2,
+          "dilaton_soft_breaking": 1,
+          "DM_sector": 2,
+          "reheating_and_CW_mu": 1
+        }
+      },
+      {
+        "name": "Weyl Quadratic Gravity + Singlet (gauged W_mu)",
+        "k_advertised": 4,
+        "k_true_closed_no_DM": 7,
+        "k_true_closed_with_DM": 10,
+        "passes_keff_le_5": false,
+        "delta_k_vs_R2_no_DM": 4,
+        "delta_BIC_Neff8_no_DM": 8.32,
+        "delta_BIC_N2500_no_DM": 31.3,
+        "delta_BIC_Neff8_with_DM": 10.4,
+        "delta_BIC_N2500_with_DM": 39.12,
+        "k_breakdown": {
+          "alpha_R2_cW_xiH_qW": 4,
+          "xi_s_portal_quartic": 2,
+          "finite_counterterms_RG": 1,
+          "DM_sector": 2,
+          "reheating_portal": 1
+        }
+      },
+      {
+        "name": "Regge-matched R^2 + R^3 + R^4 EFT (claimed 1-param)",
+        "k_advertised": 1,
+        "k_true_closed_no_DM": 15,
+        "k_true_closed_with_DM": 18,
+        "passes_keff_le_5": false,
+        "delta_k_vs_R2_no_DM": 12,
+        "delta_BIC_Neff8_no_DM": 24.95,
+        "delta_BIC_N2500_no_DM": 93.89,
+        "delta_BIC_Neff8_with_DM": 27.03,
+        "delta_BIC_N2500_with_DM": 101.71,
+        "k_breakdown": {
+          "R2_R3_R4_ratios_and_Ms": 3,
+          "weyl_C2_counterterm": 1,
+          "xi_H_coupling": 1,
+          "hidden_moduli_stab_min": 10,
+          "DM_and_reheating": 3
+        }
+      }
+    ]
+  },
+  "pillar_2_weyl_anomaly_and_vd": {
+    "weyl_anomaly_beta_cW": {
+      "SM": {
+        "N_s": 4,
+        "N_W": 45,
+        "N_v": 12,
+        "N_eff_Weyl": 283,
+        "matter_coeff_120": 2.3583,
+        "grav_coeff_133_20": 0.0,
+        "total_coeff_cW": 2.3583,
+        "beta_cW_dlnmu": 0.014934,
+        "beta_f2sq_coeff_over_16pi2": -4.7167,
+        "dln_mu_for_m2_eq_MP": 33.48,
+        "ghost_mass_if_cW_tuned_zero_at_mu0": {
+          "dln_1": {
+            "c_W_regenerated": 0.01493,
+            "m2_over_MP": 5.786,
+            "m2_GeV": "1.409e+19"
+          },
+          "dln_5": {
+            "c_W_regenerated": 0.07467,
+            "m2_over_MP": 2.588,
+            "m2_GeV": "6.301e+18"
+          },
+          "dln_10": {
+            "c_W_regenerated": 0.14934,
+            "m2_over_MP": 1.83,
+            "m2_GeV": "4.455e+18"
+          },
+          "dln_37": {
+            "c_W_regenerated": 0.55257,
+            "m2_over_MP": 0.951,
+            "m2_GeV": "2.316e+18"
+          }
+        }
+      },
+      "SM + Singlet": {
+        "N_s": 5,
+        "N_W": 45,
+        "N_v": 12,
+        "N_eff_Weyl": 284,
+        "matter_coeff_120": 2.3667,
+        "grav_coeff_133_20": 0.0,
+        "total_coeff_cW": 2.3667,
+        "beta_cW_dlnmu": 0.014987,
+        "beta_f2sq_coeff_over_16pi2": -4.7333,
+        "dln_mu_for_m2_eq_MP": 33.36,
+        "ghost_mass_if_cW_tuned_zero_at_mu0": {
+          "dln_1": {
+            "c_W_regenerated": 0.01499,
+            "m2_over_MP": 5.776,
+            "m2_GeV": "1.406e+19"
+          },
+          "dln_5": {
+            "c_W_regenerated": 0.07494,
+            "m2_over_MP": 2.583,
+            "m2_GeV": "6.290e+18"
+          },
+          "dln_10": {
+            "c_W_regenerated": 0.14987,
+            "m2_over_MP": 1.827,
+            "m2_GeV": "4.448e+18"
+          },
+          "dln_37": {
+            "c_W_regenerated": 0.55452,
+            "m2_over_MP": 0.95,
+            "m2_GeV": "2.312e+18"
+          }
+        }
+      },
+      "SM + Singlet + 3 nu_R": {
+        "N_s": 5,
+        "N_W": 48,
+        "N_v": 12,
+        "N_eff_Weyl": 293,
+        "matter_coeff_120": 2.4417,
+        "grav_coeff_133_20": 0.0,
+        "total_coeff_cW": 2.4417,
+        "beta_cW_dlnmu": 0.015462,
+        "beta_f2sq_coeff_over_16pi2": -4.8833,
+        "dln_mu_for_m2_eq_MP": 32.34,
+        "ghost_mass_if_cW_tuned_zero_at_mu0": {
+          "dln_1": {
+            "c_W_regenerated": 0.01546,
+            "m2_over_MP": 5.687,
+            "m2_GeV": "1.385e+19"
+          },
+          "dln_5": {
+            "c_W_regenerated": 0.07731,
+            "m2_over_MP": 2.543,
+            "m2_GeV": "6.192e+18"
+          },
+          "dln_10": {
+            "c_W_regenerated": 0.15462,
+            "m2_over_MP": 1.798,
+            "m2_GeV": "4.379e+18"
+          },
+          "dln_37": {
+            "c_W_regenerated": 0.5721,
+            "m2_over_MP": 0.935,
+            "m2_GeV": "2.276e+18"
+          }
+        }
+      },
+      "Stelle (pure graviton)": {
+        "N_s": 0,
+        "N_W": 0,
+        "N_v": 0,
+        "N_eff_Weyl": 0,
+        "matter_coeff_120": 0.0,
+        "grav_coeff_133_20": 6.65,
+        "total_coeff_cW": 6.65,
+        "beta_cW_dlnmu": 0.042112,
+        "beta_f2sq_coeff_over_16pi2": -13.3,
+        "dln_mu_for_m2_eq_MP": 11.87,
+        "ghost_mass_if_cW_tuned_zero_at_mu0": {
+          "dln_1": {
+            "c_W_regenerated": 0.04211,
+            "m2_over_MP": 3.446,
+            "m2_GeV": "8.390e+18"
+          },
+          "dln_5": {
+            "c_W_regenerated": 0.21056,
+            "m2_over_MP": 1.541,
+            "m2_GeV": "3.752e+18"
+          },
+          "dln_10": {
+            "c_W_regenerated": 0.42112,
+            "m2_over_MP": 1.09,
+            "m2_GeV": "2.653e+18"
+          },
+          "dln_37": {
+            "c_W_regenerated": 1.55813,
+            "m2_over_MP": 0.566,
+            "m2_GeV": "1.379e+18"
+          }
+        }
+      },
+      "Stelle + SM + Singlet": {
+        "N_s": 5,
+        "N_W": 45,
+        "N_v": 12,
+        "N_eff_Weyl": 284,
+        "matter_coeff_120": 2.3667,
+        "grav_coeff_133_20": 6.65,
+        "total_coeff_cW": 9.0167,
+        "beta_cW_dlnmu": 0.057099,
+        "beta_f2sq_coeff_over_16pi2": -18.0333,
+        "dln_mu_for_m2_eq_MP": 8.76,
+        "ghost_mass_if_cW_tuned_zero_at_mu0": {
+          "dln_1": {
+            "c_W_regenerated": 0.0571,
+            "m2_over_MP": 2.959,
+            "m2_GeV": "7.206e+18"
+          },
+          "dln_5": {
+            "c_W_regenerated": 0.28549,
+            "m2_over_MP": 1.323,
+            "m2_GeV": "3.222e+18"
+          },
+          "dln_10": {
+            "c_W_regenerated": 0.57099,
+            "m2_over_MP": 0.936,
+            "m2_GeV": "2.279e+18"
+          },
+          "dln_37": {
+            "c_W_regenerated": 2.11265,
+            "m2_over_MP": 0.486,
+            "m2_GeV": "1.185e+18"
+          }
+        }
+      },
+      "Stelle + SM + Singlet + 3 nu_R": {
+        "N_s": 5,
+        "N_W": 48,
+        "N_v": 12,
+        "N_eff_Weyl": 293,
+        "matter_coeff_120": 2.4417,
+        "grav_coeff_133_20": 6.65,
+        "total_coeff_cW": 9.0917,
+        "beta_cW_dlnmu": 0.057574,
+        "beta_f2sq_coeff_over_16pi2": -18.1833,
+        "dln_mu_for_m2_eq_MP": 8.68,
+        "ghost_mass_if_cW_tuned_zero_at_mu0": {
+          "dln_1": {
+            "c_W_regenerated": 0.05757,
+            "m2_over_MP": 2.947,
+            "m2_GeV": "7.176e+18"
+          },
+          "dln_5": {
+            "c_W_regenerated": 0.28787,
+            "m2_over_MP": 1.318,
+            "m2_GeV": "3.209e+18"
+          },
+          "dln_10": {
+            "c_W_regenerated": 0.57574,
+            "m2_over_MP": 0.932,
+            "m2_GeV": "2.269e+18"
+          },
+          "dln_37": {
+            "c_W_regenerated": 2.13023,
+            "m2_over_MP": 0.484,
+            "m2_GeV": "1.180e+18"
+          }
+        }
+      }
+    },
+    "vilkovisky_dewitt_symbolic": {
+      "DeWitt_trace_eigenvalue_d4": "1 - 2.0*lam_DW",
+      "DeWitt_conformal_inversion_factor": "-1/(4*lam_DW - 2)",
+      "factor_at_EH_lam_DW_1": "-1/2",
+      "singular_lam_DW_pole": "1/2 (conformal-mode metric degeneracy)",
+      "Prescription_I_minus_II_DeltaV": "log(((M_P**2 + phi**2*xi)/M_P**2)**(M_P**4*phi**4*y**4/(64*pi**2*(M_P**4 + 2*M_P**2*phi**2*xi + phi**4*xi**2))))",
+      "numerical_plateau_check": {
+        "N_star": 55.0,
+        "Omega2_at_N_star": 74.33,
+        "y_t_inf": 0.5,
+        "lam_inf": 0.01,
+        "DeltaV_over_Vtree": 0.1705,
+        "note": "Order-10% to O(1) shift when lam(mu_inf) -> 0.001..0.01; shifts n_s by ~0.003-0.01 (comparable to LiteBIRD/CMB-S4 sensitivity!)."
+      },
+      "tree_level_Higgs_R2_attractor": {
+        "n_s": 0.96364,
+        "r": 0.00397
+      }
+    }
+  },
+  "pillar_3_fifth_force_and_regge": {
+    "brans_dicke_sympy": {
+      "Phi_definition": "Phi = xi_chi * chi^2",
+      "kinetic_coeff_in_dPhi2": "1/(8*Phi*xi_chi)",
+      "omega_BD": "1/(4*xi_chi)"
+    },
+    "cassini_2003_bound": {
+      "abs_gamma_minus_1_max": 2.3e-05,
+      "omega_BD_min": 43476.3,
+      "xi_chi_max_for_massless_dilaton": "5.750e-06"
+    },
+    "eot_wash_2020_bound": {
+      "lambda_max_um_for_alpha_1": 38.6,
+      "m_D_min_meV": 5.11,
+      "naive_CC_scale_sqrt_mD_MP_eV": "3.528e+12",
+      "ratio_to_obs_CC_scale": "1.604e+15"
+    },
+    "regge_eft_hidden_moduli": {
+      "advertised_parameters": 1,
+      "explicit_gravitational_EFT_params": {
+        "M_s_string_scale": 1,
+        "c_2_R2_coeff": 1,
+        "c_3_R3_coeff_and_positivity_slack": 1,
+        "c_4_R4_coeff_within_bound": 1,
+        "c_W_1loop_Weyl_counterterm": 1
+      },
+      "minimal_LVS_moduli_stabilization_params": {
+        "g_s_dilaton_VEV": 1,
+        "W_0_flux_superpotential": 1,
+        "alpha_prime_hat_xi_euler": 1,
+        "A_s_nonpert_prefactor": 1,
+        "a_s_nonpert_exponent": 1,
+        "tau_b_big_volume_VEV": 1,
+        "tau_s_small_cycle_VEV": 1,
+        "D3_antiD3_uplift_coeff": 1,
+        "visible_brane_wrapping_plus_soft_params": 2,
+        "total_minimal_LVS": 10
+      },
+      "generic_CY3_compactification": "k_moduli ~ h^{1,1} + h^{2,1} + fluxes = O(20 - 500)",
+      "positivity_bound_caveat": "Caron-Huot et al. (2021) / Bern et al. (2021) gravitational positivity bounds constrain dimensionless RATIOS (e.g., g_3 / g_2, g_4 / g_2^2) in terms of the IR/UV cutoff M_UV and spin-2 exchange subtraction (logarithmic IR divergence from massless graviton t-channel pole!). They do NOT uniquely determine a single parameter without specifying the UV completion spectrum."
+    }
+  },
+  "pillar_4_originality_matrix": [
+    {
+      "candidate": "Vilkovisky-DeWitt covariant S_W35",
+      "score_out_of_10": 2.0,
+      "verdict": "PATCHWORK / REDISCOVERY",
+      "exact_prior_literature": [
+        "Vilkovisky (1984), Nucl. Phys. B 234, 125",
+        "DeWitt (1987), Effective Action in QFT",
+        "George, Mooij & Postma (2016), JCAP 04 (2016) 006 [Prescription I vs II]",
+        "Fumagalli & Postma (2016), JHEP 05 (2016) 049 [scheme dependence in Higgs inflation]",
+        "Steinwachs & Kamenshchik (2012), Phys. Rev. D 84, 024026"
+      ],
+      "what_is_not_original": "Covariant field-space formulation & frame-invariance claims are textbook 1984-2016 results; fails to eliminate DeWitt metric / Prescription I vs II ambiguity.",
+      "what_could_be_original": "Explicit side-by-side numerical error bar on (n_s, r) from alpha_VD + Prescription I/II mismatch vs LiteBIRD/CMB-S4."
+    },
+    {
+      "candidate": "Weyl / Scale-Invariant Quadratic Gravity + Singlet",
+      "score_out_of_10": 2.5,
+      "verdict": "PATCHWORK / WELL-KNOWN MODEL",
+      "exact_prior_literature": [
+        "Shaposhnikov & Zenhausern (2009), Phys. Lett. B 671, 162",
+        "Salvio & Strumia (2014), JHEP 06 (2014) 080 [Agravity]",
+        "Ferreira, Hill & Ross (2018), Phys. Rev. D 98, 116012 [Scale-invariant gravity]",
+        "Ghilencea (2019), JHEP 03 (2019) 049; Phys. Rev. D 101, 045010 [Weyl quadratic gravity]",
+        "Einhorn & Jones (2015), JHEP 03 (2015) 047"
+      ],
+      "what_is_not_original": "Both global scale-invariant + singlet and gauged Weyl quadratic gravity + singlet are extensively studied; 1-loop C^2 ghost regeneration is standard.",
+      "what_could_be_original": "Strict accounting of true k_eff (7-10) and Delta BIC penalty vs Starobinsky R^2 benchmark."
+    },
+    {
+      "candidate": "Regge-matched R^2 + R^3 + R^4 EFT",
+      "score_out_of_10": 2.0,
+      "verdict": "OVERCLAIMED EFT FACADE",
+      "exact_prior_literature": [
+        "Caron-Huot, Mazac, Rastelli & Simmons-Duffin (2021), JHEP 07 (2021) 110",
+        "Bern, Kosmopoulos & Zhiboedov (2021), J. Phys. A 54, 344002",
+        "Tolley, Wang & Zhou (2020), Phys. Rev. D 104, 025008",
+        "Herrero-Valea, Santos-Garcia & Tokareva (2021), Phys. Rev. D 104, 085022"
+      ],
+      "what_is_not_original": "Positivity bounds on higher-derivative gravity are well-established; 1-parameter Regge claim hides moduli stabilization (k_moduli >= 10).",
+      "what_could_be_original": "Quantifying how large the moduli-sector BIC penalty is relative to any EFT positivity tightening."
+    },
+    {
+      "candidate": "Unified Master No-Go / Trichotomy Theorem",
+      "score_out_of_10": 6.5,
+      "verdict": "MOST ORIGINAL / PUBLISHABLE CORE",
+      "exact_prior_literature": [
+        "Stelle (1977), Phys. Rev. D 16, 953 [ghost vs renormalizability]",
+        "Donoghue (1994), Phys. Rev. D 50, 3874 [EFT of gravity]",
+        "Shaposhnikov et al. / Ghilencea (2019) [scale-invariant bypass attempts]",
+        "Caron-Huot et al. (2021) [gravitational positivity]"
+      ],
+      "what_is_not_original": "Each individual obstruction (Stelle ghost, Weyl anomaly, Cassini BD bound, moduli proliferation) is known separately.",
+      "what_could_be_original": "Synthesizing all three escape routes into a single quantitative, falsifiable trichotomy theorem (Unitariy/Ghost-Free vs Radiative Closure k_eff <= 5 vs Classical GR/Fifth-Force/Moduli) with exact 1-loop beta_{c_W}, Delta BIC, and pre-2050 observational kill-zones."
+    }
+  ],
+  "pillar_5_pre2050_predictions": [
+    {
+      "observable": "Tensor-to-scalar ratio r",
+      "prediction_R2_Higgs_SI": "0.0033 - 0.0040 (N=50-55)",
+      "experiment_pre2050": "LiteBIRD (sigma_r ~ 0.002-0.003), CMB-S4 / SO (sigma_r ~ 0.001)",
+      "distinguishes_W36_candidates": false,
+      "falsifies_whole_attractor_class": true,
+      "status": "SURVIVES (if r < 0.001 or r > 0.008, entire R^2/Higgs/SI attractor class is killed; cannot separate them from each other!)"
+    },
+    {
+      "observable": "Spectral index n_s",
+      "prediction_R2_Higgs_SI": "0.960 - 0.967 (N=50-55; +/-0.003 from Prescr I vs II)",
+      "experiment_pre2050": "DESI + Euclid + SO/CMB-S4 (sigma_ns ~ 0.0015-0.002)",
+      "distinguishes_W36_candidates": false,
+      "falsifies_whole_attractor_class": true,
+      "status": "PARTIAL (Prescr I vs II shift is ~sigma_ns, but degenerates with reheating N_* uncertainty!)"
+    },
+    {
+      "observable": "Running alpha_s = dn_s/d ln k",
+      "prediction_R2_Higgs_SI": "-0.0005 to -0.0007",
+      "experiment_pre2050": "CMB-S4 + Euclid (sigma ~ 0.002)",
+      "distinguishes_W36_candidates": false,
+      "falsifies_whole_attractor_class": false,
+      "status": "FAILS (signal is 3-4x below 1-sigma pre-2050 sensitivity)"
+    },
+    {
+      "observable": "Spin-2 ghost / Weyl vector resonance",
+      "prediction_R2_Higgs_SI": "m_2 ~ M_P (0.3-3 M_P) unless c_W >> 1 tuned",
+      "experiment_pre2050": "HL-LHC / FCC-hh (<= 100 TeV), GW echoes",
+      "distinguishes_W36_candidates": false,
+      "falsifies_whole_attractor_class": false,
+      "status": "FAILS (14+ orders of magnitude above colliders unless ad-hoc huge c_W >> 10^30)"
+    },
+    {
+      "observable": "Dilaton fifth force (massless/light)",
+      "prediction_R2_Higgs_SI": "xi_chi < 5.8e-6 (massless) or m_D > 5.1 meV (Eot-Wash)",
+      "experiment_pre2050": "Next-gen torsion balance, atom interferometry, BepiColombo/PPN",
+      "distinguishes_W36_candidates": true,
+      "falsifies_whole_attractor_class": false,
+      "status": "SURVIVES (narrow window; kills global massless dilaton if xi_chi not fine-tuned)"
+    },
+    {
+      "observable": "Relativistic species Delta N_eff",
+      "prediction_R2_Higgs_SI": "0.0 (pure R^2) vs 0.02-0.12 (extra singlet/Weyl radiation)",
+      "experiment_pre2050": "SO / CMB-S4 (sigma ~ 0.03)",
+      "distinguishes_W36_candidates": true,
+      "falsifies_whole_attractor_class": false,
+      "status": "PARTIAL (only distinguishes if singlet/dark radiation decouples at specific T_d)"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "Jmax_2_cancellation_check": {
+    "unitary_LP_feasible": false,
+    "unitary_LP_status": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "asymptotic_comparison_t": [
+      -10.0,
+      -100.0,
+      -1000.0
+    ],
+    "GR_only_c2_t": [
+      0.1,
+      0.01,
+      0.001
+    ],
+    "GR_plus_1_unitary_KK_c2_t": [
+      0.19090909090909092,
+      0.0199009900990099,
+      0.001999000999000999
+    ],
+    "GR_plus_1_Stelle_ghost_c2_t": [
+      0.009090909090909094,
+      9.90099009900991e-05,
+      9.990009990010207e-07
+    ],
+    "ratio_unitary_KK_to_GR": [
+      1.9090909090909092,
+      1.99009900990099,
+      1.999000999000999
+    ],
+    "ratio_Stelle_ghost_to_GR": [
+      0.09090909090909094,
+      0.00990099009900991,
+      0.0009990009990010207
+    ],
+    "conclusion": "Unitary massive spin-2 KK strictly worsens s^2 UV growth (2x GR as |t|->inf). Only a negative-norm ghost (g_1^2 = -1) cancels s^2."
+  },
+  "finite_higher_spin_growth": [
+    {
+      "J_max": 0,
+      "abs_M_at_s100": 20000.666666666668,
+      "abs_M_at_s200": 80000.66666666667,
+      "measured_growth_exponent": 1.999964,
+      "expected_exponent_max_2_Jmax": 2,
+      "violates_sub_s2_Regge_bound": true
+    },
+    {
+      "J_max": 1,
+      "abs_M_at_s100": 20000.666666666668,
+      "abs_M_at_s200": 80000.66666666667,
+      "measured_growth_exponent": 1.999964,
+      "expected_exponent_max_2_Jmax": 2,
+      "violates_sub_s2_Regge_bound": true
+    },
+    {
+      "J_max": 2,
+      "abs_M_at_s100": 60401.33333333333,
+      "abs_M_at_s200": 240801.3333333333,
+      "measured_growth_exponent": 1.995191,
+      "expected_exponent_max_2_Jmax": 2,
+      "violates_sub_s2_Regge_bound": true
+    },
+    {
+      "J_max": 3,
+      "abs_M_at_s100": 60401.33333333333,
+      "abs_M_at_s200": 240801.3333333333,
+      "measured_growth_exponent": 1.995191,
+      "expected_exponent_max_2_Jmax": 3,
+      "violates_sub_s2_Regge_bound": true
+    },
+    {
+      "J_max": 4,
+      "abs_M_at_s100": 4760661735.333334,
+      "abs_M_at_s200": 75415976802.0,
+      "measured_growth_exponent": 3.985636,
+      "expected_exponent_max_2_Jmax": 4,
+      "violates_sub_s2_Regge_bound": true
+    },
+    {
+      "J_max": 6,
+      "abs_M_at_s100": 634695883464536.1,
+      "abs_M_at_s200": 4.001880438718241e+16,
+      "measured_growth_exponent": 5.978469,
+      "expected_exponent_max_2_Jmax": 6,
+      "violates_sub_s2_Regge_bound": true
+    },
+    {
+      "J_max": 8,
+      "abs_M_at_s100": 8.928917349205189e+19,
+      "abs_M_at_s200": 2.2407739015173704e+22,
+      "measured_growth_exponent": 7.971296,
+      "expected_exponent_max_2_Jmax": 8,
+      "violates_sub_s2_Regge_bound": true
+    },
+    {
+      "J_max": 10,
+      "abs_M_at_s100": 1.2946293399352573e+25,
+      "abs_M_at_s200": 1.2931396182137698e+28,
+      "measured_growth_exponent": 9.964123,
+      "expected_exponent_max_2_Jmax": 10,
+      "violates_sub_s2_Regge_bound": true
+    },
+    {
+      "J_max": 12,
+      "abs_M_at_s100": 1.9138386234663545e+30,
+      "abs_M_at_s200": 7.608621748744648e+33,
+      "measured_growth_exponent": 11.95695,
+      "expected_exponent_max_2_Jmax": 12,
+      "violates_sub_s2_Regge_bound": true
+    }
+  ],
+  "CEMZ_shapiro_causality": [
+    {
+      "alpha_2_R3": 0.0,
+      "b_crit_superluminal": 0.0,
+      "causal_for_all_b": true
+    },
+    {
+      "alpha_2_R3": 0.1,
+      "b_crit_superluminal": 0.43717,
+      "min_UV_mass_needed_M_HS_geq_1_over_b_crit": 2.28745,
+      "causal_for_all_b": false
+    },
+    {
+      "alpha_2_R3": 1.0,
+      "b_crit_superluminal": 0.80156,
+      "min_UV_mass_needed_M_HS_geq_1_over_b_crit": 1.24757,
+      "causal_for_all_b": false
+    },
+    {
+      "alpha_2_R3": 10.0,
+      "b_crit_superluminal": 1.47489,
+      "min_UV_mass_needed_M_HS_geq_1_over_b_crit": 0.67801,
+      "causal_for_all_b": false
+    }
+  ],
+  "virasoro_shapiro_regge_softening": [
+    {
+      "t": -0.2,
+      "GR_exponent": 2.0,
+      "string_dressed_exponent_expected_2_plus_2t": 1.6,
+      "string_dressed_exponent_measured": 1.596514,
+      "sub_s2_strictly_softened": true
+    },
+    {
+      "t": -0.5,
+      "GR_exponent": 2.0,
+      "string_dressed_exponent_expected_2_plus_2t": 1.0,
+      "string_dressed_exponent_measured": 0.989072,
+      "sub_s2_strictly_softened": true
+    },
+    {
+      "t": -0.8,
+      "GR_exponent": 2.0,
+      "string_dressed_exponent_expected_2_plus_2t": 0.3999999999999999,
+      "string_dressed_exponent_measured": 0.378954,
+      "sub_s2_strictly_softened": true
+    },
+    {
+      "t": -1.3,
+      "GR_exponent": 2.0,
+      "string_dressed_exponent_expected_2_plus_2t": -0.6000000000000001,
+      "string_dressed_exponent_measured": -0.643923,
+      "sub_s2_strictly_softened": true
+    }
+  ]
+}

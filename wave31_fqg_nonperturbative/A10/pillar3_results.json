@@ -1,0 +1,71 @@
+{
+  "kination_bbn_delta_neff": [
+    {
+      "r": 0.0035,
+      "Omega_GW_RD_h2": 1.61e-16,
+      "max_N_kin_Planck_0.28": 11.5,
+      "min_T_reh_Planck_GeV": 194000000.0,
+      "max_N_kin_CMBS4_0.06": 10.73,
+      "min_T_reh_CMBS4_GeV": 614000000.0,
+      "Delta_N_eff_if_Nkin_16": 2270.0
+    },
+    {
+      "r": 0.001,
+      "Omega_GW_RD_h2": 4.6e-17,
+      "max_N_kin_Planck_0.28": 12.13,
+      "min_T_reh_Planck_GeV": 75600000.0,
+      "max_N_kin_CMBS4_0.06": 11.36,
+      "min_T_reh_CMBS4_GeV": 240000000.0,
+      "Delta_N_eff_if_Nkin_16": 649.0
+    },
+    {
+      "r": 0.0003,
+      "Omega_GW_RD_h2": 1.38e-17,
+      "max_N_kin_Planck_0.28": 12.73,
+      "min_T_reh_Planck_GeV": 30700000.0,
+      "max_N_kin_CMBS4_0.06": 11.96,
+      "min_T_reh_CMBS4_GeV": 97300000.0,
+      "Delta_N_eff_if_Nkin_16": 195.0
+    }
+  ],
+  "eotwash_vs_inflation_hierarchy": {
+    "lambda_eotwash_m": 3.86e-05,
+    "m_chi_eotwash_eV": 0.005112,
+    "m_chi_eotwash_GeV": 5.112e-12,
+    "m_chi_inf_GeV": 31660000000000.0,
+    "mass_hierarchy_ratio": 6.192e+24,
+    "log10_mass_hierarchy": 24.79,
+    "alpha_C_eotwash_upper_bound": 5.672e+58,
+    "alpha_C_inflation_benchmark": 1479000000.0
+  },
+  "sm_conformal_coupling": {
+    "N_s": 4,
+    "N_f_weyl": 45,
+    "N_v": 12,
+    "c_SM_weyl_anomaly": 2.3583,
+    "xi_H_conformal": 0.166667,
+    "minimal_higgs_deviation_sq": 0.027778
+  },
+  "weyl_backreaction_preheating": [
+    {
+      "m_chi_over_m_phi": 0.1,
+      "rho_Weyl_over_rho_vac": 4.28e-10,
+      "rho_Weyl_over_rho_preheat_res": 0.01
+    },
+    {
+      "m_chi_over_m_phi": 0.5,
+      "rho_Weyl_over_rho_vac": 1.71e-11,
+      "rho_Weyl_over_rho_preheat_res": 0.0004
+    },
+    {
+      "m_chi_over_m_phi": 1.0,
+      "rho_Weyl_over_rho_vac": 4.28e-12,
+      "rho_Weyl_over_rho_preheat_res": 0.0001
+    },
+    {
+      "m_chi_over_m_phi": 5.0,
+      "rho_Weyl_over_rho_vac": 1.71e-13,
+      "rho_Weyl_over_rho_preheat_res": 4e-06
+    }
+  ]
+}

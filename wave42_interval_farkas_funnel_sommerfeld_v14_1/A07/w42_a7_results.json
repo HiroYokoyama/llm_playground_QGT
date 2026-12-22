@@ -1,0 +1,1260 @@
+{
+  "metadata": {
+    "wave": "W42-A7",
+    "date": "2026-12-22",
+    "epochs": [
+      2028,
+      2034,
+      2041,
+      2050
+    ],
+    "attribution_tags": [
+      "[Literature Benchmark]",
+      "[Coupled Synthesis]"
+    ],
+    "w41_a7_context_2050_9d_vol_ratio": 0.255,
+    "axion_band_m_a_ueV": [
+      25.90909090909091,
+      518.1818181818181
+    ],
+    "axion_band_freq_GHz": [
+      6.264790308818181,
+      125.29580617636361
+    ],
+    "runtime_sec": 0.0013
+  },
+  "cmb_fisher_blocks": {
+    "2028": {
+      "sigma_n_s": 0.0032,
+      "sigma_r": 0.0018,
+      "sigma_dNeff": 0.06,
+      "corr_matrix": [
+        [
+          1.0,
+          -0.1,
+          0.55
+        ],
+        [
+          -0.1,
+          1.0,
+          0.08
+        ],
+        [
+          0.55,
+          0.08,
+          1.0
+        ]
+      ],
+      "fisher_3x3_vol_ratio": 0.8199,
+      "label": "SO+BICEP/Keck",
+      "tag": "[Coupled Synthesis]"
+    },
+    "2034": {
+      "sigma_n_s": 0.0024,
+      "sigma_r": 0.0007,
+      "sigma_dNeff": 0.035,
+      "corr_matrix": [
+        [
+          1.0,
+          -0.12,
+          0.6
+        ],
+        [
+          -0.12,
+          1.0,
+          0.09
+        ],
+        [
+          0.6,
+          0.09,
+          1.0
+        ]
+      ],
+      "fisher_3x3_vol_ratio": 0.7775,
+      "label": "LiteBIRD+SO",
+      "tag": "[Coupled Synthesis]"
+    },
+    "2041": {
+      "sigma_n_s": 0.0018,
+      "sigma_r": 0.0004,
+      "sigma_dNeff": 0.025,
+      "corr_matrix": [
+        [
+          1.0,
+          -0.15,
+          0.65
+        ],
+        [
+          -0.15,
+          1.0,
+          0.1
+        ],
+        [
+          0.65,
+          0.1,
+          1.0
+        ]
+      ],
+      "fisher_3x3_vol_ratio": 0.7249,
+      "label": "LiteBIRD+CMB-S4",
+      "tag": "[Coupled Synthesis]"
+    },
+    "2050": {
+      "sigma_n_s": 0.0012,
+      "sigma_r": 0.00025,
+      "sigma_dNeff": 0.014,
+      "corr_matrix": [
+        [
+          1.0,
+          -0.18,
+          0.7
+        ],
+        [
+          -0.18,
+          1.0,
+          0.12
+        ],
+        [
+          0.7,
+          0.12,
+          1.0
+        ]
+      ],
+      "fisher_3x3_vol_ratio": 0.658,
+      "label": "CMB-S4+CMB-HD",
+      "tag": "[Coupled Synthesis]"
+    }
+  },
+  "matrix": {
+    "M1": {
+      "name": "Starobinsky R^2 + Thermal Singlet WIMP (off-funnel)",
+      "category": "Excluded/Ruled-Out Baseline",
+      "sigma_SI_cm2": 4.246414899415788e-46,
+      "br_h_inv": 0.0,
+      "epochs": {
+        "2028": {
+          "channels": {
+            "CMB_r": {
+              "snr": 2.055555555555556,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.05,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.03124999999999656,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 2.091042617911889,
+              "uncorr_snr": 2.056401032015718,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 87.30913542997122,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 87.33334938460526,
+          "snr_total_coupled": 87.3341719417948,
+          "cmb_corr_delta_pct": 1.684573454148437
+        },
+        "2034": {
+          "channels": {
+            "CMB_r": {
+              "snr": 5.285714285714286,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.0857142857142857,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.041666666666662085,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 5.428547662179521,
+              "uncorr_snr": 5.286573423314075,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 349.2365417198849,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 349.276552220479,
+          "snr_total_coupled": 349.27872995959183,
+          "cmb_corr_delta_pct": 2.6855626035445157
+        },
+        "2041": {
+          "channels": {
+            "CMB_r": {
+              "snr": 9.25,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.12,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.05555555555554944,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 9.67631524936838,
+              "uncorr_snr": 9.25094516359021,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 873.0913542997122,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 873.1403626790627,
+          "snr_total_coupled": 873.1449730884962,
+          "cmb_corr_delta_pct": 4.598125686144365
+        },
+        "2050": {
+          "channels": {
+            "CMB_r": {
+              "snr": 14.8,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.21428571428571427,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.08333333333332417,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 15.999206082698048,
+              "uncorr_snr": 14.801785798064753,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 1746.1827085994244,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 1746.2454422773546,
+          "snr_total_coupled": 1746.2560025399766,
+          "cmb_corr_delta_pct": 8.08970147905972
+        }
+      }
+    },
+    "M2": {
+      "name": "Starobinsky R^2 + Higgs-Funnel Metastable WIMP (m_S ~ 60 GeV)",
+      "category": "Narrow Funnel Survival",
+      "sigma_SI_cm2": 1.3659650843643629e-47,
+      "br_h_inv": 0.00048778863881747744,
+      "epochs": {
+        "2028": {
+          "channels": {
+            "CMB_r": {
+              "snr": 2.055555555555556,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.05,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.03124999999999656,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 2.091042617911889,
+              "uncorr_snr": 2.056401032015718,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 11.23406293245513,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.011950602146140729,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 11.420731062052434,
+          "snr_total_coupled": 11.42701938465048,
+          "cmb_corr_delta_pct": 1.684573454148437
+        },
+        "2034": {
+          "channels": {
+            "CMB_r": {
+              "snr": 5.285714285714286,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.0857142857142857,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.041666666666662085,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 5.428547662179521,
+              "uncorr_snr": 5.286573423314075,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 44.93625172982052,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.03824192686765033,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 45.246171556617455,
+          "snr_total_coupled": 45.262979483141876,
+          "cmb_corr_delta_pct": 2.6855626035445157
+        },
+        "2041": {
+          "channels": {
+            "CMB_r": {
+              "snr": 9.25,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.12,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.05555555555554944,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 9.67631524936838,
+              "uncorr_snr": 9.25094516359021,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 112.3406293245513,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.05031832482585571,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 112.72089209809245,
+          "snr_total_coupled": 112.7565989455837,
+          "cmb_corr_delta_pct": 4.598125686144365
+        },
+        "2050": {
+          "channels": {
+            "CMB_r": {
+              "snr": 14.8,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.21428571428571427,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.08333333333332417,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 15.999206082698048,
+              "uncorr_snr": 14.801785798064753,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 224.6812586491026,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.3677108352658687,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 225.16859475116664,
+          "snr_total_coupled": 225.25047790111336,
+          "cmb_corr_delta_pct": 8.08970147905972
+        }
+      }
+    },
+    "M3": {
+      "name": "Starobinsky R^2 + Non-Thermal FIMP (lam_HS ~ 1e-11)",
+      "category": "Surviving Minimal-EFT Bypass (CMB-testable)",
+      "sigma_SI_cm2": 3.457397374319239e-64,
+      "br_h_inv": 0.0,
+      "epochs": {
+        "2028": {
+          "channels": {
+            "CMB_r": {
+              "snr": 2.055555555555556,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.05,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.03124999999999656,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 2.091042617911889,
+              "uncorr_snr": 2.056401032015718,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 2.843456258889774e-16,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 2.056401032015718,
+          "snr_total_coupled": 2.091042617911889,
+          "cmb_corr_delta_pct": 1.684573454148437
+        },
+        "2034": {
+          "channels": {
+            "CMB_r": {
+              "snr": 5.285714285714286,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.0857142857142857,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.041666666666662085,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 5.428547662179521,
+              "uncorr_snr": 5.286573423314075,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 1.1373825035559095e-15,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 5.286573423314075,
+          "snr_total_coupled": 5.428547662179521,
+          "cmb_corr_delta_pct": 2.6855626035445157
+        },
+        "2041": {
+          "channels": {
+            "CMB_r": {
+              "snr": 9.25,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.12,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.05555555555554944,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 9.67631524936838,
+              "uncorr_snr": 9.25094516359021,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 2.843456258889774e-15,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 9.25094516359021,
+          "snr_total_coupled": 9.67631524936838,
+          "cmb_corr_delta_pct": 4.598125686144365
+        },
+        "2050": {
+          "channels": {
+            "CMB_r": {
+              "snr": 14.8,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.21428571428571427,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.08333333333332417,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 15.999206082698048,
+              "uncorr_snr": 14.801785798064753,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 5.686912517779548e-15,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 14.801785798064753,
+          "snr_total_coupled": 15.999206082698048,
+          "cmb_corr_delta_pct": 8.08970147905972
+        }
+      }
+    },
+    "M4": {
+      "name": "Palatini/alpha-Attractor (r = 1e-5) + Non-Thermal FIMP",
+      "category": "Deep Stealth Floor",
+      "sigma_SI_cm2": 3.457397374319239e-64,
+      "br_h_inv": 0.0,
+      "epochs": {
+        "2028": {
+          "channels": {
+            "CMB_r": {
+              "snr": 0.005555555555555556,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.05,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 0.06001546453711079,
+              "uncorr_snr": 0.050307695211874545,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 2.843456258889774e-16,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 0.050307695211874545,
+          "snr_total_coupled": 0.06001546453711079,
+          "cmb_corr_delta_pct": 19.29678806463159
+        },
+        "2034": {
+          "channels": {
+            "CMB_r": {
+              "snr": 0.014285714285714287,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.0857142857142857,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 0.10741383450311524,
+              "uncorr_snr": 0.08689660757568884,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 1.1373825035559095e-15,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 0.08689660757568884,
+          "snr_total_coupled": 0.10741383450311524,
+          "cmb_corr_delta_pct": 23.611079304281755
+        },
+        "2041": {
+          "channels": {
+            "CMB_r": {
+              "snr": 0.025,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.12,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 0.15880103523474592,
+              "uncorr_snr": 0.12257650672131262,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 2.843456258889774e-15,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 0.12257650672131262,
+          "snr_total_coupled": 0.15880103523474592,
+          "cmb_corr_delta_pct": 29.552586774064814
+        },
+        "2050": {
+          "channels": {
+            "CMB_r": {
+              "snr": 0.04,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.21428571428571427,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 0.3078392999877549,
+              "uncorr_snr": 0.21798708068814254,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 5.686912517779548e-15,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.0,
+              "snr_0nbb": 0.0,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 0.21798708068814254,
+          "snr_total_coupled": 0.3078392999877549,
+          "cmb_corr_delta_pct": 41.21905711841568
+        }
+      }
+    },
+    "M5": {
+      "name": "Post-Inflationary PQ Axion (f_a in [1.1e10, 2.2e11] GeV, N_DW=1) + Seesaw",
+      "category": "Surviving Minimal-EFT Bypass (Axion+CMB)",
+      "sigma_SI_cm2": 0.0,
+      "br_h_inv": 0.0,
+      "epochs": {
+        "2028": {
+          "channels": {
+            "CMB_r": {
+              "snr": 2.055555555555556,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.45,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.03124999999999656,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 2.0775011951006115,
+              "uncorr_snr": 2.104467914812509,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.6,
+              "band_cov_frac": 0.08,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.08224268,
+              "snr_0nbb": 0.08224268,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 2.1898742116589465,
+          "snr_total_coupled": 2.1639720594448653,
+          "cmb_corr_delta_pct": -1.2814032241636706
+        },
+        "2034": {
+          "channels": {
+            "CMB_r": {
+              "snr": 5.285714285714286,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.7714285714285714,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.041666666666662085,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 5.331707435374123,
+              "uncorr_snr": 5.341873609711439,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 4.2,
+              "band_cov_frac": 0.32,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.2741422666666667,
+              "snr_0nbb": 0.2741422666666667,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 6.800791692479977,
+          "snr_total_coupled": 6.7928092979853965,
+          "cmb_corr_delta_pct": -0.19031102343631073
+        },
+        "2041": {
+          "channels": {
+            "CMB_r": {
+              "snr": 9.25,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 1.0799999999999998,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.05555555555554944,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 9.43208257939591,
+              "uncorr_snr": 9.313000935238495,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 7.5,
+              "band_cov_frac": 0.68,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.49345607999999996,
+              "snr_0nbb": 0.49345607999999996,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 11.967685044428686,
+          "snr_total_coupled": 12.060583762299103,
+          "cmb_corr_delta_pct": 1.278660283462813
+        },
+        "2050": {
+          "channels": {
+            "CMB_r": {
+              "snr": 14.8,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 1.9285714285714286,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.08333333333332417,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 15.325693572058812,
+              "uncorr_snr": 14.925358695842004,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 10.0,
+              "band_cov_frac": 0.9,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.9869121599999999,
+              "snr_0nbb": 0.9869121599999999,
+              "snr_lfv": 0.0,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 17.99278543781097,
+          "snr_total_coupled": 18.326234721737052,
+          "cmb_corr_delta_pct": 2.6822462654002153
+        }
+      }
+    },
+    "M6": {
+      "name": "Low-Scale Resonant Seesaw (M_1 ~ 10 TeV) + Thermal Singlet",
+      "category": "Surviving Minimal-EFT Bypass (DD+LFV+CMB)",
+      "sigma_SI_cm2": 1.719622562573336e-46,
+      "br_h_inv": 0.0,
+      "epochs": {
+        "2028": {
+          "channels": {
+            "CMB_r": {
+              "snr": 2.055555555555556,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.06666666666666667,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.03124999999999656,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 2.088228729557408,
+              "uncorr_snr": 2.056873756194034,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 35.356592033624715,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 0.41252718417788325,
+              "snr_0nbb": 0.4112134,
+              "snr_lfv": 0.032897072,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 35.41877339150496,
+          "snr_total_coupled": 35.420608099478045,
+          "cmb_corr_delta_pct": 1.524399505266279
+        },
+        "2034": {
+          "channels": {
+            "CMB_r": {
+              "snr": 5.285714285714286,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.11428571428571428,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.041666666666662085,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 5.421724974823521,
+              "uncorr_snr": 5.287113848386943,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 141.42636813449886,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 4.334569827939612,
+              "snr_0nbb": 1.3707113333333334,
+              "snr_lfv": 4.112133999999999,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 141.59152401239945,
+          "snr_total_coupled": 141.59661436987363,
+          "cmb_corr_delta_pct": 2.5460228452929368
+        },
+        "2041": {
+          "channels": {
+            "CMB_r": {
+              "snr": 9.25,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.16,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.05555555555554944,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 9.66272062847564,
+              "uncorr_snr": 9.251550487337411,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 353.56592033624713,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 32.989465269164455,
+              "snr_0nbb": 2.4672804,
+              "snr_lfv": 32.897071999999994,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 355.22212209881104,
+          "snr_total_coupled": 355.2330685787949,
+          "cmb_corr_delta_pct": 4.444337645900507
+        },
+        "2050": {
+          "channels": {
+            "CMB_r": {
+              "snr": 14.8,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_dNeff": {
+              "snr": 0.2857142857142857,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_n_s_shift": {
+              "snr": 0.08333333333332417,
+              "tag": "[Literature Benchmark]"
+            },
+            "CMB_3D_correlated": {
+              "snr": 15.963498091672085,
+              "uncorr_snr": 14.802992167041962,
+              "tag": "[Coupled Synthesis]"
+            },
+            "DD_sigma_SI": {
+              "snr": 707.1318406724943,
+              "tag": "[Literature Benchmark]"
+            },
+            "Collider_BR_h_inv": {
+              "snr": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "Axion_Haloscope": {
+              "snr": 0.0,
+              "band_cov_frac": 0.0,
+              "tag": "[Literature Benchmark]"
+            },
+            "0nbb_LFV": {
+              "snr": 329.00772712446627,
+              "snr_0nbb": 4.9345608,
+              "snr_lfv": 328.97072,
+              "tag": "[Literature Benchmark]"
+            }
+          },
+          "snr_total_uncorr": 780.0645185993108,
+          "snr_total_coupled": 780.0874039950907,
+          "cmb_corr_delta_pct": 7.839671274122026
+        }
+      }
+    }
+  },
+  "testability_summary": {
+    "M1": {
+      "name": "Starobinsky R^2 + Thermal Singlet WIMP (off-funnel)",
+      "snr_2028_coupled": 87.334,
+      "snr_2034_coupled": 349.279,
+      "snr_2041_coupled": 873.145,
+      "snr_2050_coupled": 1746.256,
+      "status_2050": "TESTABLE_>=5sigma_BY_2050"
+    },
+    "M2": {
+      "name": "Starobinsky R^2 + Higgs-Funnel Metastable WIMP (m_S ~ 60 GeV)",
+      "snr_2028_coupled": 11.427,
+      "snr_2034_coupled": 45.263,
+      "snr_2041_coupled": 112.757,
+      "snr_2050_coupled": 225.25,
+      "status_2050": "TESTABLE_>=5sigma_BY_2050"
+    },
+    "M3": {
+      "name": "Starobinsky R^2 + Non-Thermal FIMP (lam_HS ~ 1e-11)",
+      "snr_2028_coupled": 2.091,
+      "snr_2034_coupled": 5.429,
+      "snr_2041_coupled": 9.676,
+      "snr_2050_coupled": 15.999,
+      "status_2050": "TESTABLE_>=5sigma_BY_2050"
+    },
+    "M4": {
+      "name": "Palatini/alpha-Attractor (r = 1e-5) + Non-Thermal FIMP",
+      "snr_2028_coupled": 0.06,
+      "snr_2034_coupled": 0.107,
+      "snr_2041_coupled": 0.159,
+      "snr_2050_coupled": 0.308,
+      "status_2050": "IRREDUCIBLE_STEALTH_FLOOR"
+    },
+    "M5": {
+      "name": "Post-Inflationary PQ Axion (f_a in [1.1e10, 2.2e11] GeV, N_DW=1) + Seesaw",
+      "snr_2028_coupled": 2.164,
+      "snr_2034_coupled": 6.793,
+      "snr_2041_coupled": 12.061,
+      "snr_2050_coupled": 18.326,
+      "status_2050": "TESTABLE_>=5sigma_BY_2050"
+    },
+    "M6": {
+      "name": "Low-Scale Resonant Seesaw (M_1 ~ 10 TeV) + Thermal Singlet",
+      "snr_2028_coupled": 35.421,
+      "snr_2034_coupled": 141.597,
+      "snr_2041_coupled": 355.233,
+      "snr_2050_coupled": 780.087,
+      "status_2050": "TESTABLE_>=5sigma_BY_2050"
+    }
+  }
+}

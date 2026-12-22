@@ -1,0 +1,80 @@
+{
+  "lv_static_exact_ode": [
+    {
+      "ell0_over_rs": 0.1,
+      "abs_R_pos_dispersion_exact_ODE": 0.4849288816540276
+    },
+    {
+      "ell0_over_rs": 0.01,
+      "abs_R_pos_dispersion_exact_ODE": 0.4852979663412959
+    },
+    {
+      "ell0_over_rs": 0.001,
+      "abs_R_pos_dispersion_exact_ODE": 0.4853049831368313
+    },
+    {
+      "ell0_over_rs": 0.0001,
+      "abs_R_pos_dispersion_exact_ODE": 0.4853050621043721
+    },
+    {
+      "ell0_over_rs": 1e-05,
+      "abs_R_pos_dispersion_exact_ODE": 0.48530506270603446
+    }
+  ],
+  "summary_rows": [
+    {
+      "Mechanism": "Schwarzschild RW/Zerilli (classical barrier)",
+      "Boundary_Condition": "Ingoing at r_+",
+      "Scaling": "O(1) prompt barrier",
+      "Abs_R_at_30Msun": 0.7289432416631613,
+      "Inner_Wall_Echo_R": 0.0,
+      "Reaches_1e-3": "NO (no cavity/echo)",
+      "Verdict": "BENCHMARK"
+    },
+    {
+      "Mechanism": "Bonanno-Reuter RG-improved (sub-extremal)",
+      "Boundary_Condition": "Ingoing at r_+ (no mirror)",
+      "Scaling": "eps^1.001 ~ (ell_P/r_s)^2",
+      "Abs_R_at_30Msun": 1.3804739648208704e-79,
+      "Inner_Wall_Echo_R": 4.237457648035702e-80,
+      "Reaches_1e-3": "NO",
+      "Verdict": "FAIL"
+    },
+    {
+      "Mechanism": "R^2 / higher-curvature metric (eps_r2/r^4)",
+      "Boundary_Condition": "Ingoing at r_+ (no mirror)",
+      "Scaling": "eps_r2^0.998 ~ (ell_P/r_s)^2",
+      "Abs_R_at_30Msun": 6.322272085102911e-81,
+      "Inner_Wall_Echo_R": 6.322272085102911e-81,
+      "Reaches_1e-3": "NO",
+      "Verdict": "FAIL"
+    },
+    {
+      "Mechanism": "Bonanno-Reuter super-extremal regular core",
+      "Boundary_Condition": "Regular at r=0 (Q~r^{l+1})",
+      "Scaling": "Requires M < M_cr = 3.50 M_P",
+      "Abs_R_at_30Msun": 0.0,
+      "Inner_Wall_Echo_R": 0.0,
+      "Reaches_1e-3": "NO (30 M_sun = 7.83e38 M_cr)",
+      "Verdict": "FAIL"
+    },
+    {
+      "Mechanism": "Causal-set covariant B_{ell_0} (ell_0 = ell_P)",
+      "Boundary_Condition": "Lorentz-covariant, no wall",
+      "Scaling": "(ell_0/r_s)^2.000",
+      "Abs_R_at_30Msun": 2.875529154588207e-81,
+      "Inner_Wall_Echo_R": 7.360237816797992e-81,
+      "Reaches_1e-3": "NO (needs ell_0 >= 9.35 km)",
+      "Verdict": "FAIL"
+    },
+    {
+      "Mechanism": "Static-frame LV dispersion (c_lv=+1, preferred frame)",
+      "Boundary_Condition": "Breaks local Lorentz invariance",
+      "Scaling": "O(1) scale-invariant",
+      "Abs_R_at_30Msun": 0.48530506270603446,
+      "Inner_Wall_Echo_R": 0.48530506270603446,
+      "Reaches_1e-3": "YES (non-covariant LV only)",
+      "Verdict": "PARTIAL (violates LI)"
+    }
+  ]
+}

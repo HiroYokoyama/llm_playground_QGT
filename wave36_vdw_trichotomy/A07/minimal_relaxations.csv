@@ -1,0 +1,12 @@
+id,name,K_max,num_MSS,MSS_list,MIS_list,dropped_in_MSS
+C1,"Pure Starobinsky (R + R^2, pure SM)",4,1,"A1,A2,A5,A6",A3; A4,"A3,A4"
+C2,Quadratic Gravity / Fakeon / ASQG (R + R^2 + C^2),3,1,"A2,A5,A6",A1; A3; A4,"A1,A3,A4"
+C3,Non-local IDG (infinite-derivative gravity),2,1,"A2,A5",A1; A3; A4; A6,"A1,A3,A4,A6"
+C4,Cold Plateau + Kination (w_re = 1),4,1,"A1,A2,A5,A6",A3; A4,"A3,A4"
+C5a,"Minimal Singlet-R^2 (Presc_I, unbroken_Z2)",4,2,"A1,A2,A4,A6; A1,A2,A5,A6","A3; A4,A5","A3,A5; A3,A4"
+C5b,"Minimal Singlet-R^2 (Presc_I, broken_Z2)",4,1,"A1,A2,A4,A5",A3; A6,"A3,A6"
+C5c,"Minimal Singlet-R^2 (Presc_II, unbroken_Z2)",3,2,"A1,A2,A4; A1,A2,A5","A3; A4,A5; A6","A3,A5,A6; A3,A4,A6"
+C5d,"Minimal Singlet-R^2 (Presc_II, broken_Z2)",4,1,"A1,A2,A4,A5",A3; A6,"A3,A6"
+C6a,IPL Hilltop q=1 + Singlet (broken Z2),5,1,"A1,A2,A3,A4,A5",A6,A6
+C6b,IPL Hilltop q=2 + Singlet (broken Z2),5,1,"A1,A2,A3,A4,A5",A6,A6
+C7,"Warm Linear Inflation c=1 (Q_*=5, pure SM)",5,1,"A1,A2,A3,A5,A6",A4,A4

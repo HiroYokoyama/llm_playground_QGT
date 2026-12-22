@@ -1,0 +1,151 @@
+{
+  "candidate": "Palatini R + alpha R^2 + xi H^2 R",
+  "symbolic_einstein_frame": {
+    "Omega2_at_X0": "(M_P**4 + 2*M_P**2*h**2*xi + 16*V*alpha + h**4*xi**2)/(M_P**2*(M_P**2 + h**2*xi))",
+    "U_eff_at_X0": "M_P**4*V/(M_P**4 + 2*M_P**2*h**2*xi + 16*V*alpha + h**4*xi**2)",
+    "kinetic_coeff_X1": "M_P**2*(M_P**2 + h**2*xi)/(M_P**4 + 2*M_P**2*h**2*xi + 16*V*alpha + h**4*xi**2)",
+    "higher_deriv_coeff_X2_dphi4": "4*alpha/(M_P**4 + 2*M_P**2*h**2*xi + 16*V*alpha + h**4*xi**2)"
+  },
+  "inflation_and_uv_cutoff": {
+    "palatini_alpha0": [
+      {
+        "N_efolds": 50,
+        "xi_required": 100517047.26,
+        "ns": 0.96,
+        "ns_tension_sigma": 4.21,
+        "r": 7.959e-12,
+        "H_inf_GeV": 699300000.0,
+        "Lambda_UV_palatini_GeV": 242900000000000.0,
+        "ratio_Lambda_UV_to_H_inf": 347304.56,
+        "Lambda_UV_metric_GeV": 594900000000000.0,
+        "metric_ratio_Lambda_to_H": 3.46
+      },
+      {
+        "N_efolds": 55,
+        "xi_required": 121625627.19,
+        "ns": 0.96364,
+        "ns_tension_sigma": 3.14,
+        "r": 5.436e-12,
+        "H_inf_GeV": 577900000.0,
+        "Lambda_UV_palatini_GeV": 220800000000000.0,
+        "ratio_Lambda_UV_to_H_inf": 382035.01,
+        "Lambda_UV_metric_GeV": 540800000000000.0,
+        "metric_ratio_Lambda_to_H": 3.46
+      },
+      {
+        "N_efolds": 60,
+        "xi_required": 144744548.06,
+        "ns": 0.96667,
+        "ns_tension_sigma": 2.25,
+        "r": 3.838e-12,
+        "H_inf_GeV": 485600000.0,
+        "Lambda_UV_palatini_GeV": 202400000000000.0,
+        "ratio_Lambda_UV_to_H_inf": 416765.47,
+        "Lambda_UV_metric_GeV": 495800000000000.0,
+        "metric_ratio_Lambda_to_H": 3.46
+      },
+      {
+        "N_efolds": 65,
+        "xi_required": 169873809.88,
+        "ns": 0.96923,
+        "ns_tension_sigma": 1.49,
+        "r": 2.787e-12,
+        "H_inf_GeV": 413800000.0,
+        "Lambda_UV_palatini_GeV": 186800000000000.0,
+        "ratio_Lambda_UV_to_H_inf": 451495.93,
+        "Lambda_UV_metric_GeV": 457600000000000.0,
+        "metric_ratio_Lambda_to_H": 3.46
+      },
+      {
+        "N_efolds": 70,
+        "xi_required": 197013412.64,
+        "ns": 0.97143,
+        "ns_tension_sigma": 0.84,
+        "r": 2.072e-12,
+        "H_inf_GeV": 356800000.0,
+        "Lambda_UV_palatini_GeV": 173500000000000.0,
+        "ratio_Lambda_UV_to_H_inf": 486226.38,
+        "Lambda_UV_metric_GeV": 424900000000000.0,
+        "metric_ratio_Lambda_to_H": 3.46
+      },
+      {
+        "N_efolds": 75,
+        "xi_required": 226163356.34,
+        "ns": 0.97333,
+        "ns_tension_sigma": 0.28,
+        "r": 1.572e-12,
+        "H_inf_GeV": 310800000.0,
+        "Lambda_UV_palatini_GeV": 161900000000000.0,
+        "ratio_Lambda_UV_to_H_inf": 520956.84,
+        "Lambda_UV_metric_GeV": 396600000000000.0,
+        "metric_ratio_Lambda_to_H": 3.46
+      },
+      {
+        "N_efolds": 78,
+        "xi_required": 244618286.22,
+        "ns": 0.97436,
+        "ns_tension_sigma": -0.02,
+        "r": 1.344e-12,
+        "H_inf_GeV": 287400000.0,
+        "Lambda_UV_palatini_GeV": 155700000000000.0,
+        "ratio_Lambda_UV_to_H_inf": 541795.11,
+        "Lambda_UV_metric_GeV": 381400000000000.0,
+        "metric_ratio_Lambda_to_H": 3.46
+      }
+    ],
+    "palatini_alpha_R2_N55": [
+      {
+        "alpha": 100000.0,
+        "xi_needed_for_As": 121617627.2,
+        "r_at_N55": 5.436e-12,
+        "Lambda_R2_X2_cutoff_GeV": 1.369e+17,
+        "Lambda_xi_cutoff_GeV": 220800000000000.0
+      },
+      {
+        "alpha": 10000000.0,
+        "xi_needed_for_As": 120825627.2,
+        "r_at_N55": 5.436e-12,
+        "Lambda_R2_X2_cutoff_GeV": 4.33e+16,
+        "Lambda_xi_cutoff_GeV": 221500000000000.0
+      },
+      {
+        "alpha": 100000000.0,
+        "xi_needed_for_As": 113625627.2,
+        "r_at_N55": 5.436e-12,
+        "Lambda_R2_X2_cutoff_GeV": 2.435e+16,
+        "Lambda_xi_cutoff_GeV": 228400000000000.0
+      },
+      {
+        "alpha": 1000000000.0,
+        "xi_needed_for_As": 41625627.2,
+        "r_at_N55": 5.436e-12,
+        "Lambda_R2_X2_cutoff_GeV": 1.369e+16,
+        "Lambda_xi_cutoff_GeV": 377400000000000.0
+      },
+      {
+        "alpha": 10000000000.0,
+        "xi_needed_for_As": "EXCEEDS_As_BOUND",
+        "r_at_N55": null,
+        "Lambda_R2_X2_cutoff_GeV": 7700000000000000.0,
+        "Lambda_xi_cutoff_GeV": null
+      }
+    ],
+    "M_P_reduced_GeV": 2.435e+18,
+    "lambda_H_assumed": 0.01
+  },
+  "parameters_k_eff": {
+    "gravity_plus_nonminimal_params": [
+      "alpha (R^2)",
+      "xi (H^2 R)",
+      "M_P (fixed)"
+    ],
+    "hidden_EFT_infinite_tower": "Non-renormalizable above Lambda_UV; infinitely many higher-dim operators c_n O_n / Lambda_UV^{n-4}",
+    "k_eff_action_level": 2,
+    "k_eff_UV_complete": "infinity (EFT only, NOT UV complete)"
+  },
+  "ew_stability_and_fifth_force": {
+    "ew_stability_solved_by_gravity_alone": false,
+    "note": "Does not tame SM Higgs quartic beta_lambda < 0 unless supplemented by threshold/BSM effects; Palatini R^2 gives no extra propagating scalar DOF so no fifth force from scalaron.",
+    "r_ratio_observability_2050": "r ~ 10^-11 to 10^-13 \u2014 COMPLETELY UNOBSERVABLE before 2050 (LiteBIRD/CMB-S4 sensitivity ~ 10^-3)."
+  }
+}

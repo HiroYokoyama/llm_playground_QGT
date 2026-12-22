@@ -1,0 +1,248 @@
+{
+  "parameters": {
+    "ensemble": "Finite 2D-orders Omega_N (bijection with S_N)",
+    "eps": 0.1,
+    "Ns": [
+      24,
+      36,
+      48,
+      64
+    ],
+    "beta_range": [
+      0.0,
+      2.5
+    ],
+    "n_beta": 51,
+    "pt_rounds_therm": 1000,
+    "pt_rounds_meas": 3000,
+    "local_steps_per_round": 25,
+    "sign_samples_per_N": 100000
+  },
+  "per_N": {
+    "24": {
+      "beta_c": 1.85,
+      "chi_S_max": 25.623279,
+      "chi_S_max_over_N": 1.067636625,
+      "binder_min": -0.107499,
+      "beta_binder_min": 2.05,
+      "swap_rate_mean": 0.92092002,
+      "swap_rate_min": 0.85,
+      "beta0": {
+        "S_mean": 18.369441,
+        "S_var": 3.767442,
+        "f_ord": 0.50412,
+        "d_MM": 2.001197,
+        "f_link": 0.339719,
+        "height": 7.414333,
+        "f_3layer": 0.0,
+        "f_KR_strict": 0.0
+      },
+      "at_beta_c": {
+        "S_mean": 5.310604,
+        "f_ord": 0.557949,
+        "d_MM": 1.85526,
+        "f_link": 0.523123,
+        "height": 5.469333,
+        "f_3layer": 0.016,
+        "f_KR_strict": 0.001667
+      },
+      "beta25": {
+        "S_mean": -4.674244,
+        "S_var": 6.915281,
+        "f_ord": 0.533014,
+        "d_MM": 1.915606,
+        "f_link": 0.79579,
+        "height": 3.783667,
+        "f_2layer": 0.060333,
+        "f_3layer": 0.305667,
+        "f_KR_strict": 0.000333
+      },
+      "lorentzian_sign_uniform": {
+        "mean_S0": 18.400129,
+        "std_S0": 2.00369,
+        "var_S0": 4.014775,
+        "se_noise_floor": 0.002236,
+        "beta_gauss_0p10": 1.071006820631028,
+        "beta_gauss_0p01": 1.5146323711304883,
+        "beta_emp_0p10": 1.15,
+        "beta_emp_0p01": 1.75,
+        "abs_phase_at_beta_c": 0.006806,
+        "gauss_pred_at_beta_c": 0.0010381824709934935
+      }
+    },
+    "36": {
+      "beta_c": 1.1,
+      "chi_S_max": 146.098785,
+      "chi_S_max_over_N": 4.0582995833333335,
+      "binder_min": 0.00715,
+      "beta_binder_min": 1.05,
+      "swap_rate_mean": 0.87152,
+      "swap_rate_min": 0.661333,
+      "beta0": {
+        "S_mean": 19.658752,
+        "S_var": 7.86283,
+        "f_ord": 0.500019,
+        "d_MM": 2.008025,
+        "f_link": 0.264049,
+        "height": 9.367,
+        "f_3layer": 0.0,
+        "f_KR_strict": 0.0
+      },
+      "at_beta_c": {
+        "S_mean": -7.671441,
+        "f_ord": 0.541659,
+        "d_MM": 1.895176,
+        "f_link": 0.418883,
+        "height": 6.976,
+        "f_3layer": 0.0,
+        "f_KR_strict": 0.0
+      },
+      "beta25": {
+        "S_mean": -53.346765,
+        "S_var": 5.522885,
+        "f_ord": 0.550191,
+        "d_MM": 1.873195,
+        "f_link": 0.903113,
+        "height": 3.239,
+        "f_2layer": 0.128667,
+        "f_3layer": 0.547667,
+        "f_KR_strict": 0.101333
+      },
+      "lorentzian_sign_uniform": {
+        "mean_S0": 19.549736,
+        "std_S0": 2.852949,
+        "var_S0": 8.13932,
+        "se_noise_floor": 0.002236,
+        "beta_gauss_0p10": 0.7521921219716986,
+        "beta_gauss_0p01": 1.0637603004025735,
+        "beta_emp_0p10": 0.8,
+        "beta_emp_0p01": 1.15,
+        "abs_phase_at_beta_c": 0.012295,
+        "gauss_pred_at_beta_c": 0.007267894821522652
+      }
+    },
+    "48": {
+      "beta_c": 0.75,
+      "chi_S_max": 876.991357,
+      "chi_S_max_over_N": 18.270653270833332,
+      "binder_min": -2.048105,
+      "beta_binder_min": 0.7,
+      "swap_rate_mean": 0.8382666000000001,
+      "swap_rate_min": 0.410667,
+      "beta0": {
+        "S_mean": 19.86898,
+        "S_var": 16.59739,
+        "f_ord": 0.499714,
+        "d_MM": 2.00683,
+        "f_link": 0.219672,
+        "height": 11.047,
+        "f_3layer": 0.0,
+        "f_KR_strict": 0.0
+      },
+      "at_beta_c": {
+        "S_mean": -29.911917,
+        "f_ord": 0.523033,
+        "d_MM": 1.942567,
+        "f_link": 0.369982,
+        "height": 8.081667,
+        "f_3layer": 0.0,
+        "f_KR_strict": 0.0
+      },
+      "beta25": {
+        "S_mean": -128.834023,
+        "S_var": 3.577782,
+        "f_ord": 0.60338,
+        "d_MM": 1.74681,
+        "f_link": 0.837621,
+        "height": 3.118667,
+        "f_2layer": 0.0,
+        "f_3layer": 0.886667,
+        "f_KR_strict": 0.711667
+      },
+      "lorentzian_sign_uniform": {
+        "mean_S0": 19.855795,
+        "std_S0": 4.067628,
+        "var_S0": 16.545599,
+        "se_noise_floor": 0.002236,
+        "beta_gauss_0p10": 0.5275718261410008,
+        "beta_gauss_0p01": 0.746099231654544,
+        "beta_emp_0p10": 0.6,
+        "beta_emp_0p01": 0.85,
+        "abs_phase_at_beta_c": 0.018509,
+        "gauss_pred_at_beta_c": 0.00952867392192318
+      }
+    },
+    "64": {
+      "beta_c": 0.6,
+      "chi_S_max": 2007.425183,
+      "chi_S_max_over_N": 31.366018484375,
+      "binder_min": -3.123147,
+      "beta_binder_min": 0.55,
+      "swap_rate_mean": 0.7831733000000001,
+      "swap_rate_min": 0.082,
+      "beta0": {
+        "S_mean": 20.174245,
+        "S_var": 32.923408,
+        "f_ord": 0.499401,
+        "d_MM": 2.005861,
+        "f_link": 0.179865,
+        "height": 13.058667,
+        "f_3layer": 0.0,
+        "f_KR_strict": 0.0
+      },
+      "at_beta_c": {
+        "S_mean": -114.188284,
+        "f_ord": 0.547143,
+        "d_MM": 1.88147,
+        "f_link": 0.395597,
+        "height": 8.567,
+        "f_3layer": 0.0,
+        "f_KR_strict": 0.0
+      },
+      "beta25": {
+        "S_mean": -272.73778,
+        "S_var": 30.691007,
+        "f_ord": 0.62355,
+        "d_MM": 1.70046,
+        "f_link": 0.798914,
+        "height": 3.105667,
+        "f_2layer": 0.0,
+        "f_3layer": 0.898,
+        "f_KR_strict": 0.898
+      },
+      "lorentzian_sign_uniform": {
+        "mean_S0": 19.984753,
+        "std_S0": 5.783771,
+        "var_S0": 33.452004,
+        "se_noise_floor": 0.002236,
+        "beta_gauss_0p10": 0.3710323458324819,
+        "beta_gauss_0p01": 0.5247189755554005,
+        "beta_emp_0p10": 0.4,
+        "beta_emp_0p01": 0.6,
+        "abs_phase_at_beta_c": 0.0063,
+        "gauss_pred_at_beta_c": 0.002426365743331564
+      }
+    }
+  },
+  "finite_size_scaling": {
+    "beta_c_powerlaw_exponent": -1.1714864949973756,
+    "beta_c_powerlaw_prefactor": 74.4444786182725,
+    "beta_c_vs_lnN_over_N_slope": 11.892628304809518,
+    "beta_c_vs_lnN_over_N_rmse": 0.1977118736185026,
+    "chi_S_max_powerlaw_exponent": 4.608471743727405,
+    "chi_S_max_powerlaw_prefactor": 1.1313534828919504e-05,
+    "chi_S_max_over_N_exponent": 3.6084717437274048,
+    "transition_order_verdict": "First-order (discontinuous) in bare beta at fixed eps=0.10: beta_c(N) scales downward roughly as ~N^{-1}, chi_S^max grows super-linearly (~N^{3-4}), Binder cumulant shows sharp discontinuity/dip, and S_BD jumps from ~O(1/eps) to ~-O(eps*N^2)."
+  },
+  "sign_problem_scaling": {
+    "var_S0_powerlaw_exponent": 2.1714192215823642,
+    "var_S0_powerlaw_prefactor": 0.0037763699488705476,
+    "phase_decay_law": "|<exp(i*beta*S_BD)>_0| \u2248 exp(-0.5 * beta^2 * Var_0(S_BD)) ~ exp(-C * beta^2 * N^alpha)",
+    "beta_c_over_beta_sign_0p01": {
+      "24": 1.2214185007938267,
+      "36": 1.034067542832452,
+      "48": 1.0052282165427322,
+      "64": 1.1434692243880005
+    }
+  }
+}

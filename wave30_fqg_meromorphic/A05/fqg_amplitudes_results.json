@@ -1,0 +1,34 @@
+{
+  "conventions": "mostly-minus (+,-,-,-), s+t+u=0, M_P=(8 pi G)^(-1/2)",
+  "barnes_rivers": {
+    "T1T2": "s**2/4 + (s + 2*t)**2/4",
+    "trT1": "-s",
+    "trT2": "-s",
+    "N_spin2": "(s**2 + 6*s*t + 6*t**2)/6",
+    "N_spin0": "s**2/3",
+    "N_GR": "t*(s + t)",
+    "N_spin2_tu": "t**2/6 - 2*t*u/3 + u**2/6",
+    "N_GR_tu": "-t*u"
+  },
+  "amplitudes": {
+    "M_GR_s": "-t*(s + t)/(M_P**2*s)",
+    "M_FQG_s": "-(6*m_0**2*m_chi**2*s*t + 6*m_0**2*m_chi**2*t**2 + m_0**2*s**3 - m_chi**2*s**3 - 6*m_chi**2*s**2*t - 6*m_chi**2*s*t**2)/(6*M_P**2*s*(-m_0**2 + s)*(-m_chi**2 + s))",
+    "M_GR_t_distinct": "-2*s**2/(M_P**2*t)",
+    "M_FQG_t_distinct": "-s**2*(12*m_0**2*m_chi**2 + m_0**2*t - 13*m_chi**2*t)/(6*M_P**2*t*(-m_0**2 + t)*(-m_chi**2 + t))",
+    "M_GR_identical": "-(2*s**3 + t**3)/(M_P**2*s*t)",
+    "M_FQG_identical_Delta_t0": "zoo*s**2"
+  },
+  "wilson_c2": {
+    "distinct_t_channel_total_finite": "(-13*m_0**2 + m_chi**2)/(6*M_P**2*m_0**2*m_chi**2)",
+    "distinct_t_channel_chi": "-13/(6*M_P**2*m_chi**2)",
+    "distinct_t_channel_scalaron": "1/(6*M_P**2*m_0**2)",
+    "identical_total_finite": "0",
+    "identical_chi": "-5/(2*M_P**2*m_chi**2)",
+    "identical_scalaron": "1/(2*M_P**2*m_0**2)",
+    "identical_c4": "0"
+  },
+  "residues_t0": {
+    "Res_M_FQG_id_at_m_chi2": "0",
+    "Res_M_FQG_id_at_m_02": "0"
+  }
+}

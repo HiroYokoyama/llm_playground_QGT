@@ -1,0 +1,105 @@
+{
+  "massive_bounds": [
+    {
+      "channel": "Cold H2 / lab gas (T=10 K, 1 yr)",
+      "species": "massive",
+      "mass_GeV": 0.9387829988999999,
+      "k_swerve_max_GeV": 6.381390269865434e-45,
+      "k_DHS_max_GeV3": 5.624005514998559e-45,
+      "log10_k_swerve_GeV": -44.2,
+      "log10_k_DHS_GeV3": -44.25,
+      "log10_ratio_to_mP": -63.28,
+      "log10_ratio_to_m2_over_mP": -25.05,
+      "notes": "Heating rate < k_B T / t_obs"
+    },
+    {
+      "channel": "ISM cold neutral gas (T=100 K, 10 Myr)",
+      "species": "massive",
+      "mass_GeV": 0.9387829988999999,
+      "k_swerve_max_GeV": 6.381390269865433e-51,
+      "k_DHS_max_GeV3": 5.624005514998559e-51,
+      "log10_k_swerve_GeV": -50.2,
+      "log10_k_DHS_GeV3": -50.25,
+      "log10_ratio_to_mP": -69.28,
+      "log10_ratio_to_m2_over_mP": -31.05,
+      "notes": "Kaloper & Mattingly (2006) HI cloud heating bound"
+    },
+    {
+      "channel": "Cold neutron / proton trap (T=1 mK, 1000 s)",
+      "species": "massive",
+      "mass_GeV": 0.938272,
+      "k_swerve_max_GeV": 2.0150636097484698e-44,
+      "k_DHS_max_GeV3": 1.7739700062762722e-44,
+      "log10_k_swerve_GeV": -43.7,
+      "log10_k_DHS_GeV3": -43.75,
+      "log10_ratio_to_mP": -62.78,
+      "log10_ratio_to_m2_over_mP": -24.55,
+      "notes": "Ultracold nucleon heating bound"
+    },
+    {
+      "channel": "Pierre Auger UHECR p (10^20 eV, 100 Mpc)",
+      "species": "ultrarelativistic",
+      "mass_GeV": 0.938272,
+      "k_swerve_max_GeV": 1.0380841593839826e-33,
+      "k_DHS_max_GeV3": 9.138819012108363e-34,
+      "log10_k_swerve_GeV": -32.98,
+      "log10_k_DHS_GeV3": -33.04,
+      "log10_ratio_to_mP": -52.07,
+      "log10_ratio_to_m2_over_mP": -13.84,
+      "notes": "Extragalactic UHECR energy/pointing conservation (angle: 1.04e-33 GeV, dE: 2.27e-31 GeV)"
+    },
+    {
+      "channel": "IceCube PeV nu (1 PeV, m=0.05 eV, 1 Gpc)",
+      "species": "ultrarelativistic",
+      "mass_GeV": 5e-11,
+      "k_swerve_max_GeV": 1.9480106007870557e-29,
+      "k_DHS_max_GeV3": 4.87002650196764e-50,
+      "log10_k_swerve_GeV": -28.71,
+      "log10_k_DHS_GeV3": -49.31,
+      "log10_ratio_to_mP": -47.8,
+      "log10_ratio_to_m2_over_mP": 10.98,
+      "notes": "TXS 0506+056 / NGC 1068 pointing & spectrum (angle: 1.95e-29 GeV, dE: 4.26e-27 GeV)"
+    },
+    {
+      "channel": "White dwarf / NS cooling (T~10^7 K, 1 Gyr)",
+      "species": "massive",
+      "mass_GeV": 0.938272,
+      "k_swerve_max_GeV": 6.384865683613656e-48,
+      "k_DHS_max_GeV3": 5.620944253093385e-48,
+      "log10_k_swerve_GeV": -47.19,
+      "log10_k_DHS_GeV3": -47.25,
+      "log10_ratio_to_mP": -66.28,
+      "log10_ratio_to_m2_over_mP": -28.05,
+      "notes": "Compact object thermalization ceiling"
+    }
+  ],
+  "photon_bounds": [
+    {
+      "channel": "COBE/FIRAS CMB |y| < 1.5e-5",
+      "species": "photon",
+      "mass_GeV": 0.0,
+      "k_gamma_max_GeV2": 3.553037149618677e-60,
+      "k_gamma_p_max_GeV3": 1.6689710602829014e-72,
+      "log10_k_gamma_GeV2": -59.45,
+      "log10_k_gamma_p_GeV3": -71.78,
+      "log10_ratio_k_gamma_to_mP2": -97.62,
+      "notes": "Current best absolute CMB blackbody distortion bound"
+    },
+    {
+      "channel": "PIXIE-class forecast |y| < 1e-8",
+      "species": "photon",
+      "mass_GeV": 0.0,
+      "k_gamma_max_GeV2": 2.368691433079118e-63,
+      "k_gamma_p_max_GeV3": 1.1126473735219343e-75,
+      "log10_k_gamma_GeV2": -62.63,
+      "log10_k_gamma_p_GeV3": -74.95,
+      "log10_ratio_k_gamma_to_mP2": -100.8,
+      "notes": "Future CMB spectral-distortion sensitivity (2035+)"
+    }
+  ],
+  "natural_scales": {
+    "m_P_GeV": 1.2209e+19,
+    "m_p2_over_mP_GeV": 7.210699860627406e-20,
+    "m_nu2_over_mP_GeV": 2.047669751822426e-40
+  }
+}

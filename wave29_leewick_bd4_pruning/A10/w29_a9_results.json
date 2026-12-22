@@ -1,0 +1,714 @@
+{
+  "metadata": {
+    "track": "Wave 29 Track A9 (ICSF-HTN Minimal Single-Action Parameter-Reduction & Model-Selection Audit)",
+    "date": "2026-12-22",
+    "baseline_model": "GR + Starobinsky R^2 (k_eff = 1, N_e = 55)",
+    "baseline_ns_Ne55": 0.963636,
+    "baseline_r_Ne55": 0.003967,
+    "baseline_ns_Ne60": 0.966667,
+    "baseline_r_Ne60": 0.003333,
+    "starobinsky_chi2_planck_ns_Ne55": 0.0905,
+    "starobinsky_chi2_act_ns_Ne55": 9.2911,
+    "starobinsky_chi2_act_ns_Ne60": 4.6521,
+    "observations_used": {
+      "planck_ns": [
+        0.9649,
+        0.0042
+      ],
+      "act_dr6_ns": [
+        0.974,
+        0.0034
+      ],
+      "bk18_r_upper95": 0.036,
+      "bk18_r_sigma1": 0.018,
+      "planck_ln10As": [
+        3.044,
+        0.014
+      ],
+      "gw170817_cT_bound": 1e-15,
+      "eotwash_lambda_max_m": 5.2e-05
+    },
+    "N_scenarios": [
+      6,
+      20,
+      100,
+      2500
+    ]
+  },
+  "models": [
+    {
+      "id": "B0_STAR",
+      "name": "GR + Starobinsky R^2 (Baseline)",
+      "k_eff": 1,
+      "delta_k": 0,
+      "k_eff_variant": "minimal (alpha = M_P^2 / 12 M^2)",
+      "gates": {
+        "G1_single_action": 1.0,
+        "G2_unitarity_to_MP": 1.0,
+        "G3_classical_GR_SM": 1.0,
+        "G4_CMB_inflation": 1.0,
+        "G5_nonpert_continuum": 0.5,
+        "G6_falsifiable_vs_Star": 0.0
+      },
+      "gate_labels": {
+        "G1_single_action": "PASS",
+        "G2_unitarity_to_MP": "PASS",
+        "G3_classical_GR_SM": "PASS",
+        "G4_CMB_inflation": "PASS",
+        "G5_nonpert_continuum": "PARTIAL",
+        "G6_falsifiable_vs_Star": "FAIL"
+      },
+      "gate_notes": {
+        "G1_single_action": "Single local diffeomorphism-invariant action; 1 parameter M ~ 1.3e-5 M_P.",
+        "G2_unitarity_to_MP": "Exact Einstein-frame scalaron; no ghosts/tachyons; tree-level unitary up to M_P.",
+        "G3_classical_GR_SM": "Exact GR+SM for E << M; Eot-Wash trivially satisfied (lambda ~ hbar/Mc ~ 6e-30 m).",
+        "G4_CMB_inflation": "N_e=55 gives n_s=0.9636, r=0.00397; matches Planck 2018 at 0.3 sigma (ACT DR6 pull ~2.5-3.0 sigma).",
+        "G5_nonpert_continuum": "UV-incomplete at M_P (non-renormalizable graviton loops above M_P).",
+        "G6_falsifiable_vs_Star": "Baseline reference model (0 distinct deviations from itself)."
+      },
+      "score_total_6": 4.5,
+      "score_non_circ_5": 4.5,
+      "pred_ns": 0.963636,
+      "pred_r": 0.003967,
+      "fits_As": true,
+      "dchi2_planck": {
+        "dchi2_ns": 0.0,
+        "dchi2_r": 0.0,
+        "dchi2_As": 0.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": 0.0
+      },
+      "dchi2_act_dr6": {
+        "dchi2_ns": 0.0,
+        "dchi2_r": 0.0,
+        "dchi2_As": 0.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": 0.0
+      },
+      "dAIC_planck": 0.0,
+      "dAIC_act_dr6": 0.0,
+      "dBIC_planck": {
+        "6": 0.0,
+        "20": 0.0,
+        "100": 0.0,
+        "2500": 0.0
+      },
+      "dBIC_act_dr6": {
+        "6": 0.0,
+        "20": 0.0,
+        "100": 0.0,
+        "2500": 0.0
+      },
+      "occam_ln_factor": 0,
+      "lnB_planck": 0.0,
+      "lnB_act_dr6": 0.0,
+      "jeffreys_planck": "Inconclusive",
+      "jeffreys_act_dr6": "Inconclusive",
+      "extra_params": [],
+      "verdict": "PASS (Baseline Reference, 4.5/6.0; 4.5/5.0 non-circular)"
+    },
+    {
+      "id": "A1_BD4_MIN",
+      "name": "Cand A (min): Pure Causal-Set BD4 (eps_BD fixed)",
+      "k_eff": 1,
+      "delta_k": 0,
+      "k_eff_variant": "k_eff=1 (eps_BD fixed to canonical 4D value)",
+      "gates": {
+        "G1_single_action": 1.0,
+        "G2_unitarity_to_MP": 0.5,
+        "G3_classical_GR_SM": 1.0,
+        "G4_CMB_inflation": 0.0,
+        "G5_nonpert_continuum": 0.5,
+        "G6_falsifiable_vs_Star": 0.5
+      },
+      "gate_labels": {
+        "G1_single_action": "PASS",
+        "G2_unitarity_to_MP": "PARTIAL",
+        "G3_classical_GR_SM": "PASS",
+        "G4_CMB_inflation": "FAIL",
+        "G5_nonpert_continuum": "PARTIAL",
+        "G6_falsifiable_vs_Star": "PARTIAL"
+      },
+      "gate_notes": {
+        "G1_single_action": "Strictly single causal-set action + SM; no auxiliary sector.",
+        "G2_unitarity_to_MP": "Non-local retarded BD4 kernel avoids Ostrogradsky ghosts at low E, but Lorentz-invariant smearing scale and matter-loop unitarity at ell_0^-1 remain partially established.",
+        "G3_classical_GR_SM": "Recovers EH action as ell_0 -> 0; satisfies Eot-Wash & GW170817 for ell_0 <= 1e-19 m.",
+        "G4_CMB_inflation": "FAIL: No inflaton/scalaron degree of freedom in pure BD4 + SM (cannot generate A_s=2.1e-9, n_s~0.965, r<0.036 without adding R^2 or Higgs xi).",
+        "G5_nonpert_continuum": "Discrete-to-continuum limit holds in the mean, but large fluctuations (non-locality) without full non-perturbative sprinkling proof.",
+        "G6_falsifiable_vs_Star": "Predicts nonlocal Box_BD4 dispersion / GW damping at E ~ ell_0^-1, but undetectable if ell_0 ~ ell_P."
+      },
+      "score_total_6": 3.5,
+      "score_non_circ_5": 3.0,
+      "pred_ns": 1.0,
+      "pred_r": 0.0,
+      "fits_As": false,
+      "dchi2_planck": {
+        "dchi2_ns": 69.7513,
+        "dchi2_r": -0.0486,
+        "dchi2_As": 25.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": 94.7027
+      },
+      "dchi2_act_dr6": {
+        "dchi2_ns": 49.1864,
+        "dchi2_r": -0.0486,
+        "dchi2_As": 25.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": 74.1379
+      },
+      "dAIC_planck": 94.703,
+      "dAIC_act_dr6": 74.138,
+      "dBIC_planck": {
+        "6": 94.703,
+        "20": 94.703,
+        "100": 94.703,
+        "2500": 94.703
+      },
+      "dBIC_act_dr6": {
+        "6": 74.138,
+        "20": 74.138,
+        "100": 74.138,
+        "2500": 74.138
+      },
+      "occam_ln_factor": 0,
+      "lnB_planck": -47.351,
+      "lnB_act_dr6": -37.069,
+      "jeffreys_planck": "Decisive AGAINST (favors Starobinsky)",
+      "jeffreys_act_dr6": "Decisive AGAINST (favors Starobinsky)",
+      "extra_params": [],
+      "verdict": "FAIL (3.5/6.0 \u2014 fails G4 inflation; cannot replace Starobinsky)"
+    },
+    {
+      "id": "A2_BD4_FULL",
+      "name": "Cand A (full): Pure Causal-Set BD4 (ell_0, eps_BD)",
+      "k_eff": 2,
+      "delta_k": 1,
+      "k_eff_variant": "k_eff=2 (free ell_0, eps_BD)",
+      "gates": {
+        "G1_single_action": 1.0,
+        "G2_unitarity_to_MP": 0.5,
+        "G3_classical_GR_SM": 1.0,
+        "G4_CMB_inflation": 0.0,
+        "G5_nonpert_continuum": 0.5,
+        "G6_falsifiable_vs_Star": 0.5
+      },
+      "gate_labels": {
+        "G1_single_action": "PASS",
+        "G2_unitarity_to_MP": "PARTIAL",
+        "G3_classical_GR_SM": "PASS",
+        "G4_CMB_inflation": "FAIL",
+        "G5_nonpert_continuum": "PARTIAL",
+        "G6_falsifiable_vs_Star": "PARTIAL"
+      },
+      "gate_notes": {
+        "G1_single_action": "Single action S_BD4(ell_0, eps_BD) + S_SM.",
+        "G2_unitarity_to_MP": "Same partial unitarity status as A1; eps_BD softens variance of discrete d'Alembertian.",
+        "G3_classical_GR_SM": "Recovers GR+SM as ell_0 -> 0 for ell_0 <= 1e-19 m.",
+        "G4_CMB_inflation": "FAIL: Still lacks an inflationary scalar/slow-roll plateau.",
+        "G5_nonpert_continuum": "eps_BD << 1 suppresses sprinkling fluctuations at the cost of intermediate nonlocality scale ell_k = ell_0 / eps_BD^(1/4).",
+        "G6_falsifiable_vs_Star": "Predicts nonlocal scale ell_k = ell_0 eps_BD^(-1/4) potentially larger than ell_P."
+      },
+      "score_total_6": 3.5,
+      "score_non_circ_5": 3.0,
+      "pred_ns": 1.0,
+      "pred_r": 0.0,
+      "fits_As": false,
+      "dchi2_planck": {
+        "dchi2_ns": 69.7513,
+        "dchi2_r": -0.0486,
+        "dchi2_As": 25.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": 94.7027
+      },
+      "dchi2_act_dr6": {
+        "dchi2_ns": 49.1864,
+        "dchi2_r": -0.0486,
+        "dchi2_As": 25.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": 74.1379
+      },
+      "dAIC_planck": 96.703,
+      "dAIC_act_dr6": 76.138,
+      "dBIC_planck": {
+        "6": 96.494,
+        "20": 97.698,
+        "100": 99.308,
+        "2500": 102.527
+      },
+      "dBIC_act_dr6": {
+        "6": 75.93,
+        "20": 77.134,
+        "100": 78.743,
+        "2500": 81.962
+      },
+      "occam_ln_factor": -3.914,
+      "lnB_planck": -51.266,
+      "lnB_act_dr6": -40.983,
+      "jeffreys_planck": "Decisive AGAINST (favors Starobinsky)",
+      "jeffreys_act_dr6": "Decisive AGAINST (favors Starobinsky)",
+      "extra_params": [
+        {
+          "name": "eps_BD",
+          "log10_prior_width": 3.0,
+          "log10_post_width": 1.3,
+          "note": "BD4 smearing parameter eps_BD in [1e-3, 1]",
+          "occam_ln": -3.914
+        }
+      ],
+      "verdict": "FAIL (3.5/6.0 \u2014 fails G4 inflation + pays extra k=2 penalty)"
+    },
+    {
+      "id": "B1_BD4_HIGGS_MIN",
+      "name": "Cand B (min): BD4 + Non-Minimal Higgs (eps_BD fixed)",
+      "k_eff": 2,
+      "delta_k": 1,
+      "k_eff_variant": "k_eff=2 (ell_0, xi; eps_BD fixed)",
+      "gates": {
+        "G1_single_action": 1.0,
+        "G2_unitarity_to_MP": 0.5,
+        "G3_classical_GR_SM": 1.0,
+        "G4_CMB_inflation": 1.0,
+        "G5_nonpert_continuum": 0.5,
+        "G6_falsifiable_vs_Star": 0.5
+      },
+      "gate_labels": {
+        "G1_single_action": "PASS",
+        "G2_unitarity_to_MP": "PARTIAL",
+        "G3_classical_GR_SM": "PASS",
+        "G4_CMB_inflation": "PASS",
+        "G5_nonpert_continuum": "PARTIAL",
+        "G6_falsifiable_vs_Star": "PARTIAL"
+      },
+      "gate_notes": {
+        "G1_single_action": "Single action unifying causal-set gravity with SM Higgs via xi H^dagger H R (no separate R^2 or SJ/EP sectors).",
+        "G2_unitarity_to_MP": "PARTIAL: Standard Higgs inflation loses tree-level unitarity at Lambda_U ~ M_P/xi ~ 1.4e14 GeV << M_P unless UV-completed (e.g. by R^2 scalaron or ell_0^-1 < Lambda_U).",
+        "G3_classical_GR_SM": "Exact GR+SM at low energies; Higgs-induced shift negligible at solar-system / Eot-Wash scales.",
+        "G4_CMB_inflation": "PASS: Einstein-frame Higgs plateau matches Starobinsky (n_s ~ 0.9636-0.9667, r ~ 0.0033-0.0040); A_s fixes xi ~ 1.7e4 * sqrt(lambda_H/0.13).",
+        "G5_nonpert_continuum": "Inherits causal-set mean continuum limit + Higgs RG metastability/running caveat near inflation scale.",
+        "G6_falsifiable_vs_Star": "PARTIAL: Slightly different reheating temperature T_reh -> small Delta N_e shift in (n_s, r) vs Starobinsky + possible nonlocal ell_0 effect."
+      },
+      "score_total_6": 4.5,
+      "score_non_circ_5": 4.0,
+      "pred_ns": 0.963636,
+      "pred_r": 0.003967,
+      "fits_As": true,
+      "dchi2_planck": {
+        "dchi2_ns": 0.0,
+        "dchi2_r": 0.0,
+        "dchi2_As": 0.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": 0.0
+      },
+      "dchi2_act_dr6": {
+        "dchi2_ns": 0.0,
+        "dchi2_r": 0.0,
+        "dchi2_As": 0.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": 0.0
+      },
+      "dAIC_planck": 2.0,
+      "dAIC_act_dr6": 2.0,
+      "dBIC_planck": {
+        "6": 1.792,
+        "20": 2.996,
+        "100": 4.605,
+        "2500": 7.824
+      },
+      "dBIC_act_dr6": {
+        "6": 1.792,
+        "20": 2.996,
+        "100": 4.605,
+        "2500": 7.824
+      },
+      "occam_ln_factor": -34.539,
+      "lnB_planck": -34.539,
+      "lnB_act_dr6": -34.539,
+      "jeffreys_planck": "Decisive AGAINST (favors Starobinsky)",
+      "jeffreys_act_dr6": "Decisive AGAINST (favors Starobinsky)",
+      "extra_params": [
+        {
+          "name": "ell_0",
+          "log10_prior_width": 30.0,
+          "log10_post_width": 15.0,
+          "note": "Nonlocality scale ell_0 in [ell_P, 52 um]; LHC/dispersion leaves ~15 dec",
+          "occam_ln": -34.539
+        }
+      ],
+      "verdict": "PARTIAL (4.5/6.0 \u2014 matches Starobinsky physics but fails parsimony & Lambda_U < M_P)"
+    },
+    {
+      "id": "B2_BD4_HIGGS_FULL",
+      "name": "Cand B (full): BD4 + Non-Minimal Higgs (ell_0, eps_BD, xi)",
+      "k_eff": 3,
+      "delta_k": 2,
+      "k_eff_variant": "k_eff=3 (ell_0, eps_BD, xi)",
+      "gates": {
+        "G1_single_action": 1.0,
+        "G2_unitarity_to_MP": 0.5,
+        "G3_classical_GR_SM": 1.0,
+        "G4_CMB_inflation": 1.0,
+        "G5_nonpert_continuum": 0.5,
+        "G6_falsifiable_vs_Star": 0.5
+      },
+      "gate_labels": {
+        "G1_single_action": "PASS",
+        "G2_unitarity_to_MP": "PARTIAL",
+        "G3_classical_GR_SM": "PASS",
+        "G4_CMB_inflation": "PASS",
+        "G5_nonpert_continuum": "PARTIAL",
+        "G6_falsifiable_vs_Star": "PARTIAL"
+      },
+      "gate_notes": {
+        "G1_single_action": "Single action; drops SJ and Everpresent Lambda completely.",
+        "G2_unitarity_to_MP": "PARTIAL: Lambda_U ~ M_P/xi ~ 1.4e14 GeV < M_P (unless ell_k^-1 cuts off strong coupling).",
+        "G3_classical_GR_SM": "Exact GR+SM at low energies.",
+        "G4_CMB_inflation": "PASS: Identical plateau to Starobinsky at leading order; A_s fixes xi.",
+        "G5_nonpert_continuum": "Mean continuum limit + Higgs RG running caveat.",
+        "G6_falsifiable_vs_Star": "PARTIAL: Reheating-driven Delta N_e shift and ell_k = ell_0 eps_BD^(-1/4) dispersion."
+      },
+      "score_total_6": 4.5,
+      "score_non_circ_5": 4.0,
+      "pred_ns": 0.963636,
+      "pred_r": 0.003967,
+      "fits_As": true,
+      "dchi2_planck": {
+        "dchi2_ns": 0.0,
+        "dchi2_r": 0.0,
+        "dchi2_As": 0.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": 0.0
+      },
+      "dchi2_act_dr6": {
+        "dchi2_ns": 0.0,
+        "dchi2_r": 0.0,
+        "dchi2_As": 0.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": 0.0
+      },
+      "dAIC_planck": 4.0,
+      "dAIC_act_dr6": 4.0,
+      "dBIC_planck": {
+        "6": 3.584,
+        "20": 5.991,
+        "100": 9.21,
+        "2500": 15.648
+      },
+      "dBIC_act_dr6": {
+        "6": 3.584,
+        "20": 5.991,
+        "100": 9.21,
+        "2500": 15.648
+      },
+      "occam_ln_factor": -38.453,
+      "lnB_planck": -38.453,
+      "lnB_act_dr6": -38.453,
+      "jeffreys_planck": "Decisive AGAINST (favors Starobinsky)",
+      "jeffreys_act_dr6": "Decisive AGAINST (favors Starobinsky)",
+      "extra_params": [
+        {
+          "name": "ell_0",
+          "log10_prior_width": 30.0,
+          "log10_post_width": 15.0,
+          "note": "Nonlocality scale ell_0 in [ell_P, 52 um]; LHC/dispersion leaves ~15 dec",
+          "occam_ln": -34.539
+        },
+        {
+          "name": "eps_BD",
+          "log10_prior_width": 3.0,
+          "log10_post_width": 1.3,
+          "note": "BD4 smearing parameter eps_BD in [1e-3, 1]",
+          "occam_ln": -3.914
+        }
+      ],
+      "verdict": "PARTIAL (4.5/6.0 \u2014 k_eff=3 exceeds parsimony target vs Starobinsky)"
+    },
+    {
+      "id": "C1_LW_FAKEON_MIN",
+      "name": "Cand C (min): Non-Local Lee-Wick / Fakeon (alpha_R fixed by A_s)",
+      "k_eff": 2,
+      "delta_k": 1,
+      "k_eff_variant": "k_eff=2 (M_LW, alpha_C; alpha_R fixed by A_s, fixed form factors)",
+      "gates": {
+        "G1_single_action": 1.0,
+        "G2_unitarity_to_MP": 1.0,
+        "G3_classical_GR_SM": 1.0,
+        "G4_CMB_inflation": 1.0,
+        "G5_nonpert_continuum": 0.5,
+        "G6_falsifiable_vs_Star": 1.0
+      },
+      "gate_labels": {
+        "G1_single_action": "PASS",
+        "G2_unitarity_to_MP": "PASS",
+        "G3_classical_GR_SM": "PASS",
+        "G4_CMB_inflation": "PASS",
+        "G5_nonpert_continuum": "PARTIAL",
+        "G6_falsifiable_vs_Star": "PASS"
+      },
+      "gate_notes": {
+        "G1_single_action": "Strictly single covariant continuum action (no causal-set bridge, no auxiliary fields).",
+        "G2_unitarity_to_MP": "PASS (perturbative): Fakeon / Anselmi-Piva or Lee-Wick prescription removes physical spin-2 ghost pole while preserving optical theorem & super-renormalizability up to M_P.",
+        "G3_classical_GR_SM": "Exact GR+SM for E << M_LW; satisfies Eot-Wash (M_LW >> 3.8 meV) and GW170817 (c_T = c identically in low-E limit).",
+        "G4_CMB_inflation": "PASS: Reduces to Starobinsky+Weyl inflation (Anselmi-Piva-Bianchi); n_s ~ 0.9636-0.9667, and Weyl-squared / Fakeon suppresses r smoothly below 0.004.",
+        "G5_nonpert_continuum": "PARTIAL: Continuum theory by construction, but non-perturbative definition of Fakeon prescription & entire-function form factors F_R, F_C remains open.",
+        "G6_falsifiable_vs_Star": "PASS: Sharp distinct predictions \u2014 modified r = r_Star / (1 + 2 M^2 / m_chi^2) via spin-2 Fakeon mass m_chi, plus non-Gaussianity/tensor-tilt shift."
+      },
+      "score_total_6": 5.5,
+      "score_non_circ_5": 4.5,
+      "pred_ns": 0.963636,
+      "pred_r": 0.001322,
+      "fits_As": true,
+      "dchi2_planck": {
+        "dchi2_ns": 0.0,
+        "dchi2_r": -0.0432,
+        "dchi2_As": 0.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": -0.0432
+      },
+      "dchi2_act_dr6": {
+        "dchi2_ns": 0.0,
+        "dchi2_r": -0.0432,
+        "dchi2_As": 0.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": -0.0432
+      },
+      "dAIC_planck": 1.957,
+      "dAIC_act_dr6": 1.957,
+      "dBIC_planck": {
+        "6": 1.749,
+        "20": 2.953,
+        "100": 4.562,
+        "2500": 7.781
+      },
+      "dBIC_act_dr6": {
+        "6": 1.749,
+        "20": 2.953,
+        "100": 4.562,
+        "2500": 7.781
+      },
+      "occam_ln_factor": -9.21,
+      "lnB_planck": -9.189,
+      "lnB_act_dr6": -9.189,
+      "jeffreys_planck": "Decisive AGAINST (favors Starobinsky)",
+      "jeffreys_act_dr6": "Decisive AGAINST (favors Starobinsky)",
+      "extra_params": [
+        {
+          "name": "alpha_C",
+          "log10_prior_width": 10.0,
+          "log10_post_width": 6.0,
+          "note": "Weyl-squared coefficient alpha_C; bounded by Eot-Wash/LIGO",
+          "occam_ln": -9.21
+        }
+      ],
+      "verdict": "PASS-PHYSICS / PARTIAL-PARSIMONY (5.5/6.0 \u2014 strongest pruned candidate)"
+    },
+    {
+      "id": "C2_LW_FAKEON_FULL",
+      "name": "Cand C (full): Non-Local Lee-Wick / Fakeon (alpha_R, alpha_C, M_LW)",
+      "k_eff": 3,
+      "delta_k": 2,
+      "k_eff_variant": "k_eff=3 (alpha_R, alpha_C, M_LW free)",
+      "gates": {
+        "G1_single_action": 1.0,
+        "G2_unitarity_to_MP": 1.0,
+        "G3_classical_GR_SM": 1.0,
+        "G4_CMB_inflation": 1.0,
+        "G5_nonpert_continuum": 0.5,
+        "G6_falsifiable_vs_Star": 1.0
+      },
+      "gate_labels": {
+        "G1_single_action": "PASS",
+        "G2_unitarity_to_MP": "PASS",
+        "G3_classical_GR_SM": "PASS",
+        "G4_CMB_inflation": "PASS",
+        "G5_nonpert_continuum": "PARTIAL",
+        "G6_falsifiable_vs_Star": "PASS"
+      },
+      "gate_notes": {
+        "G1_single_action": "Single covariant continuum action.",
+        "G2_unitarity_to_MP": "PASS (perturbative): Fakeon / LW prescription preserves unitarity to M_P.",
+        "G3_classical_GR_SM": "Exact GR+SM for E << M_LW.",
+        "G4_CMB_inflation": "PASS: Matches Planck A_s, n_s, and suppresses r < r_Star.",
+        "G5_nonpert_continuum": "PARTIAL: Non-perturbative prescription for Fakeon & choice of F_R, F_C open.",
+        "G6_falsifiable_vs_Star": "PASS: Spin-2 Fakeon suppresses r & alters tensor tilt n_t / consistency relation r = -8 n_t."
+      },
+      "score_total_6": 5.5,
+      "score_non_circ_5": 4.5,
+      "pred_ns": 0.963636,
+      "pred_r": 0.001322,
+      "fits_As": true,
+      "dchi2_planck": {
+        "dchi2_ns": 0.0,
+        "dchi2_r": -0.0432,
+        "dchi2_As": 0.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": -0.0432
+      },
+      "dchi2_act_dr6": {
+        "dchi2_ns": 0.0,
+        "dchi2_r": -0.0432,
+        "dchi2_As": 0.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": -0.0432
+      },
+      "dAIC_planck": 3.957,
+      "dAIC_act_dr6": 3.957,
+      "dBIC_planck": {
+        "6": 3.54,
+        "20": 5.948,
+        "100": 9.167,
+        "2500": 15.605
+      },
+      "dBIC_act_dr6": {
+        "6": 3.54,
+        "20": 5.948,
+        "100": 9.167,
+        "2500": 15.605
+      },
+      "occam_ln_factor": -71.38,
+      "lnB_planck": -71.359,
+      "lnB_act_dr6": -71.359,
+      "jeffreys_planck": "Decisive AGAINST (favors Starobinsky)",
+      "jeffreys_act_dr6": "Decisive AGAINST (favors Starobinsky)",
+      "extra_params": [
+        {
+          "name": "alpha_C",
+          "log10_prior_width": 10.0,
+          "log10_post_width": 6.0,
+          "note": "Weyl-squared coefficient alpha_C; bounded by Eot-Wash/LIGO",
+          "occam_ln": -9.21
+        },
+        {
+          "name": "M_LW",
+          "log10_prior_width": 30.0,
+          "log10_post_width": 3.0,
+          "note": "Lee-Wick / Fakeon mass scale M_LW; scalaron-scale band ~3 dec",
+          "occam_ln": -62.17
+        }
+      ],
+      "verdict": "PASS-PHYSICS / FAIL-PARSIMONY (5.5/6.0 \u2014 k_eff=3 penalized by BIC/Occam)"
+    },
+    {
+      "id": "W28_PATCHWORK",
+      "name": "W28 Composite Ref: BD4 + Higgs-R^2 + SJ + EP-Lambda",
+      "k_eff": 6,
+      "delta_k": 5,
+      "k_eff_variant": "k_eff=6 decoupled (W28-A10 indicted patchwork)",
+      "gates": {
+        "G1_single_action": 0.0,
+        "G2_unitarity_to_MP": 0.5,
+        "G3_classical_GR_SM": 0.5,
+        "G4_CMB_inflation": 1.0,
+        "G5_nonpert_continuum": 0.0,
+        "G6_falsifiable_vs_Star": 0.5
+      },
+      "gate_labels": {
+        "G1_single_action": "FAIL",
+        "G2_unitarity_to_MP": "PARTIAL",
+        "G3_classical_GR_SM": "PARTIAL",
+        "G4_CMB_inflation": "PASS",
+        "G5_nonpert_continuum": "FAIL",
+        "G6_falsifiable_vs_Star": "PARTIAL"
+      },
+      "gate_notes": {
+        "G1_single_action": "FAIL: 4 decoupled sectors with ad-hoc bridges (indicted in W28-A10).",
+        "G2_unitarity_to_MP": "PARTIAL: Mixed cutoffs across Higgs-R^2, BD4, and SJ.",
+        "G3_classical_GR_SM": "PARTIAL: Pure Everpresent Lambda tension with late-time expansion/w(z) & killed in W28.",
+        "G4_CMB_inflation": "PASS: Inherited from Higgs-R^2 sector.",
+        "G5_nonpert_continuum": "FAIL: Global-cutoff SJ-HTN & FRG+BD4 hybrid killed in W28.",
+        "G6_falsifiable_vs_Star": "PARTIAL: Everpresent Lambda fluctuations ruled out/severely constrained."
+      },
+      "score_total_6": 2.5,
+      "score_non_circ_5": 2.0,
+      "pred_ns": 0.963636,
+      "pred_r": 0.003967,
+      "fits_As": true,
+      "dchi2_planck": {
+        "dchi2_ns": 0.0,
+        "dchi2_r": 0.0,
+        "dchi2_As": 0.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": 0.0
+      },
+      "dchi2_act_dr6": {
+        "dchi2_ns": 0.0,
+        "dchi2_r": 0.0,
+        "dchi2_As": 0.0,
+        "dchi2_gw": 0.0,
+        "dchi2_eotwash": 0.0,
+        "dchi2_total": 0.0
+      },
+      "dAIC_planck": 10.0,
+      "dAIC_act_dr6": 10.0,
+      "dBIC_planck": {
+        "6": 8.959,
+        "20": 14.979,
+        "100": 23.026,
+        "2500": 39.12
+      },
+      "dBIC_act_dr6": {
+        "6": 8.959,
+        "20": 14.979,
+        "100": 23.026,
+        "2500": 39.12
+      },
+      "occam_ln_factor": -91.067,
+      "lnB_planck": -91.067,
+      "lnB_act_dr6": -91.067,
+      "jeffreys_planck": "Decisive AGAINST (favors Starobinsky)",
+      "jeffreys_act_dr6": "Decisive AGAINST (favors Starobinsky)",
+      "extra_params": [
+        {
+          "name": "ell_0",
+          "log10_prior_width": 30.0,
+          "log10_post_width": 15.0,
+          "note": "Nonlocality scale ell_0 in [ell_P, 52 um]; LHC/dispersion leaves ~15 dec",
+          "occam_ln": -34.539
+        },
+        {
+          "name": "eps_BD",
+          "log10_prior_width": 3.0,
+          "log10_post_width": 1.3,
+          "note": "BD4 smearing parameter eps_BD in [1e-3, 1]",
+          "occam_ln": -3.914
+        },
+        {
+          "name": "xi",
+          "log10_prior_width": 5.0,
+          "log10_post_width": 0.15,
+          "note": "Non-minimal Higgs coupling xi fixed by Planck A_s to ~O(10^4)",
+          "occam_ln": -11.168
+        },
+        {
+          "name": "Lambda_SJ",
+          "log10_prior_width": 30.0,
+          "log10_post_width": 15.0,
+          "note": "Sorkin-Johnston global cutoff (killed in W28)",
+          "occam_ln": -34.539
+        },
+        {
+          "name": "c_EP",
+          "log10_prior_width": 4.0,
+          "log10_post_width": 1.0,
+          "note": "Everpresent Lambda fluctuation coefficient (killed in W28)",
+          "occam_ln": -6.908
+        }
+      ],
+      "verdict": "FAIL (2.5/6.0 \u2014 W28 'New Patchwork' baseline to beat)"
+    }
+  ]
+}

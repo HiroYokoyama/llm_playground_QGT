@@ -1,0 +1,26 @@
+model,k_eff,delta_k,N_data,delta_chi2_best_case,delta_AIC_raw,delta_AIC_best,delta_AICc_best,delta_BIC_raw,delta_BIC_best,notes
+Starobinsky R^2 + SM (baseline),1,0,10,0.0,0,0.0,0.0,0.0,0.0,alpha only
+Starobinsky R^2 + SM (baseline),1,0,50,0.0,0,0.0,0.0,0.0,0.0,alpha only
+Starobinsky R^2 + SM (baseline),1,0,200,0.0,0,0.0,0.0,0.0,0.0,alpha only
+Starobinsky R^2 + SM (baseline),1,0,1000,0.0,0,0.0,0.0,0.0,0.0,alpha only
+Starobinsky R^2 + SM (baseline),1,0,2500,0.0,0,0.0,0.0,0.0,0.0,alpha only
+S_W35 nominal (bare action),5,4,10,7.644,8,0.356,14.856,9.21,1.567,"alpha, xi_phi, lambda_phi, lambda_{Hphi}, m_phi"
+S_W35 nominal (bare action),5,4,50,7.644,8,0.356,1.637,15.648,8.004,"alpha, xi_phi, lambda_phi, lambda_{Hphi}, m_phi"
+S_W35 nominal (bare action),5,4,200,7.644,8,0.356,0.645,21.193,13.55,"alpha, xi_phi, lambda_phi, lambda_{Hphi}, m_phi"
+S_W35 nominal (bare action),5,4,1000,7.644,8,0.356,0.413,27.631,19.987,"alpha, xi_phi, lambda_phi, lambda_{Hphi}, m_phi"
+S_W35 nominal (bare action),5,4,2500,7.644,8,0.356,0.379,31.296,23.653,"alpha, xi_phi, lambda_phi, lambda_{Hphi}, m_phi"
+S_W35 + radiative xi_H counterterm,6,5,10,7.644,10,2.356,29.856,11.513,3.869,+ xi_H (forced by 1-loop RG from lambda_{Hphi}*xi_phi)
+S_W35 + radiative xi_H counterterm,6,5,50,7.644,10,2.356,4.227,19.56,11.917,+ xi_H (forced by 1-loop RG from lambda_{Hphi}*xi_phi)
+S_W35 + radiative xi_H counterterm,6,5,200,7.644,10,2.356,2.771,26.492,18.848,+ xi_H (forced by 1-loop RG from lambda_{Hphi}*xi_phi)
+S_W35 + radiative xi_H counterterm,6,5,1000,7.644,10,2.356,2.437,34.539,26.895,+ xi_H (forced by 1-loop RG from lambda_{Hphi}*xi_phi)
+S_W35 + radiative xi_H counterterm,6,5,2500,7.644,10,2.356,2.388,39.12,31.477,+ xi_H (forced by 1-loop RG from lambda_{Hphi}*xi_phi)
+S_W35 + xi_H + 1 soft Z2-breaking,7,6,10,7.644,12,4.356,59.856,13.816,6.172,+ mu_3 (or mu_{phiH}) to decay phi & evade LZ
+S_W35 + xi_H + 1 soft Z2-breaking,7,6,50,7.644,12,4.356,6.94,23.472,15.829,+ mu_3 (or mu_{phiH}) to decay phi & evade LZ
+S_W35 + xi_H + 1 soft Z2-breaking,7,6,200,7.644,12,4.356,4.92,31.79,24.146,+ mu_3 (or mu_{phiH}) to decay phi & evade LZ
+S_W35 + xi_H + 1 soft Z2-breaking,7,6,1000,7.644,12,4.356,4.465,41.447,33.803,+ mu_3 (or mu_{phiH}) to decay phi & evade LZ
+S_W35 + xi_H + 1 soft Z2-breaking,7,6,2500,7.644,12,4.356,4.4,46.944,39.301,+ mu_3 (or mu_{phiH}) to decay phi & evade LZ
+S_W35 + xi_H + full soft Z2-breaking,8,7,10,7.644,14,6.356,149.856,16.118,8.474,"+ mu_1, mu_3 (renormalizable Z2-broken singlet)"
+S_W35 + xi_H + full soft Z2-breaking,8,7,50,7.644,14,6.356,9.785,27.384,19.741,"+ mu_1, mu_3 (renormalizable Z2-broken singlet)"
+S_W35 + xi_H + full soft Z2-breaking,8,7,200,7.644,14,6.356,7.09,37.088,29.445,"+ mu_1, mu_3 (renormalizable Z2-broken singlet)"
+S_W35 + xi_H + full soft Z2-breaking,8,7,1000,7.644,14,6.356,6.498,48.354,40.711,"+ mu_1, mu_3 (renormalizable Z2-broken singlet)"
+S_W35 + xi_H + full soft Z2-breaking,8,7,2500,7.644,14,6.356,6.413,54.768,47.125,"+ mu_1, mu_3 (renormalizable Z2-broken singlet)"

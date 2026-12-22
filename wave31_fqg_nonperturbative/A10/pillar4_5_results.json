@@ -1,0 +1,133 @@
+{
+  "pillar4_originality_audit": {
+    "components": [
+      {
+        "component": "Meromorphic Fakeon Quadratic Gravity (R + R^2 + C^2)",
+        "prior_literature": "Anselmi & Piva (2017-2024); Salvio & Strumia (2014-2018)",
+        "score_0_to_2": 0,
+        "max_score": 2,
+        "verdict": "Direct textbook reuse of Anselmi-Piva FQG"
+      },
+      {
+        "component": "Fakeon suppression of tensor-to-scalar ratio r",
+        "prior_literature": "Anselmi (2020), JHEP 07 (2020) 176; Anselmi, Bianchi & Piva (2020)",
+        "score_0_to_2": 0,
+        "max_score": 2,
+        "verdict": "Exact published formula r = r_Staro / (1 + m_phi^2/(2 m_chi^2))"
+      },
+      {
+        "component": "Kination phase (w = 1) shifting N_* upward toward P-ACT-LB",
+        "prior_literature": "Spokoiny (1993); Joyce (1997); Figueroa & Tanin (2019); ACT DR6 follow-ups",
+        "score_0_to_2": 0,
+        "max_score": 2,
+        "verdict": "Standard stiff-epoch reheating kinematics"
+      },
+      {
+        "component": "Real singlet scalar S portal for EW vacuum stability",
+        "prior_literature": "Elias-Miro et al. (2012); Lebedev (2012); Salvio & Strumia (2014) agravity+S",
+        "score_0_to_2": 0,
+        "max_score": 2,
+        "verdict": "Textbook SM stabilization patch"
+      },
+      {
+        "component": "Joint numerical scan FQG + kination + singlet S vs P-ACT-LB / BBN",
+        "prior_literature": "Combination of known modules; no new fundamental symmetry/mechanism",
+        "score_0_to_2": 1,
+        "max_score": 2,
+        "verdict": "Incremental phenomenological combination only"
+      }
+    ],
+    "total_novelty_score": "1 / 10",
+    "normalized_score_out_of_10": 1.0
+  },
+  "pillar5_degeneracy_matrix_N60": {
+    "r_Starobinsky_N60": 0.003333,
+    "sigma_r_LiteBIRD_assumed": 0.001,
+    "sigma_r_CMBS4_assumed": 0.0005,
+    "exact_degeneracy_identity": "alpha_eff = 1 / (1 + m_phi^2 / (2 m_chi^2)) in (0, 1)",
+    "rows": [
+      {
+        "m_chi_over_m_phi": 0.1,
+        "xi": 50.0,
+        "alpha_eff_matched": 0.0196,
+        "r_FQG_N60": 6.5e-05,
+        "n_t_FQG_N60": -8.2e-06,
+        "SNR_vs_Staro_LiteBIRD": 3.27,
+        "SNR_vs_Staro_CMBS4": 6.54,
+        "SNR_vs_alpha_attractor_matched": 0.0
+      },
+      {
+        "m_chi_over_m_phi": 0.3,
+        "xi": 5.5556,
+        "alpha_eff_matched": 0.1525,
+        "r_FQG_N60": 0.000508,
+        "n_t_FQG_N60": -6.36e-05,
+        "SNR_vs_Staro_LiteBIRD": 2.82,
+        "SNR_vs_Staro_CMBS4": 5.65,
+        "SNR_vs_alpha_attractor_matched": 0.0
+      },
+      {
+        "m_chi_over_m_phi": 0.5,
+        "xi": 2.0,
+        "alpha_eff_matched": 0.3333,
+        "r_FQG_N60": 0.001111,
+        "n_t_FQG_N60": -0.0001389,
+        "SNR_vs_Staro_LiteBIRD": 2.22,
+        "SNR_vs_Staro_CMBS4": 4.44,
+        "SNR_vs_alpha_attractor_matched": 0.0
+      },
+      {
+        "m_chi_over_m_phi": 0.7071,
+        "xi": 1.0,
+        "alpha_eff_matched": 0.5,
+        "r_FQG_N60": 0.001667,
+        "n_t_FQG_N60": -0.0002083,
+        "SNR_vs_Staro_LiteBIRD": 1.67,
+        "SNR_vs_Staro_CMBS4": 3.33,
+        "SNR_vs_alpha_attractor_matched": 0.0
+      },
+      {
+        "m_chi_over_m_phi": 1.0,
+        "xi": 0.5,
+        "alpha_eff_matched": 0.6667,
+        "r_FQG_N60": 0.002222,
+        "n_t_FQG_N60": -0.0002778,
+        "SNR_vs_Staro_LiteBIRD": 1.11,
+        "SNR_vs_Staro_CMBS4": 2.22,
+        "SNR_vs_alpha_attractor_matched": 0.0
+      },
+      {
+        "m_chi_over_m_phi": 2.0,
+        "xi": 0.125,
+        "alpha_eff_matched": 0.8889,
+        "r_FQG_N60": 0.002963,
+        "n_t_FQG_N60": -0.0003704,
+        "SNR_vs_Staro_LiteBIRD": 0.37,
+        "SNR_vs_Staro_CMBS4": 0.74,
+        "SNR_vs_alpha_attractor_matched": 0.0
+      },
+      {
+        "m_chi_over_m_phi": 5.0,
+        "xi": 0.02,
+        "alpha_eff_matched": 0.9804,
+        "r_FQG_N60": 0.003268,
+        "n_t_FQG_N60": -0.0004085,
+        "SNR_vs_Staro_LiteBIRD": 0.07,
+        "SNR_vs_Staro_CMBS4": 0.13,
+        "SNR_vs_alpha_attractor_matched": 0.0
+      },
+      {
+        "m_chi_over_m_phi": 10.0,
+        "xi": 0.005,
+        "alpha_eff_matched": 0.995,
+        "r_FQG_N60": 0.003317,
+        "n_t_FQG_N60": -0.0004146,
+        "SNR_vs_Staro_LiteBIRD": 0.02,
+        "SNR_vs_Staro_CMBS4": 0.03,
+        "SNR_vs_alpha_attractor_matched": 0.0
+      }
+    ],
+    "pre_2050_non_degenerate_survivor_vs_BOTH_Staro_and_alpha": false,
+    "reason": "Any r_FQG < r_Staro is exactly mimicked by alpha-attractor with alpha = alpha_eff; consistency relation r = -8 n_t holds identically in both at leading slow-roll; non-Gaussianity f_NL ~ O(eps, eta) ~ 0.02 is unobservable by 2050; kination SGWB peak sits at MHz-GHz (far above LISA/ET/CE) or violates BBN Delta N_eff."
+  }
+}

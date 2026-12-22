@@ -1,0 +1,13 @@
+id,item,category,published_source,icsf_htn_unique,notes
+EQ-01,Local quadratic gravity action S = int d^4x sqrt(-g) [-(1/2k^2)R + alpha_R R^2 - (1/(2*lambda_C)) C^2],Action,Stelle (1977); Salvio-Strumia (2014); Anselmi (2017),False,Standard renormalizable 4-derivative gravity action; k_eff=2 matches local derivative order exactly.
+EQ-02,Decomposition into massless graviton + scalaron phi (m_phi) + spin-2 Weyl ghost chi_{mu nu} (m_chi),Spectrum,Stelle (1977); Salvio-Strumia (2014),False,Exact tree-level mass-eigenstate decomposition; zero modification from causal sets.
+EQ-03,Fakeon average analytic continuation prescription A_f = 1/2 (A_+ + A_-) for spin-2 pole,Quantization,"Anselmi & Piva (2017, 2018); Anselmi (2018)",False,Defines the meromorphic/fakeon projection eliminating chi_{mu nu} from asymptotic spectrum.
+EQ-04,Perturbative optical theorem & unitarity of projected S-matrix S^dagger S = 1,Unitarity,"Anselmi (2017, 2018) JHEP",False,Proven perturbatively using diagram-by-diagram threshold cuts in Anselmi (2017-2021).
+EQ-05,Microcausality violation scale tau_chi ~ 1/m_chi,Causality,Anselmi & Piva (2018); Anselmi (2020),False,Generic consequence of Lee-Wick/fakeon contour.
+EQ-06,1-loop RG beta functions for f_2^2 (asymptotically free) and f_0^2 (positive self-term),RG Flow,Avramidi-Barvinsky (1985); Salvio-Strumia (2014),False,Exact same matter+gravity 1-loop coefficients.
+EQ-07,Cosmological perturbation suppression P_T / P_T^{GR} = (1 + 2 H^2 / m_chi^2)^{-1},Inflation,Anselmi (2020) 'Cosmic inflation with fakeons' JCAP,False,Directly yields r = r_Star / (1 + m_phi^2 / (2 m_chi^2)) < 0.0036.
+EQ-08,Inflationary consistency lower bound on fakeon mass m_chi >= (1/4 to 1/2) m_phi,Inflation,"Anselmi (2020); Anselmi, Bianchi & Piva (2020)",False,Already derived in Anselmi's inflationary fakeon papers.
+EQ-09,UV-finiteness / renormalizability power counting (superficial degree omega <= 4),UV Structure,Stelle (1977); Anselmi (2017),False,Direct consequence of 1/p^4 graviton propagator.
+EQ-10,"Classical GR Einstein-Hilbert limit at E << m_chi, m_phi",IR Limit,Stelle (1977); Anselmi & Piva (2018),False,Standard decoupling of massive spin-2 and spin-0 states.
+EQ-11,SM EW vacuum instability tension (m_phi vs mu_inst ~ 5e10 GeV),SM Coupling,Salvio-Strumia (2014); Espinosa et al. (2015),False,Well-known tension of high-scale R^2 inflation with pure SM.
+EQ-12,Qualitative label 'Meromorphic FQG' / Wave 29 falsification of BD4 causal-set EFT,Framing/Path,User Wave 29/30 program (novel negative result only),True,The only unique element is the negative exclusion of BD4/SJ-HTN; it adds ZERO new equations to FQG itself.

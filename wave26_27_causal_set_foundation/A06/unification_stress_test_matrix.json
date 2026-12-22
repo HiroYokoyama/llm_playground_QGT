@@ -1,0 +1,275 @@
+{
+  "constants": {
+    "l_P_m": 1.61625502392855e-35,
+    "t_P_s": 5.391246446661944e-44,
+    "m_P_kg": 2.176434342051127e-08,
+    "m_P_GeV": 1.2208901282098643e+19,
+    "M_Pl_red_GeV": 2.435323459338204e+18,
+    "A_s_obs_Planck2018": 2.1e-09,
+    "omega_BR": 2.504037771312487,
+    "gamma_BR": 4.5
+  },
+  "prompt_benchmark_check": {
+    "alpha_R_prompt": 986000000.0,
+    "M_inf_GeV_from_prompt_alpha_R": 31662000000000.0,
+    "N_star_consistent_with_Planck_As": 54.25,
+    "r_at_prompt_N_star": 0.00408,
+    "echo_30Msun_proper_wall_ms": 108.99,
+    "echo_30Msun_coord_wall_ms": 54.08
+  },
+  "starobinsky_benchmarks": {
+    "N=50": {
+      "N_star": 50.0,
+      "M_Pl_red_over_M_inf": 70893.25,
+      "alpha_R_required": 837640000.0,
+      "M_inf_GeV": 34352000000000.0,
+      "l_inf_over_l_P": 355410.0,
+      "n_s": 0.96,
+      "r": 0.0048
+    },
+    "N=55": {
+      "N_star": 55.0,
+      "M_Pl_red_over_M_inf": 77982.57,
+      "alpha_R_required": 1013500000.0,
+      "M_inf_GeV": 31229000000000.0,
+      "l_inf_over_l_P": 390950.0,
+      "n_s": 0.96364,
+      "r": 0.00397
+    },
+    "N=60": {
+      "N_star": 60.0,
+      "M_Pl_red_over_M_inf": 85071.9,
+      "alpha_R_required": 1206200000.0,
+      "M_inf_GeV": 28627000000000.0,
+      "l_inf_over_l_P": 426490.0,
+      "n_s": 0.96667,
+      "r": 0.00333
+    }
+  },
+  "single_scale_inflation_sweep": {
+    "c0=0.1": {
+      "c0": 0.1,
+      "M_f_over_m_P": 10.0,
+      "alpha_R_forced": 0.0016667,
+      "A_s_predicted_N55": 1277.1,
+      "A_s_mismatch_factor": 608130000000.0,
+      "alpha_R_mismatch_factor": 591600000000.0,
+      "status": "FAIL"
+    },
+    "c0=1.0": {
+      "c0": 1.0,
+      "M_f_over_m_P": 1.0,
+      "alpha_R_forced": 0.16667,
+      "A_s_predicted_N55": 12.771,
+      "A_s_mismatch_factor": 6081300000.0,
+      "alpha_R_mismatch_factor": 5916000000.0,
+      "status": "FAIL"
+    },
+    "c0=10.0": {
+      "c0": 10.0,
+      "M_f_over_m_P": 0.1,
+      "alpha_R_forced": 16.667,
+      "A_s_predicted_N55": 0.12771,
+      "A_s_mismatch_factor": 60813000.0,
+      "alpha_R_mismatch_factor": 59160000.0,
+      "status": "FAIL"
+    },
+    "c0=100.0": {
+      "c0": 100.0,
+      "M_f_over_m_P": 0.01,
+      "alpha_R_forced": 1666.7,
+      "A_s_predicted_N55": 0.0012771,
+      "A_s_mismatch_factor": 608130.0,
+      "alpha_R_mismatch_factor": 591600.0,
+      "status": "FAIL"
+    }
+  },
+  "astrophysical_BH_results": {
+    "30_Msun": {
+      "mass_solar": 30.0,
+      "r_s_m": 88597.5,
+      "l_P_over_r_s": 1.8243e-40,
+      "l_P2_over_r_s2": 3.3279e-80,
+      "BR_delta_omega_over_omega_lP": 5.5555e-80,
+      "observable_by_ET_CE_LISA": false,
+      "ET_CE_LISA_approx_floor": 0.001,
+      "shortfall_orders_of_mag": 76.3,
+      "echo_delay_proper_wall_Schw_ms": 108.99,
+      "echo_delay_coord_wall_Schw_ms": 54.08,
+      "echo_delay_proper_wall_Kerr067_ms": 127.9,
+      "l_macro_for_1pct_QNM_m": 8859.8,
+      "l_macro_over_l_P_for_1pct_QNM": 5.4817e+38
+    },
+    "62_Msun": {
+      "mass_solar": 62.0,
+      "r_s_m": 183102.0,
+      "l_P_over_r_s": 8.8271e-41,
+      "l_P2_over_r_s2": 7.7918e-81,
+      "BR_delta_omega_over_omega_lP": 1.3007e-80,
+      "observable_by_ET_CE_LISA": false,
+      "ET_CE_LISA_approx_floor": 0.001,
+      "shortfall_orders_of_mag": 76.9,
+      "echo_delay_proper_wall_Schw_ms": 227.01,
+      "echo_delay_coord_wall_Schw_ms": 112.66,
+      "echo_delay_proper_wall_Kerr067_ms": 266.4,
+      "l_macro_for_1pct_QNM_m": 18310.0,
+      "l_macro_over_l_P_for_1pct_QNM": 1.1329e+39
+    },
+    "1e+06_Msun": {
+      "mass_solar": 1000000.0,
+      "r_s_m": 2953250000.0,
+      "l_P_over_r_s": 5.4728e-45,
+      "l_P2_over_r_s2": 2.9952e-89,
+      "BR_delta_omega_over_omega_lP": 5e-89,
+      "observable_by_ET_CE_LISA": false,
+      "ET_CE_LISA_approx_floor": 0.001,
+      "shortfall_orders_of_mag": 85.3,
+      "echo_delay_proper_wall_Schw_ms": 4043224.89,
+      "echo_delay_coord_wall_Schw_ms": 2007956.09,
+      "echo_delay_proper_wall_Kerr067_ms": 4744832.25,
+      "l_macro_for_1pct_QNM_m": 295330000.0,
+      "l_macro_over_l_P_for_1pct_QNM": 1.8272e+43
+    },
+    "4.3e+06_Msun": {
+      "mass_solar": 4300000.0,
+      "r_s_m": 12699000000.0,
+      "l_P_over_r_s": 1.2727e-45,
+      "l_P2_over_r_s2": 1.6199e-90,
+      "BR_delta_omega_over_omega_lP": 2.7042e-90,
+      "observable_by_ET_CE_LISA": false,
+      "ET_CE_LISA_approx_floor": 0.001,
+      "shortfall_orders_of_mag": 86.6,
+      "echo_delay_proper_wall_Schw_ms": 17633010.25,
+      "echo_delay_coord_wall_Schw_ms": 8757782.77,
+      "echo_delay_proper_wall_Kerr067_ms": 20692807.84,
+      "l_macro_for_1pct_QNM_m": 1269900000.0,
+      "l_macro_over_l_P_for_1pct_QNM": 7.857e+43
+    }
+  },
+  "sector_audit_single_scale": {
+    "causal_set_BD4": {
+      "observable_or_quantity": "UV discreteness / nonlocality scale M_f",
+      "single_scale_prediction": "M_f = 1.00 M_P = 1.221e+19 GeV",
+      "empirical_or_consistency_bound": "M_f ~ 1 M_P (consistent; no Lorentz-violation violation for causal set)",
+      "epistemic_tag": "PASS",
+      "free_params_needed": 0
+    },
+    "SJ_HTN_entanglement": {
+      "observable_or_quantity": "Entanglement entropy area law S_ent = c_A A / (4 l_0^2)",
+      "single_scale_prediction": "S_ent = A / (4 l_P^2) (requires c_A = 1 or l_0 = sqrt(c_A) l_P)",
+      "empirical_or_consistency_bound": "Matches Bekenstein-Hawking scaling; O(1) coefficient c_A depends on UV regulator/cutoff",
+      "epistemic_tag": "PARTIAL",
+      "free_params_needed": 1
+    },
+    "asymptotic_safety_UV_fp": {
+      "observable_or_quantity": "Transition scale k_tr and dimensionless fixed point g_*",
+      "single_scale_prediction": "k_tr ~ m_P, g_* = 0.707, lambda_* = 0.193 (SM-dependent)",
+      "empirical_or_consistency_bound": "g_* is fixed-point output (not free), but truncation-dependent (O(20-50%) scheme spread)",
+      "epistemic_tag": "PARTIAL",
+      "free_params_needed": 0
+    },
+    "RG_improved_regular_BH": {
+      "observable_or_quantity": "Astrophysical BH QNM shift delta omega / omega (30 M_sun)",
+      "single_scale_prediction": "5.56e-80 (pure O(l_P^2 / r_s^2))",
+      "empirical_or_consistency_bound": "ET/CE/LISA sensitivity ~ 1e-3; shortfall ~ 75 orders of magnitude (exact GR ringdown)",
+      "epistemic_tag": "FAIL (for O(1%) QNM) / PASS (as GR consistency)",
+      "free_params_needed": 2
+    },
+    "starobinsky_inflation": {
+      "observable_or_quantity": "CMB scalar amplitude A_s (via alpha_R = M_Pl_red^2 / (6 M_inf^2))",
+      "single_scale_prediction": "alpha_R = 1/6 -> A_s ~ 1.28e+01",
+      "empirical_or_consistency_bound": "Planck 2018 A_s = 2.10e-09 requires alpha_R ~ 9.86e+08 (factor ~5.9e9 mismatch)",
+      "epistemic_tag": "FAIL",
+      "free_params_needed": 1
+    },
+    "gw_echoes": {
+      "observable_or_quantity": "Echo delay Delta t_echo (30 M_sun)",
+      "single_scale_prediction": "109.0 ms (proper l_P wall) / 54.1 ms (coord l_P wall)",
+      "empirical_or_consistency_bound": "Observable in LVK O4/O5/ET/CE if reflectivity R != 0; logarithmic sensitivity survives l_0 = l_P",
+      "epistemic_tag": "PASS (timing prediction) / PARTIAL (reflectivity model-dependent)",
+      "free_params_needed": 0
+    }
+  },
+  "model_comparison": {
+    "M0_Strict_Single_Scale_Fixed": {
+      "name": "Strict Single-Scale (l_0 = l_P)",
+      "k_eff": 0,
+      "parameters": [],
+      "action_closure": "Exact (1 scale fixed to l_P)",
+      "CMB_A_s_status": "FAIL (off by ~6e9)",
+      "CMB_r_prediction": "Invalid (A_s violated)",
+      "QNM_shift_30Msun": "3.33e-80 (unobservable)",
+      "GW_echo_30Msun_proper_ms": 108.99,
+      "GW_echo_30Msun_coord_ms": 54.08,
+      "hierarchies_required": 0,
+      "falsifiable_observables": [
+        "GW echoes at ~109 ms (proper l_P)",
+        "Exact GR ringdown"
+      ],
+      "overall_tag": "FAIL (CMB A_s kills strict single-scale)"
+    },
+    "M1_Single_Scale_Free_c0": {
+      "name": "Single-Scale Floating (l_0 = c_0 l_P)",
+      "k_eff": 1,
+      "parameters": [
+        "l_0 = c_0 l_P"
+      ],
+      "action_closure": "Exact (1 scale)",
+      "CMB_A_s_status": "FAIL (cannot simultaneously fix l_0 ~ l_P for area law and l_0 ~ 7.7e4 l_P for inflation)",
+      "CMB_r_prediction": "r = 0.0033-0.0040 only if l_0 ~ 7.7e4 l_P (breaks UV/BH area law by ~6e9)",
+      "QNM_shift_30Msun": "O(c_0^2 * 10^-79) \u2014 still unobservable even at c_0 = 1e5 (~10^-69)",
+      "GW_echo_30Msun_proper_ms": 108.99,
+      "GW_echo_30Msun_coord_ms": 54.08,
+      "hierarchies_required": 1,
+      "falsifiable_observables": [
+        "GW echoes",
+        "Area law tension if c_0 >> 1"
+      ],
+      "overall_tag": "FAIL (sector collision: inflation vs Planck scale)"
+    },
+    "M2_Minimal_Unified_ICSF_HTN": {
+      "name": "Minimal Unified ICSF-HTN",
+      "k_eff": 2,
+      "parameters": [
+        "l_0",
+        "alpha_R"
+      ],
+      "action_closure": "Derived from single R + alpha_R R^2 effective action with UV cutoff l_0",
+      "CMB_A_s_status": "PASS (fixes alpha_R ~ 9.86e8)",
+      "CMB_r_prediction": "r = 0.0033-0.0040 (N_* = 55-60; LiteBIRD/CMB-S4 testable)",
+      "QNM_shift_30Msun": "5.56e-80 (predicts EXACT GR Kerr ringdown)",
+      "GW_echo_30Msun_proper_ms": 108.99,
+      "GW_echo_30Msun_coord_ms": 54.08,
+      "hierarchies_required": 1,
+      "falsifiable_observables": [
+        "CMB r = 0.0033-0.0040 (LiteBIRD/CMB-S4)",
+        "GW echoes at ~109 ms (proper l_P wall, 30 M_sun)",
+        "NULL astrophysical QNM ringdown shift (falsified if ET/CE/LISA sees >1e-3 shift!)"
+      ],
+      "overall_tag": "PARTIAL (best parsimony; 1 unexplained hierarchy alpha_R ~ 10^9)"
+    },
+    "M3_Extended_Macro_Core_v12": {
+      "name": "Extended Macroscopic-Core ICSF-HTN v12",
+      "k_eff": 4,
+      "parameters": [
+        "l_0",
+        "alpha_R",
+        "l_macro",
+        "eta_abs"
+      ],
+      "action_closure": "Phenomenological extension (l_macro ~ O(M) NOT derived from l_P alone)",
+      "CMB_A_s_status": "PASS (via alpha_R ~ 9.86e8)",
+      "CMB_r_prediction": "r = 0.0033-0.0040 (N_* = 55-60)",
+      "QNM_shift_30Msun": "O(1%) if l_macro ~ 0.1 r_s (~5.5e38 l_P)",
+      "GW_echo_30Msun_proper_ms": "Modified/suppressed depending on l_macro and eta_abs",
+      "GW_echo_30Msun_coord_ms": "Modified/suppressed depending on l_macro and eta_abs",
+      "hierarchies_required": 2,
+      "falsifiable_observables": [
+        "CMB r = 0.0033-0.0040",
+        "O(1%) QNM shifts in ET/CE/LISA (requires fine-tuned l_macro ~ O(M))",
+        "Echo amplitude controlled by eta_abs"
+      ],
+      "overall_tag": "PARTIAL (accommodates QNM shifts at cost of 2 un-derived scales & 2x k_eff)"
+    }
+  }
+}

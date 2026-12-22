@@ -1,0 +1,217 @@
+{
+  "lz24_goldstone_wall": {
+    "f_N_030": {
+      "m_S_min_TeV": 3.166254695810791,
+      "lam_HS_min": 1.0041392516326817,
+      "sigma_SI_cm2": 8.86551314826554e-46
+    },
+    "f_N_026": {
+      "m_S_min_TeV": 2.361687284741913,
+      "lam_HS_min": 0.746449661113626
+    },
+    "f_N_032": {
+      "m_S_min_TeV": 3.613718083868894,
+      "lam_HS_min": 1.1477886123018664
+    },
+    "m_S_max_Planck_noLP_066_TeV": 2.092202481084923,
+    "m_S_max_tree_unitarity_TeV": 27.44266495032799,
+    "w38_14p5TeV_lam_HS": 4.678315499187658,
+    "w38_15p2TeV_lam_HS": 4.906734930774873
+  },
+  "rge_2loop_checks": {
+    "SM_MR0": {
+      "pure_no_singlet": {
+        "lam_hs_0": 0.0,
+        "lam_s_0": 0.0,
+        "m_r_gev": 0.0,
+        "y_nu": 0.0,
+        "ew_stable": false,
+        "lam_h_min": -0.013164751058357876,
+        "lambda_i_gev": 13681336561.961481,
+        "no_lp_planck": true,
+        "lambda_lp_gev": null,
+        "lam_hs_at_end": 0.0
+      },
+      "max_lam_hs_no_lp_2loop": 0.6363818961428479,
+      "at_lam_hs_066": {
+        "lam_hs_0": 0.66,
+        "lam_s_0": 0.01,
+        "m_r_gev": 0.0,
+        "y_nu": 0.0,
+        "ew_stable": true,
+        "lam_h_min": 0.04836239682739655,
+        "lambda_i_gev": null,
+        "no_lp_planck": false,
+        "lambda_lp_gev": 6.51578594394364e+17,
+        "lam_hs_at_end": 12.566370614359164
+      },
+      "at_exact_lz24_wall": {
+        "lam_hs_0": 1.0041392516326817,
+        "lam_s_0": 0.01,
+        "m_r_gev": 0.0,
+        "y_nu": 0.0,
+        "ew_stable": true,
+        "lam_h_min": 0.07999165501784108,
+        "lambda_i_gev": null,
+        "no_lp_planck": false,
+        "lambda_lp_gev": 3733680578577.3496,
+        "lam_hs_at_end": 12.566370614359172
+      },
+      "at_w38_14p5TeV": {
+        "lam_hs_0": 4.678315499187658,
+        "lam_s_0": 0.01,
+        "m_r_gev": 0.0,
+        "y_nu": 0.0,
+        "ew_stable": true,
+        "lam_h_min": 0.12604,
+        "lambda_i_gev": null,
+        "no_lp_planck": false,
+        "lambda_lp_gev": 16615.220113734696,
+        "lam_hs_at_end": 12.566370614359172
+      }
+    },
+    "Seesaw_1e13": {
+      "pure_no_singlet": {
+        "lam_hs_0": 0.0,
+        "lam_s_0": 0.0,
+        "m_r_gev": 10000000000000.0,
+        "y_nu": 0.12843301357194295,
+        "ew_stable": false,
+        "lam_h_min": -0.013279975487315266,
+        "lambda_i_gev": 13681336561.961481,
+        "no_lp_planck": true,
+        "lambda_lp_gev": null,
+        "lam_hs_at_end": 0.0
+      },
+      "max_lam_hs_no_lp_2loop": 0.6360820950940254,
+      "at_lam_hs_066": {
+        "lam_hs_0": 0.66,
+        "lam_s_0": 0.01,
+        "m_r_gev": 10000000000000.0,
+        "y_nu": 0.12843301357194295,
+        "ew_stable": true,
+        "lam_h_min": 0.04836239682739655,
+        "lambda_i_gev": null,
+        "no_lp_planck": false,
+        "lambda_lp_gev": 6.422735072691992e+17,
+        "lam_hs_at_end": 12.566370614359169
+      },
+      "at_exact_lz24_wall": {
+        "lam_hs_0": 1.0041392516326817,
+        "lam_s_0": 0.01,
+        "m_r_gev": 10000000000000.0,
+        "y_nu": 0.12843301357194295,
+        "ew_stable": true,
+        "lam_h_min": 0.07999165501784108,
+        "lambda_i_gev": null,
+        "no_lp_planck": false,
+        "lambda_lp_gev": 3733680578577.3496,
+        "lam_hs_at_end": 12.566370614359172
+      },
+      "at_w38_14p5TeV": {
+        "lam_hs_0": 4.678315499187658,
+        "lam_s_0": 0.01,
+        "m_r_gev": 10000000000000.0,
+        "y_nu": 0.12843301357194295,
+        "ew_stable": true,
+        "lam_h_min": 0.12604,
+        "lambda_i_gev": null,
+        "no_lp_planck": false,
+        "lambda_lp_gev": 16615.220113734696,
+        "lam_hs_at_end": 12.566370614359172
+      }
+    },
+    "Seesaw_1e14": {
+      "pure_no_singlet": {
+        "lam_hs_0": 0.0,
+        "lam_s_0": 0.0,
+        "m_r_gev": 100000000000000.0,
+        "y_nu": 0.4061408496466575,
+        "ew_stable": false,
+        "lam_h_min": -0.017187246256135026,
+        "lambda_i_gev": 13681336561.961481,
+        "no_lp_planck": true,
+        "lambda_lp_gev": null,
+        "lam_hs_at_end": 0.0
+      },
+      "max_lam_hs_no_lp_2loop": 0.634342560404912,
+      "at_lam_hs_066": {
+        "lam_hs_0": 0.66,
+        "lam_s_0": 0.01,
+        "m_r_gev": 100000000000000.0,
+        "y_nu": 0.4061408496466575,
+        "ew_stable": true,
+        "lam_h_min": 0.04836239682739655,
+        "lambda_i_gev": null,
+        "no_lp_planck": false,
+        "lambda_lp_gev": 5.931786334234565e+17,
+        "lam_hs_at_end": 12.566370614359169
+      },
+      "at_exact_lz24_wall": {
+        "lam_hs_0": 1.0041392516326817,
+        "lam_s_0": 0.01,
+        "m_r_gev": 100000000000000.0,
+        "y_nu": 0.4061408496466575,
+        "ew_stable": true,
+        "lam_h_min": 0.07999165501784108,
+        "lambda_i_gev": null,
+        "no_lp_planck": false,
+        "lambda_lp_gev": 3733680578577.3496,
+        "lam_hs_at_end": 12.566370614359172
+      },
+      "at_w38_14p5TeV": {
+        "lam_hs_0": 4.678315499187658,
+        "lam_s_0": 0.01,
+        "m_r_gev": 100000000000000.0,
+        "y_nu": 0.4061408496466575,
+        "ew_stable": true,
+        "lam_h_min": 0.12604,
+        "lambda_i_gev": null,
+        "no_lp_planck": false,
+        "lambda_lp_gev": 16615.220113734696,
+        "lam_hs_at_end": 12.566370614359172
+      }
+    }
+  },
+  "min_lam_hs_for_abs_ew_stability": {
+    "SM_MR0": 0.2648435579612851,
+    "Seesaw_1e13": 0.26500151213258505,
+    "Seesaw_1e14": 0.2741467170417309
+  },
+  "total_csv_rows": 7488,
+  "n_classes_6of6_strict_planck_noLP": 0,
+  "classes_6of6_strict_planck_noLP": {},
+  "n_classes_6of6_tree_unitarity": 28,
+  "classes_6of6_tree_unitarity": {
+    "P-ACT-LB|standard|tree_unitarity|Seesaw_1e13|Singlet-R2+NR": 2.9,
+    "P-ACT-LB|standard|tree_unitarity|Seesaw_1e13|Weyl+Singlet+NR": 2.9,
+    "P-ACT-LB|standard|tree_unitarity|Seesaw_1e14|Singlet-R2+NR": 2.9,
+    "P-ACT-LB|standard|tree_unitarity|Seesaw_1e14|Weyl+Singlet+NR": 2.9,
+    "P-ACT-LB|stiff|tree_unitarity|Seesaw_1e13|Singlet-R2+NR": 2.0,
+    "P-ACT-LB|stiff|tree_unitarity|Seesaw_1e13|Higgs-Inf+S+NR": 2.3,
+    "P-ACT-LB|stiff|tree_unitarity|Seesaw_1e13|Weyl+Singlet+NR": 2.0,
+    "P-ACT-LB|stiff|tree_unitarity|Seesaw_1e13|Higgs-R2+S+NR": 2.1,
+    "P-ACT-LB|stiff|tree_unitarity|Seesaw_1e14|Singlet-R2+NR": 2.0,
+    "P-ACT-LB|stiff|tree_unitarity|Seesaw_1e14|Higgs-Inf+S+NR": 2.3,
+    "P-ACT-LB|stiff|tree_unitarity|Seesaw_1e14|Weyl+Singlet+NR": 2.0,
+    "P-ACT-LB|stiff|tree_unitarity|Seesaw_1e14|Higgs-R2+S+NR": 2.1,
+    "Planck18+BK18|standard|tree_unitarity|Seesaw_1e13|Singlet-R2+NR": 0.5,
+    "Planck18+BK18|standard|tree_unitarity|Seesaw_1e13|Higgs-Inf+S+NR": 0.5,
+    "Planck18+BK18|standard|tree_unitarity|Seesaw_1e13|Weyl+Singlet+NR": 0.5,
+    "Planck18+BK18|standard|tree_unitarity|Seesaw_1e13|Higgs-R2+S+NR": 0.5,
+    "Planck18+BK18|standard|tree_unitarity|Seesaw_1e14|Singlet-R2+NR": 0.5,
+    "Planck18+BK18|standard|tree_unitarity|Seesaw_1e14|Higgs-Inf+S+NR": 0.5,
+    "Planck18+BK18|standard|tree_unitarity|Seesaw_1e14|Weyl+Singlet+NR": 0.5,
+    "Planck18+BK18|standard|tree_unitarity|Seesaw_1e14|Higgs-R2+S+NR": 0.5,
+    "Planck18+BK18|stiff|tree_unitarity|Seesaw_1e13|Singlet-R2+NR": 0.5,
+    "Planck18+BK18|stiff|tree_unitarity|Seesaw_1e13|Higgs-Inf+S+NR": 0.5,
+    "Planck18+BK18|stiff|tree_unitarity|Seesaw_1e13|Weyl+Singlet+NR": 0.5,
+    "Planck18+BK18|stiff|tree_unitarity|Seesaw_1e13|Higgs-R2+S+NR": 0.5,
+    "Planck18+BK18|stiff|tree_unitarity|Seesaw_1e14|Singlet-R2+NR": 0.5,
+    "Planck18+BK18|stiff|tree_unitarity|Seesaw_1e14|Higgs-Inf+S+NR": 0.5,
+    "Planck18+BK18|stiff|tree_unitarity|Seesaw_1e14|Weyl+Singlet+NR": 0.5,
+    "Planck18+BK18|stiff|tree_unitarity|Seesaw_1e14|Higgs-R2+S+NR": 0.5
+  },
+  "max_score_strict_planck_noLP_overall": 4,
+  "max_score_tree_unitarity_overall": 6
+}

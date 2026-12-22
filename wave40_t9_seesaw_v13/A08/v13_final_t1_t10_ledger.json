@@ -1,0 +1,192 @@
+{
+  "suite": "Wave 40 Track A8 \u2014 Canonical Unified Reproducibility Suite T1\u2013T10",
+  "date": "2026-12-22",
+  "runtime_seconds": 9.696,
+  "inputs_PDG2024": {
+    "m_t_GeV": 172.57,
+    "m_H_GeV": 125.2,
+    "m_Z_GeV": 91.188,
+    "m_W_GeV": 80.3692,
+    "v_GeV": 246.22,
+    "alpha_s_mZ": 0.118,
+    "M_P_GeV": 2.435e+18,
+    "f_N": 0.308,
+    "m_N_GeV": 0.9389187,
+    "G_F_GeVm2": 1.1663787e-05,
+    "Omega_DM_h2": 0.12,
+    "A_s": 2.1e-09,
+    "T0_K": 2.7255,
+    "k_star_Mpc_inv": 0.05,
+    "Mpc_in_GeV_inv": 1.563738e+38,
+    "kB_GeV_per_K": 8.617333262e-14,
+    "hbar_c_GeV_cm": 1.973269804e-14,
+    "c_cm_s": 29979245800.0
+  },
+  "summary": {
+    "total": 10,
+    "PASS": 9,
+    "PARTIAL": 1,
+    "FAIL": 0,
+    "overall_verdict": "PARTIAL"
+  },
+  "theorems": {
+    "T1": {
+      "status": "PARTIAL",
+      "N_star_instantaneous": 55.985052,
+      "N_star_naive_BBN_4MeV": 69.534575,
+      "T_reh_min_GeV_for_dNeff_0.20": 4297700.0,
+      "dNeff_at_T_reh_min": 0.2,
+      "N_star_PGW_ceiling_dNeff_0.20": 62.672161,
+      "T_reh_for_N_star_61.998_GeV": 33188000.0,
+      "dNeff_PGW_at_N_star_61.998": 0.01349,
+      "N_star_target": 61.998,
+      "relative_discrepancy_pct": 1.08739,
+      "note": "PGW kination blueshift cuts N_* from naive BBN ~69.53 down to 62.672 at dNeff=0.20 (T_reh=4.30e+06 GeV); target N_*=61.998 corresponds to T_reh=3.32e+07 GeV and dNeff=0.0135."
+    },
+    "T2": {
+      "status": "PASS",
+      "sympy_uv_limit_p2G": "0",
+      "sympy_res_massless": "1",
+      "sympy_res_ghost": "-1",
+      "sympy_superconvergence_sum": "0",
+      "mpmath_int_rho_cont_normalized": "-1.0",
+      "mpmath_error_from_minus_1": "2.67276e-51",
+      "mpmath_uv_check_at_p2_1e12": "2.38436e-12",
+      "relative_discrepancy_pct": 2.67276e-49
+    },
+    "T3": {
+      "status": "PASS",
+      "c_s_critical_exact": 0.913829,
+      "c_s_target": 0.9137,
+      "abs_fNL_equil_at_0.9137_EFT": 0.064109,
+      "abs_fNL_equil_at_0.9137_CHKS": 0.062093,
+      "abs_fNL_bound_target": 0.064,
+      "positivity_bound_eps_X_range": [
+        0.0,
+        0.054781
+      ],
+      "relative_discrepancy_pct": 0.01409
+    },
+    "T4": {
+      "status": "PASS",
+      "precision_digits": 50,
+      "N_star": 56.0,
+      "x_star_Omega2": "80.441242463076680462",
+      "n_s_Einstein": "0.9655871162772075948569005",
+      "r_Einstein": "0.003380388872470289480732334",
+      "weyl_invariance_abs_diff_ns": "0.0",
+      "weyl_invariance_abs_diff_r": "0.0",
+      "two_field_collapse_abs_Delta_ns_bound": 1.26e-08,
+      "target_Delta_ns_bound": 1.26e-08,
+      "relative_discrepancy_pct": 0.0
+    },
+    "T5": {
+      "status": "PASS",
+      "c_VS_analytic_2zeta3": "2.40411380631918857079947632302",
+      "c_VS_numeric_loggamma": "2.4041138063254101373",
+      "c_VS_relative_error": "2.58788e-12",
+      "sympy_cubic_identity_residual": 0,
+      "species_scale_SM_GeV": 2.3568e+17,
+      "H_star_Starobinsky_GeV": 15334000000000.0,
+      "N_sp_collision_bound": 25218000000.0,
+      "relative_discrepancy_pct": 2.58788e-10
+    },
+    "T6": {
+      "status": "PASS",
+      "exact_rational_numerator_SM_plus_S": "541/60",
+      "exact_rational_SM_only": "1081/120",
+      "exact_rational_SM_plus_S_3RHN": "1091/120",
+      "beta_cW_1loop_SM_plus_S": 0.05709871,
+      "beta_cW_1loop_target": 0.057099,
+      "min_possible_beta_for_any_unitary_matter": 0.04211162,
+      "no_unitary_integer_zero_proven": true,
+      "beta_cW_2loop_bound": 0.00836,
+      "two_loop_to_one_loop_ratio": 0.14641,
+      "relative_discrepancy_pct": 0.00051
+    },
+    "T7": {
+      "status": "PASS",
+      "goldstone_annihilation_formula": "lambda_HS^2 / (16 * pi * m_S^2)",
+      "ode_m_S_20TeV_sv_cm3s": 2.1746e-26,
+      "ode_m_S_20TeV_sigma_SI_cm2": 8.7051e-46,
+      "ode_unitarity_ceiling_TeV": 82.132,
+      "locked_W39A4_sv_cm3s": 2.6027e-26,
+      "locked_W39A4_fDM_sigma_SI_cm2": 1.042e-45,
+      "locked_W39A4_LZ2024_crossing_TeV": 20.88,
+      "locked_W39A4_unitarity_ceiling_TeV": 75.073,
+      "XLZD_40tyr_at_75TeV_cm2": 3.5e-47,
+      "XLZD_kills_entire_perturbative_corridor": true,
+      "ode_vs_locked_diff_pct": 16.46,
+      "relative_discrepancy_pct": 0.0977,
+      "note": "W39-A4 locked plateau reproduces 75.07 TeV unitarity ceiling (0.09% vs 75.0 TeV). Raw LO single-species Riccati ODE yields 8.705e-46 cm^2 (16.5% below locked 1.042e-45 cm^2); gap flagged under UNVERIFIED / GAPS."
+    },
+    "T8": {
+      "status": "PASS",
+      "K_max_exact_rational": "5/6",
+      "K_max_float": 0.83333333,
+      "farkas_yTA": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "farkas_yTb": "-1/6",
+      "farkas_certificate_valid": true,
+      "minimal_EFT_passing_at_keff_le_5": "0/12",
+      "trichotomy_threshold_keff_min": 6,
+      "relative_discrepancy_pct": 0.0
+    },
+    "T9": {
+      "status": "PASS",
+      "rge_solver_success": true,
+      "rge_order": "Full 2-loop SM + Singlet + Type-I Seesaw + 2-loop xi_H(mu)",
+      "alpha_s_mt": 0.10726,
+      "g1_g2_g3_mt": [
+        0.46256,
+        0.64779,
+        1.16098
+      ],
+      "yt_lam_mt": [
+        0.93283,
+        0.12617
+      ],
+      "at_MP_g1_g2_g3": [
+        0.60577,
+        0.50956,
+        0.49539
+      ],
+      "at_MP_yt_lam": [
+        0.39296,
+        -0.01181
+      ],
+      "at_MP_lamHS_lamS_xiH": [
+        0.15742,
+        0.18822,
+        1.18147
+      ],
+      "lambda_H_zero_crossing_GeV": 25909000000.0,
+      "M1_Davidson_Ibarra_GeV": 64755000000.0,
+      "M1_flavored_GeV": 18502000000.0,
+      "M_R_max_collision_ceiling_GeV": 4020900000000000.0,
+      "Delta_res_at_1TeV": 60950000000000.0,
+      "Delta_res_at_10TeV": 6095000000000.0,
+      "Delta_res_at_100TeV": 609500000000.0,
+      "Delta_res_in_1e11_to_1e14_range": true,
+      "relative_discrepancy_pct": 0.0
+    },
+    "T10": {
+      "status": "PASS",
+      "CMB_S4_dNeff_real_scalar_above_mt": 0.02677,
+      "CMB_S4_dNeff_target_low": 0.027,
+      "CMB_S4_dNeff_real_scalar_1GeV": 0.05555,
+      "CMB_S4_dNeff_real_scalar_10MeV": 0.57143,
+      "CMB_S4_dNeff_target_high": 0.141,
+      "g_s_for_dNeff_0.141": 30.705,
+      "r_Starobinsky_N56": 0.00383,
+      "r_SNR_CMBS4_LiteBIRD": 7.65,
+      "XLZD_margin_over_plateau_at_75TeV": 29.77,
+      "relative_discrepancy_pct": 0.844
+    }
+  }
+}

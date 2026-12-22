@@ -1,0 +1,391 @@
+{
+  "wave": "W30-A1",
+  "date": "2026-12-22",
+  "model": "Meromorphic Continuum Fakeon Quadratic Gravity (FQG)",
+  "propagators": {
+    "max_partial_fraction_identity_err": 1.7763568394002505e-15,
+    "uv_scaling_ratio_p4_G2_over_minus_mchi2": {
+      "p2=1e+02": 1.0101010101010166,
+      "p2=1e+04": 1.0001000100008477,
+      "p2=1e+06": 1.000000999949998,
+      "p2=1e+08": 1.0000000003187712
+    },
+    "effective_k_eff": 2,
+    "spectral_weights_feynman": {
+      "massless_graviton_pole_0": 0.9999993633165593,
+      "massive_spin2_ghost_pole_mchi2": -0.9999993633165593,
+      "continuum_0_to_mchi2": -1.3129574158224607e-46,
+      "continuum_above_mchi2": -3.1515798162702435e-07,
+      "negative_norm_continuum_fraction_pct": 0.0,
+      "discrete_negative_norm_pole_weight": -1.0,
+      "total_sum_rule_integral": -3.1515798162702435e-07
+    },
+    "stelle_static_potential_r0_cancellation": 5.551115123125783e-17,
+    "barnes_rivers_spin0_note": "In Einstein + alpha_R*R^2 gravity, the gauge-invariant P^(0-s) sector is -1/(2*p^2) + 1/[2*(p^2 - m_phi^2)], so the scalaron phi has POSITIVE norm (residue +1/2 at p^2 = m_phi^2), opposite in sign to the Weyl ghost chi."
+  },
+  "one_loop_primary_mphi_0p3_mchi": {
+    "m_phi_over_m_chi": 0.3,
+    "thresholds_s_over_mchi2": {
+      "00": 0.0,
+      "0phi": 0.09,
+      "phiphi": 0.36,
+      "0chi": 1.0,
+      "phichi": 1.6900000000000002,
+      "chichi": 4.0
+    },
+    "mpmath_quad_vs_analytic_verification": [
+      {
+        "channel": "00",
+        "s_over_mchi2": 0.5,
+        "re_B0": 2.6931471805599454,
+        "im_B0_feynman_num": 3.141592653589793,
+        "im_B0_feynman_analytic": 3.141592653589793,
+        "abs_err_feynman": 0.0,
+        "abs_im_B0_anselmi_piva": 0.0
+      },
+      {
+        "channel": "0phi",
+        "s_over_mchi2": 0.5,
+        "re_B0": 3.1645406673700394,
+        "im_B0_feynman_num": 2.5761059759436304,
+        "im_B0_feynman_analytic": 2.5761059759436304,
+        "abs_err_feynman": 0.0,
+        "abs_im_B0_anselmi_piva": 0.0
+      },
+      {
+        "channel": "phiphi",
+        "s_over_mchi2": 0.8,
+        "re_B0": 2.9928318880395817,
+        "im_B0_feynman_num": 2.3298674684623477,
+        "im_B0_feynman_analytic": 2.3298674684623477,
+        "abs_err_feynman": 0.0,
+        "abs_im_B0_anselmi_piva": 0.0
+      },
+      {
+        "channel": "0chi",
+        "s_over_mchi2": 1.5,
+        "re_B0": 2.2310490601866486,
+        "im_B0_feynman_num": 1.0471975511965979,
+        "im_B0_feynman_analytic": 1.0471975511965976,
+        "abs_err_feynman": 2.220446049250313e-16,
+        "abs_im_B0_anselmi_piva": 0.0
+      },
+      {
+        "channel": "phichi",
+        "s_over_mchi2": 2.5,
+        "re_B0": 2.000722518038146,
+        "im_B0_feynman_num": 1.6034314665947447,
+        "im_B0_feynman_analytic": 1.6034314665947444,
+        "abs_err_feynman": 2.220446049250313e-16,
+        "abs_im_B0_anselmi_piva": 0.0
+      },
+      {
+        "channel": "chichi",
+        "s_over_mchi2": 5.0,
+        "re_B0": 1.569591059035996,
+        "im_B0_feynman_num": 1.4049629462081452,
+        "im_B0_feynman_analytic": 1.4049629462081454,
+        "abs_err_feynman": 2.220446049250313e-16,
+        "abs_im_B0_anselmi_piva": 0.0
+      }
+    ],
+    "max_feynman_im_error_vs_analytic": 2.220446049250313e-16,
+    "max_anselmi_piva_residual_im": 0.0,
+    "grid_points_tested": 380,
+    "min_im_Sigma22_F": -1.5707963267948966,
+    "min_im_Sigma22_AP": 3.1415926535897927,
+    "min_im_Sigma02_F": 0.6346723939195238,
+    "min_im_Sigma02_AP": 3.141592653589793,
+    "negative_points_Sigma22_F": 180,
+    "negative_points_Sigma02_F": 0,
+    "negative_points_Sigma22_AP": 0,
+    "negative_points_Sigma02_AP": 0,
+    "max_negative_ghost_contribution_minus2_0chi": -5.654866776461628,
+    "max_positive_ghost_ghost_chichi_at_s10": 2.4334672055841673,
+    "uv_asymptotics_Sigma22_F": {
+      "s=10": {
+        "im_Sigma22_F": -0.0798069172876672,
+        "asymptotic_minus_2pi_mchi4_over_s2": -0.06283185307179587,
+        "ratio_to_asymptotic": 1.2701665379258271
+      },
+      "s=100": {
+        "im_Sigma22_F": -0.0006412081295241734,
+        "asymptotic_minus_2pi_mchi4_over_s2": -0.0006283185307179586,
+        "ratio_to_asymptotic": 1.0205144336448047
+      },
+      "s=1000": {
+        "im_Sigma22_F": -6.295783181453629e-06,
+        "asymptotic_minus_2pi_mchi4_over_s2": -6.283185307179587e-06,
+        "ratio_to_asymptotic": 1.002005013963164
+      },
+      "s=10000": {
+        "im_Sigma22_F": -6.284442255477529e-08,
+        "asymptotic_minus_2pi_mchi4_over_s2": -6.283185307179586e-08,
+        "ratio_to_asymptotic": 1.0002000495348287
+      }
+    },
+    "threshold_snapshots": [
+      {
+        "s_over_mchi2": 0.05,
+        "im_00": 3.141592653589793,
+        "im_0phi": 0.0,
+        "im_phiphi": 0.0,
+        "im_0chi_F": 0.0,
+        "im_phichi_F": 0.0,
+        "im_chichi_F": 0.0,
+        "im_Sigma22_F": 3.141592653589793,
+        "im_Sigma22_AP": 3.141592653589793,
+        "im_Sigma02_F": 3.141592653589793,
+        "im_Sigma02_AP": 3.141592653589793
+      },
+      {
+        "s_over_mchi2": 0.2,
+        "im_00": 3.141592653589793,
+        "im_0phi": 1.7278759594743864,
+        "im_phiphi": 0.0,
+        "im_0chi_F": 0.0,
+        "im_phichi_F": 0.0,
+        "im_chichi_F": 0.0,
+        "im_Sigma22_F": 3.141592653589793,
+        "im_Sigma22_AP": 3.141592653589793,
+        "im_Sigma02_F": 4.869468613064179,
+        "im_Sigma02_AP": 4.869468613064179
+      },
+      {
+        "s_over_mchi2": 0.5,
+        "im_00": 3.141592653589793,
+        "im_0phi": 2.5761059759436304,
+        "im_phiphi": 1.6623745764132167,
+        "im_0chi_F": 0.0,
+        "im_phichi_F": 0.0,
+        "im_chichi_F": 0.0,
+        "im_Sigma22_F": 3.141592653589793,
+        "im_Sigma22_AP": 3.141592653589793,
+        "im_Sigma02_F": 5.717698629533423,
+        "im_Sigma02_AP": 5.717698629533423
+      },
+      {
+        "s_over_mchi2": 1.0,
+        "im_00": 3.141592653589793,
+        "im_0phi": 2.858849314766712,
+        "im_phiphi": 2.5132741228718345,
+        "im_0chi_F": 0.0,
+        "im_phichi_F": 0.0,
+        "im_chichi_F": 0.0,
+        "im_Sigma22_F": 3.141592653589793,
+        "im_Sigma22_AP": 3.141592653589793,
+        "im_Sigma02_F": 6.000441968356505,
+        "im_Sigma02_AP": 6.000441968356505
+      },
+      {
+        "s_over_mchi2": 1.2,
+        "im_00": 3.141592653589793,
+        "im_0phi": 2.9059732045705586,
+        "im_phiphi": 2.6284449929116924,
+        "im_0chi_F": 0.5235987755982988,
+        "im_phichi_F": 0.0,
+        "im_chichi_F": 0.0,
+        "im_Sigma22_F": 2.0943951023931957,
+        "im_Sigma22_AP": 3.141592653589793,
+        "im_Sigma02_F": 5.523967082562053,
+        "im_Sigma02_AP": 6.047565858160352
+      },
+      {
+        "s_over_mchi2": 1.69,
+        "im_00": 3.141592653589793,
+        "im_0phi": 2.974288902806905,
+        "im_phiphi": 2.7869703018832475,
+        "im_0chi_F": 1.2826620893354777,
+        "im_phichi_F": 0.0,
+        "im_chichi_F": 0.0,
+        "im_Sigma22_F": 0.5762684749188378,
+        "im_Sigma22_AP": 3.141592653589793,
+        "im_Sigma02_F": 4.83321946706122,
+        "im_Sigma02_AP": 6.1158815563966975
+      },
+      {
+        "s_over_mchi2": 2.0,
+        "im_00": 3.141592653589793,
+        "im_0phi": 3.0002209841782523,
+        "im_phiphi": 2.84483314253987,
+        "im_0chi_F": 1.5707963267948966,
+        "im_phichi_F": 1.0747048222826032,
+        "im_chichi_F": 0.0,
+        "im_Sigma22_F": 0.0,
+        "im_Sigma22_AP": 3.141592653589793,
+        "im_Sigma02_F": 3.4963124886905455,
+        "im_Sigma02_AP": 6.1418136377680455
+      },
+      {
+        "s_over_mchi2": 3.0,
+        "im_00": 3.141592653589793,
+        "im_0phi": 3.0473448739820994,
+        "im_phiphi": 2.9470751386686147,
+        "im_0chi_F": 2.0943951023931953,
+        "im_phichi_F": 1.8988957677562073,
+        "im_chichi_F": 0.0,
+        "im_Sigma22_F": -1.0471975511965974,
+        "im_Sigma22_AP": 3.141592653589793,
+        "im_Sigma02_F": 2.1956466574224907,
+        "im_Sigma02_AP": 6.188937527571893
+      },
+      {
+        "s_over_mchi2": 4.0,
+        "im_00": 3.141592653589793,
+        "im_0phi": 3.0709068188840227,
+        "im_phiphi": 2.9968883871427905,
+        "im_0chi_F": 2.356194490192345,
+        "im_phichi_F": 2.2363997217133478,
+        "im_chichi_F": 0.0,
+        "im_Sigma22_F": -1.5707963267948966,
+        "im_Sigma22_AP": 3.141592653589793,
+        "im_Sigma02_F": 1.6199052605681232,
+        "im_Sigma02_AP": 6.212499472473816
+      },
+      {
+        "s_over_mchi2": 4.5,
+        "im_00": 3.141592653589793,
+        "im_0phi": 3.078760800517997,
+        "im_phiphi": 3.0133098162987175,
+        "im_0chi_F": 2.443460952792061,
+        "im_phichi_F": 2.343487844354602,
+        "im_chichi_F": 1.0471975511965976,
+        "im_Sigma22_F": -0.6981317007977317,
+        "im_Sigma22_AP": 3.141592653589793,
+        "im_Sigma02_F": 1.4334046569611276,
+        "im_Sigma02_AP": 6.220353454107791
+      },
+      {
+        "s_over_mchi2": 6.0,
+        "im_00": 3.141592653589793,
+        "im_0phi": 3.094468763785946,
+        "im_phiphi": 3.045887085402871,
+        "im_0chi_F": 2.6179938779914944,
+        "im_phichi_F": 2.551602722242054,
+        "im_chichi_F": 1.8137993642342176,
+        "im_Sigma22_F": -0.2805957381589781,
+        "im_Sigma22_AP": 3.141592653589793,
+        "im_Sigma02_F": 1.0664648171421902,
+        "im_Sigma02_AP": 6.236061417375739
+      },
+      {
+        "s_over_mchi2": 10.0,
+        "im_00": 3.141592653589793,
+        "im_0phi": 3.113318319707485,
+        "im_phiphi": 3.0845256754726718,
+        "im_0chi_F": 2.827433388230814,
+        "im_phichi_F": 2.7928051911469405,
+        "im_chichi_F": 2.4334672055841673,
+        "im_Sigma22_F": -0.0798069172876672,
+        "im_Sigma22_AP": 3.141592653589793,
+        "im_Sigma02_F": 0.6346723939195238,
+        "im_Sigma02_AP": 6.254910973297278
+      }
+    ]
+  },
+  "one_loop_inverted_mphi_1p5_mchi": {
+    "thresholds_s_over_mchi2": {
+      "00": 0.0,
+      "0phi": 2.25,
+      "phiphi": 9.0,
+      "0chi": 1.0,
+      "phichi": 6.25,
+      "chichi": 4.0
+    },
+    "min_im_Sigma22_F": -1.5707963267948966,
+    "min_im_Sigma22_AP": 3.1415926535897927,
+    "min_im_Sigma02_F": 0.8492688433859104,
+    "min_im_Sigma02_AP": 3.1415926535897927,
+    "negative_points_Sigma22_AP": 0,
+    "negative_points_Sigma02_AP": 0
+  },
+  "microcausality": {
+    "lightcone_bulk_limit_over_mchi2": -0.019894367886486918,
+    "first_zero_of_J1_over_x": 3.8317059702075125,
+    "first_secondary_peak_x_J2_zero": 5.135622301840683,
+    "first_secondary_peak_amplitude_ratio": 0.13227948739610004,
+    "asymptotic_x100_exact": 3.069516027402569e-05,
+    "asymptotic_x100_approx": 3.072476410729139e-05,
+    "asymptotic_x100_rel_err": 0.0009644462840857087,
+    "support_property_G_ret_plus_adv": "Strictly zero for spacelike |t| < r; symmetric non-zero acausal precursor inside the past light cone t < -r with oscillation scale 1/m_chi and envelope ~ (m_chi*tau)^(-3/2).",
+    "support_property_spacelike_K1_tail": "For off-shell/Euclidean-continued G_F(t,r) with r > |t|, the tail decays exponentially as (m_chi*rho)^(-3/2) * exp(-m_chi*rho) where rho = sqrt(r^2 - t^2).",
+    "physical_scales": [
+      {
+        "regime": "Sub-mm lab (0.1 meV)",
+        "m_chi_GeV": 1e-13,
+        "length_scale_ell_F_m": 0.001973269804,
+        "time_scale_tau_F_s": 6.582119567530948e-12,
+        "ell_F_over_H_inf_inverse": 1e+26
+      },
+      {
+        "regime": "Sub-mm lab (1 meV)",
+        "m_chi_GeV": 1e-12,
+        "length_scale_ell_F_m": 0.0001973269804,
+        "time_scale_tau_F_s": 6.582119567530948e-13,
+        "ell_F_over_H_inf_inverse": 1e+25
+      },
+      {
+        "regime": "Sub-mm lab (10 meV)",
+        "m_chi_GeV": 1e-11,
+        "length_scale_ell_F_m": 1.9732698040000002e-05,
+        "time_scale_tau_F_s": 6.582119567530949e-14,
+        "ell_F_over_H_inf_inverse": 1.0000000000000001e+24
+      },
+      {
+        "regime": "Sub-mm lab (0.1 eV)",
+        "m_chi_GeV": 1e-10,
+        "length_scale_ell_F_m": 1.973269804e-06,
+        "time_scale_tau_F_s": 6.582119567530948e-15,
+        "ell_F_over_H_inf_inverse": 1.0000000000000001e+23
+      },
+      {
+        "regime": "TeV collider",
+        "m_chi_GeV": 1000.0,
+        "length_scale_ell_F_m": 1.973269804e-19,
+        "time_scale_tau_F_s": 6.582119567530948e-28,
+        "ell_F_over_H_inf_inverse": 10000000000.0
+      },
+      {
+        "regime": "Inflationary low (1e13 GeV)",
+        "m_chi_GeV": 10000000000000.0,
+        "length_scale_ell_F_m": 1.973269804e-29,
+        "time_scale_tau_F_s": 6.582119567530948e-38,
+        "ell_F_over_H_inf_inverse": 1.0
+      },
+      {
+        "regime": "Inflationary mid (1e14 GeV)",
+        "m_chi_GeV": 100000000000000.0,
+        "length_scale_ell_F_m": 1.973269804e-30,
+        "time_scale_tau_F_s": 6.582119567530949e-39,
+        "ell_F_over_H_inf_inverse": 0.09999999999999999
+      },
+      {
+        "regime": "Inflationary high (1e15 GeV)",
+        "m_chi_GeV": 1000000000000000.0,
+        "length_scale_ell_F_m": 1.973269804e-31,
+        "time_scale_tau_F_s": 6.5821195675309484e-40,
+        "ell_F_over_H_inf_inverse": 0.01
+      },
+      {
+        "regime": "GUT scale (1e16 GeV)",
+        "m_chi_GeV": 1e+16,
+        "length_scale_ell_F_m": 1.973269804e-32,
+        "time_scale_tau_F_s": 6.582119567530948e-41,
+        "ell_F_over_H_inf_inverse": 0.001
+      },
+      {
+        "regime": "Reduced Planck M_P",
+        "m_chi_GeV": 2.435e+18,
+        "length_scale_ell_F_m": 8.103777429158111e-35,
+        "time_scale_tau_F_s": 2.703129185844332e-43,
+        "ell_F_over_H_inf_inverse": 4.106776180698152e-06
+      }
+    ]
+  },
+  "comparison_vs_w29_bd4": {
+    "BD4_smeared_causal_set_neg_norm_continuum_pct": 40.94,
+    "FQG_meromorphic_neg_norm_continuum_pct": 0.0,
+    "FQG_discrete_ghost_pole_weight": -1.0,
+    "fakeon_projection_viable_at_1loop": true
+  }
+}

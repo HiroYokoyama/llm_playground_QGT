@@ -1,0 +1,10 @@
+{
+  "m_chi_rs_critical_exact": 0.8758084730799596,
+  "m_chi_rs_critical_literature": 0.87619,
+  "relative_error_vs_literature": 0.0004354385693062619,
+  "physical_interpretation": {
+    "unstable_regime_standard_Stelle": "m_chi * r_s < 0.876 (small/light BHs below M_crit)",
+    "stable_regime_standard_Stelle": "m_chi * r_s > 0.876 (all astrophysical BHs for m_chi >= 5 meV)",
+    "fakeon_projection_verdict": "FORBIDDEN at the linearized/perturbative level: the static l=0 zero-mode and the associated non-Schwarzschild hairy branch require a non-zero homogeneous Yukawa-decaying solution chi_{mu nu} ~ e^{-m_chi r}/r^alpha of (Delta_L - m_chi^2) chi = 0 with a freely excited massive spin-2 degree of freedom. Under Anselmi's fakeon projection, free homogeneous modes of the massive spin-2 field chi are strictly eliminated from the physical state space (only the curvature/matter-sourced fakeon response is retained). Because Schwarzschild is Ricci-flat (R_{mu nu} = 0), the vacuum source for chi vanishes identically, leaving chi = 0 and forbidding the bifurcating non-Schwarzschild hairy branch for isolated vacuum black holes."
+  }
+}

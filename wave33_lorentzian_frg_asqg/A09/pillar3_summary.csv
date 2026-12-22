@@ -1,0 +1,16 @@
+section,param,n_s,r,key_check_1,key_check_2,status
+3A_Warm,Q=0.001,0.9643,1.840e-02,T/H=7.72,"C_T=0.0004,N_f=0.1",OK
+3A_Warm,Q=0.01,0.9643,8.168e-03,T/H=16.78,"C_T=0.0018,N_f=0.4",OK
+3A_Warm,Q=0.1,0.9645,2.605e-03,T/H=38.88,"C_T=0.0077,N_f=1.5",OK
+3A_Warm,Q=1.0,0.9682,1.948e-04,T/H=113.85,"C_T=0.0263,N_f=5.3",OK
+3A_Warm,Q=10.0,0.9832,2.570e-07,T/H=693.73,"C_T=0.0432,N_f=8.6",OK
+3A_Warm,Q=100.0,0.9914,9.944e-12,T/H=8985.44,"C_T=0.0334,N_f=6.7",OK
+3B_Palatini,"c=0.0,lam=0.01",0.9636,6.612e-12,xi_COBE=1.10e+08,"H<LU:True,phi<LU:False",MISS_ns
+3B_Palatini,"c=1e-10,lam=0.01",0.98,1.798e-11,xi_COBE=6.69e+07,"H<LU:True,phi<LU:False",MISS_ns
+3B_Palatini,"c=5e-10,lam=0.01",0.9992,2.016e-10,xi_COBE=2.00e+07,"H<LU:True,phi<LU:False",MISS_ns
+3B_Palatini,"c=1e-09,lam=0.01",1.0,8.000e-10,xi_COBE=1.00e+07,"H<LU:True,phi<LU:False",MISS_ns
+3B_Palatini,"c=0.0,lam=0.0001",0.9636,6.611e-10,xi_COBE=1.10e+06,"H<LU:True,phi<LU:False",MISS_ns
+3B_Palatini,"c=1e-08,lam=0.0001",0.98,1.797e-09,xi_COBE=6.69e+05,"H<LU:True,phi<LU:False",MISS_ns
+3B_Palatini,"c=5e-08,lam=0.0001",0.9992,2.016e-08,xi_COBE=2.00e+05,"H<LU:True,phi<LU:False",MISS_ns
+3B_Palatini,"c=1e-07,lam=0.0001",1.0,8.000e-08,xi_COBE=1.00e+05,"H<LU:True,phi<LU:False",MISS_ns
+3B_Palatini,"c=0.0001,lam=0.1",1.0,8.000e-05,xi_COBE=1.00e+05,"H<LU:True,phi<LU:False",MISS_ns

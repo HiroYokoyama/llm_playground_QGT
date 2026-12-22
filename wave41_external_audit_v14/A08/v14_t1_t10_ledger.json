@@ -1,0 +1,194 @@
+{
+  "suite": "W41-A8 verify_v14_t1_t10.py",
+  "date": "2026-12-22",
+  "runtime_seconds": 45.301739708998866,
+  "inputs_pdg2024": {
+    "m_t_GeV": 172.57,
+    "m_H_GeV": 125.2,
+    "alpha_s_MZ": 0.118,
+    "M_Z_GeV": 91.1876,
+    "M_W_GeV": 80.3692,
+    "v_EW_GeV": 246.21965,
+    "M_P_GeV": 2.435e+18,
+    "f_N": 0.308,
+    "m_N_GeV": 0.9389187,
+    "m_tau_GeV": 1.77686,
+    "m_mu_GeV": 0.1056583755,
+    "m_e_GeV": 0.00051099895,
+    "m_b_GeV": 4.183,
+    "m_c_GeV": 1.273,
+    "Omega_DM_h2": 0.12,
+    "T_CMB_K": 2.7255,
+    "g_star_SM": 106.75,
+    "g_star_BBN": 10.75,
+    "hbar_c_GeV_cm": 1.973269804e-14,
+    "s0_cm3": 2891.2,
+    "rho_crit_h2_GeV_cm3": 1.05375e-05,
+    "sigma_dNeff_CMBS4": 0.03
+  },
+  "summary": {
+    "passed": 10,
+    "total": 10,
+    "verdict": "PASS"
+  },
+  "tests": {
+    "T1_PGW_Kination": {
+      "status": "PASS",
+      "omega_gamma_h2": 2.4729753332598057e-05,
+      "c_bbn_exact": 5.6163079457657e-06,
+      "c_bbn_rounded": 5.6e-06,
+      "c_bbn_diff_pct": 0.29036772775245595,
+      "omega_rad_gw_h2_r0p01": 1.7026777001937162e-17,
+      "I_quad_u_1e6": 1.7026889394018575e-11,
+      "I_exact_u_1e6": 1.7026889394018572e-11,
+      "quad_err_abs": 1.6369143140557764e-24,
+      "internal_discrepancy_pct": 1.8976891157349935e-14,
+      "f_max_over_f_reh_dNeff_0p0268": 8814351645.677473,
+      "f_max_over_f_reh_dNeff_0p1406": 46242456796.02791,
+      "f_max_over_f_reh_dNeff_0p28": 92358420182.7077
+    },
+    "T2_KL_OS_Superconvergence": {
+      "status": "PASS",
+      "D0_sym_exact": "pi*(-5 + 3*sqrt(5))/80",
+      "D0_50digit": "0.067081011564665162339448837665214624717671007054076",
+      "rel_err_50digit": "1.899902072e-56",
+      "os_log_convexity_margin": "0.00019485059616181868988",
+      "superconvergence_positive": true
+    },
+    "T3_Positivity_cs": {
+      "status": "PASS",
+      "c_s_bound": "0.913829",
+      "c_s_sq_bound": "0.835083441241",
+      "delta_max_1_minus_cs2": "0.164916558759",
+      "c2X_over_Lambda4_max": "0.04937128154341108668689064343267148430108335998419",
+      "rational_bracket": "sqrt(5/6) < 0.913829 < sqrt(21/25) (True)",
+      "dispersion_a2_rel_err": "1.304819908e-56"
+    },
+    "T4_VdW_Weyl_Invariance": {
+      "status": "PASS",
+      "symbolic_residual": "0",
+      "numerical_50digit_residual": "2.708256249e-57"
+    },
+    "T5_Virasoro_Shapiro_2zeta3": {
+      "status": "PASS",
+      "symbolic_coeff_stu": "2*zeta(3)",
+      "series_extracted_coeff": "2*zeta(3)",
+      "two_zeta3_50digit": "2.404113806319188570799476323022899981529972584681",
+      "vs_numerical_coeff": "2.4041138063191885709",
+      "vs_rel_err": "2.587883533e-20"
+    },
+    "T6_Weyl_Anomaly_541_960pi2": {
+      "status": "PASS",
+      "rational_coeff": "541/960",
+      "numerator_is_prime": true,
+      "value_50digit": "0.057098708698442431615769572496315263174227184476756",
+      "rel_err_50digit": "1.116026577e-56",
+      "SM_c_a4": "283/120",
+      "SM_a_a4": "1991/720",
+      "BSM_S_3nuR_c_a4": "293/120",
+      "BSM_S_3nuR_a_a4": "1013/360"
+    },
+    "T7_Singlet_DM_Boltzmann_ODE": {
+      "status": "PASS",
+      "g_star_10MeV": 10.76756795182318,
+      "g_star_10TeV": 106.74952241222162,
+      "m_S_20TeV_GeV": 20000.0,
+      "lambda_HS_relic_20TeV": 6.337510207157987,
+      "Omega_DM_h2_check_20TeV": 0.11999943720826144,
+      "omega_check_err_pct": 0.0004689931154660173,
+      "sigma_SI_20TeV_cm2": 9.334600275921862e-46,
+      "f_DM_sigma_SI_20TeV_cm2": 9.33455649728921e-46,
+      "LZ2024_limit_20TeV_cm2": 1.1000000000000001e-45,
+      "m_S_crit_LZ2024_GeV": 16873.126684073366,
+      "lambda_HS_at_crit": 5.331495757961354,
+      "sigma_SI_at_crit_cm2": 9.281492507870928e-46,
+      "m_S_max_unitarity_4pi_GeV": 39144.65030579681,
+      "m_S_max_unitarity_8pi_GeV": 77198.92931961814,
+      "goldstone_convention": "<sigma v> = lambda_HS^2 / (16 pi m_S^2) [exact W41 spec; 2x larger than 1/(32 pi) symmetry-factor convention]"
+    },
+    "T8_Farkas_Dual_Exact_Rational": {
+      "status": "PASS",
+      "farkas_y": [
+        "1",
+        "1",
+        "0",
+        "0"
+      ],
+      "farkas_yTA": [
+        "0",
+        "0",
+        "0"
+      ],
+      "farkas_yTb": "-569/5000",
+      "farkas_yTb_float": -0.1138,
+      "sympy_yTA_is_zero": true,
+      "sympy_yTb_negative": true,
+      "feasible_witness": [
+        "67/2500",
+        "11759/250",
+        "237/200"
+      ],
+      "feasible_window_ok": true
+    },
+    "T9_2Loop_RGE_Leptogenesis": {
+      "status": "PASS",
+      "SM_lambda_min": -0.011499152500436942,
+      "SM_lambda_MP": -0.011424697399122764,
+      "lambda_Hphi_0p59_at_1p230e15_lam_MP": -0.3530374611355095,
+      "lambda_Hphi_0p59_at_1p230e15_lam_min": -0.3530374611355095,
+      "lambda_Hphi_0p00_at_3p136e14_lam_MP": -0.04329215958634678,
+      "lambda_Hphi_0p00_at_3p136e14_lam_min": -0.04329215958634678,
+      "M_R_max_lamHphi_0p59_computed_GeV": 326599475821807.06,
+      "M_R_max_lamHphi_0p59_ref_GeV": 1230000000000000.0,
+      "M_R_max_lamHphi_0p00_ref_GeV": 313600000000000.0,
+      "xi_H_at_Hstar_lamHphi_0p59": 1.1854368043572951,
+      "xi_H_at_Hstar_lamHphi_0p00": 1.1564336688069115,
+      "xi_H_ceiling": 10.0,
+      "T_tau_flavored_GeV": 370635836029.829,
+      "T_mu_flavored_GeV": 1310535666.0305054,
+      "T_tau_ref_GeV": 371000000000.0,
+      "T_mu_ref_GeV": 1310000000.0,
+      "resonant_fine_tuning_Delta_at_1e10GeV": 3.281593066256239e-07
+    },
+    "T10_Tiered_dNeff_Stealth_Floor": {
+      "status": "PASS",
+      "dNeff_floor_exact_formula": 0.026772117683587383,
+      "dNeff_floor_sigma": 0.8933333333333334,
+      "dNeff_CMBS4_hook": 0.1406,
+      "dNeff_CMBS4_hook_sigma": 4.6866666666666665,
+      "pre_2050_stealth_floor_summary": "Surviving window: Delta N_eff >= 0.0268 (0.89 sigma), unreachable at 5 sigma by CMB-S4 alone without complementary PGW/DM probes.",
+      "tiers": [
+        {
+          "tier": "Real scalar (T_dec > m_t)",
+          "delta_N_eff": 0.026772117683587383,
+          "sigma_CMBS4": 0.8924039227862461
+        },
+        {
+          "tier": "Real scalar (T_dec ~ 1 GeV, g_*s=61.75)",
+          "delta_N_eff": 0.055546575284118424,
+          "sigma_CMBS4": 1.8515525094706142
+        },
+        {
+          "tier": "Weyl fermion (T_dec > m_t)",
+          "delta_N_eff": 0.046851205946277924,
+          "sigma_CMBS4": 1.561706864875931
+        },
+        {
+          "tier": "Dirac fermion / 2 real scalars (T_dec ~ 1 GeV)",
+          "delta_N_eff": 0.11109315056823685,
+          "sigma_CMBS4": 3.7031050189412285
+        },
+        {
+          "tier": "Massless vector (T_dec ~ 10 GeV, g_*s=86.25)",
+          "delta_N_eff": 0.07115265242328063,
+          "sigma_CMBS4": 2.3717550807760213
+        },
+        {
+          "tier": "CMB-S4 hook benchmark",
+          "delta_N_eff": 0.1406,
+          "sigma_CMBS4": 4.6866666666666665
+        }
+      ]
+    }
+  }
+}

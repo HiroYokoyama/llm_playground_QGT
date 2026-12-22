@@ -1,0 +1,108 @@
+{
+  "eta_minus_2_identity_max_err": 0.0,
+  "eta_minus_2_pole_p2": -1.0,
+  "eta_minus_2_residue": 1.0,
+  "eta_minus_2_sum_rule_I_total": 1.0,
+  "eta_minus_2_uv_limit_p2G": 1.0,
+  "os_followup_checks": [
+    {
+      "model": "eta_-2.0_massive_1/(p2+k0^2)",
+      "N": 8,
+      "L": 4,
+      "lambda_min": 3.185529365998966e-17,
+      "lambda_max": 0.21881913167596315,
+      "lambda_min_over_max": 1.4557819243685858e-16,
+      "num_negative_eigs": 0,
+      "os_positive": true
+    },
+    {
+      "model": "complex_cut_1/(p2*sqrt(1+p4/k0^4))",
+      "N": 8,
+      "L": 4,
+      "lambda_min": -0.02912975901782548,
+      "lambda_max": 7.432392807688261,
+      "lambda_min_over_max": -0.003919297562918485,
+      "num_negative_eigs": 2,
+      "os_positive": false
+    },
+    {
+      "model": "eta_-2.0_massive_1/(p2+k0^2)",
+      "N": 16,
+      "L": 8,
+      "lambda_min": -3.4267947748329506e-16,
+      "lambda_max": 0.1871662661701358,
+      "lambda_min_over_max": -1.830882693208168e-15,
+      "num_negative_eigs": 0,
+      "os_positive": true
+    },
+    {
+      "model": "complex_cut_1/(p2*sqrt(1+p4/k0^4))",
+      "N": 16,
+      "L": 8,
+      "lambda_min": -0.030921428716143545,
+      "lambda_max": 6.196468330742151,
+      "lambda_min_over_max": -0.004990169733093767,
+      "num_negative_eigs": 4,
+      "os_positive": false
+    },
+    {
+      "model": "eta_-2.0_massive_1/(p2+k0^2)",
+      "N": 32,
+      "L": 16,
+      "lambda_min": -1.2945927329141448e-15,
+      "lambda_max": 0.18591231461832208,
+      "lambda_min_over_max": -6.963458744365284e-15,
+      "num_negative_eigs": 0,
+      "os_positive": true
+    },
+    {
+      "model": "complex_cut_1/(p2*sqrt(1+p4/k0^4))",
+      "N": 32,
+      "L": 16,
+      "lambda_min": -0.030952741349882983,
+      "lambda_max": 4.578223544723102,
+      "lambda_min_over_max": -0.0067608628210300845,
+      "num_negative_eigs": 6,
+      "os_positive": false
+    }
+  ],
+  "complex_cut_real_axis_max_abs_rho": 3.1832579809761096e-09,
+  "continuum_refinement_N64_a025": [
+    {
+      "eta_h": 0.25,
+      "N": 64,
+      "a": 0.25,
+      "lambda_min": -0.011674067072459687,
+      "lambda_min_over_max": -0.003155370965638898,
+      "num_negative_eigs": 13,
+      "os_positive": false
+    },
+    {
+      "eta_h": 0.5,
+      "N": 64,
+      "a": 0.25,
+      "lambda_min": -0.023964170607766306,
+      "lambda_min_over_max": -0.005622780302962019,
+      "num_negative_eigs": 13,
+      "os_positive": false
+    },
+    {
+      "eta_h": 1.0,
+      "N": 64,
+      "a": 0.25,
+      "lambda_min": -0.04891976906974192,
+      "lambda_min_over_max": -0.009458875813392704,
+      "num_negative_eigs": 13,
+      "os_positive": false
+    },
+    {
+      "eta_h": 2.0,
+      "N": 64,
+      "a": 0.25,
+      "lambda_min": -0.09121626662597294,
+      "lambda_min_over_max": -0.015051537862482782,
+      "num_negative_eigs": 2,
+      "os_positive": false
+    }
+  ]
+}

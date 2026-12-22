@@ -1,0 +1,50 @@
+{
+  "units": "M_P = 1, m_chi = 1",
+  "benchmark_m0_over_mchi": 2.0,
+  "feynman_vs_fakeon_dispersion_s_plus_u": {
+    "eps_values": [
+      0.01,
+      0.001,
+      0.0001
+    ],
+    "feynman_chi_integral": [
+      -0.3364582590881154,
+      -0.3336637006724574,
+      -0.33336654994643233
+    ],
+    "feynman_chi_exact": -0.3333333333333333,
+    "fakeon_chi_ImF_integral": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scalaron_0_integral": [
+      0.08236578358689743,
+      0.08323684181777519,
+      0.08332368697649256
+    ],
+    "scalaron_0_exact": 0.08333333333333333,
+    "exact_fakeon_dispersion_deficit_su": -0.3333333333333333,
+    "exact_fakeon_dispersion_deficit_total_with_t": -1.3333333333333333
+  },
+  "caron_huot_smeared_bounds": {
+    "weight_function": "psi(q) ~ q^2 (1-q)^2 on q in [0, m_chi]",
+    "smeared_c2_distinct_t_channel": -0.7522257727459998,
+    "smeared_c2_identical_m0_2": -0.2978130514498671,
+    "c2_distinct_t0": -1.0,
+    "c2_identical_t0_m0_2": -1.25,
+    "c4_identical_t0_m0_2": -0.328125
+  },
+  "critical_mass_ratios": {
+    "c2_su_positive_iff": "m_0 / m_chi < 1.0",
+    "c2_id_total_positive_iff": "m_0 / m_chi < 0.5",
+    "c4_id_total_positive_iff": "m_0 / m_chi < 1.0",
+    "c2_distinct_positive_iff": "NEVER (strictly -1/(M_P^2 m_chi^2) < 0)"
+  },
+  "verdict_summary": {
+    "adams_2006_non_grav_c2_gt_0": "FAIL (violated by -1/(M_P^2 m_chi^2) for distinct scalars and for all m_0/m_chi >= 0.5 in identical scalars; also c_4 < 0 for m_0 > m_chi)",
+    "standard_causal_dispersion_relation": "FAIL (Anselmi fakeon prescription sets Im_F[M_chi] = 0 at s=m_chi^2, creating an exact mismatch LHS - RHS = -1/(3 M_P^2 m_chi^2) in s+u channels and -4/(3 M_P^2 m_chi^2) including t-channel)",
+    "caron_huot_2021_grav_bound": "PARTIAL (c_2 = -O(1)/(M_P^2 m_chi^2) sits at the allowed gravitational negativity edge for a single IR/UV scale, BUT the exact tree-level fakeon has non-standard upper-half-plane non-analyticity violating the derivation premise of the bound itself)",
+    "overall_consistency": "PARTIAL \u2014 not a naive algebraic inconsistency (perturbative unitarity and renormalizability survive via Anselmi's average continuation), but a sharp, exact, falsifiable departure from standard S-matrix micro-causality/analyticity axioms at |s| ~ m_chi^2."
+  }
+}

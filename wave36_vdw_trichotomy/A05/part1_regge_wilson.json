@@ -1,0 +1,271 @@
+{
+  "null_constraints_sympy": {
+    "2": [
+      [
+        "s^0t^2-s^2t^0",
+        "(j2**2 - 4*j2 + 2)/2"
+      ],
+      [
+        "s^1t^1-s^1t^1",
+        "2"
+      ]
+    ],
+    "3": [
+      [
+        "s^0t^3-s^3t^0",
+        "(2*j2**3 - 25*j2**2 + 78*j2 - 36)/36"
+      ],
+      [
+        "s^1t^2-s^2t^1",
+        "2*j2 - 3"
+      ]
+    ],
+    "4": [
+      [
+        "s^0t^4-s^4t^0",
+        "(j2**4 - 28*j2**3 + 244*j2**2 - 672*j2 + 288)/288"
+      ],
+      [
+        "s^1t^3-s^3t^1",
+        "(j2**2 - 8*j2 + 8)/2"
+      ],
+      [
+        "s^2t^2-s^2t^2",
+        "(j2 - 6)*(j2 - 2)/2"
+      ]
+    ],
+    "5": [
+      [
+        "s^0t^5-s^5t^0",
+        "(2*j2**5 - 105*j2**4 + 1916*j2**3 - 14108*j2**2 + 35760*j2 - 14400)/14400"
+      ],
+      [
+        "s^1t^4-s^4t^1",
+        "(2*j2**3 - 43*j2**2 + 222*j2 - 180)/36"
+      ],
+      [
+        "s^2t^3-s^3t^2",
+        "(2*j2**3 - 43*j2**2 + 294*j2 - 360)/36"
+      ]
+    ],
+    "6": [
+      [
+        "s^0t^6-s^6t^0",
+        "(j2**6 - 88*j2**5 + 2878*j2**4 - 42888*j2**3 + 284472*j2**2 - 678240*j2 + 259200)/259200"
+      ],
+      [
+        "s^1t^5-s^5t^1",
+        "(j2 - 6)*(j2**3 - 38*j2**2 + 360*j2 - 288)/288"
+      ],
+      [
+        "s^2t^4-s^4t^2",
+        "(j2**4 - 44*j2**3 + 732*j2**2 - 4176*j2 + 4320)/288"
+      ],
+      [
+        "s^3t^3-s^3t^3",
+        "(j2 - 10)*(j2 - 2)"
+      ]
+    ]
+  },
+  "virasoro_shapiro": {
+    "lnV_identities_verified": true,
+    "V_coeffs_symbolic": {
+      "s2^0*s3^0 (deg 0)": "1",
+      "s2^0*s3^1 (deg 3)": "2*zeta3",
+      "s2^0*s3^2 (deg 6)": "2*zeta3**2",
+      "s2^0*s3^3 (deg 9)": "4*zeta3**3/3 + 2*zeta9/3",
+      "s2^1*s3^1 (deg 5)": "zeta5",
+      "s2^1*s3^2 (deg 8)": "2*zeta3*zeta5",
+      "s2^2*s3^1 (deg 7)": "zeta7/2",
+      "s2^3*s3^1 (deg 9)": "zeta9/4"
+    },
+    "V_coeffs_numeric": {
+      "s2^0*s3^0 (deg 0)": 1.0,
+      "s2^0*s3^1 (deg 3)": 2.4041138063191885,
+      "s2^0*s3^2 (deg 6)": 2.8898815968672684,
+      "s2^0*s3^3 (deg 9)": 2.983873677102835,
+      "s2^1*s3^1 (deg 5)": 1.03692775514337,
+      "s2^1*s3^2 (deg 8)": 2.492892332295739,
+      "s2^2*s3^1 (deg 7)": 0.5041746386909615,
+      "s2^3*s3^1 (deg 9)": 0.25050209820652053
+    },
+    "stripped_contact_wilson_in_M1_units": {
+      "g0_R4_const": 2.4041138063191885,
+      "g2_D4R4": 2.07385551028674,
+      "g3_D6R4": 2.8898815968672684,
+      "g4_D8R4": 2.016698554763846,
+      "g5_D10R4": 2.492892332295739,
+      "ratios": {
+        "g3_over_g2": 1.3934826136791474,
+        "g4_over_g2": 0.9724392778381212,
+        "g5_over_g2": 1.2020569031595942
+      },
+      "note": "Here M_1 = 2/sqrt(alpha') is the first massive closed-string resonance mass. In units of 1/sqrt(alpha'), divide g_k by 4^k."
+    }
+  },
+  "veneziano": {
+    "M_sym_symbolic": {
+      "g2": "zeta2",
+      "g3": "3*zeta3",
+      "g4": "zeta2**2/2 + zeta4/2",
+      "g5": "zeta2*zeta3 + 3*zeta5",
+      "g6_1": "zeta2**3/6 + zeta2*zeta4/2 + zeta6/3",
+      "g6_2": "-zeta2**3/2 + 3*zeta2*zeta4/2 + 3*zeta3**2/2 + zeta6/2"
+    },
+    "M_sym_numeric_in_Ms_units": {
+      "g2": 1.6449340668482264,
+      "g3": 3.606170709478783,
+      "g4": 1.8940656589944918,
+      "g5": 5.088087615727406,
+      "g6_1": 1.97110218259487,
+      "g6_2": 3.1211703182608717,
+      "ratios": {
+        "g3_over_g2": 2.1922889082043158,
+        "g4_over_g2": 1.1514538467937585,
+        "g5_over_g2": 3.093186358208526,
+        "g6_1_over_g2": 1.1982864373230457,
+        "g6_2_over_g2": 1.8974440259731418
+      }
+    },
+    "single_channel_F_xy_leading": {
+      "c_st_deg2": -1.6449340668482264,
+      "c_s2t_plus_st2_deg3": -1.2020569031595942,
+      "note": "In F(x,y) = 1 - zeta(2)*x*y - zeta(3)*x*y*(x+y) + ...; for open superstring 4-scalar/gluon, A_open ~ K_open * F(x,y)/(x*y) = (1/(xy) - zeta(2) - zeta(3)*(x+y) + ...)*K_open."
+    }
+  },
+  "positivity_and_efthedron": {
+    "virasoro_shapiro_partial_waves_n1_to_n6": {
+      "n=1 (m^2=1*M1^2)": {
+        "0": 1.0
+      },
+      "n=2 (m^2=2*M1^2)": {
+        "2": 0.08333333333333333,
+        "0": 0.041666666666666664
+      },
+      "n=3 (m^2=3*M1^2)": {
+        "4": 0.010714285714285714,
+        "2": 0.01984126984126984,
+        "0": 0.006481481481481481
+      },
+      "n=4 (m^2=4*M1^2)": {
+        "6": 0.001924001924001924,
+        "4": 0.005483405483405483,
+        "2": 0.006448412698412698,
+        "0": 0.0017691798941798943
+      },
+      "n=5 (m^2=5*M1^2)": {
+        "8": 0.00042154990071656737,
+        "6": 0.0015657567740901075,
+        "4": 0.002743783993783994,
+        "2": 0.002612934904601571,
+        "0": 0.0006559744268077602
+      },
+      "n=6 (m^2=6*M1^2)": {
+        "10": 0.00010521985754183897,
+        "8": 0.0004747883695252116,
+        "6": 0.0010571046600458365,
+        "4": 0.0014645770895770896,
+        "2": 0.0012338279004945672,
+        "0": 0.0002941117524450858
+      }
+    },
+    "virasoro_shapiro_all_unitary_positive": true,
+    "veneziano_partial_waves_n1_to_n8": {
+      "n=1 (m^2=1*Ms^2)": {
+        "0": 1.0
+      },
+      "n=2 (m^2=2*Ms^2)": {
+        "1": 0.5
+      },
+      "n=3 (m^2=3*Ms^2)": {
+        "2": 0.25,
+        "0": 0.08333333333333333
+      },
+      "n=4 (m^2=4*Ms^2)": {
+        "3": 0.13333333333333333,
+        "1": 0.11666666666666667
+      },
+      "n=5 (m^2=5*Ms^2)": {
+        "4": 0.0744047619047619,
+        "2": 0.0992063492063492,
+        "0": 0.02638888888888889
+      },
+      "n=6 (m^2=6*Ms^2)": {
+        "5": 0.04285714285714286,
+        "3": 0.075,
+        "1": 0.04880952380952381
+      },
+      "n=7 (m^2=7*Ms^2)": {
+        "6": 0.025263047138047137,
+        "4": 0.05413510101010101,
+        "2": 0.051041666666666666,
+        "0": 0.012417328042328042
+      },
+      "n=8 (m^2=8*Ms^2)": {
+        "7": 0.015155215155215155,
+        "5": 0.03820377153710487,
+        "3": 0.04547699214365881,
+        "1": 0.026164021164021164
+      }
+    },
+    "veneziano_all_unitary_positive": true,
+    "efthedron_checks": [
+      {
+        "name": "Virasoro-Shapiro (Type II closed string, M_gap = M_1 = 2/sqrt(alpha'))",
+        "g3_over_g2": 1.3934826136791474,
+        "g4_over_g2": 0.9724392778381212,
+        "g5_over_g2": 1.2020569031595942,
+        "checks": {
+          "g2_positive": true,
+          "g4_positive": true,
+          "r4_le_1": true,
+          "r3_in_[-10.346, 3.0]": true,
+          "cauchy_schwarz_g4_g2_vs_g3": true
+        },
+        "all_passed": true
+      },
+      {
+        "name": "Veneziano (symmetrized open string, M_gap = M_s = 1/sqrt(alpha'))",
+        "g3_over_g2": 2.1922889082043158,
+        "g4_over_g2": 1.1514538467937585,
+        "g5_over_g2": 3.093186358208526,
+        "checks": {
+          "g2_positive": true,
+          "g4_positive": true,
+          "r4_le_1": false,
+          "r3_in_[-10.346, 3.0]": true,
+          "cauchy_schwarz_g4_g2_vs_g3": true
+        },
+        "all_passed": false
+      }
+    ]
+  },
+  "wilson_summary": {
+    "Type_II_Virasoro_Shapiro": {
+      "alpha_R2_tree": 0.0,
+      "beta_3_R3_tree": 0.0,
+      "c_R4_in_alpha_prime_cubed": 0.15025711289494928,
+      "c_R4_numeric": 0.15025711289494928,
+      "c_D4R4_over_c_R4": 0.026957120135541628,
+      "note": "Exact tree-level Type II superstring: NO R^2, NO R^3; leading correction is (zeta(3)/8)*alpha'^3 * t_8 t_8 R^4. Note alpha'^3 = 1/M_s^6."
+    },
+    "Heterotic_superstring": {
+      "alpha_GB_in_alpha_prime": 0.125,
+      "beta_3_R3_tree": 0.0,
+      "c_R4_in_alpha_prime_cubed": 0.15025711289494928,
+      "note": "Tree-level Heterotic: Gauss-Bonnet R_GB^2 at O(alpha'/8) (topological in 4D without dynamical dilaton), NO pure R^3 (SUSY protection), leading R^4 at O(zeta(3) alpha'^3 / 8)."
+    },
+    "Bosonic_closed_string": {
+      "alpha_GB_in_alpha_prime": 0.25,
+      "c_R3_in_alpha_prime_sq": 0.020833333333333332,
+      "note": "Non-SUSY bosonic string has O(alpha'^2) R^3, but suffers from a flat-space tachyon (violates flat-space unitarity/positivity)."
+    },
+    "Type_I_Veneziano_open_string": {
+      "g2_in_Ms_units": 1.6449340668482264,
+      "g3_in_Ms_units": 3.606170709478783,
+      "g4_in_Ms_units": 1.8940656589944918,
+      "c2_dphi4_scaling": "g_s^{-1} * (pi^2 / 6) / M_s^4  (or alpha'^2 * zeta(2) * g_o^2)",
+      "note": "Open-string scalar/gauge sector gives (partial phi)^4 / M_s^4 at O(alpha'^2 zeta(2))."
+    }
+  }
+}

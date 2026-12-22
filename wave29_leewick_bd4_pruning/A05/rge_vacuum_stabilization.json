@@ -1,0 +1,209 @@
+{
+  "constants": {
+    "M_P_GeV": 2.435e+18,
+    "m_t_central_GeV": 172.69,
+    "m_h_GeV": 125.25,
+    "alpha_s_MZ": 0.1179
+  },
+  "sm_2loop_baseline": {
+    "m_t_minus": {
+      "m_t": 172.39,
+      "mu_inst_GeV": 172405969102.79474,
+      "lam_min": -0.00871265326083349,
+      "mu_at_lam_min_GeV": 5.564610569010246e+17,
+      "lam_at_MP": -0.00865852261420446
+    },
+    "m_t_central": {
+      "m_t": 172.69,
+      "mu_inst_GeV": 54587861096.575775,
+      "lam_min": -0.010681852199666862,
+      "mu_at_lam_min_GeV": 5.043761908132569e+17,
+      "lam_at_MP": -0.010620526398717014
+    },
+    "m_t_plus": {
+      "m_t": 172.99,
+      "mu_inst_GeV": 20376836827.016026,
+      "lam_min": -0.012658310627919106,
+      "mu_at_lam_min_GeV": 4.57165090619555e+17,
+      "lam_at_MP": -0.012588503037494281
+    }
+  },
+  "part_1a_singlet_portal": [
+    {
+      "m_S_GeV": 1000.0,
+      "lam_HS_min": 0.1217177895837283,
+      "lam_min": 1.8165232598983985e-05,
+      "lam_at_MP": 0.0026443409397728036,
+      "lam_HS_at_MP": 0.22598106503117005,
+      "lam_HS_max": 0.22598106503117005,
+      "lam_S_max": 0.26876007087995324,
+      "xi_0": 10.0,
+      "xi_at_MP": 10.966819500317904,
+      "alpha_0": 490000000.0,
+      "alpha_at_MP": 490000057.2905938,
+      "perturbative": true
+    },
+    {
+      "m_S_GeV": 100000.0,
+      "lam_HS_min": 0.14754300894819775,
+      "lam_min": 1.3669063725674434e-05,
+      "lam_at_MP": 0.003392907278997788,
+      "lam_HS_at_MP": 0.24395087534064966,
+      "lam_HS_max": 0.24395087534064966,
+      "lam_S_max": 0.2529914819161235,
+      "xi_0": 10.0,
+      "xi_at_MP": 10.168766634966309,
+      "alpha_0": 490000000.0,
+      "alpha_at_MP": 490000043.736105,
+      "perturbative": true
+    },
+    {
+      "m_S_GeV": 10000000.0,
+      "lam_HS_min": 0.17712388256300066,
+      "lam_min": 1.0446488101822918e-05,
+      "lam_at_MP": 0.004745391342900293,
+      "lam_HS_at_MP": 0.27158903153518826,
+      "lam_HS_max": 0.27158903153518826,
+      "lam_S_max": 0.2424397781992167,
+      "xi_0": 10.0,
+      "xi_at_MP": 9.794893757551776,
+      "alpha_0": 490000000.0,
+      "alpha_at_MP": 490000034.7841863,
+      "perturbative": true
+    },
+    {
+      "m_S_GeV": 1000000000.0,
+      "lam_HS_min": 0.22077332745335215,
+      "lam_min": 7.0098013872652995e-06,
+      "lam_at_MP": 0.008011162431787297,
+      "lam_HS_at_MP": 0.3249905952467637,
+      "lam_HS_max": 0.3249905952467637,
+      "lam_S_max": 0.24418661795116084,
+      "xi_0": 10.0,
+      "xi_at_MP": 9.647391244441296,
+      "alpha_0": 490000000.0,
+      "alpha_at_MP": 490000027.7548914,
+      "perturbative": true
+    },
+    {
+      "m_S_GeV": 10000000000.0,
+      "lam_HS_min": 0.2605361786649042,
+      "lam_min": 4.261481631516607e-06,
+      "lam_at_MP": 0.012692139126873685,
+      "lam_HS_at_MP": 0.38602907364413686,
+      "lam_HS_max": 0.38602907364413686,
+      "lam_S_max": 0.26261354060658987,
+      "xi_0": 10.0,
+      "xi_at_MP": 9.640335565149485,
+      "alpha_0": 490000000.0,
+      "alpha_at_MP": 490000024.6203016,
+      "perturbative": true
+    }
+  ],
+  "part_1b_scalaron_threshold": {
+    "alpha_R2_CMB": 493000000.0,
+    "M_S_GeV": 31658102646096.426,
+    "lam_SM_at_MS": -0.007494966990511011,
+    "delta_lam_needed_at_MS": 0.007494966990511011,
+    "xi_needed_at_MS": 3844.4862992716876,
+    "sub_MS_instability_note": "Scalaron mass M_S = 3.166e+13 GeV is ~580x ABOVE the SM instability scale mu_inst = 5.459e+10 GeV, so the scalaron threshold shift alone CANNOT prevent lambda_H < 0 between mu_inst and M_S.",
+    "rows": [
+      {
+        "xi_at_MS": 0.1,
+        "alpha_R2_at_MS": 493000000.0,
+        "M_S_GeV": 31658102646096.426,
+        "lam_SM_at_MS": -0.007494966990511011,
+        "delta_lam_H": 5.070993914807303e-12,
+        "lam_eff_at_MS": -0.007494966985440017,
+        "lam_UV_min_MS_to_MP": -0.010681849511479805,
+        "lam_eff_at_MP": -0.010620526394110834,
+        "xi_at_MP": 0.08926674107081489,
+        "delta_xi_pct": -10.733258929185112,
+        "alpha_R2_at_MP": 493000000.00976264,
+        "delta_alpha_R2": 0.00976264476776123,
+        "delta_alpha_R2_pct": 1.980252488389702e-09,
+        "sub_MS_vacuum_stable": false
+      },
+      {
+        "xi_at_MS": 1.0,
+        "alpha_R2_at_MS": 493000000.0,
+        "M_S_GeV": 31658102646096.426,
+        "lam_SM_at_MS": -0.007494966990511011,
+        "delta_lam_H": 5.070993914807302e-10,
+        "lam_eff_at_MS": -0.00749496648341162,
+        "lam_UV_min_MS_to_MP": -0.010681849030181335,
+        "lam_eff_at_MP": -0.010620525938099456,
+        "xi_at_MP": 0.9530419926448876,
+        "delta_xi_pct": -4.695800735511235,
+        "alpha_R2_at_MP": 493000000.1868693,
+        "delta_alpha_R2": 0.1868693232536316,
+        "delta_alpha_R2_pct": 3.790452804333298e-08,
+        "sub_MS_vacuum_stable": false
+      },
+      {
+        "xi_at_MS": 10.0,
+        "alpha_R2_at_MS": 493000000.0,
+        "M_S_GeV": 31658102646096.426,
+        "lam_SM_at_MS": -0.007494966990511011,
+        "delta_lam_H": 5.0709939148073025e-08,
+        "lam_eff_at_MS": -0.007494916280571863,
+        "lam_UV_min_MS_to_MP": -0.010681802704609895,
+        "lam_eff_at_MP": -0.010620480336957918,
+        "xi_at_MP": 9.590794908254702,
+        "delta_xi_pct": -4.092050917452976,
+        "alpha_R2_at_MP": 493000014.1906463,
+        "delta_alpha_R2": 14.190646290779114,
+        "delta_alpha_R2_pct": 2.878427239508948e-06,
+        "sub_MS_vacuum_stable": false
+      },
+      {
+        "xi_at_MS": 100.0,
+        "alpha_R2_at_MS": 493000000.0,
+        "M_S_GeV": 31658102646096.426,
+        "lam_SM_at_MS": -0.007494966990511011,
+        "delta_lam_H": 5.070993914807302e-06,
+        "lam_eff_at_MS": -0.007489895996596204,
+        "lam_UV_min_MS_to_MP": -0.010677170234961939,
+        "lam_eff_at_MP": -0.010615920184753855,
+        "xi_at_MP": 95.96871861220237,
+        "delta_xi_pct": -4.031281387797634,
+        "alpha_R2_at_MP": 493001377.505181,
+        "delta_alpha_R2": 1377.5051810145378,
+        "delta_alpha_R2_pct": 0.0002794128156216101,
+        "sub_MS_vacuum_stable": false
+      },
+      {
+        "xi_at_MS": 3844.4862992716876,
+        "alpha_R2_at_MS": 493000000.0,
+        "M_S_GeV": 31658102646096.426,
+        "lam_SM_at_MS": -0.007494966990511011,
+        "delta_lam_H": 0.007494966990511012,
+        "lam_eff_at_MS": 8.673617379884035e-19,
+        "lam_UV_min_MS_to_MP": -0.0037293355487251984,
+        "lam_eff_at_MP": -0.003727604086385595,
+        "xi_at_MP": 3712.586063166382,
+        "delta_xi_pct": -3.4308936444979246,
+        "alpha_R2_at_MP": 495041942.7342659,
+        "delta_alpha_R2": 2041942.7342659235,
+        "delta_alpha_R2_pct": 0.4141871671938993,
+        "sub_MS_vacuum_stable": false
+      },
+      {
+        "xi_at_MS": 5000.0,
+        "alpha_R2_at_MS": 493000000.0,
+        "M_S_GeV": 31658102646096.426,
+        "lam_SM_at_MS": -0.007494966990511011,
+        "delta_lam_H": 0.012677484787018255,
+        "lam_eff_at_MS": 0.005182517796507244,
+        "lam_UV_min_MS_to_MP": 0.0011400017337237312,
+        "lam_eff_at_MP": 0.0011400017337237312,
+        "xi_at_MP": 4849.328660049007,
+        "delta_xi_pct": -3.0134267990198533,
+        "alpha_R2_at_MP": 496468731.31252265,
+        "delta_alpha_R2": 3468731.3125226498,
+        "delta_alpha_R2_pct": 0.7035966151161561,
+        "sub_MS_vacuum_stable": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,2497 @@
+model,reheating,dataset,track,sigma_cmb,survival_fraction,d_min,k_max
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,0.5,0.0,1.97526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,0.6,0.0,1.87526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,0.7,0.0,1.77526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,0.8,0.0,1.67526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,0.9,0.0,1.57526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,1.0,0.0,1.47526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,1.1,0.0,1.37526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,1.2,0.0,1.27526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,1.3,0.0,1.17526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,1.4,0.0,1.07526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,1.5,0.0,0.97526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,1.6,0.0,0.87526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,1.7,0.0,0.77526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,1.8,0.0,0.67526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,1.9,0.0,0.57526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,2.0,0.0,0.47526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,2.1,0.0,0.37526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,2.2,0.0,0.27526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,2.3,0.0,0.17526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,2.4,0.0,0.07526,3
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,2.5,0.0225,0.0,4
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,2.6,0.11,0.0,4
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,2.7,0.195,0.0,4
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,2.8,0.28,0.0,4
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,2.9,0.3625,0.0,4
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,3.0,0.4425,0.0,4
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,0.5,0.0,2.42933,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,0.6,0.0,2.34874,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,0.7,0.0,2.2697,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,0.8,0.0,2.19237,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,0.9,0.0,2.11694,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,1.0,0.0,2.04362,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,1.1,0.0,1.97265,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,1.2,0.0,1.90428,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,1.3,0.0,1.83881,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,1.4,0.0,1.77656,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,1.5,0.0,1.71788,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,1.6,0.0,1.66315,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,1.7,0.0,1.61277,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,1.8,0.0,1.56715,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,1.9,0.0,1.52674,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,2.0,0.0,1.49193,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,2.1,0.0,1.46315,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,2.2,0.0,1.44075,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,2.3,0.0,1.42503,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,2.4,0.0,1.41621,3
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,2.5,0.0,1.41421,4
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,2.6,0.0,1.41421,4
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,2.7,0.0,1.41421,4
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,2.8,0.0,1.41421,4
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,2.9,0.0,1.41421,4
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,3.0,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,0.5,0.7375,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,0.6,0.83,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,0.7,0.9175,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,0.8,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,0.9,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,1.0,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,1.1,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,1.2,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,1.3,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,1.4,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,1.5,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,1.6,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,1.7,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,1.8,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,1.9,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,2.0,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,2.1,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,2.2,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,2.3,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,2.4,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,2.5,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,2.6,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,2.7,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,2.8,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,2.9,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,3.0,1.0,0.0,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,0.5,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,0.6,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,0.7,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,0.8,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,0.9,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,1.0,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,1.1,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,1.2,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,1.3,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,1.4,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,1.5,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,1.6,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,1.7,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,1.8,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,1.9,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,2.0,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,2.1,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,2.2,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,2.3,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,2.4,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,2.5,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,2.6,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,2.7,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,2.8,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,2.9,0.0,1.41421,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,3.0,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,0.5,0.0,1.10596,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,0.6,0.0,1.00596,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,0.7,0.0,0.90596,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,0.8,0.0,0.80596,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,0.9,0.0,0.70596,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,1.0,0.0,0.60596,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,1.1,0.0,0.50596,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,1.2,0.0,0.40596,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,1.3,0.0,0.30596,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,1.4,0.0,0.20596,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,1.5,0.0,0.10596,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,1.6,0.0,0.00596,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,1.7,0.055,0.0,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,1.8,0.11,0.0,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,1.9,0.165,0.0,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,2.0,0.22,0.0,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,2.1,0.27,0.0,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,2.2,0.3225,0.0,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,2.3,0.3725,0.0,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,2.4,0.4225,0.0,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,2.5,0.47,0.0,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,2.6,0.5175,0.0,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,2.7,0.565,0.0,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,2.8,0.61,0.0,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,2.9,0.655,0.0,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,3.0,0.6975,0.0,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,0.5,0.0,1.79531,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,0.6,0.0,1.7355,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,0.7,0.0,1.67951,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,0.8,0.0,1.62775,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,0.9,0.0,1.58062,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,1.0,0.0,1.53857,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,1.1,0.0,1.502,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,1.2,0.0,1.47133,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,1.3,0.0,1.44693,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,1.4,0.0,1.42913,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,1.5,0.0,1.41818,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,1.6,0.0,1.41423,3
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,1.7,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,1.8,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,1.9,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,2.0,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,2.1,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,2.2,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,2.3,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,2.4,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,2.5,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,2.6,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,2.7,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,2.8,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,2.9,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,3.0,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,0.5,0.5625,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,0.6,0.6775,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,0.7,0.79,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,0.8,0.9025,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,0.9,0.9725,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,1.0,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,1.1,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,1.2,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,1.3,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,1.4,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,1.5,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,1.6,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,1.7,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,1.8,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,1.9,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,2.0,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,2.1,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,2.2,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,2.3,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,2.4,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,2.5,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,2.6,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,2.7,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,2.8,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,2.9,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,3.0,1.0,0.0,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,0.5,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,0.6,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,0.7,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,0.8,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,0.9,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,1.0,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,1.1,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,1.2,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,1.3,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,1.4,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,1.5,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,1.6,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,1.7,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,1.8,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,1.9,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,2.0,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,2.1,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,2.2,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,2.3,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,2.4,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,2.5,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,2.6,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,2.7,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,2.8,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,2.9,0.0,1.41421,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,3.0,0.0,1.41421,4
+Palatini R^2,standard,P-ACT-LB,inflation_only,0.5,0.0,2.39544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,0.6,0.0,2.29544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,0.7,0.0,2.19544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,0.8,0.0,2.09544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,0.9,0.0,1.99544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,1.0,0.0,1.89544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,1.1,0.0,1.79544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,1.2,0.0,1.69544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,1.3,0.0,1.59544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,1.4,0.0,1.49544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,1.5,0.0,1.39544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,1.6,0.0,1.29544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,1.7,0.0,1.19544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,1.8,0.0,1.09544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,1.9,0.0,0.99544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,2.0,0.0,0.89544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,2.1,0.0,0.79544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,2.2,0.0,0.69544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,2.3,0.0,0.59544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,2.4,0.0,0.49544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,2.5,0.0,0.39544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,2.6,0.0,0.29544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,2.7,0.0,0.19544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,2.8,0.0,0.09544,3
+Palatini R^2,standard,P-ACT-LB,inflation_only,2.9,0.0025,0.0,4
+Palatini R^2,standard,P-ACT-LB,inflation_only,3.0,0.0725,0.0,4
+Palatini R^2,standard,P-ACT-LB,full_6of6,0.5,0.0,2.78175,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,0.6,0.0,2.69612,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,0.7,0.0,2.61151,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,0.8,0.0,2.52802,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,0.9,0.0,2.44577,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,1.0,0.0,2.36489,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,1.1,0.0,2.28552,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,1.2,0.0,2.20783,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,1.3,0.0,2.132,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,1.4,0.0,2.05824,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,1.5,0.0,1.98677,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,1.6,0.0,1.91785,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,1.7,0.0,1.85178,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,1.8,0.0,1.78885,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,1.9,0.0,1.72942,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,2.0,0.0,1.67386,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,2.1,0.0,1.62257,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,2.2,0.0,1.57596,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,2.3,0.0,1.53445,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,2.4,0.0,1.49849,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,2.5,0.0,1.46846,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,2.6,0.0,1.44474,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,2.7,0.0,1.42765,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,2.8,0.0,1.41743,3
+Palatini R^2,standard,P-ACT-LB,full_6of6,2.9,0.0,1.41421,4
+Palatini R^2,standard,P-ACT-LB,full_6of6,3.0,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,0.5,0.3225,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,0.6,0.395,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,0.7,0.4725,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,0.8,0.55,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,0.9,0.6225,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,1.0,0.6925,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,1.1,0.77,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,1.2,0.835,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,1.3,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,1.4,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,1.5,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,1.6,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,1.7,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,1.8,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,1.9,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,2.0,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,2.1,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,2.2,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,2.3,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,2.4,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,2.5,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,2.6,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,2.7,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,2.8,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,2.9,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,3.0,0.8475,0.0,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,0.5,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,0.6,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,0.7,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,0.8,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,0.9,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,1.0,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,1.1,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,1.2,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,1.3,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,1.4,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,1.5,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,1.6,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,1.7,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,1.8,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,1.9,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,2.0,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,2.1,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,2.2,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,2.3,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,2.4,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,2.5,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,2.6,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,2.7,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,2.8,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,2.9,0.0,1.41421,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,3.0,0.0,1.41421,4
+Palatini R^2,stiff,P-ACT-LB,inflation_only,0.5,0.0,1.46739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,0.6,0.0,1.36739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,0.7,0.0,1.26739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,0.8,0.0,1.16739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,0.9,0.0,1.06739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,1.0,0.0,0.96739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,1.1,0.0,0.86739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,1.2,0.0,0.76739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,1.3,0.0,0.66739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,1.4,0.0,0.56739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,1.5,0.0,0.46739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,1.6,0.0,0.36739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,1.7,0.0,0.26739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,1.8,0.0,0.16739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,1.9,0.0,0.06739,3
+Palatini R^2,stiff,P-ACT-LB,inflation_only,2.0,0.015,0.0,4
+Palatini R^2,stiff,P-ACT-LB,inflation_only,2.1,0.065,0.0,4
+Palatini R^2,stiff,P-ACT-LB,inflation_only,2.2,0.105,0.0,4
+Palatini R^2,stiff,P-ACT-LB,inflation_only,2.3,0.15,0.0,4
+Palatini R^2,stiff,P-ACT-LB,inflation_only,2.4,0.19,0.0,4
+Palatini R^2,stiff,P-ACT-LB,inflation_only,2.5,0.23,0.0,4
+Palatini R^2,stiff,P-ACT-LB,inflation_only,2.6,0.2675,0.0,4
+Palatini R^2,stiff,P-ACT-LB,inflation_only,2.7,0.31,0.0,4
+Palatini R^2,stiff,P-ACT-LB,inflation_only,2.8,0.35,0.0,4
+Palatini R^2,stiff,P-ACT-LB,inflation_only,2.9,0.385,0.0,4
+Palatini R^2,stiff,P-ACT-LB,inflation_only,3.0,0.425,0.0,4
+Palatini R^2,stiff,P-ACT-LB,full_6of6,0.5,0.0,2.03795,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,0.6,0.0,1.96717,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,0.7,0.0,1.89902,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,0.8,0.0,1.83379,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,0.9,0.0,1.77181,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,1.0,0.0,1.71343,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,1.1,0.0,1.65902,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,1.2,0.0,1.609,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,1.3,0.0,1.56378,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,1.4,0.0,1.52379,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,1.5,0.0,1.48945,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,1.6,0.0,1.46116,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,1.7,0.0,1.43927,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,1.8,0.0,1.42409,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,1.9,0.0,1.41582,3
+Palatini R^2,stiff,P-ACT-LB,full_6of6,2.0,0.0,1.41421,4
+Palatini R^2,stiff,P-ACT-LB,full_6of6,2.1,0.0,1.41421,4
+Palatini R^2,stiff,P-ACT-LB,full_6of6,2.2,0.0,1.41421,4
+Palatini R^2,stiff,P-ACT-LB,full_6of6,2.3,0.0,1.41421,4
+Palatini R^2,stiff,P-ACT-LB,full_6of6,2.4,0.0,1.41421,4
+Palatini R^2,stiff,P-ACT-LB,full_6of6,2.5,0.0,1.41421,4
+Palatini R^2,stiff,P-ACT-LB,full_6of6,2.6,0.0,1.41421,4
+Palatini R^2,stiff,P-ACT-LB,full_6of6,2.7,0.0,1.41421,4
+Palatini R^2,stiff,P-ACT-LB,full_6of6,2.8,0.0,1.41421,4
+Palatini R^2,stiff,P-ACT-LB,full_6of6,2.9,0.0,1.41421,4
+Palatini R^2,stiff,P-ACT-LB,full_6of6,3.0,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,0.5,0.4825,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,0.6,0.5825,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,0.7,0.6475,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,0.8,0.6925,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,0.9,0.74,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,1.0,0.78,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,1.1,0.815,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,1.2,0.855,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,1.3,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,1.4,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,1.5,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,1.6,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,1.7,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,1.8,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,1.9,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,2.0,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,2.1,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,2.2,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,2.3,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,2.4,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,2.5,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,2.6,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,2.7,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,2.8,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,2.9,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,3.0,0.8625,0.0,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,0.5,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,0.6,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,0.7,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,0.8,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,0.9,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,1.0,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,1.1,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,1.2,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,1.3,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,1.4,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,1.5,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,1.6,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,1.7,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,1.8,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,1.9,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,2.0,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,2.1,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,2.2,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,2.3,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,2.4,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,2.5,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,2.6,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,2.7,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,2.8,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,2.9,0.0,1.41421,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,3.0,0.0,1.41421,4
+alpha-attractors,standard,P-ACT-LB,inflation_only,0.5,0.0,1.44463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,0.6,0.0,1.34463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,0.7,0.0,1.24463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,0.8,0.0,1.14463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,0.9,0.0,1.04463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,1.0,0.0,0.94463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,1.1,0.0,0.84463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,1.2,0.0,0.74463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,1.3,0.0,0.64463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,1.4,0.0,0.54463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,1.5,0.0,0.44463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,1.6,0.0,0.34463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,1.7,0.0,0.24463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,1.8,0.0,0.14463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,1.9,0.0,0.04463,3
+alpha-attractors,standard,P-ACT-LB,inflation_only,2.0,0.005,0.0,4
+alpha-attractors,standard,P-ACT-LB,inflation_only,2.1,0.0275,0.0,4
+alpha-attractors,standard,P-ACT-LB,inflation_only,2.2,0.055,0.0,4
+alpha-attractors,standard,P-ACT-LB,inflation_only,2.3,0.075,0.0,4
+alpha-attractors,standard,P-ACT-LB,inflation_only,2.4,0.1,0.0,4
+alpha-attractors,standard,P-ACT-LB,inflation_only,2.5,0.15,0.0,4
+alpha-attractors,standard,P-ACT-LB,inflation_only,2.6,0.195,0.0,4
+alpha-attractors,standard,P-ACT-LB,inflation_only,2.7,0.2575,0.0,4
+alpha-attractors,standard,P-ACT-LB,inflation_only,2.8,0.3125,0.0,4
+alpha-attractors,standard,P-ACT-LB,inflation_only,2.9,0.41,0.0,4
+alpha-attractors,standard,P-ACT-LB,inflation_only,3.0,0.485,0.0,4
+alpha-attractors,standard,P-ACT-LB,full_6of6,0.5,0.0,2.02162,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,0.6,0.0,1.95141,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,0.7,0.0,1.8839,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,0.8,0.0,1.81939,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,0.9,0.0,1.75819,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,1.0,0.0,1.70068,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,1.1,0.0,1.64724,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,1.2,0.0,1.59827,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,1.3,0.0,1.5542,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,1.4,0.0,1.51546,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,1.5,0.0,1.48246,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,1.6,0.0,1.4556,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,1.7,0.0,1.43521,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,1.8,0.0,1.42159,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,1.9,0.0,1.41492,3
+alpha-attractors,standard,P-ACT-LB,full_6of6,2.0,0.0,1.41421,4
+alpha-attractors,standard,P-ACT-LB,full_6of6,2.1,0.0,1.41421,4
+alpha-attractors,standard,P-ACT-LB,full_6of6,2.2,0.0,1.41421,4
+alpha-attractors,standard,P-ACT-LB,full_6of6,2.3,0.0,1.41421,4
+alpha-attractors,standard,P-ACT-LB,full_6of6,2.4,0.0,1.41421,4
+alpha-attractors,standard,P-ACT-LB,full_6of6,2.5,0.0,1.41421,4
+alpha-attractors,standard,P-ACT-LB,full_6of6,2.6,0.0,1.41421,4
+alpha-attractors,standard,P-ACT-LB,full_6of6,2.7,0.0,1.41421,4
+alpha-attractors,standard,P-ACT-LB,full_6of6,2.8,0.0,1.41421,4
+alpha-attractors,standard,P-ACT-LB,full_6of6,2.9,0.0,1.41421,4
+alpha-attractors,standard,P-ACT-LB,full_6of6,3.0,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,0.5,0.735,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,0.6,0.8375,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,0.7,0.9025,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,0.8,0.935,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,0.9,0.965,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,1.0,0.9925,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,1.1,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,1.2,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,1.3,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,1.4,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,1.5,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,1.6,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,1.7,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,1.8,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,1.9,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,2.0,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,2.1,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,2.2,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,2.3,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,2.4,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,2.5,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,2.6,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,2.7,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,2.8,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,2.9,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,3.0,1.0,0.0,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,0.5,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,0.6,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,0.7,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,0.8,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,0.9,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,1.0,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,1.1,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,1.2,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,1.3,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,1.4,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,1.5,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,1.6,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,1.7,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,1.8,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,1.9,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,2.0,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,2.1,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,2.2,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,2.3,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,2.4,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,2.5,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,2.6,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,2.7,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,2.8,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,2.9,0.0,1.41421,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,3.0,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,0.5,0.0,0.63552,3
+alpha-attractors,stiff,P-ACT-LB,inflation_only,0.6,0.0,0.53552,3
+alpha-attractors,stiff,P-ACT-LB,inflation_only,0.7,0.0,0.43552,3
+alpha-attractors,stiff,P-ACT-LB,inflation_only,0.8,0.0,0.33552,3
+alpha-attractors,stiff,P-ACT-LB,inflation_only,0.9,0.0,0.23552,3
+alpha-attractors,stiff,P-ACT-LB,inflation_only,1.0,0.0,0.13552,3
+alpha-attractors,stiff,P-ACT-LB,inflation_only,1.1,0.0,0.03552,3
+alpha-attractors,stiff,P-ACT-LB,inflation_only,1.2,0.0125,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,1.3,0.0175,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,1.4,0.03,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,1.5,0.0425,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,1.6,0.075,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,1.7,0.105,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,1.8,0.15,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,1.9,0.2225,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,2.0,0.275,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,2.1,0.3025,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,2.2,0.3725,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,2.3,0.425,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,2.4,0.4575,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,2.5,0.495,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,2.6,0.5275,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,2.7,0.6175,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,2.8,0.67,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,2.9,0.7075,0.0,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,3.0,0.75,0.0,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,0.5,0.0,1.55045,3
+alpha-attractors,stiff,P-ACT-LB,full_6of6,0.6,0.0,1.51221,3
+alpha-attractors,stiff,P-ACT-LB,full_6of6,0.7,0.0,1.47976,3
+alpha-attractors,stiff,P-ACT-LB,full_6of6,0.8,0.0,1.45347,3
+alpha-attractors,stiff,P-ACT-LB,full_6of6,0.9,0.0,1.43369,3
+alpha-attractors,stiff,P-ACT-LB,full_6of6,1.0,0.0,1.42069,3
+alpha-attractors,stiff,P-ACT-LB,full_6of6,1.1,0.0,1.41466,3
+alpha-attractors,stiff,P-ACT-LB,full_6of6,1.2,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,1.3,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,1.4,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,1.5,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,1.6,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,1.7,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,1.8,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,1.9,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,2.0,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,2.1,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,2.2,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,2.3,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,2.4,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,2.5,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,2.6,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,2.7,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,2.8,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,2.9,0.0,1.41421,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,3.0,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,0.5,0.5275,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,0.6,0.61,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,0.7,0.6975,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,0.8,0.82,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,0.9,0.8875,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,1.0,0.9475,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,1.1,0.97,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,1.2,0.9825,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,1.3,0.995,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,1.4,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,1.5,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,1.6,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,1.7,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,1.8,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,1.9,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,2.0,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,2.1,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,2.2,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,2.3,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,2.4,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,2.5,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,2.6,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,2.7,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,2.8,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,2.9,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,3.0,1.0,0.0,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,0.5,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,0.6,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,0.7,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,0.8,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,0.9,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,1.0,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,1.1,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,1.2,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,1.3,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,1.4,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,1.5,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,1.6,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,1.7,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,1.8,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,1.9,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,2.0,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,2.1,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,2.2,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,2.3,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,2.4,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,2.5,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,2.6,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,2.7,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,2.8,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,2.9,0.0,1.41421,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,3.0,0.0,1.41421,4
+Higgs-R^2,standard,P-ACT-LB,inflation_only,0.5,0.0,1.62423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,0.6,0.0,1.52423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,0.7,0.0,1.42423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,0.8,0.0,1.32423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,0.9,0.0,1.22423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,1.0,0.0,1.12423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,1.1,0.0,1.02423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,1.2,0.0,0.92423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,1.3,0.0,0.82423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,1.4,0.0,0.72423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,1.5,0.0,0.62423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,1.6,0.0,0.52423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,1.7,0.0,0.42423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,1.8,0.0,0.32423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,1.9,0.0,0.22423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,2.0,0.0,0.12423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,2.1,0.0,0.02423,3
+Higgs-R^2,standard,P-ACT-LB,inflation_only,2.2,0.01,0.0,4
+Higgs-R^2,standard,P-ACT-LB,inflation_only,2.3,0.045,0.0,4
+Higgs-R^2,standard,P-ACT-LB,inflation_only,2.4,0.0775,0.0,4
+Higgs-R^2,standard,P-ACT-LB,inflation_only,2.5,0.135,0.0,4
+Higgs-R^2,standard,P-ACT-LB,inflation_only,2.6,0.18,0.0,4
+Higgs-R^2,standard,P-ACT-LB,inflation_only,2.7,0.2725,0.0,4
+Higgs-R^2,standard,P-ACT-LB,inflation_only,2.8,0.3375,0.0,4
+Higgs-R^2,standard,P-ACT-LB,inflation_only,2.9,0.405,0.0,4
+Higgs-R^2,standard,P-ACT-LB,inflation_only,3.0,0.49,0.0,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,0.5,0.0,1.96786,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,0.6,0.0,1.88292,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,0.7,0.0,1.79954,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,0.8,0.0,1.71793,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,0.9,0.0,1.63835,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,1.0,0.0,1.56113,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,1.1,0.0,1.48663,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,1.2,0.0,1.41528,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,1.3,0.0,1.34757,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,1.4,0.0,1.28409,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,1.5,0.0,1.22549,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,1.6,0.0,1.1725,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,1.7,0.0,1.12592,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,1.8,0.0,1.08657,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,1.9,0.0,1.05526,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,2.0,0.0,1.03085,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,2.1,0.0,1.01123,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,2.2,0.0,1.00127,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,2.3,0.0,1.0,5
+Higgs-R^2,standard,P-ACT-LB,full_6of6,2.4,0.0,1.0,5
+Higgs-R^2,standard,P-ACT-LB,full_6of6,2.5,0.0,1.0,5
+Higgs-R^2,standard,P-ACT-LB,full_6of6,2.6,0.0,1.0,5
+Higgs-R^2,standard,P-ACT-LB,full_6of6,2.7,0.0,1.0,5
+Higgs-R^2,standard,P-ACT-LB,full_6of6,2.8,0.0,1.0,5
+Higgs-R^2,standard,P-ACT-LB,full_6of6,2.9,0.0,1.0,5
+Higgs-R^2,standard,P-ACT-LB,full_6of6,3.0,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,inflation_only,0.5,0.805,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,0.6,0.895,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,0.7,0.925,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,0.8,0.965,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,0.9,0.9925,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,1.0,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,1.1,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,1.2,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,1.3,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,1.4,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,1.5,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,1.6,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,1.7,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,1.8,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,1.9,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,2.0,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,2.1,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,2.2,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,2.3,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,2.4,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,2.5,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,2.6,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,2.7,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,2.8,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,2.9,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,inflation_only,3.0,1.0,0.0,4
+Higgs-R^2,standard,Planck18+BK18,full_6of6,0.5,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,0.6,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,0.7,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,0.8,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,0.9,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,1.0,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,1.1,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,1.2,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,1.3,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,1.4,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,1.5,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,1.6,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,1.7,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,1.8,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,1.9,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,2.0,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,2.1,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,2.2,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,2.3,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,2.4,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,2.5,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,2.6,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,2.7,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,2.8,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,2.9,0.0,1.0,5
+Higgs-R^2,standard,Planck18+BK18,full_6of6,3.0,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,0.5,0.0,0.78299,3
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,0.6,0.0,0.68299,3
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,0.7,0.0,0.58299,3
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,0.8,0.0,0.48299,3
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,0.9,0.0,0.38299,3
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,1.0,0.0,0.28299,3
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,1.1,0.0,0.18299,3
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,1.2,0.0,0.08299,3
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,1.3,0.0025,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,1.4,0.0225,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,1.5,0.035,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,1.6,0.055,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,1.7,0.09,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,1.8,0.1425,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,1.9,0.215,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,2.0,0.2675,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,2.1,0.3175,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,2.2,0.3725,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,2.3,0.43,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,2.4,0.4775,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,2.5,0.515,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,2.6,0.5425,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,2.7,0.59,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,2.8,0.6325,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,2.9,0.7,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,3.0,0.7375,0.0,4
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,0.5,0.0,1.27007,4
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,0.6,0.0,1.21098,4
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,0.7,0.0,1.15753,4
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,0.8,0.0,1.11053,4
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,0.9,0.0,1.07083,4
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,1.0,0.0,1.03927,4
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,1.1,0.0,1.01661,4
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,1.2,0.0,1.00344,4
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,1.3,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,1.4,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,1.5,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,1.6,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,1.7,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,1.8,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,1.9,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,2.0,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,2.1,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,2.2,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,2.3,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,2.4,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,2.5,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,2.6,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,2.7,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,2.8,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,2.9,0.0,1.0,5
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,3.0,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,0.5,0.54,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,0.6,0.645,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,0.7,0.73,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,0.8,0.8475,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,0.9,0.9175,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,1.0,0.9625,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,1.1,0.9775,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,1.2,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,1.3,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,1.4,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,1.5,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,1.6,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,1.7,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,1.8,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,1.9,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,2.0,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,2.1,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,2.2,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,2.3,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,2.4,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,2.5,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,2.6,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,2.7,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,2.8,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,2.9,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,3.0,1.0,0.0,4
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,0.5,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,0.6,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,0.7,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,0.8,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,0.9,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,1.0,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,1.1,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,1.2,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,1.3,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,1.4,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,1.5,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,1.6,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,1.7,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,1.8,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,1.9,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,2.0,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,2.1,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,2.2,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,2.3,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,2.4,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,2.5,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,2.6,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,2.7,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,2.8,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,2.9,0.0,1.0,5
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,3.0,0.0,1.0,5
+Singlet-R^2,standard,P-ACT-LB,inflation_only,0.5,0.0,1.51907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,0.6,0.0,1.41907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,0.7,0.0,1.31907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,0.8,0.0,1.21907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,0.9,0.0,1.11907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,1.0,0.0,1.01907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,1.1,0.0,0.91907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,1.2,0.0,0.81907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,1.3,0.0,0.71907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,1.4,0.0,0.61907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,1.5,0.0,0.51907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,1.6,0.0,0.41907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,1.7,0.0,0.31907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,1.8,0.0,0.21907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,1.9,0.0,0.11907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,2.0,0.0,0.01907,3
+Singlet-R^2,standard,P-ACT-LB,inflation_only,2.1,0.015,0.0,4
+Singlet-R^2,standard,P-ACT-LB,inflation_only,2.2,0.035,0.0,4
+Singlet-R^2,standard,P-ACT-LB,inflation_only,2.3,0.08,0.0,4
+Singlet-R^2,standard,P-ACT-LB,inflation_only,2.4,0.1175,0.0,4
+Singlet-R^2,standard,P-ACT-LB,inflation_only,2.5,0.1775,0.0,4
+Singlet-R^2,standard,P-ACT-LB,inflation_only,2.6,0.245,0.0,4
+Singlet-R^2,standard,P-ACT-LB,inflation_only,2.7,0.3275,0.0,4
+Singlet-R^2,standard,P-ACT-LB,inflation_only,2.8,0.405,0.0,4
+Singlet-R^2,standard,P-ACT-LB,inflation_only,2.9,0.4525,0.0,4
+Singlet-R^2,standard,P-ACT-LB,inflation_only,3.0,0.55,0.0,4
+Singlet-R^2,standard,P-ACT-LB,full_6of6,0.5,0.0,1.54742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,0.6,0.0,1.44742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,0.7,0.0,1.34742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,0.8,0.0,1.24742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,0.9,0.0,1.14742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,1.0,0.0,1.04742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,1.1,0.0,0.94742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,1.2,0.0,0.84742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,1.3,0.0,0.74742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,1.4,0.0,0.64742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,1.5,0.0,0.54742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,1.6,0.0,0.44742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,1.7,0.0,0.34742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,1.8,0.0,0.24742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,1.9,0.0,0.14742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,2.0,0.0,0.04742,5
+Singlet-R^2,standard,P-ACT-LB,full_6of6,2.1,0.005,0.0,6
+Singlet-R^2,standard,P-ACT-LB,full_6of6,2.2,0.01,0.0,6
+Singlet-R^2,standard,P-ACT-LB,full_6of6,2.3,0.04,0.0,6
+Singlet-R^2,standard,P-ACT-LB,full_6of6,2.4,0.05,0.0,6
+Singlet-R^2,standard,P-ACT-LB,full_6of6,2.5,0.075,0.0,6
+Singlet-R^2,standard,P-ACT-LB,full_6of6,2.6,0.12,0.0,6
+Singlet-R^2,standard,P-ACT-LB,full_6of6,2.7,0.16,0.0,6
+Singlet-R^2,standard,P-ACT-LB,full_6of6,2.8,0.2025,0.0,6
+Singlet-R^2,standard,P-ACT-LB,full_6of6,2.9,0.2375,0.0,6
+Singlet-R^2,standard,P-ACT-LB,full_6of6,3.0,0.285,0.0,6
+Singlet-R^2,standard,Planck18+BK18,inflation_only,0.5,0.7775,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,0.6,0.8775,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,0.7,0.955,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,0.8,0.975,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,0.9,0.985,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,1.0,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,1.1,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,1.2,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,1.3,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,1.4,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,1.5,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,1.6,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,1.7,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,1.8,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,1.9,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,2.0,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,2.1,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,2.2,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,2.3,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,2.4,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,2.5,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,2.6,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,2.7,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,2.8,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,2.9,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,inflation_only,3.0,1.0,0.0,4
+Singlet-R^2,standard,Planck18+BK18,full_6of6,0.5,0.385,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,0.6,0.4275,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,0.7,0.4525,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,0.8,0.4675,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,0.9,0.475,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,1.0,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,1.1,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,1.2,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,1.3,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,1.4,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,1.5,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,1.6,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,1.7,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,1.8,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,1.9,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,2.0,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,2.1,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,2.2,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,2.3,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,2.4,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,2.5,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,2.6,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,2.7,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,2.8,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,2.9,0.485,0.0,6
+Singlet-R^2,standard,Planck18+BK18,full_6of6,3.0,0.485,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,0.5,0.0,0.61734,3
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,0.6,0.0,0.51734,3
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,0.7,0.0,0.41734,3
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,0.8,0.0,0.31734,3
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,0.9,0.0,0.21734,3
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,1.0,0.0,0.11734,3
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,1.1,0.0,0.01734,3
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,1.2,0.005,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,1.3,0.0175,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,1.4,0.03,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,1.5,0.0525,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,1.6,0.085,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,1.7,0.1375,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,1.8,0.1775,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,1.9,0.235,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,2.0,0.2925,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,2.1,0.3425,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,2.2,0.3825,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,2.3,0.4275,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,2.4,0.495,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,2.5,0.5425,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,2.6,0.585,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,2.7,0.635,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,2.8,0.675,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,2.9,0.7075,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,3.0,0.76,0.0,4
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,0.5,0.0,0.61734,5
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,0.6,0.0,0.51734,5
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,0.7,0.0,0.41734,5
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,0.8,0.0,0.31734,5
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,0.9,0.0,0.21734,5
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,1.0,0.0,0.11734,5
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,1.1,0.0,0.01734,5
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,1.2,0.005,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,1.3,0.0125,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,1.4,0.015,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,1.5,0.0225,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,1.6,0.0375,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,1.7,0.0725,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,1.8,0.0975,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,1.9,0.125,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,2.0,0.145,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,2.1,0.165,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,2.2,0.19,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,2.3,0.215,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,2.4,0.2475,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,2.5,0.2675,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,2.6,0.2925,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,2.7,0.32,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,2.8,0.335,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,2.9,0.345,0.0,6
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,3.0,0.3675,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,0.5,0.5425,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,0.6,0.64,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,0.7,0.73,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,0.8,0.8075,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,0.9,0.8875,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,1.0,0.94,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,1.1,0.9675,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,1.2,0.9875,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,1.3,0.995,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,1.4,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,1.5,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,1.6,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,1.7,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,1.8,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,1.9,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,2.0,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,2.1,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,2.2,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,2.3,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,2.4,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,2.5,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,2.6,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,2.7,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,2.8,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,2.9,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,3.0,1.0,0.0,4
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,0.5,0.265,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,0.6,0.3125,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,0.7,0.345,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,0.8,0.3775,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,0.9,0.4375,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,1.0,0.465,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,1.1,0.475,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,1.2,0.48,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,1.3,0.485,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,1.4,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,1.5,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,1.6,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,1.7,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,1.8,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,1.9,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,2.0,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,2.1,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,2.2,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,2.3,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,2.4,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,2.5,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,2.6,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,2.7,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,2.8,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,2.9,0.49,0.0,6
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,3.0,0.49,0.0,6
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,0.5,0.0,3.85187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,0.6,0.0,3.75187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,0.7,0.0,3.65187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,0.8,0.0,3.55187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,0.9,0.0,3.45187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,1.0,0.0,3.35187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,1.1,0.0,3.25187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,1.2,0.0,3.15187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,1.3,0.0,3.05187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,1.4,0.0,2.95187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,1.5,0.0,2.85187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,1.6,0.0,2.75187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,1.7,0.0,2.65187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,1.8,0.0,2.55187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,1.9,0.0,2.45187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,2.0,0.0,2.35187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,2.1,0.0,2.25187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,2.2,0.0,2.15187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,2.3,0.0,2.05187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,2.4,0.0,1.95187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,2.5,0.0,1.85187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,2.6,0.0,1.75187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,2.7,0.0,1.65187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,2.8,0.0,1.55187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,2.9,0.0,1.45187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,3.0,0.0,1.35187,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,0.5,0.0,3.85187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,0.6,0.0,3.75187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,0.7,0.0,3.65187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,0.8,0.0,3.55187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,0.9,0.0,3.45187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,1.0,0.0,3.35187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,1.1,0.0,3.25187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,1.2,0.0,3.15187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,1.3,0.0,3.05187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,1.4,0.0,2.95187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,1.5,0.0,2.85187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,1.6,0.0,2.75187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,1.7,0.0,2.65187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,1.8,0.0,2.55187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,1.9,0.0,2.45187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,2.0,0.0,2.35187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,2.1,0.0,2.25187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,2.2,0.0,2.15187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,2.3,0.0,2.05187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,2.4,0.0,1.95187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,2.5,0.0,1.85187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,2.6,0.0,1.75187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,2.7,0.0,1.65187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,2.8,0.0,1.55187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,2.9,0.0,1.45187,5
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,3.0,0.0,1.35187,5
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,0.5,0.0,0.78485,3
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,0.6,0.0,0.68485,3
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,0.7,0.0,0.58485,3
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,0.8,0.0,0.48485,3
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,0.9,0.0,0.38485,3
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,1.0,0.0,0.28485,3
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,1.1,0.0,0.18485,3
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,1.2,0.0,0.08485,3
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,1.3,0.0025,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,1.4,0.0125,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,1.5,0.0225,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,1.6,0.0375,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,1.7,0.0625,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,1.8,0.0775,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,1.9,0.11,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,2.0,0.14,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,2.1,0.1675,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,2.2,0.2125,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,2.3,0.2675,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,2.4,0.34,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,2.5,0.37,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,2.6,0.4025,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,2.7,0.44,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,2.8,0.47,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,2.9,0.495,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,3.0,0.535,0.0,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,0.5,0.0,0.78485,5
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,0.6,0.0,0.68485,5
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,0.7,0.0,0.58485,5
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,0.8,0.0,0.48485,5
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,0.9,0.0,0.38485,5
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,1.0,0.0,0.28485,5
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,1.1,0.0,0.18485,5
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,1.2,0.0,0.08485,5
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,1.3,0.0025,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,1.4,0.0125,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,1.5,0.0225,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,1.6,0.0375,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,1.7,0.0625,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,1.8,0.0775,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,1.9,0.11,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,2.0,0.1375,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,2.1,0.1625,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,2.2,0.2,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,2.3,0.2475,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,2.4,0.2925,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,2.5,0.315,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,2.6,0.3375,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,2.7,0.3575,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,2.8,0.3775,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,2.9,0.39,0.0,6
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,3.0,0.425,0.0,6
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,0.5,0.0,2.85774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,0.6,0.0,2.75774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,0.7,0.0,2.65774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,0.8,0.0,2.55774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,0.9,0.0,2.45774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,1.0,0.0,2.35774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,1.1,0.0,2.25774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,1.2,0.0,2.15774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,1.3,0.0,2.05774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,1.4,0.0,1.95774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,1.5,0.0,1.85774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,1.6,0.0,1.75774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,1.7,0.0,1.65774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,1.8,0.0,1.55774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,1.9,0.0,1.45774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,2.0,0.0,1.35774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,2.1,0.0,1.25774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,2.2,0.0,1.15774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,2.3,0.0,1.05774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,2.4,0.0,0.95774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,2.5,0.0,0.85774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,2.6,0.0,0.75774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,2.7,0.0,0.65774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,2.8,0.0,0.55774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,2.9,0.0,0.45774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,3.0,0.0,0.35774,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,0.5,0.0,2.85774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,0.6,0.0,2.75774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,0.7,0.0,2.65774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,0.8,0.0,2.55774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,0.9,0.0,2.45774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,1.0,0.0,2.35774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,1.1,0.0,2.25774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,1.2,0.0,2.15774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,1.3,0.0,2.05774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,1.4,0.0,1.95774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,1.5,0.0,1.85774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,1.6,0.0,1.75774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,1.7,0.0,1.65774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,1.8,0.0,1.55774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,1.9,0.0,1.45774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,2.0,0.0,1.35774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,2.1,0.0,1.25774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,2.2,0.0,1.15774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,2.3,0.0,1.05774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,2.4,0.0,0.95774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,2.5,0.0,0.85774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,2.6,0.0,0.75774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,2.7,0.0,0.65774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,2.8,0.0,0.55774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,2.9,0.0,0.45774,5
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,3.0,0.0,0.35774,5
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,0.5,0.0025,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,0.6,0.01,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,0.7,0.0275,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,0.8,0.0375,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,0.9,0.055,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,1.0,0.0825,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,1.1,0.1075,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,1.2,0.145,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,1.3,0.175,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,1.4,0.21,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,1.5,0.23,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,1.6,0.245,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,1.7,0.275,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,1.8,0.3,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,1.9,0.3275,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,2.0,0.355,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,2.1,0.3825,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,2.2,0.42,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,2.3,0.45,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,2.4,0.48,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,2.5,0.5125,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,2.6,0.545,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,2.7,0.5775,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,2.8,0.595,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,2.9,0.6375,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,3.0,0.6675,0.0,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,0.5,0.0025,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,0.6,0.01,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,0.7,0.0275,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,0.8,0.0375,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,0.9,0.055,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,1.0,0.0825,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,1.1,0.1075,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,1.2,0.145,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,1.3,0.175,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,1.4,0.2075,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,1.5,0.225,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,1.6,0.235,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,1.7,0.255,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,1.8,0.2725,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,1.9,0.2975,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,2.0,0.325,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,2.1,0.3475,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,2.2,0.3725,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,2.3,0.395,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,2.4,0.4175,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,2.5,0.44,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,2.6,0.4575,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,2.7,0.4775,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,2.8,0.485,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,2.9,0.515,0.0,6
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,3.0,0.5375,0.0,6
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,0.5,0.0,2.02354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,0.6,0.0,1.92354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,0.7,0.0,1.82354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,0.8,0.0,1.72354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,0.9,0.0,1.62354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,1.0,0.0,1.52354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,1.1,0.0,1.42354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,1.2,0.0,1.32354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,1.3,0.0,1.22354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,1.4,0.0,1.12354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,1.5,0.0,1.02354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,1.6,0.0,0.92354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,1.7,0.0,0.82354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,1.8,0.0,0.72354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,1.9,0.0,0.62354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,2.0,0.0,0.52354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,2.1,0.0,0.42354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,2.2,0.0,0.32354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,2.3,0.0,0.22354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,2.4,0.0,0.12354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,2.5,0.0,0.02354,3
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,2.6,0.01,0.0,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,2.7,0.0175,0.0,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,2.8,0.0325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,2.9,0.0475,0.0,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,3.0,0.065,0.0,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,0.5,0.0,2.25714,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,0.6,0.0,2.16795,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,0.7,0.0,2.07973,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,0.8,0.0,1.99263,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,0.9,0.0,1.9068,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,1.0,0.0,1.82241,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,1.1,0.0,1.73967,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,1.2,0.0,1.65884,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,1.3,0.0,1.5802,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,1.4,0.0,1.50411,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,1.5,0.0,1.43095,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,1.6,0.0,1.36122,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,1.7,0.0,1.29546,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,1.8,0.0,1.2343,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,1.9,0.0,1.17847,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,2.0,0.0,1.12876,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,2.1,0.0,1.08599,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,2.2,0.0,1.05104,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,2.3,0.0,1.02468,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,2.4,0.0,1.0076,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,2.5,0.0,1.00028,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,2.6,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,2.7,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,2.8,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,2.9,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,3.0,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,0.5,0.1475,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,0.6,0.18,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,0.7,0.215,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,0.8,0.24,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,0.9,0.2625,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,1.0,0.28,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,1.1,0.2925,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,1.2,0.3025,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,1.3,0.3075,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,1.4,0.315,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,1.5,0.3175,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,1.6,0.3225,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,1.7,0.325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,1.8,0.325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,1.9,0.325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,2.0,0.325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,2.1,0.325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,2.2,0.325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,2.3,0.325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,2.4,0.325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,2.5,0.325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,2.6,0.325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,2.7,0.325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,2.8,0.325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,2.9,0.325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,3.0,0.325,0.0,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,0.5,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,0.6,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,0.7,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,0.8,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,0.9,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,1.0,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,1.1,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,1.2,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,1.3,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,1.4,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,1.5,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,1.6,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,1.7,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,1.8,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,1.9,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,2.0,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,2.1,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,2.2,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,2.3,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,2.4,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,2.5,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,2.6,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,2.7,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,2.8,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,2.9,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,3.0,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,0.5,0.0,1.2331,3
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,0.6,0.0,1.1331,3
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,0.7,0.0,1.0331,3
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,0.8,0.0,0.9331,3
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,0.9,0.0,0.8331,3
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,1.0,0.0,0.7331,3
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,1.1,0.0,0.6331,3
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,1.2,0.0,0.5331,3
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,1.3,0.0,0.4331,3
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,1.4,0.0,0.3331,3
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,1.5,0.0,0.2331,3
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,1.6,0.0,0.1331,3
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,1.7,0.0,0.0331,3
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,1.8,0.01,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,1.9,0.0175,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,2.0,0.02,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,2.1,0.0325,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,2.2,0.035,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,2.3,0.04,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,2.4,0.05,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,2.5,0.0725,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,2.6,0.08,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,2.7,0.0875,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,2.8,0.09,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,2.9,0.1,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,3.0,0.105,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,0.5,0.0,1.58762,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,0.6,0.0,1.51127,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,0.7,0.0,1.43781,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,0.8,0.0,1.36773,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,0.9,0.0,1.30156,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,1.0,0.0,1.23994,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,1.1,0.0,1.18356,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,1.2,0.0,1.13323,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,1.3,0.0,1.08976,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,1.4,0.0,1.05402,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,1.5,0.0,1.02681,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,1.6,0.0,1.00882,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,1.7,0.0,1.00055,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,1.8,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,1.9,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,2.0,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,2.1,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,2.2,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,2.3,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,2.4,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,2.5,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,2.6,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,2.7,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,2.8,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,2.9,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,3.0,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,0.5,0.1125,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,0.6,0.15,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,0.7,0.1625,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,0.8,0.175,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,0.9,0.1975,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,1.0,0.1975,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,1.1,0.205,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,1.2,0.215,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,1.3,0.215,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,1.4,0.215,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,1.5,0.2225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,1.6,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,1.7,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,1.8,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,1.9,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,2.0,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,2.1,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,2.2,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,2.3,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,2.4,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,2.5,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,2.6,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,2.7,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,2.8,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,2.9,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,3.0,0.225,0.0,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,0.5,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,0.6,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,0.7,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,0.8,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,0.9,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,1.0,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,1.1,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,1.2,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,1.3,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,1.4,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,1.5,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,1.6,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,1.7,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,1.8,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,1.9,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,2.0,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,2.1,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,2.2,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,2.3,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,2.4,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,2.5,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,2.6,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,2.7,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,2.8,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,2.9,0.0,1.0,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,3.0,0.0,1.0,5
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,0.5,0.0,1.2664,3
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,0.6,0.0,1.1664,3
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,0.7,0.0,1.0664,3
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,0.8,0.0,0.9664,3
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,0.9,0.0,0.8664,3
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,1.0,0.0,0.7664,3
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,1.1,0.0,0.6664,3
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,1.2,0.0,0.5664,3
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,1.3,0.0,0.4664,3
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,1.4,0.0,0.3664,3
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,1.5,0.0,0.2664,3
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,1.6,0.0,0.1664,3
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,1.7,0.0,0.0664,3
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,1.8,0.01,0.0,4
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,1.9,0.0525,0.0,4
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,2.0,0.0925,0.0,4
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,2.1,0.1325,0.0,4
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,2.2,0.18,0.0,4
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,2.3,0.2325,0.0,4
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,2.4,0.3275,0.0,4
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,2.5,0.3925,0.0,4
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,2.6,0.4625,0.0,4
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,2.7,0.53,0.0,4
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,2.8,0.605,0.0,4
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,2.9,0.695,0.0,4
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,3.0,0.7625,0.0,4
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,0.5,0.0,1.2664,5
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,0.6,0.0,1.1664,5
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,0.7,0.0,1.0664,5
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,0.8,0.0,0.9664,5
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,0.9,0.0,0.8664,5
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,1.0,0.0,0.7664,5
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,1.1,0.0,0.6664,5
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,1.2,0.0,0.5664,5
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,1.3,0.0,0.4664,5
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,1.4,0.0,0.3664,5
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,1.5,0.0,0.2664,5
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,1.6,0.0,0.1664,5
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,1.7,0.0,0.0664,5
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,1.8,0.0075,0.0,6
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,1.9,0.0425,0.0,6
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,2.0,0.07,0.0,6
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,2.1,0.105,0.0,6
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,2.2,0.135,0.0,6
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,2.3,0.1675,0.0,6
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,2.4,0.245,0.0,6
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,2.5,0.285,0.0,6
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,2.6,0.35,0.0,6
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,2.7,0.4,0.0,6
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,2.8,0.465,0.0,6
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,2.9,0.525,0.0,6
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,3.0,0.5725,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,0.5,0.7975,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,0.6,0.8725,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,0.7,0.9425,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,0.8,0.9975,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,0.9,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,1.0,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,1.1,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,1.2,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,1.3,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,1.4,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,1.5,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,1.6,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,1.7,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,1.8,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,1.9,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,2.0,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,2.1,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,2.2,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,2.3,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,2.4,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,2.5,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,2.6,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,2.7,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,2.8,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,2.9,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,3.0,1.0,0.0,4
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,0.5,0.59,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,0.6,0.645,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,0.7,0.69,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,0.8,0.735,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,0.9,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,1.0,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,1.1,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,1.2,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,1.3,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,1.4,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,1.5,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,1.6,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,1.7,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,1.8,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,1.9,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,2.0,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,2.1,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,2.2,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,2.3,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,2.4,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,2.5,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,2.6,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,2.7,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,2.8,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,2.9,0.7375,0.0,6
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,3.0,0.7375,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,0.5,0.0,0.41849,3
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,0.6,0.0,0.31849,3
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,0.7,0.0,0.21849,3
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,0.8,0.0,0.11849,3
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,0.9,0.0,0.01849,3
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,1.0,0.0325,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,1.1,0.055,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,1.2,0.09,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,1.3,0.135,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,1.4,0.1725,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,1.5,0.23,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,1.6,0.2575,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,1.7,0.315,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,1.8,0.3525,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,1.9,0.4075,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,2.0,0.45,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,2.1,0.49,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,2.2,0.545,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,2.3,0.585,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,2.4,0.625,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,2.5,0.6725,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,2.6,0.7225,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,2.7,0.745,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,2.8,0.79,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,2.9,0.83,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,3.0,0.8775,0.0,4
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,0.5,0.0,0.41849,5
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,0.6,0.0,0.31849,5
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,0.7,0.0,0.21849,5
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,0.8,0.0,0.11849,5
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,0.9,0.0,0.01849,5
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,1.0,0.025,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,1.1,0.0375,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,1.2,0.065,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,1.3,0.105,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,1.4,0.1325,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,1.5,0.1725,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,1.6,0.1775,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,1.7,0.215,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,1.8,0.245,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,1.9,0.29,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,2.0,0.325,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,2.1,0.3625,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,2.2,0.415,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,2.3,0.445,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,2.4,0.48,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,2.5,0.52,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,2.6,0.56,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,2.7,0.575,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,2.8,0.6125,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,2.9,0.6425,0.0,6
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,3.0,0.675,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,0.5,0.45,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,0.6,0.5125,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,0.7,0.59,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,0.8,0.6575,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,0.9,0.71,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,1.0,0.7675,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,1.1,0.825,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,1.2,0.875,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,1.3,0.9225,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,1.4,0.9675,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,1.5,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,1.6,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,1.7,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,1.8,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,1.9,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,2.0,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,2.1,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,2.2,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,2.3,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,2.4,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,2.5,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,2.6,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,2.7,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,2.8,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,2.9,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,3.0,1.0,0.0,4
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,0.5,0.3475,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,0.6,0.4,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,0.7,0.465,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,0.8,0.5175,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,0.9,0.5575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,1.0,0.585,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,1.1,0.6225,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,1.2,0.6625,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,1.3,0.7025,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,1.4,0.7325,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,1.5,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,1.6,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,1.7,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,1.8,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,1.9,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,2.0,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,2.1,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,2.2,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,2.3,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,2.4,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,2.5,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,2.6,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,2.7,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,2.8,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,2.9,0.7575,0.0,6
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,3.0,0.7575,0.0,6
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,0.5,0.015,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,0.6,0.02,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,0.7,0.0225,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,0.8,0.03,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,0.9,0.0375,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,1.0,0.0425,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,1.1,0.0525,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,1.2,0.07,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,1.3,0.0825,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,1.4,0.095,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,1.5,0.105,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,1.6,0.1225,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,1.7,0.1375,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,1.8,0.1475,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,1.9,0.155,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,2.0,0.165,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,2.1,0.1775,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,2.2,0.1925,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,2.3,0.2125,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,2.4,0.2225,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,2.5,0.23,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,2.6,0.2375,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,2.7,0.25,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,2.8,0.255,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,2.9,0.265,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,3.0,0.275,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,0.5,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,0.6,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,0.7,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,0.8,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,0.9,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,1.0,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,1.1,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,1.2,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,1.3,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,1.4,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,1.5,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,1.6,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,1.7,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,1.8,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,1.9,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,2.0,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,2.1,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,2.2,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,2.3,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,2.4,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,2.5,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,2.6,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,2.7,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,2.8,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,2.9,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,3.0,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,0.5,0.1225,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,0.6,0.165,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,0.7,0.19,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,0.8,0.215,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,0.9,0.2475,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,1.0,0.27,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,1.1,0.3125,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,1.2,0.345,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,1.3,0.375,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,1.4,0.41,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,1.5,0.4325,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,1.6,0.4575,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,1.7,0.475,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,1.8,0.5075,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,1.9,0.5225,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,2.0,0.535,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,2.1,0.5525,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,2.2,0.5625,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,2.3,0.57,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,2.4,0.58,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,2.5,0.585,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,2.6,0.585,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,2.7,0.585,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,2.8,0.585,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,2.9,0.585,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,3.0,0.585,0.0,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,0.5,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,0.6,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,0.7,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,0.8,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,0.9,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,1.0,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,1.1,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,1.2,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,1.3,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,1.4,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,1.5,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,1.6,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,1.7,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,1.8,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,1.9,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,2.0,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,2.1,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,2.2,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,2.3,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,2.4,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,2.5,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,2.6,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,2.7,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,2.8,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,2.9,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,3.0,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,0.5,0.045,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,0.6,0.0525,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,0.7,0.06,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,0.8,0.07,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,0.9,0.0775,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,1.0,0.09,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,1.1,0.11,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,1.2,0.1325,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,1.3,0.14,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,1.4,0.15,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,1.5,0.1675,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,1.6,0.185,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,1.7,0.205,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,1.8,0.21,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,1.9,0.2275,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,2.0,0.2375,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,2.1,0.2575,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,2.2,0.2675,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,2.3,0.2725,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,2.4,0.275,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,2.5,0.2875,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,2.6,0.295,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,2.7,0.3025,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,2.8,0.31,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,2.9,0.33,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,3.0,0.355,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,0.5,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,0.6,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,0.7,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,0.8,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,0.9,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,1.0,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,1.1,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,1.2,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,1.3,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,1.4,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,1.5,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,1.6,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,1.7,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,1.8,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,1.9,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,2.0,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,2.1,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,2.2,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,2.3,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,2.4,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,2.5,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,2.6,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,2.7,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,2.8,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,2.9,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,3.0,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,0.5,0.1325,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,0.6,0.1675,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,0.7,0.19,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,0.8,0.22,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,0.9,0.255,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,1.0,0.3025,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,1.1,0.3275,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,1.2,0.3475,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,1.3,0.3775,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,1.4,0.425,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,1.5,0.4425,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,1.6,0.4725,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,1.7,0.4925,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,1.8,0.5075,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,1.9,0.515,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,2.0,0.53,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,2.1,0.55,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,2.2,0.5675,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,2.3,0.58,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,2.4,0.59,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,2.5,0.5975,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,2.6,0.6025,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,2.7,0.605,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,2.8,0.61,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,2.9,0.6125,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,3.0,0.6125,0.0,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,0.5,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,0.6,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,0.7,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,0.8,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,0.9,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,1.0,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,1.1,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,1.2,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,1.3,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,1.4,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,1.5,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,1.6,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,1.7,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,1.8,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,1.9,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,2.0,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,2.1,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,2.2,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,2.3,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,2.4,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,2.5,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,2.6,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,2.7,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,2.8,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,2.9,0.0,1.41421,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,3.0,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,0.5,0.235,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,0.6,0.28,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,0.7,0.3125,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,0.8,0.35,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,0.9,0.3925,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,1.0,0.4075,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,1.1,0.425,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,1.2,0.4475,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,1.3,0.4725,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,1.4,0.49,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,1.5,0.525,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,1.6,0.5475,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,1.7,0.585,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,1.8,0.625,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,1.9,0.65,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,2.0,0.675,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,2.1,0.73,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,2.2,0.7875,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,2.3,0.8375,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,2.4,0.88,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,2.5,0.9375,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,2.6,0.9675,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,2.7,0.9825,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,2.8,0.9975,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,2.9,1.0,0.0,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,3.0,1.0,0.0,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,0.5,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,0.6,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,0.7,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,0.8,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,0.9,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,1.0,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,1.1,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,1.2,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,1.3,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,1.4,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,1.5,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,1.6,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,1.7,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,1.8,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,1.9,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,2.0,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,2.1,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,2.2,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,2.3,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,2.4,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,2.5,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,2.6,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,2.7,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,2.8,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,2.9,0.0,1.41421,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,3.0,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,0.5,0.245,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,0.6,0.31,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,0.7,0.35,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,0.8,0.3825,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,0.9,0.435,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,1.0,0.4675,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,1.1,0.51,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,1.2,0.535,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,1.3,0.565,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,1.4,0.58,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,1.5,0.6075,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,1.6,0.655,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,1.7,0.695,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,1.8,0.74,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,1.9,0.7725,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,2.0,0.815,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,2.1,0.8475,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,2.2,0.8825,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,2.3,0.9,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,2.4,0.9425,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,2.5,0.9675,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,2.6,0.9825,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,2.7,0.9925,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,2.8,1.0,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,2.9,1.0,0.0,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,3.0,1.0,0.0,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,0.5,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,0.6,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,0.7,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,0.8,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,0.9,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,1.0,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,1.1,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,1.2,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,1.3,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,1.4,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,1.5,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,1.6,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,1.7,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,1.8,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,1.9,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,2.0,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,2.1,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,2.2,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,2.3,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,2.4,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,2.5,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,2.6,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,2.7,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,2.8,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,2.9,0.0,1.41421,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,3.0,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,0.5,0.24,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,0.6,0.275,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,0.7,0.33,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,0.8,0.37,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,0.9,0.395,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,1.0,0.4275,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,1.1,0.47,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,1.2,0.53,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,1.3,0.5625,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,1.4,0.5875,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,1.5,0.6225,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,1.6,0.675,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,1.7,0.71,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,1.8,0.7375,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,1.9,0.7825,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,2.0,0.8275,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,2.1,0.8575,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,2.2,0.8975,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,2.3,0.905,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,2.4,0.9375,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,2.5,0.965,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,2.6,0.98,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,2.7,0.99,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,2.8,1.0,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,2.9,1.0,0.0,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,3.0,1.0,0.0,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,0.5,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,0.6,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,0.7,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,0.8,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,0.9,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,1.0,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,1.1,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,1.2,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,1.3,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,1.4,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,1.5,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,1.6,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,1.7,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,1.8,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,1.9,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,2.0,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,2.1,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,2.2,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,2.3,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,2.4,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,2.5,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,2.6,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,2.7,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,2.8,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,2.9,0.0,1.41421,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,3.0,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,0.5,0.12,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,0.6,0.1675,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,0.7,0.2175,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,0.8,0.2675,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,0.9,0.2975,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,1.0,0.36,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,1.1,0.41,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,1.2,0.4425,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,1.3,0.4925,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,1.4,0.5275,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,1.5,0.565,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,1.6,0.585,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,1.7,0.6225,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,1.8,0.66,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,1.9,0.6825,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,2.0,0.7125,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,2.1,0.7575,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,2.2,0.79,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,2.3,0.8175,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,2.4,0.8575,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,2.5,0.8775,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,2.6,0.9,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,2.7,0.9225,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,2.8,0.9375,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,2.9,0.955,0.0,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,3.0,0.97,0.0,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,0.5,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,0.6,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,0.7,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,0.8,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,0.9,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,1.0,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,1.1,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,1.2,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,1.3,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,1.4,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,1.5,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,1.6,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,1.7,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,1.8,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,1.9,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,2.0,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,2.1,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,2.2,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,2.3,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,2.4,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,2.5,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,2.6,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,2.7,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,2.8,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,2.9,0.0,1.41421,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,3.0,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,0.5,0.0,0.40979,3
+ASQG-FRG,standard,P-ACT-LB,inflation_only,0.6,0.0,0.33818,3
+ASQG-FRG,standard,P-ACT-LB,inflation_only,0.7,0.0,0.28426,3
+ASQG-FRG,standard,P-ACT-LB,inflation_only,0.8,0.0,0.25931,3
+ASQG-FRG,standard,P-ACT-LB,inflation_only,0.9,0.0,0.2587,3
+ASQG-FRG,standard,P-ACT-LB,inflation_only,1.0,0.0,0.24855,3
+ASQG-FRG,standard,P-ACT-LB,inflation_only,1.1,0.0,0.16294,3
+ASQG-FRG,standard,P-ACT-LB,inflation_only,1.2,0.0,0.07089,3
+ASQG-FRG,standard,P-ACT-LB,inflation_only,1.3,0.0025,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,1.4,0.0125,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,1.5,0.0225,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,1.6,0.035,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,1.7,0.0475,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,1.8,0.0575,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,1.9,0.0775,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,2.0,0.0925,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,2.1,0.1125,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,2.2,0.1475,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,2.3,0.18,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,2.4,0.2,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,2.5,0.2275,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,2.6,0.2525,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,2.7,0.2725,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,2.8,0.2925,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,2.9,0.3125,0.0,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,3.0,0.3425,0.0,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,0.5,0.0,1.47239,3
+ASQG-FRG,standard,P-ACT-LB,full_6of6,0.6,0.0,1.45409,3
+ASQG-FRG,standard,P-ACT-LB,full_6of6,0.7,0.0,1.4425,3
+ASQG-FRG,standard,P-ACT-LB,full_6of6,0.8,0.0,1.43779,3
+ASQG-FRG,standard,P-ACT-LB,full_6of6,0.9,0.0,1.43768,3
+ASQG-FRG,standard,P-ACT-LB,full_6of6,1.0,0.0,1.43589,3
+ASQG-FRG,standard,P-ACT-LB,full_6of6,1.1,0.0,1.42357,3
+ASQG-FRG,standard,P-ACT-LB,full_6of6,1.2,0.0,1.41599,3
+ASQG-FRG,standard,P-ACT-LB,full_6of6,1.3,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,1.4,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,1.5,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,1.6,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,1.7,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,1.8,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,1.9,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,2.0,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,2.1,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,2.2,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,2.3,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,2.4,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,2.5,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,2.6,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,2.7,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,2.8,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,2.9,0.0,1.41421,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,3.0,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,0.5,0.32,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,0.6,0.3975,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,0.7,0.455,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,0.8,0.5,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,0.9,0.5575,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,1.0,0.6175,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,1.1,0.655,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,1.2,0.695,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,1.3,0.72,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,1.4,0.7425,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,1.5,0.755,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,1.6,0.76,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,1.7,0.765,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,1.8,0.775,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,1.9,0.775,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,2.0,0.775,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,2.1,0.775,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,2.2,0.775,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,2.3,0.775,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,2.4,0.775,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,2.5,0.775,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,2.6,0.775,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,2.7,0.775,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,2.8,0.775,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,2.9,0.775,0.0,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,3.0,0.775,0.0,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,0.5,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,0.6,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,0.7,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,0.8,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,0.9,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,1.0,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,1.1,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,1.2,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,1.3,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,1.4,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,1.5,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,1.6,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,1.7,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,1.8,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,1.9,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,2.0,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,2.1,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,2.2,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,2.3,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,2.4,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,2.5,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,2.6,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,2.7,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,2.8,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,2.9,0.0,1.41421,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,3.0,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,0.5,0.0025,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,0.6,0.005,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,0.7,0.0075,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,0.8,0.02,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,0.9,0.03,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,1.0,0.0425,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,1.1,0.055,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,1.2,0.06,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,1.3,0.08,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,1.4,0.09,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,1.5,0.105,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,1.6,0.115,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,1.7,0.135,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,1.8,0.1625,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,1.9,0.1925,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,2.0,0.2175,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,2.1,0.2325,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,2.2,0.2525,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,2.3,0.2875,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,2.4,0.31,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,2.5,0.35,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,2.6,0.385,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,2.7,0.4175,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,2.8,0.4475,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,2.9,0.475,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,3.0,0.5075,0.0,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,0.5,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,0.6,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,0.7,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,0.8,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,0.9,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,1.0,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,1.1,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,1.2,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,1.3,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,1.4,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,1.5,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,1.6,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,1.7,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,1.8,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,1.9,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,2.0,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,2.1,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,2.2,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,2.3,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,2.4,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,2.5,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,2.6,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,2.7,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,2.8,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,2.9,0.0,1.41421,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,3.0,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,0.5,0.3775,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,0.6,0.41,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,0.7,0.4725,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,0.8,0.5325,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,0.9,0.59,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,1.0,0.62,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,1.1,0.6525,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,1.2,0.68,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,1.3,0.7075,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,1.4,0.7325,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,1.5,0.7425,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,1.6,0.765,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,1.7,0.78,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,1.8,0.7875,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,1.9,0.79,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,2.0,0.79,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,2.1,0.79,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,2.2,0.79,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,2.3,0.79,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,2.4,0.79,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,2.5,0.79,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,2.6,0.79,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,2.7,0.79,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,2.8,0.79,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,2.9,0.79,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,3.0,0.79,0.0,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,0.5,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,0.6,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,0.7,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,0.8,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,0.9,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,1.0,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,1.1,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,1.2,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,1.3,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,1.4,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,1.5,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,1.6,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,1.7,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,1.8,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,1.9,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,2.0,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,2.1,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,2.2,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,2.3,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,2.4,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,2.5,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,2.6,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,2.7,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,2.8,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,2.9,0.0,1.41421,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,3.0,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,0.5,0.0425,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,0.6,0.06,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,0.7,0.08,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,0.8,0.095,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,0.9,0.1225,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,1.0,0.1375,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,1.1,0.1675,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,1.2,0.18,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,1.3,0.2075,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,1.4,0.235,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,1.5,0.2625,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,1.6,0.2925,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,1.7,0.32,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,1.8,0.355,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,1.9,0.39,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,2.0,0.4225,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,2.1,0.4525,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,2.2,0.4925,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,2.3,0.5125,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,2.4,0.5375,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,2.5,0.5575,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,2.6,0.5925,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,2.7,0.615,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,2.8,0.635,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,2.9,0.65,0.0,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,3.0,0.665,0.0,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,0.5,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,0.6,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,0.7,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,0.8,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,0.9,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,1.0,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,1.1,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,1.2,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,1.3,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,1.4,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,1.5,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,1.6,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,1.7,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,1.8,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,1.9,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,2.0,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,2.1,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,2.2,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,2.3,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,2.4,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,2.5,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,2.6,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,2.7,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,2.8,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,2.9,0.0,1.41421,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,3.0,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,0.5,0.2375,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,0.6,0.2925,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,0.7,0.34,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,0.8,0.3825,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,0.9,0.425,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,1.0,0.4575,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,1.1,0.4925,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,1.2,0.5275,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,1.3,0.555,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,1.4,0.5775,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,1.5,0.6075,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,1.6,0.64,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,1.7,0.655,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,1.8,0.6775,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,1.9,0.6975,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,2.0,0.7075,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,2.1,0.7225,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,2.2,0.73,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,2.3,0.73,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,2.4,0.73,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,2.5,0.73,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,2.6,0.73,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,2.7,0.73,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,2.8,0.73,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,2.9,0.73,0.0,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,3.0,0.73,0.0,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,0.5,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,0.6,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,0.7,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,0.8,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,0.9,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,1.0,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,1.1,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,1.2,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,1.3,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,1.4,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,1.5,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,1.6,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,1.7,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,1.8,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,1.9,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,2.0,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,2.1,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,2.2,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,2.3,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,2.4,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,2.5,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,2.6,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,2.7,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,2.8,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,2.9,0.0,1.41421,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,3.0,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,0.5,0.15,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,0.6,0.175,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,0.7,0.21,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,0.8,0.23,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,0.9,0.24,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,1.0,0.2625,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,1.1,0.2875,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,1.2,0.3225,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,1.3,0.36,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,1.4,0.3925,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,1.5,0.4225,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,1.6,0.45,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,1.7,0.49,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,1.8,0.515,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,1.9,0.5425,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,2.0,0.555,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,2.1,0.5625,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,2.2,0.5825,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,2.3,0.5975,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,2.4,0.63,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,2.5,0.65,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,2.6,0.68,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,2.7,0.6975,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,2.8,0.71,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,2.9,0.73,0.0,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,3.0,0.7325,0.0,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,0.5,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,0.6,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,0.7,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,0.8,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,0.9,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,1.0,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,1.1,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,1.2,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,1.3,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,1.4,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,1.5,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,1.6,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,1.7,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,1.8,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,1.9,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,2.0,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,2.1,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,2.2,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,2.3,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,2.4,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,2.5,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,2.6,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,2.7,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,2.8,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,2.9,0.0,1.41421,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,3.0,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,0.5,0.1875,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,0.6,0.205,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,0.7,0.225,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,0.8,0.26,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,0.9,0.3025,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,1.0,0.3425,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,1.1,0.375,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,1.2,0.41,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,1.3,0.45,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,1.4,0.495,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,1.5,0.53,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,1.6,0.535,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,1.7,0.5575,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,1.8,0.59,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,1.9,0.605,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,2.0,0.6325,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,2.1,0.6525,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,2.2,0.6675,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,2.3,0.685,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,2.4,0.7025,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,2.5,0.725,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,2.6,0.7375,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,2.7,0.7475,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,2.8,0.76,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,2.9,0.7675,0.0,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,3.0,0.77,0.0,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,0.5,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,0.6,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,0.7,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,0.8,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,0.9,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,1.0,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,1.1,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,1.2,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,1.3,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,1.4,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,1.5,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,1.6,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,1.7,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,1.8,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,1.9,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,2.0,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,2.1,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,2.2,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,2.3,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,2.4,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,2.5,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,2.6,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,2.7,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,2.8,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,2.9,0.0,1.41421,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,3.0,0.0,1.41421,4

@@ -1,0 +1,278 @@
+{
+  "particle_physics_sector": {
+    "d_min": 0.0,
+    "elapsed_s": 96.61,
+    "best_params": {
+      "lam_phi": 0.000380456947861682,
+      "lam_Hphi": 0.7268492172032738,
+      "M_phi_GeV": 62.63932532542627
+    },
+    "ew": {
+      "min_lamH": 0.053131087923408246,
+      "min_lamP": 0.000380456947861682,
+      "max_coupling": 12.566370614359172,
+      "landau_hit": true,
+      "mu_landau_GeV": 2.5242113766253388e+16,
+      "min_copos": 0.7406966105219561
+    },
+    "dm": {
+      "br_inv": 0.0,
+      "sigma_SI_cm2": 1.21946042359465e-42,
+      "sigma_SI_eff_cm2": 2.5490273552609657e-49,
+      "lz2024_lim_cm2": 2.404061286852593e-48,
+      "omega_h2": 2.5083494036620893e-08,
+      "f_dm": 2.0902911697184077e-07
+    },
+    "n_sobol_dm": 16384,
+    "n_sobol_rge": 1503
+  },
+  "inflation_reheating_pgw": {
+    "metric_r2_ACT_strict": {
+      "model_class": "metric_r2",
+      "use_act_ns": true,
+      "dneff_max": 0.12,
+      "n_sobol": 16384,
+      "sobol_feasible_count": 16,
+      "d_min": 0.0,
+      "elapsed_s": 20.72,
+      "best_params": {
+        "log10_lam_phi": -0.9099688477074221,
+        "log10_xi_phi": 4.269655035808682,
+        "log10_alpha_xi2": -0.2563491500914097,
+        "w_reh": 0.6497269123792648,
+        "log10_Treh": 1.0163225623969834
+      },
+      "best_observables": {
+        "N_star": 62.11272033337724,
+        "ns": 0.9687832565869935,
+        "r": 0.002794108544353233,
+        "alpha_s": -0.0004925719394899054,
+        "A_s": 1.9656071358150835e-09,
+        "dNeff": 0.08828691674858681,
+        "treh_exceed": 0.0,
+        "V_star": 8.130757304034824e-11,
+        "rho_end": 3.5831752718083694e-11
+      },
+      "best_violations": {
+        "v_ns": 0.0,
+        "v_r": 0.0,
+        "v_as": 0.0,
+        "v_As": 0.0,
+        "v_dNeff": 0.0,
+        "v_treh": 0.0
+      }
+    },
+    "metric_r2_Planck_cons": {
+      "model_class": "metric_r2",
+      "use_act_ns": false,
+      "dneff_max": 0.28,
+      "n_sobol": 16384,
+      "sobol_feasible_count": 109,
+      "d_min": 0.0,
+      "elapsed_s": 17.02,
+      "best_params": {
+        "log10_lam_phi": -1.943111228243919,
+        "log10_xi_phi": 2.849018247798085,
+        "log10_alpha_xi2": 3.675807861611247,
+        "w_reh": 0.603238363750279,
+        "log10_Treh": 7.510047470355632
+      },
+      "best_observables": {
+        "N_star": 58.9850184387288,
+        "ns": 0.9672171984904236,
+        "r": 0.0030747251795686316,
+        "alpha_s": -0.0005435081742411728,
+        "A_s": 2.22622626978211e-09,
+        "dNeff": 2.430062526592885e-07,
+        "treh_exceed": 0.0,
+        "V_star": 1.0133666605118434e-10,
+        "rho_end": 4.470815722205805e-11
+      },
+      "best_violations": {
+        "v_ns": 0.0,
+        "v_r": 0.0,
+        "v_as": 0.0,
+        "v_As": 0.0,
+        "v_dNeff": 0.0,
+        "v_treh": 0.0
+      }
+    },
+    "palatini_r2_ACT_strict": {
+      "model_class": "palatini_r2",
+      "ns_lo": 0.968,
+      "ns_hi": 0.98,
+      "dneff_max": 0.12,
+      "sobol_feasible_count": 0,
+      "n_sobol": 16384,
+      "d_min": 0.6389423142526366,
+      "best_params": {
+        "log10_lam_phi": -3.9999331512934746,
+        "log10_xi_phi": 5.999630400426954,
+        "log10_alpha_xi2": 2.5028733732164903,
+        "w_reh": 0.7142377911894001,
+        "log10_Treh": 4.081419787025181
+      },
+      "best_observables": {
+        "N_star": 56.890826727458936,
+        "ns": 0.9648074317919674,
+        "r": 6.006620275187076e-10,
+        "alpha_s": -0.0006192584347319067,
+        "A_s": 2.729691240785051e-09,
+        "dNeff": 1.149072764854768e-10,
+        "treh_exceed": 0.0,
+        "V_star": 2.4273628913246492e-17,
+        "rho_end": 3.638509580635883e-17
+      },
+      "best_violations": {
+        "v_ns": 0.6385136416065196,
+        "v_r": 0.0,
+        "v_as": 0.0,
+        "v_As": 0.6389423142526366,
+        "v_dNeff": 0.0,
+        "v_treh": 0.0
+      },
+      "elapsed_s": 10.67
+    },
+    "palatini_r2_Planck_cons": {
+      "model_class": "palatini_r2",
+      "ns_lo": 0.961,
+      "ns_hi": 0.98,
+      "dneff_max": 0.28,
+      "sobol_feasible_count": 0,
+      "n_sobol": 16384,
+      "d_min": 0.0,
+      "best_params": {
+        "log10_lam_phi": -3.9963985568164215,
+        "log10_xi_phi": 5.99899239085259,
+        "log10_alpha_xi2": -1.5647087993912678,
+        "w_reh": 0.37130992103201466,
+        "log10_Treh": 13.647937690407854
+      },
+      "best_observables": {
+        "N_star": 52.0550375472597,
+        "ns": 0.9616493760962418,
+        "r": 7.370913006104129e-10,
+        "alpha_s": -0.000735385184259637,
+        "A_s": 2.3208292266051443e-09,
+        "dNeff": 1.0042606844626252e-19,
+        "treh_exceed": 0.0,
+        "V_star": 2.5325351100886146e-17,
+        "rho_end": 3.79611436174082e-17
+      },
+      "best_violations": {
+        "v_ns": 0.0,
+        "v_r": 0.0,
+        "v_as": 0.0,
+        "v_As": 0.0,
+        "v_dNeff": 0.0,
+        "v_treh": 0.0
+      },
+      "elapsed_s": 9.93
+    },
+    "ipl_hilltop_ACT_strict": {
+      "model_class": "ipl_hilltop",
+      "use_act_ns": true,
+      "dneff_max": 0.12,
+      "n_sobol": 16384,
+      "sobol_feasible_count": 13143,
+      "d_min": 0.0,
+      "elapsed_s": 16.26,
+      "best_params": {
+        "q": 3.0492401719093323,
+        "log10_M_MP": -0.10266084596514702,
+        "w_reh": 0.5858934782445431,
+        "log10_Treh": 9.940449135421115
+      },
+      "best_observables": {
+        "N_star": 57.47194490301387,
+        "ns": 0.972214775045677,
+        "r": 0.0010241250862302795,
+        "alpha_s": -0.00048225350786727496,
+        "A_s": 2.1e-09,
+        "dNeff": 1.1069854543299389e-09,
+        "treh_exceed": 0.0,
+        "V_star": 3.183928479372181e-11,
+        "rho_end": 3.1801320446248245e-11,
+        "V0_opt": 3.223435018506154e-11
+      },
+      "best_violations": {
+        "v_ns": 0.0,
+        "v_r": 0.0,
+        "v_as": 0.0,
+        "v_As": 0.0,
+        "v_dNeff": 0.0,
+        "v_treh": 0.0
+      }
+    },
+    "ipl_hilltop_Planck_cons": {
+      "model_class": "ipl_hilltop",
+      "use_act_ns": false,
+      "dneff_max": 0.28,
+      "n_sobol": 16384,
+      "sobol_feasible_count": 13931,
+      "d_min": 0.0,
+      "elapsed_s": 15.2,
+      "best_params": {
+        "q": 0.7526375693269074,
+        "log10_M_MP": 0.37307989969849586,
+        "w_reh": 0.372939039953053,
+        "log10_Treh": -0.5524489581291498
+      },
+      "best_observables": {
+        "N_star": 57.50865949923559,
+        "ns": 0.9758422181553492,
+        "r": 0.01715856779459465,
+        "alpha_s": -0.0004263253194714817,
+        "A_s": 2.1e-09,
+        "dNeff": 2.2446693934352917e-09,
+        "treh_exceed": 0.0,
+        "V_star": 5.334470700990526e-10,
+        "rho_end": 1.915403734813233e-10,
+        "V0_opt": 8.34105613524058e-10
+      },
+      "best_violations": {
+        "v_ns": 0.0,
+        "v_r": 0.0,
+        "v_as": 0.0,
+        "v_As": 0.0,
+        "v_dNeff": 0.0,
+        "v_treh": 0.0
+      }
+    }
+  },
+  "joint_6of6_summary": {
+    "metric_r2": {
+      "d_min_inf_ACT_strict": 0.0,
+      "d_min_inf_Planck_cons": 0.0,
+      "d_min_pp_2loop_LZ24": 0.0,
+      "d_min_joint_6of6_ACT_strict_lowerbound": 0.0,
+      "d_min_joint_6of6_Planck_cons_lowerbound": 0.0,
+      "verdict_ACT_strict": "FEASIBLE (6/6)",
+      "verdict_Planck_cons": "FEASIBLE (6/6)"
+    },
+    "palatini_r2": {
+      "d_min_inf_ACT_strict": 0.6389423142526366,
+      "d_min_inf_Planck_cons": 0.0,
+      "d_min_pp_2loop_LZ24": 0.0,
+      "d_min_joint_6of6_ACT_strict_lowerbound": 0.6389423142526366,
+      "d_min_joint_6of6_Planck_cons_lowerbound": 0.0,
+      "verdict_ACT_strict": "INFEASIBLE (NO-GO HOLDS)",
+      "verdict_Planck_cons": "FEASIBLE (6/6)"
+    },
+    "ipl_hilltop": {
+      "d_min_inf_ACT_strict": 0.0,
+      "d_min_inf_Planck_cons": 0.0,
+      "d_min_pp_2loop_LZ24": 0.0,
+      "d_min_joint_6of6_ACT_strict_lowerbound": 0.0,
+      "d_min_joint_6of6_Planck_cons_lowerbound": 0.0,
+      "verdict_ACT_strict": "FEASIBLE (6/6)",
+      "verdict_Planck_cons": "FEASIBLE (6/6)"
+    }
+  },
+  "regime_sensitivity_summary": {
+    "ACT_1sigma_metric_d_min": 0.39866527465830526,
+    "ACT_1sigma_palatini_d_min": 0.9621885776495365,
+    "ACT_1sigma_ipl_d_min": 0.0,
+    "non_resonant_pp_d_min": 0.5555169420548298
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "metadata": {
+    "wave": "Wave 38 Track A9",
+    "paper_version": "v13",
+    "date": "2026-12-22",
+    "framing": "Conditional 1-sigma Minimal-EFT Exclusion & Trichotomy Theorem",
+    "pdg_2024_inputs": {
+      "m_t_GeV": 172.57,
+      "m_t_err_GeV": 0.29,
+      "m_H_GeV": 125.2,
+      "m_H_err_GeV": 0.11,
+      "alpha_s_MZ": 0.118,
+      "alpha_s_err": 0.0009,
+      "M_P_GeV": 2.435e+18,
+      "v_EW_GeV": 246.22,
+      "m_N_GeV": 0.9389187,
+      "f_N_Higgs": 0.3,
+      "hbar_c2_GeV2_cm2": 3.89379372e-28,
+      "GeV3_to_cm3_s": 1.16733e-17
+    },
+    "overall_verdict": "PASS"
+  },
+  "theorems": {
+    "T1": {
+      "id": "T1",
+      "name": "Reheating & PGW Delta N_eff Ceiling (W32-A8)",
+      "N_star_inst": 55.28,
+      "T_reh_BBN_MeV": 4.0,
+      "N_star_BBN_naive": 69.0,
+      "n_s_BBN_naive": 0.97101,
+      "r_BBN_naive": 0.002521,
+      "T_reh_PGW_min_GeV": 5301000.0,
+      "N_star_PGW_ceiling": 61.998,
+      "n_s_PGW_ceiling": 0.96774,
+      "r_at_PGW_ceiling": 0.003122,
+      "delta_N_excluded_by_PGW": 7.002,
+      "targets": {
+        "N_star_BBN_naive": 69.0,
+        "N_star_PGW_ceiling": 61.998,
+        "n_s_PGW_ceiling": 0.96774
+      },
+      "max_rel_err_pct": 0.00056,
+      "status": "PASS"
+    },
+    "T2": {
+      "id": "T2",
+      "name": "KL/OS Superconvergence Sum Rule (W33-A1)",
+      "int_rho_cont": -1.0,
+      "quad_abs_err": 1.64e-10,
+      "discrete_Stelle_p2D_at_1e6": 1e-12,
+      "min_rho_cont": -0.63662,
+      "OS_positivity_violated": true,
+      "targets": {
+        "int_rho_cont": -1.0
+      },
+      "max_rel_err_pct": 0.0,
+      "status": "PASS"
+    },
+    "T3": {
+      "id": "T3",
+      "name": "Inflation-Positivity Strip (W34-A2)",
+      "c_s_min": 0.9137,
+      "c_s_inverse_from_0.064": 0.91383,
+      "f_NL_equil_at_cs_min": -0.06411,
+      "abs_f_NL_equil_max": 0.06411,
+      "abs_f_NL_equil_max_3dp": 0.064,
+      "targets": {
+        "c_s_min": 0.9137,
+        "abs_f_NL_equil_max": 0.064
+      },
+      "max_rel_err_pct": 0.01409,
+      "status": "PASS"
+    },
+    "T4": {
+      "id": "T4",
+      "name": "50-Digit VdW Prescription II & 2-Field Collapse (W35-A1/W36-A1)",
+      "mpmath_dps": 50,
+      "eps_J_vdw": "0.013330889337",
+      "eta_J_vdw": "-0.119976782258",
+      "weyl_invariance_residual_eps": "4.176e-53",
+      "metric_identity_residual": "0.0",
+      "delta_ns_2field_calc": 1.26e-08,
+      "delta_ns_2field_bound": 1.26e-08,
+      "targets": {
+        "delta_ns_2field_bound": 1.26e-08
+      },
+      "max_rel_err_pct": 0.0005,
+      "status": "PASS"
+    },
+    "T5": {
+      "id": "T5",
+      "name": "Regge Virasoro-Shapiro Double No-Go (W36-A5)",
+      "c_VS_exact_2zeta3": 2.40411380632,
+      "c_VS_per_pole_zeta3": 1.20205690316,
+      "zeta5_next_order": 1.03692775514,
+      "extracted_c_VS_from_gamma": 2.40411380633,
+      "Lambda_sp_SM_GeV": 2.3568e+17,
+      "H_inf_GeV": 13850000000000.0,
+      "Lambda_sp_over_H_inf": 17020.0,
+      "species_scale_formula": "Lambda_sp = M_P / sqrt(N_sp)",
+      "max_rel_err_pct": 0.0,
+      "status": "PASS"
+    },
+    "T6": {
+      "id": "T6",
+      "name": "1-Loop Weyl Anomaly beta_{c_W} > 0 (W36-A7/W37-A4)",
+      "beta2_grav_exact": "133/20",
+      "beta2_SM_exact": "283/120",
+      "beta2_singlet_exact": "1/120",
+      "beta2_total_exact": "541/60",
+      "beta_cW_SM_plus_S": 0.057099,
+      "beta_cW_SM_only": 0.057046,
+      "has_unitary_integer_zero": false,
+      "two_loop_ratio_upper_bound": 0.00836,
+      "alpha_s_MZ_over_4pi": 0.00939,
+      "targets": {
+        "beta_cW": 0.057099,
+        "two_loop_ratio_upper_bound": 0.00836
+      },
+      "max_rel_err_pct": 0.00051,
+      "status": "PASS"
+    },
+    "T7": {
+      "id": "T7",
+      "name": "Unbroken-Z_2 Thermal Singlet DM Exclusion (W36-A2/W37-A1/W37-A10)",
+      "m_H_half_GeV": 62.6,
+      "funnel_gap_dex": 2.43,
+      "lambda_HS_over_mS_per_TeV": 0.3075,
+      "f_DM_sigma_SI_cm2": 8.34e-46,
+      "m_S_unitarity_2pi_TeV": 20.43,
+      "m_S_lower_bound_TeV": 20.85,
+      "targets": {
+        "f_DM_sigma_SI_cm2": 8.34e-46,
+        "m_S_lower_bound_TeV": 20.85,
+        "funnel_gap_dex": 2.43
+      },
+      "max_rel_err_pct": 0.0017,
+      "status": "PASS"
+    },
+    "T8": {
+      "id": "T8",
+      "name": "Exact Rational Farkas Conditional 1-sigma Exclusion & Trichotomy (W37-A7)",
+      "feasible_count": 0,
+      "total_candidates": 12,
+      "k_eff_budget": 5,
+      "K_max_exact": "5/6",
+      "K_max_float": 0.833333,
+      "farkas_balanced_vector": [
+        "1/6",
+        "1/6",
+        "1/6",
+        "1/6",
+        "1/6",
+        "1/6"
+      ],
+      "farkas_certificate_valid": true,
+      "reframed_theorem_title": "Conditional 1-sigma Minimal-EFT Exclusion & Trichotomy Theorem",
+      "trichotomy_branches": [
+        "Branch I: Extended DM sector (Z_2 broken, non-thermal/freeze-in, or mediator-rich)",
+        "Branch II: Non-minimal EFT complexity (k_eff >= 6 operators / tuned UV completion)",
+        "Branch III: Alternative cosmological history / UV gravity beyond perturbative 4D QFT"
+      ],
+      "targets": {
+        "feasible_count": 0,
+        "total_candidates": 12,
+        "K_max": "5/6"
+      },
+      "max_rel_err_pct": 0.0,
+      "status": "PASS"
+    }
+  }
+}

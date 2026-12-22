@@ -1,0 +1,37 @@
+{
+  "lagrangian": "L = (1/2)(dS)^2 - (1/2) m_S0^2 S^2 - (1/2) lam_HS S^2 |H|^2 - (1/4) lam_S S^4",
+  "feynman_rules": {
+    "V_SSh": "-I*lambda_HS*v",
+    "V_SShh": "-I*lambda_HS",
+    "V_SSG0G0": "-I*lambda_HS",
+    "V_SSGpGm": "-I*lambda_HS",
+    "V_SSSS": "-6*I*lambda_S",
+    "V_hhh": "-3*I*m_h**2/v"
+  },
+  "goldstone_equivalence_limit": {
+    "sv_hh": "lambda_HS**2/(64*pi*m_S**2)",
+    "sv_ZZ": "lambda_HS**2/(64*pi*m_S**2)",
+    "sv_WW": "lambda_HS**2/(32*pi*m_S**2)",
+    "sv_total": "lambda_HS**2/(16*pi*m_S**2)",
+    "verified_against_4_real_scalars": true
+  },
+  "direct_detection": {
+    "L_eff_coeff": "f_N*lambda_HS*m_N/(2*m_h**2)",
+    "M_SN_NR": "2*f_N*lambda_HS*m_N**2/m_h**2",
+    "sigma_SI": "f_N**2*lambda_HS**2*m_N**2*mu_N**2/(4*pi*m_S**2*m_h**4)",
+    "ratio_sigmaSI_over_sv_highmass": "4*f_N**2*m_N**2*mu_N**2/m_h**4"
+  },
+  "unitarity_bounds_on_lam_HS": {
+    "coupled_channel_lamS0_lamH0": 25.132741228718345,
+    "coupled_channel_exact_expr": "8*pi",
+    "coupled_channel_with_SM_lamH_0p1291": 24.742410155721565,
+    "elastic_S_phi": 25.132741228718345,
+    "single_channel_GpGm": 35.54306350526693,
+    "single_channel_hh_or_G0G0": 50.26548245743669,
+    "loop_perturbativity_4pi": 12.566370614359172
+  },
+  "quick_plateau_check_fN_0p308": {
+    "ratio_sigmaSI_over_sv_exact_val": 1.2002067473564357e-09,
+    "sv_th_2p2e26_fDM_sigmaSI_cm2": 8.807609310118665e-46
+  }
+}

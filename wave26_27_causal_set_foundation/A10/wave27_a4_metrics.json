@@ -1,0 +1,21 @@
+{
+  "starobinsky_alpha_R": 986000000.0,
+  "bd4_alpha_R2": 0.172,
+  "ratio_alpha_R_to_bd4": 5732558139.534884,
+  "log10_ratio": 9.758348468033663,
+  "w26_stated_log10_ratio": 9.47,
+  "sj_ln_chi_eff": 0.014,
+  "ln_2": 0.6931471805599453,
+  "sj_qubit_fraction": 0.020197730572445487,
+  "sj_gamma": 0.85,
+  "gw150914_echo_schw_coord_ms": 112.66215057684282,
+  "gw150914_echo_schw_proper_ms": 227.01774108254216,
+  "gw150914_echo_kerr_coord_ms": 132.01434597848612,
+  "gw150914_echo_kerr_proper_ms": 266.0159888812844,
+  "br_qnm_shift_62Msun": 7.791295630427098e-81,
+  "br_r_minus_lP": 2.37362275550541,
+  "br_tau_MI_s": 1.2796785246334474e-43,
+  "scalaron_m_GeV": 22388632715776.33,
+  "scalaron_lambda_lP": 545316.9667433752,
+  "R2_dom_radius_lP": 222624.71943392218
+}

@@ -1,0 +1,565 @@
+{
+  "metadata": {
+    "track": "Wave 39 Track A7",
+    "date": "2026-12-22",
+    "N_star_benchmark": 60.0,
+    "alpha_prior": "log-uniform [0.001, 10.0]",
+    "w38_a10_stealth_box": {
+      "alpha_range": [
+        0.03,
+        0.1
+      ],
+      "r_range_N60": [
+        9.999999999999999e-05,
+        0.0003333333333333334
+      ],
+      "ns_N60": 0.9666666666666667,
+      "sigma_at_LiteBIRD_1e-3": [
+        0.09999999999999999,
+        0.33333333333333337
+      ],
+      "sigma_at_CMBS4_5e-4": [
+        0.19999999999999998,
+        0.6666666666666667
+      ],
+      "sigma_at_CMBHD_PICO_1e-4": [
+        0.9999999999999999,
+        3.3333333333333335
+      ],
+      "fimp_sigma_SI_cm2": 8.65e-65,
+      "fimp_gap_below_40tyr_fog_dex": 15.460923901207224,
+      "fimp_gap_below_200tyr_fog_dex": 14.761953896871205,
+      "delta_sigma_ZH_xiH10": 1.0224656409564488e-30
+    },
+    "starobinsky_r_range_N50_60": [
+      0.0033333333333333335,
+      0.003966942148760331,
+      0.0048
+    ]
+  },
+  "facilities": {
+    "CMB": {
+      "Simons_Observatory_2028": {
+        "epoch": 2028,
+        "sigma_r": 0.002,
+        "sigma_ns": 0.002,
+        "observable": "r, n_s"
+      },
+      "LiteBIRD_2033": {
+        "epoch": 2033,
+        "sigma_r": 0.001,
+        "sigma_ns": 0.003,
+        "observable": "r, n_s (standalone)"
+      },
+      "CMB_S4_2041": {
+        "epoch": 2041,
+        "sigma_r": 0.0005,
+        "sigma_ns": 0.0012,
+        "observable": "r, n_s"
+      },
+      "CMB_HD_PICO_2050": {
+        "epoch": 2050,
+        "sigma_r": 0.0001,
+        "sigma_ns": 0.001,
+        "observable": "r, n_s (delensing-limited)"
+      }
+    },
+    "Direct_Detection": {
+      "LZ_2024": {
+        "epoch": 2024,
+        "exposure_t_yr": 4.2,
+        "sigma_SI_min_cm2": 2.2e-48,
+        "m_chi_min_GeV": 40.0,
+        "note": "90% CL minimum at ~40 GeV"
+      },
+      "XLZD_DARWIN_40tyr_2041": {
+        "epoch": 2041,
+        "exposure_t_yr": 40.0,
+        "sigma_SI_min_cm2": 2.5e-49,
+        "m_chi_min_GeV": 50.0,
+        "note": "40 t-yr Xe neutrino fog boundary (benchmark)"
+      },
+      "XLZD_DARWIN_200tyr_2050": {
+        "epoch": 2050,
+        "exposure_t_yr": 200.0,
+        "sigma_SI_min_cm2": 5e-50,
+        "m_chi_min_GeV": 100.0,
+        "note": "Pre-2050 asymptotic neutrino fog ceiling (~100 GeV)"
+      }
+    },
+    "Sterile_Neutrino_Xray_WDM": {
+      "XRISM_2035": {
+        "epoch": 2035,
+        "m_s_range_keV": [
+          4.0,
+          24.0
+        ],
+        "sin2_2theta_at_7keV": 3e-11,
+        "sin2_2theta_at_10keV": 2e-11,
+        "note": "Resolve microcalorimeter line search"
+      },
+      "Athena_2045": {
+        "epoch": 2045,
+        "m_s_range_keV": [
+          3.0,
+          30.0
+        ],
+        "sin2_2theta_at_7keV": 1.5e-12,
+        "sin2_2theta_at_10keV": 1e-12,
+        "note": "NewAthena/Athena X-IFU benchmark line search"
+      },
+      "Rubin_LSST_2035": {
+        "epoch": 2035,
+        "m_wdm_bound_keV": 7.0,
+        "m_s_dw_equiv_keV": 52.223021289686216,
+        "m_s_rp_cold_keV": 10.5,
+        "note": "2-sigma subhalo / stellar-stream WDM thermal relic lower bound (~6.5-7.5 keV)"
+      }
+    },
+    "Axion_Haloscopes": {
+      "ADMX_2035": {
+        "epoch": 2035,
+        "m_a_min_ueV": 26.0,
+        "m_a_max_ueV": 40.0,
+        "coupling_reach": "DFSZ",
+        "note": "Overlap with post-inflationary PQ window [26, 500] ueV"
+      },
+      "ADMX_MADMAX_2041": {
+        "epoch": 2041,
+        "m_a_min_ueV": 26.0,
+        "m_a_max_ueV": 200.0,
+        "coupling_reach": "KSVZ/DFSZ",
+        "note": "ADMX (26-40) + MADMAX (40-200) baseline by 2041"
+      },
+      "ADMX_MADMAX_ALPHA_2050": {
+        "epoch": 2050,
+        "m_a_min_ueV": 26.0,
+        "m_a_max_ueV": 400.0,
+        "coupling_reach": "KSVZ/DFSZ",
+        "note": "Full dielectric + plasma haloscope coverage up to 400 ueV; [400, 500] ueV gap"
+      }
+    },
+    "Gravitational_Waves": {
+      "LISA_2041": {
+        "epoch": 2041,
+        "f_band_Hz": [
+          0.0001,
+          0.1
+        ],
+        "f_peak_Hz": 0.003,
+        "Omega_GW_h2_peak": 1e-12,
+        "Omega_GW_h2_band_threshold": 1e-11,
+        "M_PBH_window_g": [
+          2e+18,
+          2e+23
+        ]
+      },
+      "BBO_2050": {
+        "epoch": 2050,
+        "f_band_Hz": [
+          0.01,
+          10.0
+        ],
+        "f_peak_Hz": 0.3,
+        "Omega_GW_h2_peak": 1e-17,
+        "Omega_GW_h2_band_threshold": 1e-16,
+        "M_PBH_window_g": [
+          1e+16,
+          1e+22
+        ]
+      }
+    },
+    "Colliders": {
+      "HL_LHC_2041": {
+        "epoch": 2041,
+        "delta_sigma_ZH": 0.025,
+        "delta_kappa_lambda": 0.5,
+        "note": "3 ab^-1 combined ATLAS+CMS"
+      },
+      "FCC_ee_2050": {
+        "epoch": 2050,
+        "delta_sigma_ZH": 0.002,
+        "delta_kappa_lambda_prompt_benchmark": 0.05,
+        "delta_kappa_lambda_fcc_ee_plus_hllhc": 0.25,
+        "note": "Prompt uses delta_kappa_lambda ~ 5% (canonically FCC-hh target; FCC-ee+HL-LHC ~20-30%)"
+      }
+    }
+  },
+  "cmb_epochs": {
+    "2035": {
+      "single_best_sigma_r": 0.001,
+      "combined_sigma_r": 0.0008944271909999158,
+      "sigma_ns": 0.0018,
+      "label": "SO + LiteBIRD"
+    },
+    "2041": {
+      "single_best_sigma_r": 0.0005,
+      "combined_sigma_r": 0.0004364357804719848,
+      "sigma_ns": 0.0012,
+      "label": "SO + LiteBIRD + CMB-S4"
+    },
+    "2050": {
+      "single_best_sigma_r": 0.0001,
+      "combined_sigma_r": 9.747403576571588e-05,
+      "sigma_ns": 0.001,
+      "label": "SO + LiteBIRD + CMB-S4 + CMB-HD/PICO"
+    }
+  },
+  "models": {
+    "1_alpha_attractor_xiH_FIMP": {
+      "2035": {
+        "single_best_sigma_r": {
+          "2sigma": {
+            "r_threshold": 0.002,
+            "alpha_threshold_N60": 0.6,
+            "falsified_frac_alpha_1e-3_to_10": 0.3054621874040891,
+            "stealth_frac_alpha_1e-3_to_10": 0.694537812595911,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.0
+          },
+          "3sigma": {
+            "r_threshold": 0.003,
+            "alpha_threshold_N60": 0.9,
+            "falsified_frac_alpha_1e-3_to_10": 0.26143937264016875,
+            "stealth_frac_alpha_1e-3_to_10": 0.7385606273598313,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.0
+          },
+          "5sigma": {
+            "r_threshold": 0.005,
+            "alpha_threshold_N60": 1.5,
+            "falsified_frac_alpha_1e-3_to_10": 0.20597718523607966,
+            "stealth_frac_alpha_1e-3_to_10": 0.7940228147639203,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.0
+          }
+        },
+        "combined_sigma_r": {
+          "2sigma": {
+            "r_threshold": 0.0017888543819998316,
+            "alpha_threshold_N60": 0.5366563145999494,
+            "falsified_frac_alpha_1e-3_to_10": 0.3175759390300961,
+            "stealth_frac_alpha_1e-3_to_10": 0.6824240609699039,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.0
+          },
+          "3sigma": {
+            "r_threshold": 0.0026832815729997475,
+            "alpha_threshold_N60": 0.8049844718999243,
+            "falsified_frac_alpha_1e-3_to_10": 0.27355312426617584,
+            "stealth_frac_alpha_1e-3_to_10": 0.7264468757338242,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.0
+          },
+          "5sigma": {
+            "r_threshold": 0.004472135954999579,
+            "alpha_threshold_N60": 1.3416407864998738,
+            "falsified_frac_alpha_1e-3_to_10": 0.21809093686208672,
+            "stealth_frac_alpha_1e-3_to_10": 0.7819090631379133,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.0
+          }
+        }
+      },
+      "2041": {
+        "single_best_sigma_r": {
+          "2sigma": {
+            "r_threshold": 0.001,
+            "alpha_threshold_N60": 0.3,
+            "falsified_frac_alpha_1e-3_to_10": 0.38071968632008435,
+            "stealth_frac_alpha_1e-3_to_10": 0.6192803136799157,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.0
+          },
+          "3sigma": {
+            "r_threshold": 0.0015,
+            "alpha_threshold_N60": 0.45,
+            "falsified_frac_alpha_1e-3_to_10": 0.336696871556164,
+            "stealth_frac_alpha_1e-3_to_10": 0.663303128443836,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.0
+          },
+          "5sigma": {
+            "r_threshold": 0.0025,
+            "alpha_threshold_N60": 0.75,
+            "falsified_frac_alpha_1e-3_to_10": 0.281234684152075,
+            "stealth_frac_alpha_1e-3_to_10": 0.718765315847925,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.0
+          }
+        },
+        "combined_sigma_r": {
+          "2sigma": {
+            "r_threshold": 0.0008728715609439695,
+            "alpha_threshold_N60": 0.26186146828319085,
+            "falsified_frac_alpha_1e-3_to_10": 0.39548210032983366,
+            "stealth_frac_alpha_1e-3_to_10": 0.6045178996701663,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.0
+          },
+          "3sigma": {
+            "r_threshold": 0.0013093073414159543,
+            "alpha_threshold_N60": 0.3927922024247863,
+            "falsified_frac_alpha_1e-3_to_10": 0.3514592855659133,
+            "stealth_frac_alpha_1e-3_to_10": 0.6485407144340867,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.0
+          },
+          "5sigma": {
+            "r_threshold": 0.0021821789023599237,
+            "alpha_threshold_N60": 0.6546536707079771,
+            "falsified_frac_alpha_1e-3_to_10": 0.2959970981618243,
+            "stealth_frac_alpha_1e-3_to_10": 0.7040029018381757,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.0
+          }
+        }
+      },
+      "2050": {
+        "single_best_sigma_r": {
+          "2sigma": {
+            "r_threshold": 0.0002,
+            "alpha_threshold_N60": 0.060000000000000005,
+            "falsified_frac_alpha_1e-3_to_10": 0.555462187404089,
+            "stealth_frac_alpha_1e-3_to_10": 0.44453781259591096,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.4242833575065549
+          },
+          "3sigma": {
+            "r_threshold": 0.00030000000000000003,
+            "alpha_threshold_N60": 0.09000000000000001,
+            "falsified_frac_alpha_1e-3_to_10": 0.5114393726401687,
+            "stealth_frac_alpha_1e-3_to_10": 0.4885606273598313,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.08751071060680142
+          },
+          "5sigma": {
+            "r_threshold": 0.0005,
+            "alpha_threshold_N60": 0.15,
+            "falsified_frac_alpha_1e-3_to_10": 0.45597718523607966,
+            "stealth_frac_alpha_1e-3_to_10": 0.5440228147639203,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.0
+          }
+        },
+        "combined_sigma_r": {
+          "2sigma": {
+            "r_threshold": 0.00019494807153143176,
+            "alpha_threshold_N60": 0.05848442145942953,
+            "falsified_frac_alpha_1e-3_to_10": 0.5582399504675523,
+            "stealth_frac_alpha_1e-3_to_10": 0.44176004953244774,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.4455331259359368
+          },
+          "3sigma": {
+            "r_threshold": 0.00029242210729714765,
+            "alpha_threshold_N60": 0.0877266321891443,
+            "falsified_frac_alpha_1e-3_to_10": 0.5142171357036319,
+            "stealth_frac_alpha_1e-3_to_10": 0.4857828642963681,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.1087604790361835
+          },
+          "5sigma": {
+            "r_threshold": 0.0004873701788285794,
+            "alpha_threshold_N60": 0.1462110536485738,
+            "falsified_frac_alpha_1e-3_to_10": 0.4587549482995429,
+            "stealth_frac_alpha_1e-3_to_10": 0.5412450517004571,
+            "falsified_frac_W38_box_0.03_to_0.10": 0.0
+          }
+        }
+      }
+    },
+    "2_alpha_attractor_xiH_nuMSM": {
+      "2035": {
+        "nuMSM_sector": {
+          "total_falsified_fraction": 0.6564376211265968,
+          "xray_only_falsified_fraction": 0.13542412218489017,
+          "lsst_rp_mass_cut_keV": 10.5,
+          "surviving_gap_10keV": {
+            "sf_min": 1.05e-12,
+            "xray_limit": 1.9554148216991592e-11,
+            "current_xray": 4.9e-11
+          }
+        },
+        "joint_2sigma_single_CMB": 0.7613829368870189,
+        "joint_2sigma_combined_CMB": 0.7655447662127315,
+        "joint_5sigma_single_CMB": 0.7272036328799519,
+        "joint_2sigma_single_CMB_xray_only": 0.399519360999104,
+        "stealth_2sigma_single_CMB": 0.2386170631129811,
+        "stealth_2sigma_combined_CMB": 0.23445523378726857
+      },
+      "2041": {
+        "nuMSM_sector": {
+          "total_falsified_fraction": 0.6564376211265968,
+          "xray_only_falsified_fraction": 0.13542412218489017,
+          "lsst_rp_mass_cut_keV": 10.5,
+          "surviving_gap_10keV": {
+            "sf_min": 1.05e-12,
+            "xray_limit": 1.9554148216991592e-11,
+            "current_xray": 4.9e-11
+          }
+        },
+        "joint_2sigma_single_CMB": 0.7872385822426609,
+        "joint_2sigma_combined_CMB": 0.7923103923177643,
+        "joint_5sigma_single_CMB": 0.7530592782355938,
+        "joint_2sigma_single_CMB_xray_only": 0.4645851791865704,
+        "stealth_2sigma_single_CMB": 0.21276141775733917,
+        "stealth_2sigma_combined_CMB": 0.20768960768223566
+      },
+      "2050": {
+        "nuMSM_sector": {
+          "total_falsified_fraction": 0.8972271776216292,
+          "xray_only_falsified_fraction": 0.7193296379640045,
+          "lsst_rp_mass_cut_keV": 12.0,
+          "surviving_gap_10keV": {
+            "sf_min": 1.05e-12,
+            "xray_limit": 9.777074108495796e-13,
+            "current_xray": 4.9e-11
+          }
+        },
+        "joint_2sigma_single_CMB": 0.9543135943456109,
+        "joint_2sigma_combined_CMB": 0.9545990728955415,
+        "joint_5sigma_single_CMB": 0.9440892398884863,
+        "joint_2sigma_single_CMB_xray_only": 0.8752314112000161,
+        "stealth_2sigma_single_CMB": 0.04568640565438905,
+        "stealth_2sigma_combined_CMB": 0.04540092710445855
+      }
+    },
+    "3_Starobinsky_PostInf_PQ_Axion_Stabilizer": {
+      "2035": {
+        "starobinsky_snr_single_N60_to_N50": [
+          3.3333333333333335,
+          4.8
+        ],
+        "starobinsky_snr_combined_N60": 3.7267799624996503,
+        "total_model_detected_2sigma": true,
+        "total_model_detected_5sigma": false,
+        "axion_window_covered_ueV": [
+          26.0,
+          40.0
+        ],
+        "axion_sector_falsified_frac": 0.14570648796450786,
+        "axion_sector_stealth_frac": 0.8542935120354922,
+        "axion_uncovered_tail_ueV": [
+          40.0,
+          500.0
+        ]
+      },
+      "2041": {
+        "starobinsky_snr_single_N60_to_N50": [
+          6.666666666666667,
+          9.6
+        ],
+        "starobinsky_snr_combined_N60": 7.637626158259733,
+        "total_model_detected_2sigma": true,
+        "total_model_detected_5sigma": true,
+        "axion_window_covered_ueV": [
+          26.0,
+          200.0
+        ],
+        "axion_sector_falsified_frac": 0.6900770678028514,
+        "axion_sector_stealth_frac": 0.3099229321971486,
+        "axion_uncovered_tail_ueV": [
+          200.0,
+          500.0
+        ]
+      },
+      "2050": {
+        "starobinsky_snr_single_N60_to_N50": [
+          33.333333333333336,
+          47.99999999999999
+        ],
+        "starobinsky_snr_combined_N60": 34.19714088113865,
+        "total_model_detected_2sigma": true,
+        "total_model_detected_5sigma": true,
+        "axion_window_covered_ueV": [
+          26.0,
+          400.0
+        ],
+        "axion_sector_falsified_frac": 0.9245247154440465,
+        "axion_sector_stealth_frac": 0.07547528455595354,
+        "axion_uncovered_tail_ueV": [
+          400.0,
+          500.0
+        ]
+      }
+    },
+    "4_Starobinsky_PBH_Stabilizer": {
+      "2035": {
+        "starobinsky_snr_single_N60": 3.3333333333333335,
+        "total_model_detected_2sigma": true,
+        "total_model_detected_5sigma": false,
+        "pbh_gw_coverage_note": "Pre-LISA science operations",
+        "pbh_sector_falsified_frac_Gaussian_USR": 0.0,
+        "pbh_sector_stealth_frac_Gaussian_USR": 1.0
+      },
+      "2041": {
+        "starobinsky_snr_single_N60": 6.666666666666667,
+        "total_model_detected_2sigma": true,
+        "total_model_detected_5sigma": true,
+        "pbh_gw_coverage_note": "LISA full science band [1e-4, 1e-1] Hz (Gaussian USR PBH)",
+        "pbh_sector_falsified_frac_Gaussian_USR": 0.609151498112135,
+        "pbh_sector_stealth_frac_Gaussian_USR": 0.390848501887865
+      },
+      "2050": {
+        "starobinsky_snr_single_N60": 33.333333333333336,
+        "total_model_detected_2sigma": true,
+        "total_model_detected_5sigma": true,
+        "pbh_gw_coverage_note": "LISA + BBO band [1e-4, 10] Hz (Gaussian USR PBH)",
+        "pbh_sector_falsified_frac_Gaussian_USR": 1.0,
+        "pbh_sector_stealth_frac_Gaussian_USR": 0.0
+      },
+      "pbh_mass_frequency_mapping": {
+        "M_PBH_window_g": [
+          1e+17,
+          1e+22
+        ],
+        "f_GW_window_Hz": [
+          0.003,
+          0.9486832980505138
+        ],
+        "M_lisa_g": [
+          9e+18,
+          9e+24
+        ],
+        "M_bbo_g": [
+          900000000000000.0,
+          9e+20
+        ],
+        "frac_in_LISA_band": 0.609151498112135,
+        "frac_in_BBO_band": 0.790848501887865,
+        "frac_in_LISA_plus_BBO": 1.0
+      }
+    }
+  },
+  "stealth_floor_theorem": {
+    "r_tensor_to_scalar": {
+      "2sigma_single_CMB_HD_PICO": 0.0002,
+      "3sigma_single_CMB_HD_PICO": 0.00030000000000000003,
+      "5sigma_single_CMB_HD_PICO": 0.0005,
+      "2sigma_combined_all_CMB": 0.00019494807153143176,
+      "5sigma_combined_all_CMB": 0.0004873701788285794,
+      "alpha_upper_bound_2sigma_N60": 0.060000000000000005,
+      "alpha_upper_bound_5sigma_N60": 0.15,
+      "formula": "r < n_sigma * sigma_r^eff(2050); alpha < (N_*^2 / 12) * r"
+    },
+    "sigma_SI_direct_detection_cm2": {
+      "40tyr_neutrino_fog_2041": 2.5e-49,
+      "200tyr_asymptotic_fog_2050": 5e-50,
+      "benchmark_FIMP": 8.65e-65,
+      "note": "Hard irreducible floor set by solar/atmospheric neutrino fog at m_chi ~ 50-100 GeV"
+    },
+    "sin2_2theta_sterile_neutrino": {
+      "at_7keV_Athena_2050": 1.5e-12,
+      "at_10keV_Athena_2050": 1e-12,
+      "at_20keV_Athena_2050": 4.2557186862694834e-13,
+      "above_30keV_unprobed": "Outside optimal Athena X-IFU band",
+      "note": "Must lie above Shi-Fuller BBN lower bound ~1.5e-12*(m_s/7 keV)^(-1)"
+    },
+    "delta_sigma_ZH_collider": {
+      "FCC_ee_1sigma": 0.002,
+      "FCC_ee_2sigma_exclusion": 0.004,
+      "FCC_ee_5sigma_discovery": 0.01,
+      "kappa_lambda_prompt_benchmark_1sigma": 0.05,
+      "kappa_lambda_fcc_ee_hllhc_1sigma": 0.25,
+      "xiH10_effective_delta_sigma_ZH": 1.0224656409564488e-30
+    },
+    "Omega_GW_h2": {
+      "LISA_band_1e-4_to_1e-1_Hz_2041": 1e-11,
+      "LISA_peak_3mHz_2041": 1e-12,
+      "BBO_band_1e-2_to_10_Hz_2050": 1e-16,
+      "BBO_peak_0.3Hz_2050": 1e-17,
+      "note": "Signals below these thresholds (or outside [1e-4, 10] Hz) are undetectable pre-2050"
+    },
+    "m_a_post_inf_axion_ueV": {
+      "uncovered_high_mass_window_2050": [
+        400.0,
+        500.0
+      ],
+      "note": "Assumes DFSZ/KSVZ coupling; accidental E/N ~ 1.92 anomaly cancellation lowers reach further"
+    }
+  }
+}

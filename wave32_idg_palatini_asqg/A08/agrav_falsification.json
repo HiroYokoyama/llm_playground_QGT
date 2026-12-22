@@ -1,0 +1,117 @@
+{
+  "candidate": "Scale-Invariant Quadratic Gravity (Agravity / Weyl)",
+  "W31_A7_ghost_and_OS_failure": {
+    "m2_units": 1.0,
+    "spatial_momentum_p": 0.2,
+    "E2": 1.019804,
+    "test_function": "f(t) = (1 - 1.20*t) * exp(-1.00*t) on t >= 0",
+    "I1_massless_laplace": 0.0,
+    "I2_ghost_laplace": 0.200952,
+    "OS_functional_F": -0.01979869,
+    "OS_reflection_positivity_violated": true,
+    "S_second_deriv_at_0plus": -0.409902,
+    "complete_monotonicity_violated": true,
+    "S_first_deriv_at_0plus": 0.0,
+    "S_third_deriv_at_0plus": 0.5,
+    "S_t_profile": [
+      {
+        "t_m2": 0.0,
+        "S_t": 2.00971
+      },
+      {
+        "t_m2": 0.01,
+        "S_t": 2.009689
+      },
+      {
+        "t_m2": 0.05,
+        "S_t": 2.009208
+      },
+      {
+        "t_m2": 0.1,
+        "S_t": 2.007741
+      },
+      {
+        "t_m2": 0.5,
+        "S_t": 1.967647
+      },
+      {
+        "t_m2": 1.0,
+        "S_t": 1.869996
+      },
+      {
+        "t_m2": 2.0,
+        "S_t": 1.612023
+      },
+      {
+        "t_m2": 5.0,
+        "S_t": 0.916706
+      }
+    ],
+    "kallen_lehmann_residues": {
+      "massless_graviton": 1.0,
+      "spin2_ghost_m2": -1.0
+    }
+  },
+  "one_loop_RG_and_f0_Landau_pole": {
+    "b2_pure_gravity": 26.6,
+    "b2_SM_matter_contrib": 9.433,
+    "b2_net_with_SM": -17.167,
+    "f2_asymptotically_free_with_SM": true,
+    "f0_Landau_pole_runs": [
+      {
+        "f2_init": 0.5,
+        "f0_init": 0.1,
+        "hits_f0_Landau_pole": true,
+        "t_ln_mu_over_MP_at_f0sq_100": 984.41,
+        "log10_mu_over_MP": 427.52
+      },
+      {
+        "f2_init": 0.5,
+        "f0_init": 0.5,
+        "hits_f0_Landau_pole": true,
+        "t_ln_mu_over_MP_at_f0sq_100": 196.06,
+        "log10_mu_over_MP": 85.15
+      },
+      {
+        "f2_init": 0.5,
+        "f0_init": 1.0,
+        "hits_f0_Landau_pole": true,
+        "t_ln_mu_over_MP_at_f0sq_100": 67.05,
+        "log10_mu_over_MP": 29.12
+      },
+      {
+        "f2_init": 0.5,
+        "f0_init": 2.0,
+        "hits_f0_Landau_pole": true,
+        "t_ln_mu_over_MP_at_f0sq_100": 19.77,
+        "log10_mu_over_MP": 8.59
+      }
+    ],
+    "note": "While f_2 is asymptotically free, f_0 is NOT asymptotically free and runs to a Landau pole unless tuned/avoided in a special limit."
+  },
+  "inflation_and_P_ACT_LB": {
+    "Starobinsky_R2_limit_ns_N55": 0.9636,
+    "Starobinsky_R2_limit_ns_N60": 0.9667,
+    "Starobinsky_R2_limit_r_N60": 0.00333,
+    "P_ACT_LB_ns_obs": 0.9743,
+    "P_ACT_LB_ns_err": 0.0034,
+    "tension_sigma_N60": 2.25
+  },
+  "eotwash_fifth_force": {
+    "spin2_ghost_Yukawa": "V(r) = -(GM/r) * (1 - (4/3)*exp(-m2*r) + (1/3)*exp(-m0*r))",
+    "lower_bound_m2_meV": 4.9,
+    "note": "At m2 ~ 10^13-10^18 GeV (needed for Higgs naturalness/inflation), Yukawa correction is exponentially zero (~exp(-10^25)) at 40 um."
+  },
+  "parameters_k_eff": {
+    "gravity_plus_scale_inv_scalar": [
+      "f_2",
+      "f_0",
+      "xi_H",
+      "xi_S (if Planckion)",
+      "lambda_S",
+      "lambda_HS"
+    ],
+    "k_eff_minimal_Agravity": 4,
+    "k_eff_with_Planckion_and_EW_stability": 6
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "flavor_boundaries": {
+    "T_tau_GeV": 371000000000.0,
+    "T_mu_GeV": 1310000000.0,
+    "ratio_T_tau_over_T_mu": 283.21,
+    "ratio_m_tau_over_m_mu_sq": 282.81,
+    "relative_discrepancy_pct": 0.14,
+    "implied_kappa_eff_tau": 0.005,
+    "implied_kappa_eff_mu": 0.005
+  },
+  "t9_scales": {
+    "M_R_DI_floor_GeV": 500000000.0,
+    "M_R_act_GeV": 290000000000000.0,
+    "M_R_max_2loop_GeV": 1230000000000000.0,
+    "y_nu_at_act": 0.6916,
+    "y_nu_at_max": 1.4244,
+    "ratio_max_over_act": 4.241
+  },
+  "t10_dNeff_tiers": {
+    "g_star_s_decoupling": 106.75,
+    "sigma_CMB_S4": 0.03,
+    "dNeff_unit_exact": 0.026772,
+    "tiers": [
+      {
+        "species": "Real scalar / Goldstone (g_X = 1)",
+        "g_X": 1.0,
+        "dNeff": 0.0268,
+        "cmb_s4_sigma": 0.89
+      },
+      {
+        "species": "Weyl fermion (g_X = 7/4)",
+        "g_X": 1.75,
+        "dNeff": 0.0469,
+        "cmb_s4_sigma": 1.56
+      },
+      {
+        "species": "Complex scalar / Vector (g_X = 2)",
+        "g_X": 2.0,
+        "dNeff": 0.0535,
+        "cmb_s4_sigma": 1.78
+      },
+      {
+        "species": "Dirac fermion (g_X = 7/2)",
+        "g_X": 3.5,
+        "dNeff": 0.0937,
+        "cmb_s4_sigma": 3.12
+      },
+      {
+        "species": "3 Weyl fermions (g_X = 21/4)",
+        "g_X": 5.25,
+        "dNeff": 0.1406,
+        "cmb_s4_sigma": 4.69
+      }
+    ]
+  },
+  "theorem_t8_farkas": {
+    "y": [
+      "1/2",
+      "1",
+      "1/2"
+    ],
+    "yTA": [
+      "0",
+      "0",
+      "0"
+    ],
+    "yTb": "-1/2",
+    "y_nonneg": true,
+    "yTA_nonneg": true,
+    "yTb_neg": true,
+    "certificate_valid_exact_Q": true
+  }
+}

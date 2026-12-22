@@ -1,0 +1,2406 @@
+{
+  "metadata": {
+    "wave": "Wave 42 Track A1",
+    "script": "farkas_v5_interval_robust.py",
+    "date": "2026-12-22",
+    "runtime_seconds": 3.1134,
+    "total_cases": 64,
+    "feasible_cases": 26,
+    "infeasible_cases": 38,
+    "sympy_verified_farkas": 38,
+    "sympy_verification_rate": "38/38",
+    "scipy_mismatch_count": 0,
+    "lambda_UV_active_in_infeasible": 0,
+    "lambda_UV_inactive_in_infeasible": 38
+  },
+  "nuisance_box": {
+    "f_N_interval": [
+      0.28,
+      0.32
+    ],
+    "f_N_anchor": 0.308,
+    "f_N_worst_case_for_exclusion": 0.28,
+    "sigma_v_0_cm3s": 2.2386e-26,
+    "sigma_SI_anchor_cm2_at_0.308_20TeV": 8.9468e-46,
+    "sigma_SI_at_fN_0.28_cm2": 7.394049586776861e-46,
+    "sigma_SI_at_fN_0.30_cm2": 8.488067127677517e-46,
+    "sigma_SI_at_fN_0.32_cm2": 9.657534154157534e-46,
+    "sigma_SI_shift_vs_0.30_low_pct": -12.89,
+    "sigma_SI_shift_vs_0.30_high_pct": 13.78,
+    "log10_lambda_over_mS_TeV_anchor": -0.809,
+    "dd_rhs_at_fN_0.28": -2.3408,
+    "m_t_PDG2024_GeV": [
+      172.28,
+      172.86
+    ],
+    "alpha_s_PDG2024": [
+      0.1171,
+      0.1189
+    ],
+    "lambda_SM_min_central": -0.015,
+    "lambda_SM_min_best_corner": -0.0026,
+    "lambda_SM_min_worst_corner": -0.0274
+  },
+  "cases": [
+    {
+      "case_id": "E1|Planck18_1s|Strict|Standard_reh|Thermal_WIMP",
+      "regime": "E1",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "33/50",
+      "neg_bTy_float": 0.66,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "regime_E1_um_hi",
+          "y": "1"
+        },
+        {
+          "name": "thermal_freezeout_lo",
+          "y": "2"
+        },
+        {
+          "name": "DD_LZ_fN_0.28",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "regime_E1_um_hi",
+        "thermal_freezeout_lo",
+        "DD_LZ_fN_0.28"
+      ],
+      "active_core_categories": [
+        "direct_detection",
+        "dm_production",
+        "regime"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|Planck18_1s|Strict|Standard_reh|Non_thermal_DM",
+      "regime": "E1",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "161/400",
+      "neg_bTy_float": 0.4025,
+      "dual_support_size": 4,
+      "dual_support": [
+        {
+          "name": "regime_E1_um_hi",
+          "y": "3"
+        },
+        {
+          "name": "DD_LZ_fN_0.28",
+          "y": "1"
+        },
+        {
+          "name": "SM_RG_portal_stab_m_t_172.28_as_0.1189",
+          "y": "25"
+        },
+        {
+          "name": "stability_Strict_lam_min_ge_0",
+          "y": "25"
+        }
+      ],
+      "active_core_size": 4,
+      "active_core": [
+        "regime_E1_um_hi",
+        "DD_LZ_fN_0.28",
+        "SM_RG_portal_stab_m_t_172.28_as_0.1189",
+        "stability_Strict_lam_min_ge_0"
+      ],
+      "active_core_categories": [
+        "direct_detection",
+        "regime",
+        "stability"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|Planck18_1s|Strict|Stiff_reh|Thermal_WIMP",
+      "regime": "E1",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "33/50",
+      "neg_bTy_float": 0.66,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "regime_E1_um_hi",
+          "y": "1"
+        },
+        {
+          "name": "thermal_freezeout_lo",
+          "y": "2"
+        },
+        {
+          "name": "DD_LZ_fN_0.28",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "regime_E1_um_hi",
+        "thermal_freezeout_lo",
+        "DD_LZ_fN_0.28"
+      ],
+      "active_core_categories": [
+        "direct_detection",
+        "dm_production",
+        "regime"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|Planck18_1s|Strict|Stiff_reh|Non_thermal_DM",
+      "regime": "E1",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "161/400",
+      "neg_bTy_float": 0.4025,
+      "dual_support_size": 4,
+      "dual_support": [
+        {
+          "name": "regime_E1_um_hi",
+          "y": "3"
+        },
+        {
+          "name": "DD_LZ_fN_0.28",
+          "y": "1"
+        },
+        {
+          "name": "SM_RG_portal_stab_m_t_172.28_as_0.1189",
+          "y": "25"
+        },
+        {
+          "name": "stability_Strict_lam_min_ge_0",
+          "y": "25"
+        }
+      ],
+      "active_core_size": 4,
+      "active_core": [
+        "regime_E1_um_hi",
+        "DD_LZ_fN_0.28",
+        "SM_RG_portal_stab_m_t_172.28_as_0.1189",
+        "stability_Strict_lam_min_ge_0"
+      ],
+      "active_core_categories": [
+        "direct_detection",
+        "regime",
+        "stability"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|Planck18_1s|Metastable|Standard_reh|Thermal_WIMP",
+      "regime": "E1",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "33/50",
+      "neg_bTy_float": 0.66,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "regime_E1_um_hi",
+          "y": "1"
+        },
+        {
+          "name": "thermal_freezeout_lo",
+          "y": "2"
+        },
+        {
+          "name": "DD_LZ_fN_0.28",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "regime_E1_um_hi",
+        "thermal_freezeout_lo",
+        "DD_LZ_fN_0.28"
+      ],
+      "active_core_categories": [
+        "direct_detection",
+        "dm_production",
+        "regime"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|Planck18_1s|Metastable|Standard_reh|Non_thermal_DM",
+      "regime": "E1",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "witness_x": [
+        0.0,
+        -1.17,
+        50.875,
+        0.9607,
+        -0.0161,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|Planck18_1s|Metastable|Stiff_reh|Thermal_WIMP",
+      "regime": "E1",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "33/50",
+      "neg_bTy_float": 0.66,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "regime_E1_um_hi",
+          "y": "1"
+        },
+        {
+          "name": "thermal_freezeout_lo",
+          "y": "2"
+        },
+        {
+          "name": "DD_LZ_fN_0.28",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "regime_E1_um_hi",
+        "thermal_freezeout_lo",
+        "DD_LZ_fN_0.28"
+      ],
+      "active_core_categories": [
+        "direct_detection",
+        "dm_production",
+        "regime"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|Planck18_1s|Metastable|Stiff_reh|Non_thermal_DM",
+      "regime": "E1",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "witness_x": [
+        0.0,
+        -1.17,
+        50.875,
+        0.9607,
+        -0.0161,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|P-ACT-LB_1s|Strict|Standard_reh|Thermal_WIMP",
+      "regime": "E1",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "33237/50000",
+      "neg_bTy_float": 0.66474,
+      "dual_support_size": 6,
+      "dual_support": [
+        {
+          "name": "regime_E1_um_hi",
+          "y": "1"
+        },
+        {
+          "name": "thermal_freezeout_lo",
+          "y": "2"
+        },
+        {
+          "name": "DD_LZ_fN_0.28",
+          "y": "1"
+        },
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|P-ACT-LB_1s|Strict|Standard_reh|Non_thermal_DM",
+      "regime": "E1",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "10181/25000",
+      "neg_bTy_float": 0.40724,
+      "dual_support_size": 7,
+      "dual_support": [
+        {
+          "name": "regime_E1_um_hi",
+          "y": "3"
+        },
+        {
+          "name": "DD_LZ_fN_0.28",
+          "y": "1"
+        },
+        {
+          "name": "SM_RG_portal_stab_m_t_172.28_as_0.1189",
+          "y": "25"
+        },
+        {
+          "name": "stability_Strict_lam_min_ge_0",
+          "y": "25"
+        },
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|P-ACT-LB_1s|Strict|Stiff_reh|Thermal_WIMP",
+      "regime": "E1",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "6609/10000",
+      "neg_bTy_float": 0.6609,
+      "dual_support_size": 6,
+      "dual_support": [
+        {
+          "name": "regime_E1_um_hi",
+          "y": "1"
+        },
+        {
+          "name": "thermal_freezeout_lo",
+          "y": "2"
+        },
+        {
+          "name": "DD_LZ_fN_0.28",
+          "y": "1"
+        },
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|P-ACT-LB_1s|Strict|Stiff_reh|Non_thermal_DM",
+      "regime": "E1",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "2017/5000",
+      "neg_bTy_float": 0.4034,
+      "dual_support_size": 7,
+      "dual_support": [
+        {
+          "name": "regime_E1_um_hi",
+          "y": "3"
+        },
+        {
+          "name": "DD_LZ_fN_0.28",
+          "y": "1"
+        },
+        {
+          "name": "SM_RG_portal_stab_m_t_172.28_as_0.1189",
+          "y": "25"
+        },
+        {
+          "name": "stability_Strict_lam_min_ge_0",
+          "y": "25"
+        },
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|P-ACT-LB_1s|Metastable|Standard_reh|Thermal_WIMP",
+      "regime": "E1",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "33237/50000",
+      "neg_bTy_float": 0.66474,
+      "dual_support_size": 6,
+      "dual_support": [
+        {
+          "name": "regime_E1_um_hi",
+          "y": "1"
+        },
+        {
+          "name": "thermal_freezeout_lo",
+          "y": "2"
+        },
+        {
+          "name": "DD_LZ_fN_0.28",
+          "y": "1"
+        },
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|P-ACT-LB_1s|Metastable|Standard_reh|Non_thermal_DM",
+      "regime": "E1",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "237/50000",
+      "neg_bTy_float": 0.00474,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|P-ACT-LB_1s|Metastable|Stiff_reh|Thermal_WIMP",
+      "regime": "E1",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "6609/10000",
+      "neg_bTy_float": 0.6609,
+      "dual_support_size": 6,
+      "dual_support": [
+        {
+          "name": "regime_E1_um_hi",
+          "y": "1"
+        },
+        {
+          "name": "thermal_freezeout_lo",
+          "y": "2"
+        },
+        {
+          "name": "DD_LZ_fN_0.28",
+          "y": "1"
+        },
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|P-ACT-LB_1s|Metastable|Stiff_reh|Non_thermal_DM",
+      "regime": "E1",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "9/10000",
+      "neg_bTy_float": 0.0009,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|Planck18_1s|Strict|Standard_reh|Thermal_WIMP",
+      "regime": "E2",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "witness_x": [
+        0.7,
+        -0.12,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|Planck18_1s|Strict|Standard_reh|Non_thermal_DM",
+      "regime": "E2",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "witness_x": [
+        0.7,
+        -0.12,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|Planck18_1s|Strict|Stiff_reh|Thermal_WIMP",
+      "regime": "E2",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "witness_x": [
+        0.7,
+        -0.12,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|Planck18_1s|Strict|Stiff_reh|Non_thermal_DM",
+      "regime": "E2",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "witness_x": [
+        0.7,
+        -0.12,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|Planck18_1s|Metastable|Standard_reh|Thermal_WIMP",
+      "regime": "E2",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "witness_x": [
+        0.7,
+        -0.12,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|Planck18_1s|Metastable|Standard_reh|Non_thermal_DM",
+      "regime": "E2",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "witness_x": [
+        0.7,
+        -0.12,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|Planck18_1s|Metastable|Stiff_reh|Thermal_WIMP",
+      "regime": "E2",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "witness_x": [
+        0.7,
+        -0.12,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|Planck18_1s|Metastable|Stiff_reh|Non_thermal_DM",
+      "regime": "E2",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "witness_x": [
+        0.7,
+        -0.12,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|P-ACT-LB_1s|Strict|Standard_reh|Thermal_WIMP",
+      "regime": "E2",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "237/50000",
+      "neg_bTy_float": 0.00474,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|P-ACT-LB_1s|Strict|Standard_reh|Non_thermal_DM",
+      "regime": "E2",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "237/50000",
+      "neg_bTy_float": 0.00474,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|P-ACT-LB_1s|Strict|Stiff_reh|Thermal_WIMP",
+      "regime": "E2",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "9/10000",
+      "neg_bTy_float": 0.0009,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|P-ACT-LB_1s|Strict|Stiff_reh|Non_thermal_DM",
+      "regime": "E2",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "9/10000",
+      "neg_bTy_float": 0.0009,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|P-ACT-LB_1s|Metastable|Standard_reh|Thermal_WIMP",
+      "regime": "E2",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "237/50000",
+      "neg_bTy_float": 0.00474,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|P-ACT-LB_1s|Metastable|Standard_reh|Non_thermal_DM",
+      "regime": "E2",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "237/50000",
+      "neg_bTy_float": 0.00474,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|P-ACT-LB_1s|Metastable|Stiff_reh|Thermal_WIMP",
+      "regime": "E2",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "9/10000",
+      "neg_bTy_float": 0.0009,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E2|P-ACT-LB_1s|Metastable|Stiff_reh|Non_thermal_DM",
+      "regime": "E2",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "9/10000",
+      "neg_bTy_float": 0.0009,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|Planck18_1s|Strict|Standard_reh|Thermal_WIMP",
+      "regime": "E3",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "witness_x": [
+        1.29667,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|Planck18_1s|Strict|Standard_reh|Non_thermal_DM",
+      "regime": "E3",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "witness_x": [
+        1.3,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|Planck18_1s|Strict|Stiff_reh|Thermal_WIMP",
+      "regime": "E3",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "witness_x": [
+        1.29667,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|Planck18_1s|Strict|Stiff_reh|Non_thermal_DM",
+      "regime": "E3",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "witness_x": [
+        1.3,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|Planck18_1s|Metastable|Standard_reh|Thermal_WIMP",
+      "regime": "E3",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "witness_x": [
+        1.29667,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|Planck18_1s|Metastable|Standard_reh|Non_thermal_DM",
+      "regime": "E3",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "witness_x": [
+        1.3,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|Planck18_1s|Metastable|Stiff_reh|Thermal_WIMP",
+      "regime": "E3",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "witness_x": [
+        1.29667,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|Planck18_1s|Metastable|Stiff_reh|Non_thermal_DM",
+      "regime": "E3",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "witness_x": [
+        1.3,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|P-ACT-LB_1s|Strict|Standard_reh|Thermal_WIMP",
+      "regime": "E3",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "237/50000",
+      "neg_bTy_float": 0.00474,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|P-ACT-LB_1s|Strict|Standard_reh|Non_thermal_DM",
+      "regime": "E3",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "237/50000",
+      "neg_bTy_float": 0.00474,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|P-ACT-LB_1s|Strict|Stiff_reh|Thermal_WIMP",
+      "regime": "E3",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "9/10000",
+      "neg_bTy_float": 0.0009,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|P-ACT-LB_1s|Strict|Stiff_reh|Non_thermal_DM",
+      "regime": "E3",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "9/10000",
+      "neg_bTy_float": 0.0009,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|P-ACT-LB_1s|Metastable|Standard_reh|Thermal_WIMP",
+      "regime": "E3",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "237/50000",
+      "neg_bTy_float": 0.00474,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|P-ACT-LB_1s|Metastable|Standard_reh|Non_thermal_DM",
+      "regime": "E3",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "237/50000",
+      "neg_bTy_float": 0.00474,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|P-ACT-LB_1s|Metastable|Stiff_reh|Thermal_WIMP",
+      "regime": "E3",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "9/10000",
+      "neg_bTy_float": 0.0009,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E3|P-ACT-LB_1s|Metastable|Stiff_reh|Non_thermal_DM",
+      "regime": "E3",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "9/10000",
+      "neg_bTy_float": 0.0009,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|Planck18_1s|Strict|Standard_reh|Thermal_WIMP",
+      "regime": "E4",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "witness_x": [
+        1.35667,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|Planck18_1s|Strict|Standard_reh|Non_thermal_DM",
+      "regime": "E4",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "witness_x": [
+        2.0,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|Planck18_1s|Strict|Stiff_reh|Thermal_WIMP",
+      "regime": "E4",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "witness_x": [
+        1.35667,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|Planck18_1s|Strict|Stiff_reh|Non_thermal_DM",
+      "regime": "E4",
+      "cmb": "Planck18_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "witness_x": [
+        2.0,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|Planck18_1s|Metastable|Standard_reh|Thermal_WIMP",
+      "regime": "E4",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "witness_x": [
+        1.35667,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|Planck18_1s|Metastable|Standard_reh|Non_thermal_DM",
+      "regime": "E4",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "witness_x": [
+        2.0,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|Planck18_1s|Metastable|Stiff_reh|Thermal_WIMP",
+      "regime": "E4",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "witness_x": [
+        1.35667,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|Planck18_1s|Metastable|Stiff_reh|Non_thermal_DM",
+      "regime": "E4",
+      "cmb": "Planck18_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "witness_x": [
+        2.0,
+        0.51667,
+        50.875,
+        0.9607,
+        0.0,
+        11.0
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|P-ACT-LB_1s|Strict|Standard_reh|Thermal_WIMP",
+      "regime": "E4",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "237/50000",
+      "neg_bTy_float": 0.00474,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|P-ACT-LB_1s|Strict|Standard_reh|Non_thermal_DM",
+      "regime": "E4",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "237/50000",
+      "neg_bTy_float": 0.00474,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|P-ACT-LB_1s|Strict|Stiff_reh|Thermal_WIMP",
+      "regime": "E4",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "9/10000",
+      "neg_bTy_float": 0.0009,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|P-ACT-LB_1s|Strict|Stiff_reh|Non_thermal_DM",
+      "regime": "E4",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Strict",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "9/10000",
+      "neg_bTy_float": 0.0009,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|P-ACT-LB_1s|Metastable|Standard_reh|Thermal_WIMP",
+      "regime": "E4",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "237/50000",
+      "neg_bTy_float": 0.00474,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|P-ACT-LB_1s|Metastable|Standard_reh|Non_thermal_DM",
+      "regime": "E4",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Standard_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "237/50000",
+      "neg_bTy_float": 0.00474,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Standard_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Standard_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|P-ACT-LB_1s|Metastable|Stiff_reh|Thermal_WIMP",
+      "regime": "E4",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 18,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "9/10000",
+      "neg_bTy_float": 0.0009,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E4|P-ACT-LB_1s|Metastable|Stiff_reh|Non_thermal_DM",
+      "regime": "E4",
+      "cmb": "P-ACT-LB_1s",
+      "stability": "Metastable",
+      "reheating": "Stiff_reh",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "scipy_agrees": true,
+      "n_constraints": 16,
+      "farkas_verified_fraction": true,
+      "farkas_verified_sympy": true,
+      "neg_bTy_rational": "9/10000",
+      "neg_bTy_float": 0.0009,
+      "dual_support_size": 3,
+      "dual_support": [
+        {
+          "name": "reheating_Stiff_reh_Nstar_hi",
+          "y": "1/1250"
+        },
+        {
+          "name": "inflation_ns_Nstar_env_hi",
+          "y": "1"
+        },
+        {
+          "name": "CMB_P-ACT-LB_1s_ns_lo",
+          "y": "1"
+        }
+      ],
+      "active_core_size": 3,
+      "active_core": [
+        "reheating_Stiff_reh_Nstar_hi",
+        "inflation_ns_Nstar_env_hi",
+        "CMB_P-ACT-LB_1s_ns_lo"
+      ],
+      "active_core_categories": [
+        "cmb",
+        "inflation",
+        "reheating"
+      ],
+      "lambda_UV_active_in_core": false
+    }
+  ],
+  "dm_stability_uv_subcases": [
+    {
+      "case_id": "E1|Strict|Thermal_WIMP|DM_Stab_UV_only",
+      "regime": "E1",
+      "stability": "Strict",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "farkas_verified_sympy": true,
+      "neg_bTy_float": 0.66,
+      "active_core": [
+        "regime_E1_um_hi",
+        "thermal_freezeout_lo",
+        "DD_LZ_fN_0.28"
+      ],
+      "active_core_categories": [
+        "direct_detection",
+        "dm_production",
+        "regime"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|Strict|Non_thermal_DM|DM_Stab_UV_only",
+      "regime": "E1",
+      "stability": "Strict",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": false,
+      "farkas_verified_sympy": true,
+      "neg_bTy_float": 0.4025,
+      "active_core": [
+        "regime_E1_um_hi",
+        "DD_LZ_fN_0.28",
+        "SM_RG_portal_stab_m_t_172.28_as_0.1189",
+        "stability_Strict_lam_min_ge_0"
+      ],
+      "active_core_categories": [
+        "direct_detection",
+        "regime",
+        "stability"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|Metastable|Thermal_WIMP|DM_Stab_UV_only",
+      "regime": "E1",
+      "stability": "Metastable",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": false,
+      "farkas_verified_sympy": true,
+      "neg_bTy_float": 0.66,
+      "active_core": [
+        "regime_E1_um_hi",
+        "thermal_freezeout_lo",
+        "DD_LZ_fN_0.28"
+      ],
+      "active_core_categories": [
+        "direct_detection",
+        "dm_production",
+        "regime"
+      ],
+      "lambda_UV_active_in_core": false
+    },
+    {
+      "case_id": "E1|Metastable|Non_thermal_DM|DM_Stab_UV_only",
+      "regime": "E1",
+      "stability": "Metastable",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true
+    },
+    {
+      "case_id": "E2|Strict|Thermal_WIMP|DM_Stab_UV_only",
+      "regime": "E2",
+      "stability": "Strict",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true
+    },
+    {
+      "case_id": "E2|Strict|Non_thermal_DM|DM_Stab_UV_only",
+      "regime": "E2",
+      "stability": "Strict",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true
+    },
+    {
+      "case_id": "E2|Metastable|Thermal_WIMP|DM_Stab_UV_only",
+      "regime": "E2",
+      "stability": "Metastable",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true
+    },
+    {
+      "case_id": "E2|Metastable|Non_thermal_DM|DM_Stab_UV_only",
+      "regime": "E2",
+      "stability": "Metastable",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true
+    },
+    {
+      "case_id": "E3|Strict|Thermal_WIMP|DM_Stab_UV_only",
+      "regime": "E3",
+      "stability": "Strict",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true
+    },
+    {
+      "case_id": "E3|Strict|Non_thermal_DM|DM_Stab_UV_only",
+      "regime": "E3",
+      "stability": "Strict",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true
+    },
+    {
+      "case_id": "E3|Metastable|Thermal_WIMP|DM_Stab_UV_only",
+      "regime": "E3",
+      "stability": "Metastable",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true
+    },
+    {
+      "case_id": "E3|Metastable|Non_thermal_DM|DM_Stab_UV_only",
+      "regime": "E3",
+      "stability": "Metastable",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true
+    },
+    {
+      "case_id": "E4|Strict|Thermal_WIMP|DM_Stab_UV_only",
+      "regime": "E4",
+      "stability": "Strict",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true
+    },
+    {
+      "case_id": "E4|Strict|Non_thermal_DM|DM_Stab_UV_only",
+      "regime": "E4",
+      "stability": "Strict",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true
+    },
+    {
+      "case_id": "E4|Metastable|Thermal_WIMP|DM_Stab_UV_only",
+      "regime": "E4",
+      "stability": "Metastable",
+      "dm_prod": "Thermal_WIMP",
+      "feasible": true
+    },
+    {
+      "case_id": "E4|Metastable|Non_thermal_DM|DM_Stab_UV_only",
+      "regime": "E4",
+      "stability": "Metastable",
+      "dm_prod": "Non_thermal_DM",
+      "feasible": true
+    }
+  ]
+}

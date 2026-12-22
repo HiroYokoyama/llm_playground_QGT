@@ -1,0 +1,133 @@
+{
+  "benchmark": "Wave 40 Track A4 v3 (Q^8 Exact Rational Farkas Proof)",
+  "date": "2026-12-22",
+  "variables": [
+    "n_s",
+    "r",
+    "log10_M_R",
+    "log10_Treh",
+    "lam_HS",
+    "lam_H_min",
+    "dNeff",
+    "k_eff"
+  ],
+  "total_branches": 320,
+  "n_feasible": 116,
+  "n_infeasible": 204,
+  "n_primal_verified_sympy": 116,
+  "n_farkas_verified_sympy": 204,
+  "n_non_factorizable_cores": 204,
+  "n_leave_one_out_minimal": 204,
+  "min_core_size": 3,
+  "max_core_size": 4,
+  "core_size_distribution": {
+    "3": 65,
+    "4": 139
+  },
+  "minimal_eft_k5_survivors_by_regime": {
+    "R1": [],
+    "R2": [],
+    "R3": [],
+    "R4": []
+  },
+  "min_feasible_k_table": {
+    "C1": {
+      "R1": null,
+      "R2": null,
+      "R3": null,
+      "R4": null
+    },
+    "C2": {
+      "R1": null,
+      "R2": null,
+      "R3": null,
+      "R4": null
+    },
+    "C3": {
+      "R1": 7,
+      "R2": 7,
+      "R3": 7,
+      "R4": 7
+    },
+    "C4": {
+      "R1": 7,
+      "R2": 7,
+      "R3": 7,
+      "R4": 7
+    },
+    "C5": {
+      "R1": 7,
+      "R2": 7,
+      "R3": 7,
+      "R4": 7
+    },
+    "C6": {
+      "R1": 6,
+      "R2": 6,
+      "R3": 6,
+      "R4": 6
+    },
+    "C7": {
+      "R1": 6,
+      "R2": 6,
+      "R3": 6,
+      "R4": 6
+    },
+    "C8": {
+      "R1": 6,
+      "R2": 6,
+      "R3": 6,
+      "R4": 6
+    },
+    "C9": {
+      "R1": null,
+      "R2": 8,
+      "R3": null,
+      "R4": null
+    },
+    "C10": {
+      "R1": 8,
+      "R2": 7,
+      "R3": null,
+      "R4": 8
+    },
+    "C11": {
+      "R1": 7,
+      "R2": 7,
+      "R3": 7,
+      "R4": 7
+    },
+    "C12": {
+      "R1": null,
+      "R2": null,
+      "R3": null,
+      "R4": null
+    },
+    "S1": {
+      "R1": 6,
+      "R2": 6,
+      "R3": 6,
+      "R4": 6
+    },
+    "S2": {
+      "R1": null,
+      "R2": 4,
+      "R3": null,
+      "R4": null
+    },
+    "S3": {
+      "R1": 5,
+      "R2": 5,
+      "R3": 5,
+      "R4": 5
+    },
+    "S4": {
+      "R1": 4,
+      "R2": 4,
+      "R3": null,
+      "R4": null
+    }
+  },
+  "runtime_seconds": 10.322,
+  "verdict": "PASS"
+}

@@ -1,0 +1,997 @@
+{
+  "metadata": {
+    "track": "Wave 40 Track A2",
+    "date": "2026-12-22",
+    "formula": "Delta_N_eff(T_dec) = (4/7) * g_eff_X * (10.75 / g_*s(T_dec))^(4/3)",
+    "g_star_s_source": "Borsanyi et al. (2016) benchmark interpolation (PCHIP, T in [1 MeV, 1e15 GeV])",
+    "experiments_1sigma": {
+      "Planck_2018": 0.17,
+      "Simons_Observatory": 0.05,
+      "CMB_S4": 0.03,
+      "CMB_HD_PICO": 0.014
+    }
+  },
+  "high_T_asymptotes_gt_Mt": {
+    "1_real_scalar": {
+      "g_eff_X": 1.0,
+      "g_star_s": 106.75,
+      "delta_N_eff": 0.026772,
+      "sigma": {
+        "Planck_2018": 0.157,
+        "Simons_Observatory": 0.535,
+        "CMB_S4": 0.892,
+        "CMB_HD_PICO": 1.912
+      }
+    },
+    "1_Weyl_fermion": {
+      "g_eff_X": 1.75,
+      "g_star_s": 106.75,
+      "delta_N_eff": 0.046851,
+      "sigma": {
+        "Planck_2018": 0.276,
+        "Simons_Observatory": 0.937,
+        "CMB_S4": 1.562,
+        "CMB_HD_PICO": 3.347
+      }
+    },
+    "3_RHNs_Weyl": {
+      "g_eff_X": 5.25,
+      "g_star_s": 106.75,
+      "delta_N_eff": 0.140554,
+      "sigma": {
+        "Planck_2018": 0.827,
+        "Simons_Observatory": 2.811,
+        "CMB_S4": 4.685,
+        "CMB_HD_PICO": 10.04
+      }
+    }
+  },
+  "species_vs_Tdec": {
+    "1_real_scalar": [
+      {
+        "T_dec_GeV": 0.001,
+        "g_star_s": 10.75,
+        "delta_N_eff": 0.571429,
+        "sigma": {
+          "Planck_2018": 3.361,
+          "Simons_Observatory": 11.429,
+          "CMB_S4": 19.048,
+          "CMB_HD_PICO": 40.816
+        }
+      },
+      {
+        "T_dec_GeV": 0.01,
+        "g_star_s": 10.77,
+        "delta_N_eff": 0.570014,
+        "sigma": {
+          "Planck_2018": 3.353,
+          "Simons_Observatory": 11.4,
+          "CMB_S4": 19.0,
+          "CMB_HD_PICO": 40.715
+        }
+      },
+      {
+        "T_dec_GeV": 0.05,
+        "g_star_s": 12.3998,
+        "delta_N_eff": 0.472377,
+        "sigma": {
+          "Planck_2018": 2.779,
+          "Simons_Observatory": 9.448,
+          "CMB_S4": 15.746,
+          "CMB_HD_PICO": 33.741
+        }
+      },
+      {
+        "T_dec_GeV": 0.1,
+        "g_star_s": 18.3,
+        "delta_N_eff": 0.281129,
+        "sigma": {
+          "Planck_2018": 1.654,
+          "Simons_Observatory": 5.623,
+          "CMB_S4": 9.371,
+          "CMB_HD_PICO": 20.081
+        }
+      },
+      {
+        "T_dec_GeV": 0.15,
+        "g_star_s": 28.0073,
+        "delta_N_eff": 0.159396,
+        "sigma": {
+          "Planck_2018": 0.938,
+          "Simons_Observatory": 3.188,
+          "CMB_S4": 5.313,
+          "CMB_HD_PICO": 11.385
+        }
+      },
+      {
+        "T_dec_GeV": 0.2,
+        "g_star_s": 40.8031,
+        "delta_N_eff": 0.096512,
+        "sigma": {
+          "Planck_2018": 0.568,
+          "Simons_Observatory": 1.93,
+          "CMB_S4": 3.217,
+          "CMB_HD_PICO": 6.894
+        }
+      },
+      {
+        "T_dec_GeV": 0.3,
+        "g_star_s": 55.0073,
+        "delta_N_eff": 0.064806,
+        "sigma": {
+          "Planck_2018": 0.381,
+          "Simons_Observatory": 1.296,
+          "CMB_S4": 2.16,
+          "CMB_HD_PICO": 4.629
+        }
+      },
+      {
+        "T_dec_GeV": 0.5,
+        "g_star_s": 65.4989,
+        "delta_N_eff": 0.051349,
+        "sigma": {
+          "Planck_2018": 0.302,
+          "Simons_Observatory": 1.027,
+          "CMB_S4": 1.712,
+          "CMB_HD_PICO": 3.668
+        }
+      },
+      {
+        "T_dec_GeV": 1.0,
+        "g_star_s": 74.0,
+        "delta_N_eff": 0.043638,
+        "sigma": {
+          "Planck_2018": 0.257,
+          "Simons_Observatory": 0.873,
+          "CMB_S4": 1.455,
+          "CMB_HD_PICO": 3.117
+        }
+      },
+      {
+        "T_dec_GeV": 5.0,
+        "g_star_s": 85.7996,
+        "delta_N_eff": 0.035826,
+        "sigma": {
+          "Planck_2018": 0.211,
+          "Simons_Observatory": 0.717,
+          "CMB_S4": 1.194,
+          "CMB_HD_PICO": 2.559
+        }
+      },
+      {
+        "T_dec_GeV": 10.0,
+        "g_star_s": 89.0,
+        "delta_N_eff": 0.034118,
+        "sigma": {
+          "Planck_2018": 0.201,
+          "Simons_Observatory": 0.682,
+          "CMB_S4": 1.137,
+          "CMB_HD_PICO": 2.437
+        }
+      },
+      {
+        "T_dec_GeV": 100.0,
+        "g_star_s": 102.0,
+        "delta_N_eff": 0.028447,
+        "sigma": {
+          "Planck_2018": 0.167,
+          "Simons_Observatory": 0.569,
+          "CMB_S4": 0.948,
+          "CMB_HD_PICO": 2.032
+        }
+      },
+      {
+        "T_dec_GeV": 173.0,
+        "g_star_s": 105.6122,
+        "delta_N_eff": 0.027157,
+        "sigma": {
+          "Planck_2018": 0.16,
+          "Simons_Observatory": 0.543,
+          "CMB_S4": 0.905,
+          "CMB_HD_PICO": 1.94
+        }
+      },
+      {
+        "T_dec_GeV": 1000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.026772,
+        "sigma": {
+          "Planck_2018": 0.157,
+          "Simons_Observatory": 0.535,
+          "CMB_S4": 0.892,
+          "CMB_HD_PICO": 1.912
+        }
+      },
+      {
+        "T_dec_GeV": 1000000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.026772,
+        "sigma": {
+          "Planck_2018": 0.157,
+          "Simons_Observatory": 0.535,
+          "CMB_S4": 0.892,
+          "CMB_HD_PICO": 1.912
+        }
+      },
+      {
+        "T_dec_GeV": 1000000000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.026772,
+        "sigma": {
+          "Planck_2018": 0.157,
+          "Simons_Observatory": 0.535,
+          "CMB_S4": 0.892,
+          "CMB_HD_PICO": 1.912
+        }
+      },
+      {
+        "T_dec_GeV": 1000000000000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.026772,
+        "sigma": {
+          "Planck_2018": 0.157,
+          "Simons_Observatory": 0.535,
+          "CMB_S4": 0.892,
+          "CMB_HD_PICO": 1.912
+        }
+      },
+      {
+        "T_dec_GeV": 1000000000000000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.026772,
+        "sigma": {
+          "Planck_2018": 0.157,
+          "Simons_Observatory": 0.535,
+          "CMB_S4": 0.892,
+          "CMB_HD_PICO": 1.912
+        }
+      }
+    ],
+    "1_Weyl_fermion": [
+      {
+        "T_dec_GeV": 0.001,
+        "g_star_s": 10.75,
+        "delta_N_eff": 1.0,
+        "sigma": {
+          "Planck_2018": 5.882,
+          "Simons_Observatory": 20.0,
+          "CMB_S4": 33.333,
+          "CMB_HD_PICO": 71.429
+        }
+      },
+      {
+        "T_dec_GeV": 0.01,
+        "g_star_s": 10.77,
+        "delta_N_eff": 0.997525,
+        "sigma": {
+          "Planck_2018": 5.868,
+          "Simons_Observatory": 19.95,
+          "CMB_S4": 33.251,
+          "CMB_HD_PICO": 71.252
+        }
+      },
+      {
+        "T_dec_GeV": 0.05,
+        "g_star_s": 12.3998,
+        "delta_N_eff": 0.826661,
+        "sigma": {
+          "Planck_2018": 4.863,
+          "Simons_Observatory": 16.533,
+          "CMB_S4": 27.555,
+          "CMB_HD_PICO": 59.047
+        }
+      },
+      {
+        "T_dec_GeV": 0.1,
+        "g_star_s": 18.3,
+        "delta_N_eff": 0.491975,
+        "sigma": {
+          "Planck_2018": 2.894,
+          "Simons_Observatory": 9.84,
+          "CMB_S4": 16.399,
+          "CMB_HD_PICO": 35.141
+        }
+      },
+      {
+        "T_dec_GeV": 0.15,
+        "g_star_s": 28.0073,
+        "delta_N_eff": 0.278943,
+        "sigma": {
+          "Planck_2018": 1.641,
+          "Simons_Observatory": 5.579,
+          "CMB_S4": 9.298,
+          "CMB_HD_PICO": 19.925
+        }
+      },
+      {
+        "T_dec_GeV": 0.2,
+        "g_star_s": 40.8031,
+        "delta_N_eff": 0.168897,
+        "sigma": {
+          "Planck_2018": 0.994,
+          "Simons_Observatory": 3.378,
+          "CMB_S4": 5.63,
+          "CMB_HD_PICO": 12.064
+        }
+      },
+      {
+        "T_dec_GeV": 0.3,
+        "g_star_s": 55.0073,
+        "delta_N_eff": 0.11341,
+        "sigma": {
+          "Planck_2018": 0.667,
+          "Simons_Observatory": 2.268,
+          "CMB_S4": 3.78,
+          "CMB_HD_PICO": 8.101
+        }
+      },
+      {
+        "T_dec_GeV": 0.5,
+        "g_star_s": 65.4989,
+        "delta_N_eff": 0.08986,
+        "sigma": {
+          "Planck_2018": 0.529,
+          "Simons_Observatory": 1.797,
+          "CMB_S4": 2.995,
+          "CMB_HD_PICO": 6.419
+        }
+      },
+      {
+        "T_dec_GeV": 1.0,
+        "g_star_s": 74.0,
+        "delta_N_eff": 0.076366,
+        "sigma": {
+          "Planck_2018": 0.449,
+          "Simons_Observatory": 1.527,
+          "CMB_S4": 2.546,
+          "CMB_HD_PICO": 5.455
+        }
+      },
+      {
+        "T_dec_GeV": 5.0,
+        "g_star_s": 85.7996,
+        "delta_N_eff": 0.062695,
+        "sigma": {
+          "Planck_2018": 0.369,
+          "Simons_Observatory": 1.254,
+          "CMB_S4": 2.09,
+          "CMB_HD_PICO": 4.478
+        }
+      },
+      {
+        "T_dec_GeV": 10.0,
+        "g_star_s": 89.0,
+        "delta_N_eff": 0.059707,
+        "sigma": {
+          "Planck_2018": 0.351,
+          "Simons_Observatory": 1.194,
+          "CMB_S4": 1.99,
+          "CMB_HD_PICO": 4.265
+        }
+      },
+      {
+        "T_dec_GeV": 100.0,
+        "g_star_s": 102.0,
+        "delta_N_eff": 0.049783,
+        "sigma": {
+          "Planck_2018": 0.293,
+          "Simons_Observatory": 0.996,
+          "CMB_S4": 1.659,
+          "CMB_HD_PICO": 3.556
+        }
+      },
+      {
+        "T_dec_GeV": 173.0,
+        "g_star_s": 105.6122,
+        "delta_N_eff": 0.047525,
+        "sigma": {
+          "Planck_2018": 0.28,
+          "Simons_Observatory": 0.951,
+          "CMB_S4": 1.584,
+          "CMB_HD_PICO": 3.395
+        }
+      },
+      {
+        "T_dec_GeV": 1000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.046851,
+        "sigma": {
+          "Planck_2018": 0.276,
+          "Simons_Observatory": 0.937,
+          "CMB_S4": 1.562,
+          "CMB_HD_PICO": 3.347
+        }
+      },
+      {
+        "T_dec_GeV": 1000000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.046851,
+        "sigma": {
+          "Planck_2018": 0.276,
+          "Simons_Observatory": 0.937,
+          "CMB_S4": 1.562,
+          "CMB_HD_PICO": 3.347
+        }
+      },
+      {
+        "T_dec_GeV": 1000000000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.046851,
+        "sigma": {
+          "Planck_2018": 0.276,
+          "Simons_Observatory": 0.937,
+          "CMB_S4": 1.562,
+          "CMB_HD_PICO": 3.347
+        }
+      },
+      {
+        "T_dec_GeV": 1000000000000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.046851,
+        "sigma": {
+          "Planck_2018": 0.276,
+          "Simons_Observatory": 0.937,
+          "CMB_S4": 1.562,
+          "CMB_HD_PICO": 3.347
+        }
+      },
+      {
+        "T_dec_GeV": 1000000000000000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.046851,
+        "sigma": {
+          "Planck_2018": 0.276,
+          "Simons_Observatory": 0.937,
+          "CMB_S4": 1.562,
+          "CMB_HD_PICO": 3.347
+        }
+      }
+    ],
+    "3_RHNs_Weyl": [
+      {
+        "T_dec_GeV": 0.001,
+        "g_star_s": 10.75,
+        "delta_N_eff": 3.0,
+        "sigma": {
+          "Planck_2018": 17.647,
+          "Simons_Observatory": 60.0,
+          "CMB_S4": 100.0,
+          "CMB_HD_PICO": 214.286
+        }
+      },
+      {
+        "T_dec_GeV": 0.01,
+        "g_star_s": 10.77,
+        "delta_N_eff": 2.992574,
+        "sigma": {
+          "Planck_2018": 17.603,
+          "Simons_Observatory": 59.851,
+          "CMB_S4": 99.752,
+          "CMB_HD_PICO": 213.755
+        }
+      },
+      {
+        "T_dec_GeV": 0.05,
+        "g_star_s": 12.3998,
+        "delta_N_eff": 2.479982,
+        "sigma": {
+          "Planck_2018": 14.588,
+          "Simons_Observatory": 49.6,
+          "CMB_S4": 82.666,
+          "CMB_HD_PICO": 177.142
+        }
+      },
+      {
+        "T_dec_GeV": 0.1,
+        "g_star_s": 18.3,
+        "delta_N_eff": 1.475925,
+        "sigma": {
+          "Planck_2018": 8.682,
+          "Simons_Observatory": 29.519,
+          "CMB_S4": 49.198,
+          "CMB_HD_PICO": 105.423
+        }
+      },
+      {
+        "T_dec_GeV": 0.15,
+        "g_star_s": 28.0073,
+        "delta_N_eff": 0.836829,
+        "sigma": {
+          "Planck_2018": 4.923,
+          "Simons_Observatory": 16.737,
+          "CMB_S4": 27.894,
+          "CMB_HD_PICO": 59.774
+        }
+      },
+      {
+        "T_dec_GeV": 0.2,
+        "g_star_s": 40.8031,
+        "delta_N_eff": 0.50669,
+        "sigma": {
+          "Planck_2018": 2.981,
+          "Simons_Observatory": 10.134,
+          "CMB_S4": 16.89,
+          "CMB_HD_PICO": 36.192
+        }
+      },
+      {
+        "T_dec_GeV": 0.3,
+        "g_star_s": 55.0073,
+        "delta_N_eff": 0.34023,
+        "sigma": {
+          "Planck_2018": 2.001,
+          "Simons_Observatory": 6.805,
+          "CMB_S4": 11.341,
+          "CMB_HD_PICO": 24.302
+        }
+      },
+      {
+        "T_dec_GeV": 0.5,
+        "g_star_s": 65.4989,
+        "delta_N_eff": 0.26958,
+        "sigma": {
+          "Planck_2018": 1.586,
+          "Simons_Observatory": 5.392,
+          "CMB_S4": 8.986,
+          "CMB_HD_PICO": 19.256
+        }
+      },
+      {
+        "T_dec_GeV": 1.0,
+        "g_star_s": 74.0,
+        "delta_N_eff": 0.229099,
+        "sigma": {
+          "Planck_2018": 1.348,
+          "Simons_Observatory": 4.582,
+          "CMB_S4": 7.637,
+          "CMB_HD_PICO": 16.364
+        }
+      },
+      {
+        "T_dec_GeV": 5.0,
+        "g_star_s": 85.7996,
+        "delta_N_eff": 0.188084,
+        "sigma": {
+          "Planck_2018": 1.106,
+          "Simons_Observatory": 3.762,
+          "CMB_S4": 6.269,
+          "CMB_HD_PICO": 13.435
+        }
+      },
+      {
+        "T_dec_GeV": 10.0,
+        "g_star_s": 89.0,
+        "delta_N_eff": 0.179121,
+        "sigma": {
+          "Planck_2018": 1.054,
+          "Simons_Observatory": 3.582,
+          "CMB_S4": 5.971,
+          "CMB_HD_PICO": 12.794
+        }
+      },
+      {
+        "T_dec_GeV": 100.0,
+        "g_star_s": 102.0,
+        "delta_N_eff": 0.149348,
+        "sigma": {
+          "Planck_2018": 0.879,
+          "Simons_Observatory": 2.987,
+          "CMB_S4": 4.978,
+          "CMB_HD_PICO": 10.668
+        }
+      },
+      {
+        "T_dec_GeV": 173.0,
+        "g_star_s": 105.6122,
+        "delta_N_eff": 0.142576,
+        "sigma": {
+          "Planck_2018": 0.839,
+          "Simons_Observatory": 2.852,
+          "CMB_S4": 4.753,
+          "CMB_HD_PICO": 10.184
+        }
+      },
+      {
+        "T_dec_GeV": 1000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.140554,
+        "sigma": {
+          "Planck_2018": 0.827,
+          "Simons_Observatory": 2.811,
+          "CMB_S4": 4.685,
+          "CMB_HD_PICO": 10.04
+        }
+      },
+      {
+        "T_dec_GeV": 1000000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.140554,
+        "sigma": {
+          "Planck_2018": 0.827,
+          "Simons_Observatory": 2.811,
+          "CMB_S4": 4.685,
+          "CMB_HD_PICO": 10.04
+        }
+      },
+      {
+        "T_dec_GeV": 1000000000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.140554,
+        "sigma": {
+          "Planck_2018": 0.827,
+          "Simons_Observatory": 2.811,
+          "CMB_S4": 4.685,
+          "CMB_HD_PICO": 10.04
+        }
+      },
+      {
+        "T_dec_GeV": 1000000000000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.140554,
+        "sigma": {
+          "Planck_2018": 0.827,
+          "Simons_Observatory": 2.811,
+          "CMB_S4": 4.685,
+          "CMB_HD_PICO": 10.04
+        }
+      },
+      {
+        "T_dec_GeV": 1000000000000000.0,
+        "g_star_s": 106.75,
+        "delta_N_eff": 0.140554,
+        "sigma": {
+          "Planck_2018": 0.827,
+          "Simons_Observatory": 2.811,
+          "CMB_S4": 4.685,
+          "CMB_HD_PICO": 10.04
+        }
+      }
+    ]
+  },
+  "qcd_axion_post_inflationary": {
+    "f_a_range_GeV": [
+      10000000000.0,
+      220000000000.0
+    ],
+    "critical_f_a_pion_only_100MeV_GeV": 17260768.6,
+    "scan": [
+      {
+        "f_a_GeV": 10000000000.0,
+        "T_dec_gluon_GeV_GS11": 682157.02,
+        "T_dec_gluon_GeV_SSX13": 54758.17,
+        "alpha_s_at_Tdec": 0.05411,
+        "pion_Gamma_over_H_at_100MeV": "2.979e-06",
+        "g_star_s_at_Tdec": 106.75,
+        "delta_N_eff_thermal_eq": 0.026772,
+        "sigma_thermal_eq": {
+          "Planck_2018": 0.157,
+          "Simons_Observatory": 0.535,
+          "CMB_S4": 0.892,
+          "CMB_HD_PICO": 1.912
+        },
+        "freeze_in_suppression_if_Trh_lt_Tdec": {
+          "T_rh_1e4_GeV": 0.000392,
+          "T_rh_1e5_GeV": 0.003925,
+          "T_rh_1e6_GeV": 0.026772
+        }
+      },
+      {
+        "f_a_GeV": 20000000000.0,
+        "T_dec_gluon_GeV_GS11": 3641425.77,
+        "T_dec_gluon_GeV_SSX13": 259754.03,
+        "alpha_s_at_Tdec": 0.04915,
+        "pion_Gamma_over_H_at_100MeV": "7.448e-07",
+        "g_star_s_at_Tdec": 106.75,
+        "delta_N_eff_thermal_eq": 0.026772,
+        "sigma_thermal_eq": {
+          "Planck_2018": 0.157,
+          "Simons_Observatory": 0.535,
+          "CMB_S4": 0.892,
+          "CMB_HD_PICO": 1.912
+        },
+        "freeze_in_suppression_if_Trh_lt_Tdec": {
+          "T_rh_1e4_GeV": 7.4e-05,
+          "T_rh_1e5_GeV": 0.000735,
+          "T_rh_1e6_GeV": 0.007352
+        }
+      },
+      {
+        "f_a_GeV": 50000000000.0,
+        "T_dec_gluon_GeV_GS11": 31870630.15,
+        "T_dec_gluon_GeV_SSX13": 2033927.89,
+        "alpha_s_at_Tdec": 0.04393,
+        "pion_Gamma_over_H_at_100MeV": "1.192e-07",
+        "g_star_s_at_Tdec": 106.75,
+        "delta_N_eff_thermal_eq": 0.026772,
+        "sigma_thermal_eq": {
+          "Planck_2018": 0.157,
+          "Simons_Observatory": 0.535,
+          "CMB_S4": 0.892,
+          "CMB_HD_PICO": 1.912
+        },
+        "freeze_in_suppression_if_Trh_lt_Tdec": {
+          "T_rh_1e4_GeV": 8e-06,
+          "T_rh_1e5_GeV": 8.4e-05,
+          "T_rh_1e6_GeV": 0.00084
+        }
+      },
+      {
+        "f_a_GeV": 100000000000.0,
+        "T_dec_gluon_GeV_GS11": 160152619.6,
+        "T_dec_gluon_GeV_SSX13": 9648258.29,
+        "alpha_s_at_Tdec": 0.04071,
+        "pion_Gamma_over_H_at_100MeV": "2.979e-08",
+        "g_star_s_at_Tdec": 106.75,
+        "delta_N_eff_thermal_eq": 0.026772,
+        "sigma_thermal_eq": {
+          "Planck_2018": 0.157,
+          "Simons_Observatory": 0.535,
+          "CMB_S4": 0.892,
+          "CMB_HD_PICO": 1.912
+        },
+        "freeze_in_suppression_if_Trh_lt_Tdec": {
+          "T_rh_1e4_GeV": 2e-06,
+          "T_rh_1e5_GeV": 1.7e-05,
+          "T_rh_1e6_GeV": 0.000167
+        }
+      },
+      {
+        "f_a_GeV": 220000000000.0,
+        "T_dec_gluon_GeV_GS11": 982670225.37,
+        "T_dec_gluon_GeV_SSX13": 56693107.5,
+        "alpha_s_at_Tdec": 0.03762,
+        "pion_Gamma_over_H_at_100MeV": "6.156e-09",
+        "g_star_s_at_Tdec": 106.75,
+        "delta_N_eff_thermal_eq": 0.026772,
+        "sigma_thermal_eq": {
+          "Planck_2018": 0.157,
+          "Simons_Observatory": 0.535,
+          "CMB_S4": 0.892,
+          "CMB_HD_PICO": 1.912
+        },
+        "freeze_in_suppression_if_Trh_lt_Tdec": {
+          "T_rh_1e4_GeV": 0.0,
+          "T_rh_1e5_GeV": 3e-06,
+          "T_rh_1e6_GeV": 2.7e-05
+        }
+      }
+    ]
+  },
+  "freeze_in_dark_radiation": {
+    "table": [
+      {
+        "R_th": 1e-05,
+        "thermalization_fraction": 1e-05,
+        "scalar_delta_N_eff": 0.0,
+        "scalar_CMB_S4_sigma": 0.0,
+        "scalar_CMB_HD_sigma": 0.0,
+        "weyl_delta_N_eff": 0.0,
+        "weyl_CMB_S4_sigma": 0.0,
+        "weyl_CMB_HD_sigma": 0.0
+      },
+      {
+        "R_th": 0.0001,
+        "thermalization_fraction": 0.0001,
+        "scalar_delta_N_eff": 3e-06,
+        "scalar_CMB_S4_sigma": 0.0,
+        "scalar_CMB_HD_sigma": 0.0,
+        "weyl_delta_N_eff": 5e-06,
+        "weyl_CMB_S4_sigma": 0.0,
+        "weyl_CMB_HD_sigma": 0.0
+      },
+      {
+        "R_th": 0.001,
+        "thermalization_fraction": 0.001,
+        "scalar_delta_N_eff": 2.7e-05,
+        "scalar_CMB_S4_sigma": 0.001,
+        "scalar_CMB_HD_sigma": 0.002,
+        "weyl_delta_N_eff": 4.7e-05,
+        "weyl_CMB_S4_sigma": 0.002,
+        "weyl_CMB_HD_sigma": 0.003
+      },
+      {
+        "R_th": 0.01,
+        "thermalization_fraction": 0.00995,
+        "scalar_delta_N_eff": 0.000266,
+        "scalar_CMB_S4_sigma": 0.009,
+        "scalar_CMB_HD_sigma": 0.019,
+        "weyl_delta_N_eff": 0.000466,
+        "weyl_CMB_S4_sigma": 0.016,
+        "weyl_CMB_HD_sigma": 0.033
+      },
+      {
+        "R_th": 0.05,
+        "thermalization_fraction": 0.048771,
+        "scalar_delta_N_eff": 0.001306,
+        "scalar_CMB_S4_sigma": 0.044,
+        "scalar_CMB_HD_sigma": 0.093,
+        "weyl_delta_N_eff": 0.002285,
+        "weyl_CMB_S4_sigma": 0.076,
+        "weyl_CMB_HD_sigma": 0.163
+      },
+      {
+        "R_th": 0.1,
+        "thermalization_fraction": 0.095163,
+        "scalar_delta_N_eff": 0.002548,
+        "scalar_CMB_S4_sigma": 0.085,
+        "scalar_CMB_HD_sigma": 0.182,
+        "weyl_delta_N_eff": 0.004458,
+        "weyl_CMB_S4_sigma": 0.149,
+        "weyl_CMB_HD_sigma": 0.318
+      },
+      {
+        "R_th": 0.2,
+        "thermalization_fraction": 0.181269,
+        "scalar_delta_N_eff": 0.004853,
+        "scalar_CMB_S4_sigma": 0.162,
+        "scalar_CMB_HD_sigma": 0.347,
+        "weyl_delta_N_eff": 0.008493,
+        "weyl_CMB_S4_sigma": 0.283,
+        "weyl_CMB_HD_sigma": 0.607
+      },
+      {
+        "R_th": 0.5,
+        "thermalization_fraction": 0.393469,
+        "scalar_delta_N_eff": 0.010534,
+        "scalar_CMB_S4_sigma": 0.351,
+        "scalar_CMB_HD_sigma": 0.752,
+        "weyl_delta_N_eff": 0.018435,
+        "weyl_CMB_S4_sigma": 0.614,
+        "weyl_CMB_HD_sigma": 1.317
+      },
+      {
+        "R_th": 1.0,
+        "thermalization_fraction": 0.632121,
+        "scalar_delta_N_eff": 0.016923,
+        "scalar_CMB_S4_sigma": 0.564,
+        "scalar_CMB_HD_sigma": 1.209,
+        "weyl_delta_N_eff": 0.029616,
+        "weyl_CMB_S4_sigma": 0.987,
+        "weyl_CMB_HD_sigma": 2.115
+      },
+      {
+        "R_th": 3.0,
+        "thermalization_fraction": 0.950213,
+        "scalar_delta_N_eff": 0.025439,
+        "scalar_CMB_S4_sigma": 0.848,
+        "scalar_CMB_HD_sigma": 1.817,
+        "weyl_delta_N_eff": 0.044519,
+        "weyl_CMB_S4_sigma": 1.484,
+        "weyl_CMB_HD_sigma": 3.18
+      },
+      {
+        "R_th": 10.0,
+        "thermalization_fraction": 0.999955,
+        "scalar_delta_N_eff": 0.026771,
+        "scalar_CMB_S4_sigma": 0.892,
+        "scalar_CMB_HD_sigma": 1.912,
+        "weyl_delta_N_eff": 0.046849,
+        "weyl_CMB_S4_sigma": 1.562,
+        "weyl_CMB_HD_sigma": 3.346
+      }
+    ],
+    "R_th_for_2sigma_scalar_CMB_HD": "INF (max \u0394N_eff = 0.02683 < 2\u03c3 = 0.028)",
+    "R_th_for_2sigma_weyl_CMB_HD": 0.9104,
+    "R_th_for_3sigma_weyl_CMB_HD": 2.2677,
+    "R_th_for_1sigma_scalar_CMB_S4": "INF (max 0.02683 < 1\u03c3 = 0.03)",
+    "R_th_for_1sigma_weyl_CMB_S4": 1.0226
+  },
+  "curvaton_dark_radiation": {
+    "table": [
+      {
+        "f_DR_B_times_rdec": 0.001,
+        "delta_N_eff_Tdec_100GeV": 0.0029,
+        "delta_N_eff_Tdec_gt_Mt": 0.00286,
+        "sigma_CMB_S4_gt_Mt": 0.095,
+        "sigma_CMB_HD_gt_Mt": 0.204
+      },
+      {
+        "f_DR_B_times_rdec": 0.005,
+        "delta_N_eff_Tdec_100GeV": 0.01458,
+        "delta_N_eff_Tdec_gt_Mt": 0.01436,
+        "sigma_CMB_S4_gt_Mt": 0.479,
+        "sigma_CMB_HD_gt_Mt": 1.026
+      },
+      {
+        "f_DR_B_times_rdec": 0.01,
+        "delta_N_eff_Tdec_100GeV": 0.02931,
+        "delta_N_eff_Tdec_gt_Mt": 0.02887,
+        "sigma_CMB_S4_gt_Mt": 0.962,
+        "sigma_CMB_HD_gt_Mt": 2.062
+      },
+      {
+        "f_DR_B_times_rdec": 0.02,
+        "delta_N_eff_Tdec_100GeV": 0.05922,
+        "delta_N_eff_Tdec_gt_Mt": 0.05832,
+        "sigma_CMB_S4_gt_Mt": 1.944,
+        "sigma_CMB_HD_gt_Mt": 4.166
+      },
+      {
+        "f_DR_B_times_rdec": 0.05,
+        "delta_N_eff_Tdec_100GeV": 0.15272,
+        "delta_N_eff_Tdec_gt_Mt": 0.15042,
+        "sigma_CMB_S4_gt_Mt": 5.014,
+        "sigma_CMB_HD_gt_Mt": 10.744
+      },
+      {
+        "f_DR_B_times_rdec": 0.1,
+        "delta_N_eff_Tdec_100GeV": 0.3224,
+        "delta_N_eff_Tdec_gt_Mt": 0.31755,
+        "sigma_CMB_S4_gt_Mt": 10.585,
+        "sigma_CMB_HD_gt_Mt": 22.682
+      }
+    ],
+    "f_DR_2sigma_thresholds": {
+      "T_dec_gt_Mt": {
+        "Planck_2018": 0.10632,
+        "Simons_Observatory": 0.03381,
+        "CMB_S4": 0.02056,
+        "CMB_HD_PICO": 0.0097
+      },
+      "T_dec_1GeV": {
+        "Planck_2018": 0.09526,
+        "Simons_Observatory": 0.03004,
+        "CMB_S4": 0.01824,
+        "CMB_HD_PICO": 0.0086
+      }
+    }
+  },
+  "wave39_stealth_floor_coverage": [
+    {
+      "sector": "3_thermal_RHNs (T_dec > M_t)",
+      "delta_N_eff": 0.140554,
+      "CMB_S4_sigma": 4.685,
+      "CMB_HD_sigma": 10.04,
+      "status_CMB_S4_2041": "FALSIFIED (>4.7\u03c3; 2\u03c3 & 3\u03c3 cleared)",
+      "status_CMB_HD_2050": "FALSIFIED (>10\u03c3)"
+    },
+    {
+      "sector": "1_thermal_RHN_Weyl (T_dec > M_t)",
+      "delta_N_eff": 0.046851,
+      "CMB_S4_sigma": 1.562,
+      "CMB_HD_sigma": 3.347,
+      "status_CMB_S4_2041": "MARGINAL (~1.57\u03c3; below 2\u03c3 threshold 0.06)",
+      "status_CMB_HD_2050": "FALSIFIED (>3.35\u03c3; clears 3\u03c3 threshold 0.042)"
+    },
+    {
+      "sector": "1_real_scalar / Goldstone (T_dec > M_t)",
+      "delta_N_eff": 0.026772,
+      "CMB_S4_sigma": 0.892,
+      "CMB_HD_sigma": 1.912,
+      "status_CMB_S4_2041": "NOT FALSIFIED (<1\u03c3; 0.89\u03c3)",
+      "status_CMB_HD_2050": "MARGINAL (~1.92\u03c3; just below 2\u03c3 threshold 0.028)"
+    },
+    {
+      "sector": "Thermal_QCD_axion (f_a in [1e10, 2.2e11] GeV, T_rh > T_dec)",
+      "delta_N_eff": 0.026772,
+      "CMB_S4_sigma": 0.892,
+      "CMB_HD_sigma": 1.912,
+      "status_CMB_S4_2041": "NOT FALSIFIED (<1\u03c3; 0.89\u03c3)",
+      "status_CMB_HD_2050": "MARGINAL (~1.92\u03c3; requires T_rh > T_dec ~ 10^6\u201310^9 GeV)"
+    },
+    {
+      "sector": "Curvaton_DR (B_DR * r_dec >= 0.021 at CMB-S4; >= 0.0097 at CMB-HD)",
+      "delta_N_eff": "0.060 (S4 2\u03c3) / 0.028 (HD 2\u03c3)",
+      "CMB_S4_sigma": 2.0,
+      "CMB_HD_sigma": 2.0,
+      "status_CMB_S4_2041": "FALSIFIED for f_DR >= 2.06% (T_dec > M_t)",
+      "status_CMB_HD_2050": "FALSIFIED for f_DR >= 0.97% (T_dec > M_t)"
+    },
+    {
+      "sector": "Non-thermalized_FIMP (out-of-equilibrium, R_th << 1e-2)",
+      "delta_N_eff": "<< 1e-3",
+      "CMB_S4_sigma": "<< 0.033",
+      "CMB_HD_sigma": "<< 0.071",
+      "status_CMB_S4_2041": "INVISIBLE (\u0394N_eff << 1e-3)",
+      "status_CMB_HD_2050": "INVISIBLE (\u0394N_eff << 1e-3)"
+    },
+    {
+      "sector": "Bare_alpha_attractor / xi_H (no light relativistic BSM relic)",
+      "delta_N_eff": 0.0,
+      "CMB_S4_sigma": 0.0,
+      "CMB_HD_sigma": 0.0,
+      "status_CMB_S4_2041": "INVISIBLE to \u0394N_eff alone (needs r / n_s CMB-S4/LiteBIRD)",
+      "status_CMB_HD_2050": "INVISIBLE to \u0394N_eff alone"
+    }
+  ]
+}

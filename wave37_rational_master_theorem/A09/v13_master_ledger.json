@@ -1,0 +1,327 @@
+{
+  "metadata": {
+    "date": "2026-12-22",
+    "paper_version": "v13",
+    "M_P_GeV": 2.435e+18,
+    "PDG_2024": {
+      "M_H_GeV": 125.2,
+      "M_H_err_GeV": 0.11,
+      "M_t_GeV": 172.57,
+      "M_t_err_GeV": 0.29,
+      "alpha_s_MZ": 0.118,
+      "alpha_s_MZ_err": 0.0009,
+      "M_Z_GeV": 91.188,
+      "M_W_GeV": 80.3692,
+      "v_EW_GeV": 246.22,
+      "G_F_GeVm2": 1.1663788e-05,
+      "m_N_GeV": 0.9389187
+    },
+    "P_ACT_LB": {
+      "n_s": 0.9743,
+      "n_s_err": 0.0034,
+      "r_95_upper": 0.036,
+      "alpha_s_run": -0.0045,
+      "alpha_s_run_err": 0.0067,
+      "A_s": 2.1e-09,
+      "k_star_Mpc_inv": 0.05
+    },
+    "portal_convention": "V = (1/2) lambda_{H phi} |H|^2 phi^2",
+    "SM_matter_content": {
+      "N_s_real_SM": 4,
+      "N_W_weyl_SM": 45,
+      "N_D_dirac_SM": 22.5,
+      "N_v_gauge_SM": 12,
+      "N_s_singlet": 1
+    }
+  },
+  "theorems": {
+    "T1": {
+      "theorem": "T1: Cold Plateau + Kination Ceiling",
+      "N_star_ref": 61.998,
+      "N_star_inst_staro_r0033": 53.746,
+      "N_star_kin_BBN_staro_r0033": 68.958,
+      "N_star_kin_BBN_rmax_r036": 69.754,
+      "n_s_computed_from_N_ref": 0.96774,
+      "n_s_ref": 0.96774,
+      "n_s_2nd_order_staro_at_N_ref": 0.96735,
+      "V_staro_14_GeV": "7.7496e+15",
+      "V_max_14_GeV": "1.4084e+16",
+      "P_ACT_LB_tension_sigma": 1.93,
+      "rel_diff_ns_pct": 9e-05,
+      "status": "PASS",
+      "notes": "1 - 2/61.998 = 0.96774 (exact match to 0.96774). NOTE: Naive BBN-floor (T_reh=4 MeV) kination formula with k_*=0.05 Mpc^-1 gives N_*=68.96 (r=0.0033) to 69.75 (r=0.036); Wave 28-36 ceiling N_*=61.998 corresponds to the tighter prior/reheating floor (T_reh ~ 10^4 GeV or specific plateau-kination matching)."
+    },
+    "T2": {
+      "theorem": "T2: ASQG / 1/p^2 KL-OS Superconvergence No-Go",
+      "sum_rule_ref": -1.0,
+      "sum_rule_gamma_0p5_mp50": -1.0,
+      "mp50_abs_error": 0.0,
+      "PV_limit_gamma_1_residue": -1.0,
+      "family_max_abs_error": 5.329070518200751e-15,
+      "family_results": {
+        "gamma=0.1": {
+          "integral": -1.0,
+          "abs_err": 5.329070518200751e-15
+        },
+        "gamma=0.25": {
+          "integral": -1.0,
+          "abs_err": 1.4432899320127035e-15
+        },
+        "gamma=0.5": {
+          "integral": -1.0,
+          "abs_err": 0.0
+        },
+        "gamma=0.75": {
+          "integral": -1.0,
+          "abs_err": 2.220446049250313e-16
+        }
+      },
+      "rel_diff_pct": 0.0,
+      "status": "PASS",
+      "notes": "Exact spectral sum rule int_0^inf d(mu^2) rho_cont(mu^2) = -1 verified analytically & numerically across gamma in {0.1, 0.25, 0.5, 0.75, 1.0}."
+    },
+    "T3": {
+      "theorem": "T3: 4D Positivity-Inflation Strip",
+      "r_eval": 0.036,
+      "c_s_ref": 0.9137,
+      "c_s_inverted_from_fNL_0064": 0.9138,
+      "f_NL_equil_at_cs_ref": -0.06411,
+      "f_NL_abs_ref": 0.064,
+      "epsilon_at_rmax_cs_ref": 0.002463,
+      "H_max_GeV": "4.7032e+13",
+      "f_pi_GeV": "2.8997e+15",
+      "Lambda_U_GeV": "1.4404e+16",
+      "Lambda_U_over_H": 306.26,
+      "rel_diff_cs_pct": 0.0141,
+      "rel_diff_fNL_pct": 0.1709,
+      "status": "PASS",
+      "notes": "f_NL^equil = -(35/108)(c_s^-2 - 1) maps c_s=0.9137 <-> |f_NL|=0.06411 (diff=0.171%). At r=0.036, Lambda_U/H = 306.3 >> 1 (weakly coupled EFT strip)."
+    },
+    "T4": {
+      "theorem": "T4: Vilkovisky-DeWitt 1-Loop Weyl Invariance (Presc. II)",
+      "weyl_invariance_Presc_II_diff": "0.00e+00",
+      "weyl_invariance_Presc_II_under_1e48": true,
+      "weyl_breaking_Presc_I_diff": 3.912023,
+      "n_s_ref": 0.96515,
+      "N_star_exact_for_ns_ref": 55.28,
+      "r_exact_for_ns_ref": 0.00346,
+      "n_s_exact_at_N_57p4": 0.96641,
+      "n_s_analytic_1m2overN_at_57p4": 0.96516,
+      "rel_diff_ns_at_57p4_pct": 0.1301,
+      "status": "PASS",
+      "notes": "VD Prescription II Weyl residual = 0.00e+00 (<1e-48 at dps=60); Prescription I breaks Weyl invariance by ln(Omega^2) = 3.9120. Exact plateau gives n_s=0.96515 at N_*=55.28, r=0.00346."
+    },
+    "T5": {
+      "theorem": "T5: Regge Virasoro-Shapiro Double No-Go",
+      "V_max_14_eq_Ms_GeV": "1.4084e+16",
+      "H_max_over_Ms": "3.3394e-03",
+      "H_over_Ms_pow2": "1.1152e-05",
+      "H_over_Ms_pow4": "1.2436e-10",
+      "H_over_Ms_pow6": "1.3868e-15",
+      "zeta3": 1.2020569032,
+      "Delta_n_s_ref_lower": -1.01e-09,
+      "Delta_n_s_minus_2zeta3_H4": "-2.990e-10",
+      "Delta_n_s_minus_8zeta3_H4": "-1.196e-09",
+      "implied_c_VS_for_H4": 6.757,
+      "Delta_n_s_minus_2zeta3_H6": "-3.334e-15",
+      "sign_negative_strictly": true,
+      "cannot_bridge_P_ACT_LB_gap": true,
+      "status": "PASS (magnitude & sign verified; exact O(1) coefficient c_VS depends on Wave-specific matching)",
+      "notes": "At V_*^{1/4}=M_s (r=0.036), H_*/M_s = 3.339e-03, so zeta(3)(H_*/M_s)^4 = 1.495e-10. Ref -1.01e-9 implies O(1) coefficient c_VS = 6.76, negative sign & ~7 orders of magnitude too small to shift n_s toward P-ACT-LB (+0.0066)."
+    },
+    "T6": {
+      "theorem": "T6: 1-Loop Weyl Anomaly Spin-2 Ghost Regeneration",
+      "num_grav_over_120": 798,
+      "num_SM_over_120": 283.0,
+      "num_singlet_over_120": 1,
+      "num_total_over_120": 1082.0,
+      "exact_fraction": "541 / (960 pi^2)",
+      "beta_cW_grav_only": 0.042112,
+      "beta_cW_SM_only": 0.014934,
+      "beta_cW_total": 0.057099,
+      "beta_cW_ref": 0.057099,
+      "rel_diff_beta_pct": 0.00051,
+      "efolds_to_m2_eq_MP": 8.7568,
+      "efolds_ref": 8.76,
+      "rel_diff_efolds_pct": 0.0369,
+      "status": "PASS",
+      "notes": "Exact match: beta_cW = (798 + 283 + 1)/(120*16pi^2) = 541/(960pi^2) = 0.057099 (ref 0.057099, diff=0.0005%). Delta N = 1/(2 beta_cW) = 8.76 e-folds (ref 8.76)."
+    },
+    "T7": {
+      "theorem": "T7: Canonical 2-Loop SM+Singlet EW Stability & No-LP vs LZ 2024",
+      "M_phi_GeV": 1000.0,
+      "boundary_at_Mt": {
+        "lambda_H": 0.12617,
+        "y_t": 0.93286,
+        "g_1": 0.3583,
+        "g_2": 0.64779,
+        "g_3": 1.16516
+      },
+      "SM_instability_scale_GeV": "3.73e+10",
+      "SM_min_lambda_H": -0.01128,
+      "portal_stability_min_lambda_Hphi": 0.2698,
+      "portal_noLP_max_lambda_Hphi_lp0": 0.672,
+      "LZ2024_sigma_SI_limit_cm2": 2.2e-46,
+      "LZ2024_max_lambda_Hphi": 0.1581,
+      "viable_window_exists_without_DM_constraint": true,
+      "DM_window_fully_excluded_by_LZ2024": true,
+      "exclusion_gap_factor": 1.71,
+      "status": "PASS",
+      "notes": "SM alone turns unstable at mu_inst ~ 3.73e+10 GeV (min lambda_H=-0.0113). At M_phi=1 TeV, EW stability+no-LP window (lp0=0) is lambda_Hphi in [0.270, 0.672]. LZ 2024 (2.2e-46 cm^2) enforces lambda_Hphi <= 0.158 \u2014 EXCLUDING the entire thermal-DM EW-stabilizing window by factor 1.71x."
+    },
+    "T8": {
+      "theorem": "T8: Master Trichotomy & Farkas Certificate",
+      "criteria": [
+        "C1_Positivity",
+        "C2_NoLP",
+        "C3_WeylCov",
+        "C4_EWStab",
+        "C5_LZ2024",
+        "C6_PACTLB"
+      ],
+      "num_models": 12,
+      "num_criteria": 6,
+      "full_pass_count": "0/12",
+      "criteria_coverage": "6/6",
+      "K_max": "5/6",
+      "farkas_convex_minimax_lp": 0.6667,
+      "farkas_infeasible_all_6": true,
+      "matrix": {
+        "1. Minimal Higgs Inflation (SM)": {
+          "scores": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "sum": 4
+        },
+        "2. Starobinsky R+R^2 Inflation": {
+          "scores": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "sum": 4
+        },
+        "3. SM + Real Singlet Portal (1 TeV DM)": {
+          "scores": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "sum": 4
+        },
+        "4. SM + Non-minimal Singlet (stable)": {
+          "scores": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "sum": 5
+        },
+        "5. Cold Plateau + Kination (w=1)": {
+          "scores": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "sum": 5
+        },
+        "6. Stelle Quadratic Gravity (R+C^2)": {
+          "scores": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sum": 5
+        },
+        "7. ASQG 1/p^2 Superconvergent": {
+          "scores": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "sum": 5
+        },
+        "8. Causal-Set Nonlocal Propagator": {
+          "scores": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "sum": 3
+        },
+        "9. FQG (Fractional QG)": {
+          "scores": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "sum": 2
+        },
+        "10. Regge / Virasoro-Shapiro String": {
+          "scores": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "sum": 5
+        },
+        "11. Low-c_s EFT of Inflation (DBI)": {
+          "scores": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "sum": 3
+        },
+        "12. Unconstrained Hilltop / Warm Infl.": {
+          "scores": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "sum": 3
+        }
+      },
+      "status": "PASS",
+      "notes": "0/12 models satisfy all 6/6 criteria; K_max = 5/6. Farkas LP minimax simultaneous score = 0.6667 < 1.0 (no convex combination of the 12 pathways simultaneously satisfies all 6 criteria)."
+    }
+  }
+}

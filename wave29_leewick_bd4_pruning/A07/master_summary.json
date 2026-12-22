@@ -1,0 +1,179 @@
+{
+  "track": "Wave 29 Track A7 (ICSF-HTN)",
+  "branch": "Branch I (pure causal-set BD4 EFT)",
+  "bounds_table": [
+    {
+      "channel": "Fifth-Force (Current)",
+      "observable": "Eot-Wash Yukawa pole (lambda<=50 um, alpha=1 benchmark)",
+      "status": "Active bound",
+      "ell_s_max_m": 0.000252612,
+      "ell_s_max_um": 252.612,
+      "ell_s_over_L_pl": 1.5629464410009559e+31,
+      "Re_M_LW_min_eV": 0.003946539608,
+      "notes": "Direct range lambda_LW = ell_s / 5.05224 <= 50 um"
+    },
+    {
+      "channel": "Fifth-Force (Current)",
+      "observable": "Eot-Wash Yukawa pole (lambda<=38 um, alpha=4/3, phi=0)",
+      "status": "Active bound",
+      "ell_s_max_m": 0.00015935986097635806,
+      "ell_s_max_um": 159.35986097635805,
+      "ell_s_over_L_pl": 9.859821685090413e+30,
+      "Re_M_LW_min_eV": 0.00625592453048135,
+      "notes": "Amplitude-matched at r=52 um; slow oscillation (Im/Re = -0.0743)"
+    },
+    {
+      "channel": "Fifth-Force (Current)",
+      "observable": "Eot-Wash combined (LW pole + c_{2,log} ell_s^2/r^3 tail at 52 um)",
+      "status": "Active bound",
+      "ell_s_max_m": 4.2209790760477344e-05,
+      "ell_s_max_um": 42.20979076047735,
+      "ell_s_over_L_pl": 2.611579902953268e+30,
+      "Re_M_LW_min_eV": 0.023618768193221475,
+      "notes": "Dominated by non-analytic power-law tail (eps=exp(-52/38)=0.2545)"
+    },
+    {
+      "channel": "Fifth-Force (Current)",
+      "observable": "Eot-Wash power-law tail (beta_2(1mm) <= 1e-3)",
+      "status": "Active bound",
+      "ell_s_max_m": 5.064670904261702e-05,
+      "ell_s_max_um": 50.64670904261702,
+      "ell_s_over_L_pl": 3.1335840596079837e+30,
+      "Re_M_LW_min_eV": 0.01968426542023118,
+      "notes": "From c_{2,log}*(ell_s/r)^2; non-exponential tail dominates at large r"
+    },
+    {
+      "channel": "Fifth-Force (Current)",
+      "observable": "Eot-Wash dim-2 log tail (r=52 um, |dV/V_N| <= 0.01)",
+      "status": "Active bound (model-dep)",
+      "ell_s_max_m": 8.328265741458815e-06,
+      "ell_s_max_um": 8.328265741458816,
+      "ell_s_over_L_pl": 5.152816691338195e+29,
+      "Re_M_LW_min_eV": 0.11970598614465766,
+      "notes": "Tightest lab bound if fractional 1/r^3 deviation constrained to 1% at 52 um"
+    },
+    {
+      "channel": "GW Speed (Current)",
+      "observable": "GW170817 + GRB170817A (|dv_g/c| <= 3e-15, k^4+k^4 ln k)",
+      "status": "Active bound",
+      "ell_s_max_m": 0.008133672646664708,
+      "ell_s_max_um": 8133.672646664708,
+      "ell_s_over_L_pl": 5.0324191706535834e+32,
+      "Re_M_LW_min_eV": 0.00012256987793391247,
+      "notes": "Phenomenological dispersion w^2=k^2 F_4(k^2 ell_s^2); vanishes in pure Lorentz-invariant vacuum"
+    },
+    {
+      "channel": "GW Dephasing (Current)",
+      "observable": "GW170817 phase shift (f=500 Hz, dPsi=0.5 rad, k^4+k^4 ln k)",
+      "status": "Active bound (if LIV)",
+      "ell_s_max_m": 8.369934272041196e-06,
+      "ell_s_max_um": 8.369934272041196,
+      "ell_s_over_L_pl": 5.178597604982627e+29,
+      "Re_M_LW_min_eV": 0.11911004687172638,
+      "notes": "Huge baseline amplification k*D_4 ~ 10^20; dominated by k^4 ln k"
+    },
+    {
+      "channel": "GW Dephasing (Current/Near)",
+      "observable": "LIGO O4/O5 30+30 M_sun 400 Mpc (dPsi=0.1 rad, k^4+k^4 ln k)",
+      "status": "Current/Near-term",
+      "ell_s_max_m": 2.484235256390629e-06,
+      "ell_s_max_um": 2.484235256390629,
+      "ell_s_over_L_pl": 1.5370317532757076e+29,
+      "Re_M_LW_min_eV": 0.4013079119183604,
+      "notes": "Falsifies ell_s > 2.48 um if BD4 dispersion applies"
+    },
+    {
+      "channel": "GW Dephasing (Future)",
+      "observable": "ET/CE 30+30 M_sun 400 Mpc (dPsi=0.01 rad, k^4+k^4 ln k)",
+      "status": "Next-gen future",
+      "ell_s_max_m": 7.677183970469318e-07,
+      "ell_s_max_um": 0.7677183970469318,
+      "ell_s_over_L_pl": 4.749983121765635e+28,
+      "Re_M_LW_min_eV": 1.298579358383086,
+      "notes": "Tightest GW dispersion reach: 0.77 um (M_LW >= 1.30 eV)"
+    },
+    {
+      "channel": "GW Dephasing (Future)",
+      "observable": "ET/CE 30+30 M_sun 400 Mpc (dPsi=0.01 rad, k^6+k^6 ln k)",
+      "status": "Next-gen future (alt)",
+      "ell_s_max_m": 0.40779307266657433,
+      "ell_s_max_um": 407793.0726665743,
+      "ell_s_over_L_pl": 2.5230738507634893e+34,
+      "Re_M_LW_min_eV": 2.4447282954981218e-06,
+      "notes": "Weaker if F_4 enters at O(k^4 ell_s^4): 0.41 m"
+    },
+    {
+      "channel": "GW Dephasing (Future)",
+      "observable": "LISA 1e6+1e6 M_sun 1 Gpc (dPsi=0.001 rad, k^4+k^4 ln k)",
+      "status": "Next-gen future",
+      "ell_s_max_m": 0.81575694327454,
+      "ell_s_max_um": 815756.94327454,
+      "ell_s_over_L_pl": 5.0472044527289315e+34,
+      "Re_M_LW_min_eV": 1.222108217006715e-06,
+      "notes": "Low frequency (0.01 Hz) limits k^4 dispersion reach to 0.82 m"
+    },
+    {
+      "channel": "BH Love Number (Future)",
+      "observable": "ET/CE M=10 M_sun, O((ell_s/r_s)^2) BD4, sigma_k2=1e-4",
+      "status": "Next-gen future",
+      "ell_s_max_m": 2590.669915020015,
+      "ell_s_max_um": 2590669915.0200152,
+      "ell_s_over_L_pl": 1.6028843932547866e+38,
+      "Re_M_LW_min_eV": 3.8482064336953313e-10,
+      "notes": "Uncompetitive vs Eot-Wash by ~7 orders of magnitude"
+    },
+    {
+      "channel": "BH Love Number (Future)",
+      "observable": "ET/CE M=30 M_sun, O((ell_s/r_s)^2) BD4, sigma_k2=1e-4",
+      "status": "Next-gen future",
+      "ell_s_max_m": 7772.009745060046,
+      "ell_s_max_um": 7772009745.060046,
+      "ell_s_over_L_pl": 4.80865317976436e+38,
+      "Re_M_LW_min_eV": 1.2827354778984437e-10,
+      "notes": "Uncompetitive vs Eot-Wash by ~7.5 orders of magnitude"
+    },
+    {
+      "channel": "BH Love Number (Future)",
+      "observable": "ET/CE M=10 M_sun, O((ell_s/r_s)^4) O(1) EFT, sigma_k2=1e-4",
+      "status": "Next-gen future",
+      "ell_s_max_m": 2953.250075063482,
+      "ell_s_max_um": 2953250075.0634823,
+      "ell_s_over_L_pl": 1.8272179050109556e+38,
+      "Re_M_LW_min_eV": 3.375749557662048e-10,
+      "notes": "Requires macroscopic ell_s ~ 3 km (excluded by Eot-Wash & GW)"
+    },
+    {
+      "channel": "BH Love Number (Future)",
+      "observable": "LISA M=1e6 M_sun, O((ell_s/r_s)^2) BD4, sigma_k2=1e-4",
+      "status": "Next-gen future",
+      "ell_s_max_m": 259066991.50200155,
+      "ell_s_max_um": 259066991502001.56,
+      "ell_s_over_L_pl": 1.6028843932547867e+43,
+      "Re_M_LW_min_eV": 3.848206433695331e-15,
+      "notes": "Completely uncompetitive (~2.6e8 m)"
+    }
+  ],
+  "falsifiable_windows": {
+    "if_phenomenological_k4_dispersion_applies": {
+      "current_best_ell_s_um": 2.4842,
+      "current_best_source": "LIGO O4/O5 dephasing (or 8.37 um GW170817 dephasing)",
+      "future_best_ell_s_um": 0.7677,
+      "future_best_source": "ET/CE 30+30 M_sun at 400 Mpc (dPsi=0.01 rad)",
+      "window_ell_s_um": [
+        0.7677,
+        2.4842
+      ],
+      "window_Re_M_LW_eV": [
+        0.4013,
+        1.2986
+      ],
+      "width_decades": 0.51
+    },
+    "if_strictly_lorentz_invariant_vacuum_dispersion_zero": {
+      "current_best_ell_s_um": 42.21,
+      "current_best_source": "Eot-Wash combined (LW Yukawa + dim-2 log tail at 52 um, eps=0.2545); or 8.33-50.65 um depending on power-law eps/beta_2",
+      "future_best_source": "Next-gen sub-10-micron torsion/Casimir/optomechanical fifth-force experiments (NOT GW detectors or BH Love numbers)",
+      "BH_Love_numbers_detectable_at_allowed_ell_s": false
+    }
+  }
+}

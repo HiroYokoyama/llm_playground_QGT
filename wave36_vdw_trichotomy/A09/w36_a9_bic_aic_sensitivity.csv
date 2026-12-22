@@ -1,0 +1,7 @@
+dataset,n_data,k_eff_M2,Delta_AIC_M2_minus_M0_when_M0_true,Delta_BIC_M2_minus_M0_when_M0_true,Delta_AIC_M0_minus_M2_when_M2_true,Delta_BIC_M0_minus_M2_when_M2_true,Delta_AIC_M2_minus_M3_when_M3_true,Delta_BIC_M2_minus_M3_when_M3_true
+D_CMB,3,2,2.0,1.0986,-1.9759,-1.0745,12.6866,13.588
+D_CMB,3,5,8.0,4.3944,-7.9759,-4.3704,18.6866,16.8838
+D_CMB,3,7,12.0,6.5917,-11.9759,-6.5676,22.6866,19.081
+D_MM,7,2,9.29,9.2359,29.277,29.3311,21.1872,21.2413
+D_MM,7,5,15.29,15.0736,23.277,23.4934,27.1872,27.079
+D_MM,7,7,19.29,18.9655,19.277,19.6016,31.1872,30.9708

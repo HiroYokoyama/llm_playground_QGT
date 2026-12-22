@@ -1,0 +1,149 @@
+{
+  "starobinsky_baseline": {
+    "N_star": 55.0,
+    "n_s": 0.9636363636363636,
+    "r": 0.003966942148760331,
+    "n_T": -0.0004958677685950413,
+    "epsilon": 0.00024793388429752067,
+    "H_inf_GeV": 15614771177919.02,
+    "H_inf_over_MPl_red": 6.411689104657636e-06,
+    "H_inf_over_MP_full": 1.2789453094756387e-06,
+    "H_end_GeV": 7807385588959.51
+  },
+  "reheating": {
+    "T_reh_inst_GeV": 2357371988674348.0,
+    "a_end_over_a0_inst": 3.3087242002329624e-29,
+    "f_end_inst_Hz": 62462666.117132284,
+    "T_reh_Starobinsky_GeV": 3100000000.0,
+    "a_end_over_a0_Starobinsky": 3.6249756441969386e-31,
+    "f_end_Starobinsky_Hz": 684329.1542107607
+  },
+  "bd4_scale_sweep": [
+    {
+      "ell_k_over_ell_P": 1.0,
+      "M_k_GeV": 1.22091e+19,
+      "H_inf_times_ell_k": 1.2789453094756385e-06,
+      "frac_dPT_quad": 1.6357011046297368e-12,
+      "frac_dPT_BD4_log": 4.439120982828598e-11,
+      "delta_r_abs": 1.760973613022915e-13,
+      "delta_nT_abs": 2.2012170162786436e-14,
+      "f_UV_inst_Hz": 97678400560758.42,
+      "f_UV_Starobinsky_Hz": 1070146079180.4028,
+      "EFT_valid": true
+    },
+    {
+      "ell_k_over_ell_P": 10.0,
+      "M_k_GeV": 1.22091e+18,
+      "H_inf_times_ell_k": 1.2789453094756385e-05,
+      "frac_dPT_quad": 1.6357011046297367e-10,
+      "frac_dPT_BD4_log": 3.6858527868057327e-09,
+      "delta_r_abs": 1.4621564774105388e-11,
+      "delta_nT_abs": 1.8276955967631735e-12,
+      "f_UV_inst_Hz": 9767840056075.842,
+      "f_UV_Starobinsky_Hz": 107014607918.04028,
+      "EFT_valid": true
+    },
+    {
+      "ell_k_over_ell_P": 100.0,
+      "M_k_GeV": 1.2209100000000002e+17,
+      "H_inf_times_ell_k": 0.00012789453094756386,
+      "frac_dPT_quad": 1.635701104629737e-08,
+      "frac_dPT_BD4_log": 2.9325845907828685e-07,
+      "delta_r_abs": 1.1633393417981626e-09,
+      "delta_nT_abs": 1.4541741772477033e-10,
+      "f_UV_inst_Hz": 976784005607.5844,
+      "f_UV_Starobinsky_Hz": 10701460791.80403,
+      "EFT_valid": true
+    },
+    {
+      "ell_k_over_ell_P": 1000.0,
+      "M_k_GeV": 1.22091e+16,
+      "H_inf_times_ell_k": 0.0012789453094756386,
+      "frac_dPT_quad": 1.6357011046297369e-06,
+      "frac_dPT_BD4_log": 2.179316394760003e-05,
+      "delta_r_abs": 8.645222061857864e-08,
+      "delta_nT_abs": 1.080652757732233e-08,
+      "f_UV_inst_Hz": 97678400560.75842,
+      "f_UV_Starobinsky_Hz": 1070146079.1804028,
+      "EFT_valid": true
+    },
+    {
+      "ell_k_over_ell_P": 10000.0,
+      "M_k_GeV": 1220910000000000.0,
+      "H_inf_times_ell_k": 0.012789453094756386,
+      "frac_dPT_quad": 0.0001635701104629737,
+      "frac_dPT_BD4_log": 0.0014260481987371377,
+      "delta_r_abs": 5.6570507057341e-06,
+      "delta_nT_abs": 7.071313382167625e-07,
+      "f_UV_inst_Hz": 9767840056.075842,
+      "f_UV_Starobinsky_Hz": 107014607.91804028,
+      "EFT_valid": true
+    },
+    {
+      "ell_k_over_ell_P": 100000.0,
+      "M_k_GeV": 122091000000000.0,
+      "H_inf_times_ell_k": 0.12789453094756387,
+      "frac_dPT_quad": 0.016357011046297373,
+      "frac_dPT_BD4_log": 0.06727800027142725,
+      "delta_r_abs": 0.0002668879349610337,
+      "delta_nT_abs": 3.3360991870129215e-05,
+      "f_UV_inst_Hz": 976784005.6075841,
+      "f_UV_Starobinsky_Hz": 10701460.791804027,
+      "EFT_valid": true
+    },
+    {
+      "ell_k_over_ell_P": 1000000.0,
+      "M_k_GeV": 12209100000000.0,
+      "H_inf_times_ell_k": 1.2789453094756387,
+      "frac_dPT_quad": 1.6357011046297372,
+      "frac_dPT_BD4_log": 0.0,
+      "delta_r_abs": 0.0,
+      "delta_nT_abs": 0.0,
+      "f_UV_inst_Hz": 97678400.56075843,
+      "f_UV_Starobinsky_Hz": 1070146.079180403,
+      "EFT_valid": false
+    }
+  ],
+  "sgwb_bands": [
+    {
+      "band": "CMB (LiteBIRD / CMB-S4)",
+      "freq_Hz": 7.7e-17,
+      "Omega_GW_h2_Starobinsky": 4.8263418345719614e-18,
+      "detector_sens_Omega_h2": 1e-16,
+      "ratio_signal_to_sens": 0.048263418345719615,
+      "note": "sigma(r) ~ 1e-3 (LiteBIRD) to 5e-4 (CMB-S4)"
+    },
+    {
+      "band": "PTA (NANOGrav / SKA)",
+      "freq_Hz": 1e-08,
+      "Omega_GW_h2_Starobinsky": 4.7818379087402065e-18,
+      "detector_sens_Omega_h2": 1e-10,
+      "ratio_signal_to_sens": 4.7818379087402064e-08,
+      "note": "SKA ~ 1e-10 (stochastic background)"
+    },
+    {
+      "band": "LISA (2035+)",
+      "freq_Hz": 0.003,
+      "Omega_GW_h2_Starobinsky": 4.752027253719737e-18,
+      "detector_sens_Omega_h2": 1e-13,
+      "ratio_signal_to_sens": 4.752027253719737e-05,
+      "note": "LISA peak Omega_GW h^2 ~ 1e-13"
+    },
+    {
+      "band": "Einstein Telescope (2035+)",
+      "freq_Hz": 100.0,
+      "Omega_GW_h2_Starobinsky": 4.727550459087467e-18,
+      "detector_sens_Omega_h2": 1e-12,
+      "ratio_signal_to_sens": 4.7275504590874666e-06,
+      "note": "ET peak Omega_GW h^2 ~ 1e-12"
+    },
+    {
+      "band": "Resonant cavities (MHz-GHz)",
+      "freq_Hz": 100000000.0,
+      "Omega_GW_h2_Starobinsky": 4.695274270968808e-18,
+      "detector_sens_Omega_h2": 1e-12,
+      "ratio_signal_to_sens": 4.695274270968808e-06,
+      "note": "Optimistic projected strain h_c ~ 1e-30 => Omega h^2 ~ 1e-12 to 1e-4"
+    }
+  ]
+}

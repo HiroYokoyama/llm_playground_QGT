@@ -1,0 +1,35 @@
+{
+  "R_scalar": "4*Derivative(r(tau), (tau, 2))/r(tau) + 2*Derivative(r(tau), tau)**2/r(tau)**2 + 2/r(tau)**2 + 2*Derivative(a(tau), (tau, 2))/a(tau) + 4*Derivative(a(tau), tau)*Derivative(r(tau), tau)/(a(tau)*r(tau))",
+  "C2_expr": "4*(-a(tau)*r(tau)*Derivative(r(tau), (tau, 2)) + a(tau)*Derivative(r(tau), tau)**2 + a(tau) + r(tau)**2*Derivative(a(tau), (tau, 2)) - r(tau)*Derivative(a(tau), tau)*Derivative(r(tau), tau))**2/(3*a(tau)**2*r(tau)**4)",
+  "K_expr": "4*(2*a(tau)**2*r(tau)**2*Derivative(r(tau), (tau, 2))**2 + a(tau)**2*Derivative(r(tau), tau)**4 + 2*a(tau)**2*Derivative(r(tau), tau)**2 + a(tau)**2 + r(tau)**4*Derivative(a(tau), (tau, 2))**2 + 2*r(tau)**2*Derivative(a(tau), tau)**2*Derivative(r(tau), tau)**2)/(a(tau)**2*r(tau)**4)",
+  "tr_G_plus_R": "0",
+  "tr_H_minus_6BoxR": "0",
+  "tr_B": "0",
+  "div_G": [
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "div_H": [
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "div_B": [
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "c_B": 4,
+  "M11": "-4*(3*alpha - beta)/(3*a)",
+  "M12": "-4*(6*alpha + beta)/(3*r)",
+  "M21": "-2*(6*alpha + beta)/(3*a)",
+  "M22": "-2*(12*alpha - beta)/(3*r)",
+  "detM": "-24*alpha*beta/(a*r)",
+  "dE0_da4": "0",
+  "dE0_dr4": "0",
+  "elapsed_sec": 27.79
+}

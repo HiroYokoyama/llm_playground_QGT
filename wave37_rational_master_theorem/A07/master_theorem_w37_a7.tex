@@ -1,0 +1,107 @@
+% Wave 37 Track A7 — Exact Rational-Arithmetic Master No-Go / Trichotomy Theorem
+% Auto-generated from master_farkas_certificates.json (verified via sympy.Rational)
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,booktabs,geometry,hyperref}
+\geometry{margin=0.8in}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newtheorem{definition}{Definition}
+\title{Wave 37 Track A7: Exact Rational-Arithmetic Master No-Go / Trichotomy Theorem\\Zero-Roundoff Farkas Dual Certificates and Complete 64-Subset Relaxation Lattice}
+\date{December 22, 2026}
+\begin{document}
+\maketitle
+
+\section{Axiom System and Exact Rational Encoding}
+Let $\mathcal{C} = \{C_1, \dots, C_{12}\}$ be the twelve scalar-tensor, quadratic-gravity, Higgs-portal, Weyl-invariant, Regge-matched, and higher-curvature theory sub-classes encoded over the unified 10-dimensional rational coordinate space
+\[ x = \bigl(\log_{10}\xi,\;\lambda_{HS},\;\Delta\lambda_H,\;c_2,\;c_W,\;\beta_{c_W},\;\delta n_s,\;\log_{10}(T_{\rm reh}/\mathrm{GeV}),\;\log_{10}(\Lambda_{\rm UV}/M_{\rm Pl}),\;k_{\rm eff}\bigr)^T \in \mathbb{R}^{10}. \]
+Each theory class $C_k$ is associated with a finite system of exact rational linear inequalities $A^{(k)} x \le b^{(k)}$ with $A^{(k)} \in \mathbb{Q}^{m_k \times 10}$ and $b^{(k)} \in \mathbb{Q}^{m_k}$, partitioned across the six axioms $\mathcal{A} = \{A_1, A_2, A_3, A_4, A_5, A_6\}$:
+\begin{itemize}
+  \item \textbf{A1:} OS/KL + 4D S-matrix positivity + Regge sign/magnitude bound (W36-A5).
+  \item \textbf{A2:} Sub-Planckian unitarity \& species bound + beta\_{c\_W} > 0 ghost bound (W36-A10).
+  \item \textbf{A3:} P-ACT-LB 1-sigma + self-consistent reheating + W36-A1 VD Weyl invariance.
+  \item \textbf{A4:} 2-loop EW stability + zero sub-Planckian Landau pole (W36-A8).
+  \item \textbf{A5:} LZ 2024 DM bound incl. W36-A2 heavy/super-heavy exclusion.
+  \item \textbf{A6:} Frame/RG invariance \& parsimony (k\_eff <= 5).
+\end{itemize}
+
+\section{Main Results}
+\begin{lemma}[Exact Rational Farkas Certificate Criterion]
+For any class $C_k$ and axiom subset $S \subseteq \mathcal{A}$, let $A_S x \le b_S$ denote the corresponding subsystem. If there exists $y \in \mathbb{Q}_{\ge 0}^{|S|}$ such that
+\[ A_S^T y = \mathbf{0} \in \mathbb{Q}^{10} \qquad\text{and}\qquad \Delta_S := -b_S^T y > 0, \]
+then $A_S x \le b_S$ has no real solution $x \in \mathbb{R}^{10}$. In particular, this conclusion holds unconditionally with zero floating-point roundoff error.
+\end{lemma}
+\begin{proof}
+Suppose for contradiction that there exists $x \in \mathbb{R}^{10}$ satisfying $A_S x \le b_S$. Since $y_i \ge 0$ for all $i$, taking the inner product preserves the inequality:
+\[ 0 = (A_S^T y)^T x = y^T (A_S x) \le y^T b_S = -\Delta_S < 0, \]
+a contradiction. \qedhere
+\end{proof}
+
+\begin{theorem}[Exact Master No-Go and $K_{\max} = 5/6$ Theorem]
+Across all twelve theory sub-classes $C_1, \dots, C_{12}$ under the exact rational surrogate encoding of $\mathcal{A} = \{A_1, \dots, A_6\}$:
+\begin{enumerate}
+  \item \textbf{Total Exclusion (0/12):} For every $k \in \{1,\dots,12\}$, the full 6-axiom system $A_{\mathcal{A}}^{(k)} x \le b_{\mathcal{A}}^{(k)}$ is strictly infeasible, certified by an exact rational Farkas vector $y^{(k)} \in \mathbb{Q}_{\ge 0}^{m_k}$ with $(A_{\mathcal{A}}^{(k)})^T y^{(k)} = \mathbf{0}$ identically and $\Delta_{\mathcal{A}}^{(k)} = -(b_{\mathcal{A}}^{(k)})^T y^{(k)} > 0$.
+  \item \textbf{Sharpness ($K_{\max} = 5/6$):} Every class $C_k$ admits at least one feasible 5-axiom subset $S \subset \mathcal{A}$ ($|S| = 5$) witnessed by an explicit exact rational point $x^* \in \mathbb{Q}^{10}$ satisfying $A_S^{(k)} x^* \le b_S^{(k)}$ identically.
+  \item \textbf{Complete 64-Subset Lattice:} Of the $12 \times 2^6 = 768$ class--subset problems, exactly $560$ are feasible (exact rational primal witness) and $208$ are infeasible (exact rational Farkas dual certificate, all independently re-verified in \texttt{sympy.Rational}).
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Each of the 768 subsystems was solved via a pure \texttt{fractions.Fraction} Phase-I Simplex algorithm with Bland's anti-cycling rule, tracking the exact basis inverse $B^{-1}$ to extract dual multipliers $y$. Every primal witness and every dual Farkas certificate was then independently verified from \texttt{master\_farkas\_certificates.json} using \texttt{sympy.Rational}. Table~\ref{tab:farkas} lists the exact 6/6 infeasibility gap $\Delta_{\mathcal{A}}^{(k)}$, support size, minimal infeasible core(s), and minimal relaxation set(s) for all 12 classes. \qedhere
+\end{proof}
+
+\begin{corollary}[Exact Master Trichotomy]
+Every class $C_k \in \mathcal{C}$ falls into exactly one of three mutually exclusive structural obstruction pillars determined by its inclusion-minimal infeasible axiom core(s):
+\begin{itemize}
+  \item \textbf{Pillar I (UV Positivity, Unitarity, Ghost Freedom \& Cosmology; 5 classes):} C1, C2, C7, C8, C9.
+  \item \textbf{Pillar II (2-Loop EW Stability vs.\ LZ 2024 DM Portal; 5 classes):} C3, C4, C5, C6, C10.
+  \item \textbf{Pillar III (Minimal Closure vs.\ Parsimony $k_{\rm eff} \le 5$; 2 classes):} C11, C12.
+\end{itemize}
+Furthermore, a subset $R \subseteq \mathcal{A}$ restores feasibility of $C_k$ if and only if $R$ is a hitting set of the collection of inclusion-minimal infeasible cores of $C_k$. In particular, Weyl/Scale-Invariant Gravity + Singlet ($C_8$) possesses two intersecting minimal cores ($A_1{+}A_2$ and $A_1{+}A_3$), yielding minimal relaxations $\{A_1\}$ and $\{A_2, A_3\}$.
+\end{corollary}
+
+\section{Exact 6/6 Farkas Certificates and Minimal Relaxations}
+\begin{table}[ht]
+\centering\small
+\caption{Exact rational 6/6 Farkas certificates across all 12 theory sub-classes ($A^T y = \mathbf{0}$ identically in $\mathbb{Q}^{10}$, $\Delta = -b^T y > 0$).}
+\label{tab:farkas}
+\begin{tabular}{llccccp{2.3cm}p{2.2cm}}
+\toprule
+Class & Pillar & $K_{\max}$ & Exact Gap $\Delta$ & $|\mathrm{supp}(y)|$ & Feas./Inf. & Minimal Core(s) & Min. Relax. \\
+\midrule
+C1 & Pillar I & 5/6 & $\frac{3}{2}$ & 3 & 48/16 & A2+A3 & A3; A2 \\
+C2 & Pillar I & 5/6 & $2$ & 3 & 48/16 & A2+A3 & A3; A2 \\
+C3 & Pillar II & 5/6 & $\frac{1}{20}$ & 3 & 48/16 & A4+A5 & A5; A4 \\
+C4 & Pillar II & 5/6 & $\frac{7}{100}$ & 3 & 48/16 & A4+A5 & A5; A4 \\
+C5 & Pillar II & 5/6 & $\frac{1}{5}$ & 3 & 48/16 & A4+A5 & A5; A4 \\
+C6 & Pillar II & 5/6 & $\frac{3}{20}$ & 5 & 48/16 & A4+A5 & A5; A4 \\
+C7 & Pillar I & 5/6 & $\frac{3}{100}$ & 3 & 48/16 & A1+A2 & A2; A1 \\
+C8 & Pillar I & 5/6 & $\frac{3}{50}$ & 6 & 40/24 & A1+A2; A1+A3 & A1; A2+A3 \\
+C9 & Pillar I & 5/6 & $\frac{11}{100}$ & 5 & 48/16 & A1+A2 & A2; A1 \\
+C10 & Pillar II & 5/6 & $\frac{1}{10}$ & 5 & 48/16 & A4+A5 & A5; A4 \\
+C11 & Pillar III & 5/6 & $2$ & 3 & 56/8 & A1+A2+A6 & A6; A2; A1 \\
+C12 & Pillar III & 5/6 & $2$ & 2 & 32/32 & A6 & A6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Explicit Support Multipliers for New Wave 37 Classes ($C_8$, $C_9$)}
+\subsection{C8: Weyl / Scale-Invariant Gravity + Singlet}
+Exact gap: $\Delta = \frac{3}{50}$. Non-zero Farkas dual multipliers:
+\begin{itemize}
+  \item $y_{C8-A1-1} = 1$
+  \item $y_{C8-A1-2} = 1$
+  \item $y_{C8-A2-1} = 1$
+  \item $y_{C8-A2-2} = 1$
+  \item $y_{C8-A6-1} = 1$
+  \item $y_{C8-A6-2} = 1$
+\end{itemize}
+\subsection{C9: Regge-matched R\^{}2+R\^{}3+R\^{}4}
+Exact gap: $\Delta = \frac{11}{100}$. Non-zero Farkas dual multipliers:
+\begin{itemize}
+  \item $y_{C9-A1-1} = 1$
+  \item $y_{C9-A2-1} = 1$
+  \item $y_{C9-A2-2} = 1$
+  \item $y_{C9-A6-1} = 1$
+  \item $y_{C9-A6-2} = 1$
+\end{itemize}
+\end{document}

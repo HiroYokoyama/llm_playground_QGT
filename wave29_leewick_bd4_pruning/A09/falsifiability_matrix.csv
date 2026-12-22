@@ -1,0 +1,9 @@
+pillar,observable,predicted_value,experiment_2026_2045,exp_sensitivity,ratio_signal_to_threshold,log10_gap_orders,distinguishes_from_GR_plus_EFT
+BD4 Lee-Wick pole (ell_s = ell_P),Direct pole / resonance mass M_LW,1.230e+19 GeV,FCC-hh (100 TeV),1.0e5 GeV,8.13e-15,14.09,NO
+"BD4 c_{2,log} non-locality (ell_s = ell_P)",Dimension-6/8 curvature correction at LHC/FCC,~1.69e-27,FCC-hh / GW170817-like,1e-15 (|c_GW-1|),1.69e-12,11.77,NO
+BD4 tensor tilt (pruned W28),Delta n_T,2.2e-14,LiteBIRD / CMB-S4,0.05,4.40e-13,12.36,NO
+Higgs-R^2 mixed inflation vs pure R^2,|Delta r|,0.00053,LiteBIRD (sigma_r~0.001),0.0010,0.53 sigma,0.28,"NO (generic Higgs-R^2 EFT, indistinguishable from Starobinsky at 0.53 sigma)"
+Higgs-R^2 mixed inflation vs pure R^2,|Delta r|,0.00053,CMB-S4 (sigma_r~0.0005),0.0005,1.06 sigma,-0.03,"NO (1.06 sigma, and NOT unique to causal sets)"
+Sorkin-Yazdi 4D SJ UV regulator,UV-cutoff shift (k/M_P)^2 at LHC,~3.31e-29,HL-LHC / FCC-hh,1e-4,3.31e-25,24.48,NO
+Sorkin-Yazdi 4D SJ UV regulator,UV-cutoff shift (k/M_P)^2 at Hubble,~3.79e-121,CMB / LSS surveys,1e-3,3.79e-118,117.42,NO
+Kerr SN barrier + covariant echoes,First GW echo SNR = SNR_peak * |R| * |T_BH|^2,<= 5.03e-78,ET / CE / LISA (SNR_peak~1000),SNR ~ 8,6.29e-79,78.2,NO

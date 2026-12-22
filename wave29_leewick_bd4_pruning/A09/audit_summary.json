@@ -1,0 +1,297 @@
+{
+  "track": "Wave 29 Track A10 - Mandatory Adversarial First-Principles Referee",
+  "date": "2026-12-22",
+  "scorecard": {
+    "PASS-1_Fundamental_Action_and_Unification": "FAIL",
+    "PASS-2_NonPerturbative_Continuum_Limit": "FAIL",
+    "PASS-3_Classical_GR_and_SM_Limit": "PARTIAL/FAIL (GR IR ok; BD4 EFT breaks at 1.98/ell_s < M_LW; SM chiral/gauge unproven; raw Higgs EW unstable)",
+    "PASS-4_Falsifiable_Unique_Predictions_2026_2045": "FAIL",
+    "OVERALL_VERDICT": "FAIL (composite ICSF-HTN label falsified/decoupled; only isolated BD4 EFT study remains viable)"
+  },
+  "audit_1_patchwork": {
+    "total_branches_audited": 12,
+    "dead_branches_w28": 8,
+    "surviving_or_candidate_pillars": 4,
+    "overall_attrition_rate_pct": 66.67,
+    "icsf_branches_dead": "7/8",
+    "htn_branches_dead": "2/3",
+    "verified_icsf_htn_bridges": 0,
+    "genuinely_qg_surviving": [
+      "Branch I: Pure Causal-Set BD4 EFT (F_4(z))",
+      "Sorkin-Yazdi local UV regulator for 4D SJ"
+    ],
+    "decoupled_classical_or_generic_eft_pillars": [
+      "Higgs-R^2 mixed inflation",
+      "Exact Kerr SN barrier (|T_BH|=0.7093)"
+    ],
+    "coupling_matrix": {
+      "nodes": [
+        "BD4_EFT",
+        "Higgs_R2",
+        "Sorkin_Yazdi_SJ",
+        "Kerr_SN"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "off_diagonal_sum": 0,
+      "connected_components": 4
+    },
+    "branches": [
+      {
+        "name": "Bonanno-Reuter BH interior",
+        "sector": "ICSF/FRG",
+        "status": "DEAD_W28",
+        "icsf_htn_bridge": false,
+        "notes": "Destroyed 7.5e12x outside Planck core by R^2 + SM trace anomaly Kasner-scalar singularity"
+      },
+      {
+        "name": "Covariant BH echoes",
+        "sector": "ICSF/HTN",
+        "status": "DEAD_W28",
+        "icsf_htn_bridge": false,
+        "notes": "Reflectivity |R| <= 1e-80; no first-principles reflective wall"
+      },
+      {
+        "name": "Global-cutoff 4D SJ-HTN",
+        "sector": "HTN",
+        "status": "DEAD_W28",
+        "icsf_htn_bridge": false,
+        "notes": "Breaks SSA up to -23.35; untruncated fails MMI & area law"
+      },
+      {
+        "name": "Pure Everpresent Lambda",
+        "sector": "ICSF",
+        "status": "DEAD_W28",
+        "icsf_htn_bridge": false,
+        "notes": "Excluded at >380 sigma by CMB"
+      },
+      {
+        "name": "Causal-set swerves",
+        "sector": "ICSF",
+        "status": "DEAD_W28",
+        "icsf_htn_bridge": false,
+        "notes": "Signal 10^-31 to 10^-98, unobservable"
+      },
+      {
+        "name": "BD4 tensor tilt",
+        "sector": "ICSF",
+        "status": "DEAD_W28",
+        "icsf_htn_bridge": false,
+        "notes": "Delta n_T = 2.2e-14, 12+ orders below LiteBIRD/CMB-S4"
+      },
+      {
+        "name": "FRG+BD4 hybrid",
+        "sector": "ICSF/FRG",
+        "status": "DEAD_W28",
+        "icsf_htn_bridge": false,
+        "notes": "-11% to -50% loop double-counting"
+      },
+      {
+        "name": "Local R_loc^2 2D-order 2nd-order criticality",
+        "sector": "ICSF",
+        "status": "DEAD_W28",
+        "icsf_htn_bridge": false,
+        "notes": "Jumps to Gaussian crossover; no interacting UV fixed point"
+      },
+      {
+        "name": "Branch I: Pure Causal-Set BD4 EFT (F_4(z))",
+        "sector": "ICSF",
+        "status": "SURVIVING_WITH_DEFECTS",
+        "icsf_htn_bridge": false,
+        "notes": "Log cut c_{2,log}=-sqrt(6)/(2*pi), 1 LW pole pair M_LW=5.05224/ell_s, Re(R_n)=-0.895<0"
+      },
+      {
+        "name": "Higgs-R^2 mixed inflation",
+        "sector": "Standard_EFT",
+        "status": "SURVIVING_WITH_TENSIONS",
+        "icsf_htn_bridge": false,
+        "notes": "k_eff=2; fails raw SM EW vacuum stability (m_t=172.69+/-0.30 GeV); -2.92 sigma P-ACT-LB; |Delta r|=0.00053"
+      },
+      {
+        "name": "Sorkin-Yazdi local UV regulator for 4D SJ",
+        "sector": "HTN_CANDIDATE",
+        "status": "UNPROVEN_CANDIDATE",
+        "icsf_htn_bridge": false,
+        "notes": "Candidate regulator only; no proven SSA/MMI/area-law restoration in 4D interacting theory"
+      },
+      {
+        "name": "Exact Kerr SN barrier (|T_BH|=0.7093)",
+        "sector": "GR_KERR",
+        "status": "MATHEMATICALLY_CLEAN_ORPHAN",
+        "icsf_htn_bridge": false,
+        "notes": "Clean GR scattering calculation; physically orphaned without reflective wall"
+      }
+    ]
+  },
+  "audit_2_nonperturbative": {
+    "kr_leading_formula": "ln|P_KR(N)| = (ln(2)/4) * N^2 + O(N)",
+    "kr_coefficient_nats": 0.173287,
+    "N_1000_summary": {
+      "N": 1000,
+      "S_KR_nats": 173286.79513998632,
+      "log10_KR_states": 75257.4989159953,
+      "ln_total_labeled_poset_bound": 346227.0166896926,
+      "S_BD4_manifold_N_0p5": 31.622776601683793,
+      "S_BD4_linear_N": 1000.0,
+      "S_BD4_worst_N_1p5": 31622.776601683792,
+      "beta_c_manifold": 5479.809610733532,
+      "beta_c_linear": 173.2867951399863,
+      "beta_c_worst": 5.479809610733533,
+      "log10_phase_suppression_naive_MC": -75257.4989159953
+    },
+    "entropy_beats_action_for_all_fixed_beta": true,
+    "scaling_law_beta_c_manifold": "beta_c ~ (ln(2)/4) * N^{3/2} -> infinity as N -> infinity",
+    "scaling_law_beta_c_worst_N32": "beta_c ~ (ln(2)/4) * N^{1/2} -> infinity as N -> infinity",
+    "lorentzian_sign_problem_at_N_100": "10^-752.57",
+    "lorentzian_sign_problem_at_N_1000": "10^-75257.50",
+    "local_R2_2D_failure_mechanism": "In W28-A1, adding local R_loc^2 in 2D orders eliminates the sought-after 2nd-order interacting critical point and collapses the flow to a Gaussian crossover (trivial/free UV limit), leaving zero non-perturbative continuum limit even in the 2D toy sector.",
+    "csv_path": "/working_dir/c_883f72f01cbc2590/nonperturbative_scaling.csv"
+  },
+  "audit_3_bd4_eft_and_sm": {
+    "c2_log_exact": -0.389848400616838,
+    "M_LW_ell_s": 5.05224,
+    "Re_Rn": -0.895,
+    "eft_10pct_correction_scale_k_ell_s": 1.1963,
+    "eft_O1_breakdown_scale_k_ell_s": 1.9556,
+    "ratio_x_break_to_M_LW": 0.3871,
+    "ir_sub_planck_log_bump_peak_x": 0.60653,
+    "ir_sub_planck_log_bump_ratio_to_EH": 0.07171,
+    "high_k_uv_residue_sum_1_plus_ReRn": 0.105,
+    "kallen_lehmann_positivity_violated": true,
+    "microcausality_note": "Log branch cut c_{2,log} = -0.389848 reaches |O(1)| of the EH term at k*ell_s = 1.9556, which is 0.39x BELOW the Lee-Wick pole M_LW*ell_s = 5.05224. Thus the Lee-Wick pole sits strictly outside the perturbative EFT radius of convergence, AND its negative real residue Re(R_n) = -0.895 violates Kallen-Lehmann spectral positivity and produces Lee-Wick acausality of order ell_s.",
+    "minkowski_4d_link_divergence": {
+      "counts_rho_eq_1": {
+        "T=1.0": 1.03,
+        "T=5.0": 163.27,
+        "T=10.0": 731.99,
+        "T=50.0": 19181.36,
+        "T=100.0": 76887.78
+      },
+      "measured_scaling_exponent_50_to_100": 2.003,
+      "exact_asymptotic_formula": "<N_links(T)> ~ pi * sqrt(6) * (rho^{1/2} * T)^2 -> infinity",
+      "asymp_coeff_pi_sqrt6": 7.6953,
+      "asymp_prediction_at_T100": 76952.99
+    },
+    "sm_discretization_obstructions": [
+      "Infinite Lorentzian link degree (<N_links> ~ pi*sqrt(6)*T^2) destroys local finite-stencil gauge/fermion discretizations.",
+      "No proven non-Abelian Yang-Mills lattice-style gauge invariance preserving Lorentz invariance on a random Poisson poset.",
+      "No proven chiral fermion construction (SM Weyl fermions with exact SU(2)_L x U(1)_Y anomaly cancellation) free of doubling/non-locality on 4D causal sets.",
+      "Higgs-R^2 fails raw SM EW vacuum stability at m_t = 172.69 +/- 0.30 GeV unless BSM stabilizing fields are bolted on."
+    ],
+    "csv_path": "/working_dir/c_883f72f01cbc2590/bd4_eft_audit.csv"
+  },
+  "audit_4_falsifiability": {
+    "unique_falsifiable_predictions_2026_2045": 0,
+    "p_act_lb_tension_sigma": -2.92,
+    "higgs_r2_vs_starobinsky_litebird_sigma": 0.53,
+    "higgs_r2_vs_starobinsky_cmbs4_sigma": 1.06,
+    "kerr_echo_snr_upper_bound": 5.031064900000001e-78,
+    "observables": [
+      {
+        "pillar": "BD4 Lee-Wick pole (ell_s = ell_P)",
+        "observable": "Direct pole / resonance mass M_LW",
+        "predicted_value": "1.230e+19 GeV",
+        "experiment_2026_2045": "FCC-hh (100 TeV)",
+        "exp_sensitivity": "1.0e5 GeV",
+        "ratio_signal_to_threshold": "8.13e-15",
+        "log10_gap_orders": 14.09,
+        "distinguishes_from_GR_plus_EFT": "NO"
+      },
+      {
+        "pillar": "BD4 c_{2,log} non-locality (ell_s = ell_P)",
+        "observable": "Dimension-6/8 curvature correction at LHC/FCC",
+        "predicted_value": "~1.69e-27",
+        "experiment_2026_2045": "FCC-hh / GW170817-like",
+        "exp_sensitivity": "1e-15 (|c_GW-1|)",
+        "ratio_signal_to_threshold": "1.69e-12",
+        "log10_gap_orders": 11.77,
+        "distinguishes_from_GR_plus_EFT": "NO"
+      },
+      {
+        "pillar": "BD4 tensor tilt (pruned W28)",
+        "observable": "Delta n_T",
+        "predicted_value": "2.2e-14",
+        "experiment_2026_2045": "LiteBIRD / CMB-S4",
+        "exp_sensitivity": "0.05",
+        "ratio_signal_to_threshold": "4.40e-13",
+        "log10_gap_orders": 12.36,
+        "distinguishes_from_GR_plus_EFT": "NO"
+      },
+      {
+        "pillar": "Higgs-R^2 mixed inflation vs pure R^2",
+        "observable": "|Delta r|",
+        "predicted_value": "0.00053",
+        "experiment_2026_2045": "LiteBIRD (sigma_r~0.001)",
+        "exp_sensitivity": "0.0010",
+        "ratio_signal_to_threshold": "0.53 sigma",
+        "log10_gap_orders": 0.28,
+        "distinguishes_from_GR_plus_EFT": "NO (generic Higgs-R^2 EFT, indistinguishable from Starobinsky at 0.53 sigma)"
+      },
+      {
+        "pillar": "Higgs-R^2 mixed inflation vs pure R^2",
+        "observable": "|Delta r|",
+        "predicted_value": "0.00053",
+        "experiment_2026_2045": "CMB-S4 (sigma_r~0.0005)",
+        "exp_sensitivity": "0.0005",
+        "ratio_signal_to_threshold": "1.06 sigma",
+        "log10_gap_orders": -0.03,
+        "distinguishes_from_GR_plus_EFT": "NO (1.06 sigma, and NOT unique to causal sets)"
+      },
+      {
+        "pillar": "Sorkin-Yazdi 4D SJ UV regulator",
+        "observable": "UV-cutoff shift (k/M_P)^2 at LHC",
+        "predicted_value": "~3.31e-29",
+        "experiment_2026_2045": "HL-LHC / FCC-hh",
+        "exp_sensitivity": "1e-4",
+        "ratio_signal_to_threshold": "3.31e-25",
+        "log10_gap_orders": 24.48,
+        "distinguishes_from_GR_plus_EFT": "NO"
+      },
+      {
+        "pillar": "Sorkin-Yazdi 4D SJ UV regulator",
+        "observable": "UV-cutoff shift (k/M_P)^2 at Hubble",
+        "predicted_value": "~3.79e-121",
+        "experiment_2026_2045": "CMB / LSS surveys",
+        "exp_sensitivity": "1e-3",
+        "ratio_signal_to_threshold": "3.79e-118",
+        "log10_gap_orders": 117.42,
+        "distinguishes_from_GR_plus_EFT": "NO"
+      },
+      {
+        "pillar": "Kerr SN barrier + covariant echoes",
+        "observable": "First GW echo SNR = SNR_peak * |R| * |T_BH|^2",
+        "predicted_value": "<= 5.03e-78",
+        "experiment_2026_2045": "ET / CE / LISA (SNR_peak~1000)",
+        "exp_sensitivity": "SNR ~ 8",
+        "ratio_signal_to_threshold": "6.29e-79",
+        "log10_gap_orders": 78.2,
+        "distinguishes_from_GR_plus_EFT": "NO"
+      }
+    ],
+    "csv_path": "/working_dir/c_883f72f01cbc2590/falsifiability_matrix.csv"
+  }
+}

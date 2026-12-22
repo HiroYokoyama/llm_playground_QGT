@@ -1,0 +1,297 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\hypersetup{
+  pdftitle={Pipeline-Compatibility Bounds for Quantum Gravity Candidates under Coupled ICSF--HTN EFT Constraints (v14.1)},
+  pdfauthor={Wave 42 Track A9 Synchronized Revision},
+  pdfsubject={Effective Field Theory, Gondolo-Gelmini Dark Matter, Leptogenesis Flavor Boundaries, Dark Radiation, Farkas Certificates}
+}
+
+\captionsetup{font=small,labelfont=bf,skip=4pt}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0.25em}
+\renewcommand{\arraystretch}{1.14}
+
+\newtheorem{theorem}{Theorem}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+\begin{document}
+
+\begin{center}
+  {\Large\bfseries Pipeline-Compatibility Bounds for Quantum Gravity Candidates\\
+  under Coupled ICSF--HTN EFT Constraints}\\[0.5em]
+  {\large Version 14.1 --- Wave 41 Synchronized Revision (Wave 42, Track A9)}\\[0.3em]
+  {\normalsize Date: December 22, 2026}
+\end{center}
+
+\vspace{0.15em}
+\hrule
+\vspace{0.4em}
+
+\begin{abstract}
+\noindent
+We present Version 14.1 of the coupled Infrared-Complete Spectral Framework and High-Scale Threshold Network (ICSF--HTN) consistency study, synchronizing all four quantitative and framing reconciliations established across the parallel Wave 41 audit tracks. First, in the Higgs-portal scalar dark-matter sector (Theorem~T7), we lock the true relativistic Gondolo--Gelmini thermal cross section $\langle\sigma v\rangle_0 = 2.2386\times 10^{-26}\text{ cm}^3/\text{s}$ and direct-detection cross section $\sigma_{\mathrm{SI}}(20\text{ TeV}) = 8.9468\times 10^{-46}\text{ cm}^2$ (replacing the rejected W39-A4 value $1.042\times 10^{-45}\text{ cm}^2$), with hadronic matrix-element band $f_N \in [0.28, 0.32]$ ($\pm 13.8\%$) and LZ-2024 critical mass $m_S^{\mathrm{crit}} = 14.7\text{--}17.0\text{ TeV}$. Second, in thermal leptogenesis (Theorem~T9), we update the charged-lepton flavor-equilibration boundaries to exact 1-loop RG running values $T_\tau = 3.530\times 10^{11}\text{ GeV}$ and $T_\mu = 1.267\times 10^{9}\text{ GeV}$ (with $\sim$1-decade transition bands), record the 2-flavor thermal floor $M_{1,\min}^{2\mathrm{fl}} = 2.889\times 10^{9}\text{ GeV}$, correct the $y_\nu = 0.1\,y_t$ activation scale to $1.16\times 10^{12}\text{ GeV}$ (contrasted with $2.90\times 10^{14}\text{ GeV}$ at $y_\nu = 1.58\,y_t$), and explicitly separate strict stability ($\lambda_H > 0$) from metastability ($\lambda_H \ge -0.065$) for $M_R^{\max}$. Third, alongside the $\mathbb{Q}$-exact Farkas certificate (Theorem~T8), we incorporate two nonlinear-audit caveats: the $3.70\text{ GeV}$-wide Higgs resonance funnel ($m_S \in [58.9, 62.6]\text{ GeV}$) survives \emph{only} under metastability, and stiff reheating ($w_{\mathrm{reh}} = 1$) rescues the Starobinsky/$R^2$ attractor into the P-ACT-LB 95\% CL region. Fourth, we replace qualitative commentary with the complete W41-A6 UV-compatibility scope table covering FQG, IDG, ASQG, String/Regge Virasoro--Shapiro EFT, and 4D EGB, without elimination overclaims or internal numerical scores.
+\end{abstract}
+
+\vspace{0.3em}
+\hrule
+\vspace{0.55em}
+
+% =====================================================================
+\section{Revisions from Version 14 to Version 14.1}
+\label{sec:scope}
+% =====================================================================
+
+Version 14 (\texttt{v14.pdf}, W41-A9) compiled cleanly with zero errors and warnings, but parallel Wave 41 tracks (A1, A3, A5, A6, A7, A8, and T7 reconciliation) refined four sets of numerical benchmarks and scope caveats. Table~\ref{tab:v141-changelog} records every change introduced in Version~14.1.
+
+\begin{table}[H]
+\centering
+\caption{Provenance ledger of revisions from Version 14 to Version 14.1 (Wave 42, Track A9).}
+\label{tab:v141-changelog}
+\small
+\begin{tabular}{@{}L{2.8cm}L{4.8cm}L{7.2cm}@{}}
+\toprule
+\textbf{Section / Theorem} & \textbf{Version 14 Baseline} & \textbf{Version 14.1 Synchronized Update} \\
+\midrule
+T7 Dark Matter (Sec.~\ref{sec:t7}) & Rejected W39-A4 $\sigma_{\mathrm{SI}} = 1.042\times 10^{-45}\text{ cm}^2$; convention note open & Locked true relativistic Gondolo--Gelmini: $\langle\sigma v\rangle_0 = 2.2386\times 10^{-26}\text{ cm}^3/\text{s}$, $\sigma_{\mathrm{SI}}(20\text{ TeV}) = 8.9468\times 10^{-46}\text{ cm}^2$, $f_N \in [0.28,0.32]$ ($\pm 13.8\%$), $m_S^{\mathrm{crit}} = 14.7\text{--}17.0\text{ TeV}$. \\
+T9 Flavor \& Scales (Sec.~\ref{sec:t9}) & Pole-anchored $T_\tau = 3.71\times 10^{11}$, $T_\mu = 1.31\times 10^{9}\text{ GeV}$; $2.9\times 10^{14}$ labeled $M_R^{\mathrm{act}}$ & Exact 1-loop RG: $T_\tau = 3.530\times 10^{11}$, $T_\mu = 1.267\times 10^{9}\text{ GeV}$ ($\sim$1-decade bands); 2-fl floor $2.889\times 10^{9}\text{ GeV}$; $y_\nu = 0.1y_t$ at $1.16\times 10^{12}\text{ GeV}$ vs.\ $2.90\times 10^{14}\text{ GeV}$ ($y_\nu = 1.58y_t$); strict vs.\ metastability $M_R^{\max}$. \\
+T8 \& Nonlinear (Sec.~\ref{sec:t8}) & Linearized Farkas LP only & Added $3.70\text{ GeV}$ Higgs funnel ($m_S \in [58.9,62.6]\text{ GeV}$, metastability only) and $w_{\mathrm{reh}} = 1$ stiff-reheating P-ACT-LB 95\% CL rescue caveat (Sec.~\ref{sec:cmb}). \\
+UV Scope Table (Sec.~\ref{sec:qg-scope}) & Preliminary 5-row summary & Full W41-A6 UV-compatibility scope table with exact obstructions, named literature loopholes, and zero ``killed/refuted'' rhetoric or internal scores. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================
+\section{CMB Phase Diagram and Stiff-Reheating Rescue Caveat}
+\label{sec:cmb}
+% =====================================================================
+
+In the slow-roll inflationary sector of the ICSF--HTN pipeline, observables are evaluated at pivot scale $k_* = 0.05\text{ Mpc}^{-1}$. In the Starobinsky/$R^2$ attractor limit,
+\begin{equation}
+  n_s = 1 - \frac{2}{N_*}, \qquad r_{0.05} = \frac{12}{N_*^2},
+  \label{eq:starobinsky}
+\end{equation}
+giving $(n_s, r_{0.05}) = (0.9621, 0.00408)$ at $w_{\mathrm{reh}} = 0$, $T_{\mathrm{reh}} = 10^{9}\text{ GeV}$ ($N_* = 50.73$), and $(0.9653, 0.00343)$ for instant reheating ($N_* = 55.56$). Against the W41-A5 dataset benchmarks---Planck18+BK18 ($n_s = 0.9649 \pm 0.0042$), SPT-3G+Planck ($n_s = 0.9665 \pm 0.0038$), and P-ACT-LB/ACT-DR6 ($n_s = 0.9743 \pm 0.0034$)---standard matter-dominated reheating produces negligible tension with Planck18+BK18 ($\chi^2_{2\mathrm{D}} = 0.55$) but substantial tension with P-ACT-LB ($\chi^2_{2\mathrm{D}} = 13.45$; instant reheating $\chi^2_{2\mathrm{D}} = 7.33$).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.84\textwidth]{fig1_cmb_phase_diagram.pdf}
+  \caption{Updated CMB $(n_s, r_{0.05})$ phase diagram showing Planck+BK18 contours (illustrative), the P-ACT-LB/ACT-DR6 95\% CL band ($n_s = 0.9743 \pm 0.0034$), the Starobinsky/$R^2$ attractor ($N_* = 45\text{--}68$), the stiff-reheating ($w_{\mathrm{reh}} = 1$) rescue trajectory, and the 4D EGB topological/UV-completion caveat.}
+  \label{fig:fig1}
+\end{figure}
+
+\noindent
+\textbf{Stiff-Reheating Rescue Caveat ($w_{\mathrm{reh}} = 1$).} Under a stiff post-inflationary equation of state (kination, $w_{\mathrm{reh}} = 1$), the e-fold shift $\Delta N_* > 0$ raises $n_s$ into the P-ACT-LB 95\% CL window. Consequently, Version~14.1 strictly separates \emph{CMB-only} exclusions (which depend on the assumed $w_{\mathrm{reh}}$ and $T_{\mathrm{reh}}$) from \emph{particle-physics-driven} exclusions (such as dark-matter direct detection, perturbative unitarity, and primordial gravitational-wave BBN/CMB-S4 bounds on $f_{\max}/f_{\mathrm{reh}}$ in Theorem~T1).
+
+% =====================================================================
+\section{Theorem T7: Locked Relativistic Gondolo--Gelmini Benchmark}
+\label{sec:t7}
+% =====================================================================
+
+In the gauge-singlet real-scalar Higgs-portal dark-matter sector ($\mathcal{L} \supset -\frac{1}{2}\lambda_{HS} S^2 |H|^2$), Wave~41 resolved the relativistic thermal-averaging discrepancy between earlier non-relativistic/symmetry-factor conventions and the full Gondolo--Gelmini integral. Table~\ref{tab:t7-lock} records the synchronized benchmark values that supersede W39-A4's rejected $\sigma_{\mathrm{SI}}(20\text{ TeV}) = 1.042\times 10^{-45}\text{ cm}^2$.
+
+\begin{table}[H]
+\centering
+\caption{Locked Theorem~T7 relativistic Gondolo--Gelmini dark-matter benchmark (Wave~41 reconciliation).}
+\label{tab:t7-lock}
+\small
+\begin{tabular}{@{}L{5.6cm}C{3.4cm}L{5.8cm}@{}}
+\toprule
+\textbf{Quantity} & \textbf{Locked v14.1 Value} & \textbf{Notes / Supersession} \\
+\midrule
+Thermal relic cross section $\langle\sigma v\rangle_0$ & $2.2386\times 10^{-26}\text{ cm}^3/\text{s}$ & True relativistic Gondolo--Gelmini integral. \\
+$\sigma_{\mathrm{SI}}(m_S = 20\text{ TeV})$ & $8.9468\times 10^{-46}\text{ cm}^2$ & Replaces rejected W39-A4 ($1.042\times 10^{-45}\text{ cm}^2$; $-14.1\%$). \\
+Nucleon scalar form-factor band $f_N$ & $[0.28,\; 0.32]$ & Propagates $\pm 13.8\%$ uncertainty on $\sigma_{\mathrm{SI}} \propto f_N^2$. \\
+LZ-2024 critical mass $m_S^{\mathrm{crit}}$ & $14.7\text{--}17.0\text{ TeV}$ & Across $C_{\mathrm{LZ}} \in [5.2,\,6.0]\times 10^{-47}/\text{TeV}$ ($14.69\text{--}17.05\text{ TeV}$). \\
+Unitarity ceiling ($\lambda_{HS} = 4\pi$ / $8\pi$) & $40.04$ / $79.12\text{ TeV}$ & Full relativistic solution (GK limit: $120.28\text{ TeV}$). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================
+\section{Theorem T8: Exact Rational Certificate and Nonlinear Audit}
+\label{sec:t8}
+% =====================================================================
+
+In normalized perturbation coordinates $x = (x_1, x_2, x_3)^\top \ge 0$ (proxying tensor/UV operator $c_T$, stability shift $c_S$, and dark-radiation channel $c_R$), the reduced linearized consistency polytope is $Ax \le b$, $x \ge 0$ with
+\begin{equation}
+  A = \begin{pmatrix}
+    -2 & -1 &  0 \\
+     1 &  0 & -1 \\
+     0 &  1 &  2
+  \end{pmatrix}, \qquad
+  b = \begin{pmatrix} -1 \\ 0 \\ 0 \end{pmatrix}.
+  \label{eq:t8-system}
+\end{equation}
+
+\begin{theorem}[T8: Exact Rational Infeasibility Certificate]
+\label{thm:t8}
+The linearized system~\eqref{eq:t8-system} admits no feasible $x \in \mathbb{R}_{\ge 0}^3$. Infeasibility is certified exactly over $\mathbb{Q}$ by $y = (\frac{1}{2}, 1, \frac{1}{2})^\top \in \mathbb{Q}_{\ge 0}^3$, satisfying $y^\top A = (0, 0, 0) \ge 0$ and $y^\top b = -\frac{1}{2} < 0$.
+\end{theorem}
+
+\begin{remark}
+All arithmetic is verified with Python's \texttt{fractions.Fraction} in \texttt{verify\_and\_generate\_figs\_v14\_1.py}. In the expanded W41-A8 full-system dual check, the corresponding rational certificate yields $y = (1, 1, 0, 0)^\top$ with $y^\top b = -569/5000 = -0.1138 < 0$. Because Theorem~\ref{thm:t8} proves infeasibility \emph{strictly for the linearized polytope}, it must be paired with the direct nonlinear differential-evolution (DE) audit summarized below.
+\end{remark}
+
+\begin{table}[H]
+\centering
+\caption{Direct nonlinear DE global-optimization audit summary (W41-A3) and Higgs-funnel caveat.}
+\label{tab:t8-nonlinear}
+\small
+\begin{tabular}{@{}L{4.0cm}C{2.0cm}C{2.2cm}L{6.5cm}@{}}
+\toprule
+\textbf{Regime (W41-A3)} & \textbf{Feasible?} & \textbf{$V_{\max}^*$} & \textbf{Binding Constraints / Stability Status} \\
+\midrule
+Planck18 $1\sigma$/$2\sigma$, no funnel & No & $+0.835$ / $+0.855$ & Driven by LZ-2024 DD + relic density ($\sigma_{\mathrm{SI}} \approx 1.06\times 10^{-45}\text{ cm}^2$). \\
+P-ACT-LB $1\sigma$/$2\sigma$, no funnel & No & $+0.824$ / $+0.822$ & LZ-2024 DD + relic density + $\lambda < 4\pi$ perturbativity + $n_s$. \\
+P-ACT-LB $1\sigma$, funnel & No & $+0.610$ & Relic + LZ-2024 + $M_1$ floor + $n_s$ tension. \\
+Planck18 $1\sigma$/$2\sigma$, funnel & \textbf{Yes} & $-0.031$ / $-0.007$ & \textbf{Metastability only} ($\lambda_H^{\min} = -0.0163$); strict $\lambda_H>0$ violated ($+0.326$). \\
+P-ACT-LB $2\sigma$, funnel & \textbf{Yes} & $-0.031$ & \textbf{Metastability only} ($m_S = 58.99\text{ GeV}$); strict $\lambda_H>0$ violated ($+0.326$). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent
+\textbf{Explicit $3.70\text{ GeV}$ Higgs Resonance Funnel Caveat.} The direct nonlinear scan isolates a narrow viable Higgs-resonance funnel $m_S \in [58.9,\, 62.6]\text{ GeV}$ (width $\Delta m_S = 3.70\text{ GeV}$). This pocket survives \emph{solely under vacuum metastability} ($\lambda_H^{\min} \approx -0.0163$) and is \textbf{excluded under strict stability} ($\lambda_H(\mu) > 0$ up to $M_{\mathrm{Pl}}^*$).
+
+% =====================================================================
+\section{Theorem T9: 1-Loop RG Flavor Boundaries and Scale Separation}
+\label{sec:t9}
+% =====================================================================
+
+Solving $\Gamma_\alpha(T_\alpha) = \kappa_\alpha y_\alpha^2(T_\alpha)\,T_\alpha = H(T_\alpha)$ with 1-loop RG-running charged-lepton Yukawas (W41-A1) yields exact transition scales (each carrying an effective $\sim$1-decade Boltzmann decoherence transition band):
+\begin{itemize}
+  \item \textbf{1-flavor (unflavored) regime:} $T > T_\tau = 3.530\times 10^{11}\text{ GeV}$ (vs.\ pole-anchored $3.71\times 10^{11}\text{ GeV}$ in v14).
+  \item \textbf{2-flavor ($\tau + e\mu$) regime:} $1.267\times 10^{9}\text{ GeV} < T \le 3.530\times 10^{11}\text{ GeV}$.
+  \item \textbf{3-flavor ($e, \mu, \tau$) regime:} $T \le T_\mu = 1.267\times 10^{9}\text{ GeV}$ (electron equilibrates at $T_e = 2.907\times 10^{4}\text{ GeV}$).
+\end{itemize}
+Table~\ref{tab:t9-scales} explicitly separates the thermal floors, the corrected $y_\nu = 0.1\,y_t$ activation scale, the $y_\nu = 1.58\,y_t$ benchmark, and strict vs.\ metastability upper ceilings $M_R^{\max}$.
+
+\begin{table}[H]
+\centering
+\caption{Synchronized Theorem~T9 scale disambiguation (1-loop RG running, $m_\nu = 0.05\text{ eV}$, $v_{\mathrm{EW}} = 174.104\text{ GeV}$).}
+\label{tab:t9-scales}
+\small
+\begin{tabular}{@{}L{4.0cm}C{2.4cm}C{2.1cm}L{6.2cm}@{}}
+\toprule
+\textbf{Scale Name} & \textbf{Value [GeV]} & \textbf{$y_\nu$ / Ratio} & \textbf{Physical Regime \& Stability Basis} \\
+\midrule
+DI floor (no washout) & $6.479\times 10^{8}$ & --- & Absolute hierarchical lower bound (W41-A1). \\
+Flavor boundary $T_\mu$ (1-loop) & $1.267\times 10^{9}$ & --- & 3-fl $\leftrightarrow$ 2-fl transition ($\sim$1-decade band). \\
+\textbf{2-flavor thermal floor} $M_{1,\min}^{2\mathrm{fl}}$ & $2.889\times 10^{9}$ & --- & Lowest 2-fl scan floor (cf.\ 1-fl $7.858\times 10^{9}$, 3-fl $3.918\times 10^{9}$). \\
+DI strong-washout ($K_{\mathrm{atm}}=46.8$) & $1.327\times 10^{11}$ & --- & Vanilla unflavored strong-washout benchmark. \\
+Flavor boundary $T_\tau$ (1-loop) & $3.530\times 10^{11}$ & --- & 2-fl $\leftrightarrow$ 1-fl transition ($\sim$1-decade band). \\
+\textbf{Corrected $y_\nu = 0.1\,y_t$ scale} & $1.16\times 10^{12}$ & $0.10\,y_t$ & Running $y_t(2.9\times 10^{14}) = 0.4385$; $5.30\times 10^{12}$ at $m_Z$. \\
+Benchmark $2.90\times 10^{14}\text{ GeV}$ & $2.90\times 10^{14}$ & $1.58\,y_t$ & Corresponds to $y_\nu = 0.6916 = 1.58\,y_t$ (not $0.1\,y_t$). \\
+$M_R^{\max}$ (metastability, $\lambda_{H\phi}=0$) & $3.136\times 10^{14}$ & --- & 2-loop metastability ceiling (W40-A5; $\lambda_H \ge -0.065$). \\
+$M_R^{\max}$ (metastability, $\lambda_{H\phi}=0.59$) & $1.230\times 10^{15}$ & $1.4244$ & Portal-stabilized 2-loop metastability ceiling (W40-A5). \\
+$M_R^{\max}$ (strict $\lambda_H > 0$) & Lower / excluded & --- & Disallowed at high $y_\nu$ without extra scalar stabilization. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.86\textwidth]{fig2_seesaw_ew_dm_coupled.pdf}
+  \caption{Synchronized seesaw--EW--flavor diagram showing 1-loop RG boundaries ($T_\mu = 1.267\times 10^{9}$, $T_\tau = 3.530\times 10^{11}\text{ GeV}$) with $\sim$1-decade transition bands, the 2-flavor thermal floor ($2.889\times 10^{9}\text{ GeV}$), the corrected $y_\nu = 0.1\,y_t$ scale ($1.16\times 10^{12}\text{ GeV}$) vs.\ $y_\nu = 1.58\,y_t$ ($2.90\times 10^{14}\text{ GeV}$), and strict vs.\ metastability ceilings.}
+  \label{fig:fig2}
+\end{figure}
+
+% =====================================================================
+\section{Theorem T10: Tiered Dark-Radiation Predictions at CMB-S4}
+\label{sec:t10}
+% =====================================================================
+
+For relativistic species $X$ decoupling thermally above the electroweak scale ($g_{*s} = 106.75$),
+\begin{equation}
+  \Delta N_{\mathrm{eff}} = \frac{4}{7}\, g_X \left(\frac{43/4}{g_{*s}}\right)^{4/3} = 0.026772\, g_X.
+  \label{eq:dneff}
+\end{equation}
+Table~\ref{tab:t10-dneff} and Figure~\ref{fig:fig3} retain the verified W41-A7 statistical tiering against CMB-S4 ($\sigma = 0.030$). The real-scalar stealth floor ($0.0268$, $0.89\sigma$) sits below $1\sigma$ at CMB-S4 and reaches only $1.91\sigma$ at CMB-HD ($\sigma = 0.014$).
+
+\begin{table}[H]
+\centering
+\caption{Exact $\Delta N_{\mathrm{eff}}$ statistical tiers at $g_{*s} = 106.75$ vs.\ CMB-S4 ($\sigma = 0.030$) and CMB-HD ($\sigma = 0.014$).}
+\label{tab:t10-dneff}
+\small
+\begin{tabular}{@{}L{4.8cm}C{1.6cm}C{2.1cm}C{2.2cm}C{2.2cm}L{1.8cm}@{}}
+\toprule
+\textbf{Decoupled Species ($X$)} & \textbf{$g_X$} & \textbf{$\Delta N_{\mathrm{eff}}$} & \textbf{CMB-S4 Sig.} & \textbf{CMB-HD Sig.} & \textbf{S4 Tier} \\
+\midrule
+Real scalar / Goldstone & $1$ & $0.0268$ & $0.89\sigma$ & $1.91\sigma$ & Stealth floor \\
+Weyl fermion & $7/4$ & $0.0469$ & $1.56\sigma$ & $3.35\sigma$ & Marginal \\
+Complex scalar / Vector & $2$ & $0.0535$ & $1.78\sigma$ & $3.82\sigma$ & Marginal \\
+Dirac fermion & $7/2$ & $0.0937$ & $3.12\sigma$ & $6.69\sigma$ & $>3\sigma$ evid. \\
+Three Weyl fermions & $21/4$ & $0.1406$ & $4.69\sigma$ & $10.04\sigma$ & Near-$5\sigma$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.85\textwidth]{fig3_2050_roadmap_stealth_floor.pdf}
+  \caption{2050 dark-radiation roadmap comparing exact thermal-decoupling $\Delta N_{\mathrm{eff}}$ tiers ($g_{*s} = 106.75$) against CMB-S4 ($\sigma = 0.030$), overlaid with the synchronized T7 Gondolo--Gelmini benchmark box.}
+  \label{fig:fig3}
+\end{figure}
+
+% =====================================================================
+\section{Complete UV-Compatibility Scope Table (W41-A6)}
+\label{sec:qg-scope}
+% =====================================================================
+
+In compliance with external-review standards, Table~\ref{tab:qg-matrix} reports the complete W41-A6 UV-compatibility scope across all five candidate classes. No candidate is declared universally ``killed'' or ``refuted,'' and no internal numerical scores are included; each row records the verified obstruction inside the standard local-QFT/Euclidean-OS/1-loop-EFT pipeline together with the specific named literature axiom or completion that preserves compatibility.
+
+\begin{table}[H]
+\centering
+\caption{Complete W41-A6 UV-compatibility scope table (standard local-QFT/OS/EFT pipeline vs.\ named literature loopholes).}
+\label{tab:qg-matrix}
+\small
+\begin{tabular}{@{}L{2.5cm}L{3.9cm}L{4.4cm}L{3.9cm}@{}}
+\toprule
+\textbf{Candidate} & \textbf{Verified Pipeline Obstruction} & \textbf{Named Literature Loophole / Completion} & \textbf{Scope Verdict} \\
+\midrule
+FQG (Fakeon Quadratic Gravity) & KL superconvergence ($\int \rho_{\mathrm{cont}} = -1$) and Euclidean OS reflection positivity ($\lambda_{\min} < 0$ in 0+1D Hankel matrix). & Anselmi Lorentzian fakeon projection $G_F = (G_R+G_A)/2$, removing ghost from asymptotic states while sacrificing OS positivity and microcausality at scale $1/M$. & Compatible only under non-standard fakeon axiom. \\
+IDG (Infinite-Derivative Gravity) & Euclidean OS positivity ($\lambda_{\min} < 0$; $\partial_\tau^2 \ln S < 0$ near $\tau=0$); essential singularity as $p^2 \to -\infty$. & Pius--Sen Lorentzian contour prescription avoiding the essential singularity via complex $p^0$ deformation, abandoning Euclidean OS positivity. & Compatible only under Lorentzian contour axiom. \\
+ASQG (Asymptotic Safety QG) & Within $d=4$ EH and $R^2+C^2$ truncations, $\eta_N^* = -2$ yields $G(p^2)\sim p^{-4}$, triggering KL tension / spin-2 ghost residue $-1$. & Higher-order FRG truncations beyond $R^2+C^2$ (infinite $f(R,C^2,\dots)$ towers, fluctuation vs.\ background flows, Lorentzian ADM FRG). & Truncation-dependent; not proven for full theory space. \\
+String / Regge Virasoro--Shapiro & Leading $R^4$ coefficient $c_{\mathrm{VS}} = 2\zeta(3) \approx 2.404$ gives $\Delta n_s \sim (H_*/M_s)^6$, suppressed for $M_s/H_* \ge 30$; tree sign constrains $\Delta n_s$ sign. & Non-minimal compactifications, warped throats / KK towers, loop-level $R^2/R^3$ operators, or non-EFT $\alpha'$-resummed backgrounds. & EFT-bounded; does not refute full string landscape. \\
+4D EGB (Einstein--Gauss--Bonnet) & Topological total derivative in strictly $D=4$; large $|\gamma|$ drives Shapiro time-advance/CEMZ causality violation unless $\Lambda_7/H_* \sim 30\text{--}82$. & Regularized Horndeski scalar-tensor formulation or higher-spin Regge tower entering below $M_{\mathrm{Pl}}^*$ at $\Lambda_7/H_* \sim 30\text{--}82$. & Compatible only with higher-spin UV completion below $M_{\mathrm{Pl}}^*$. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =====================================================================
+\section{Verification Status and Open Gaps}
+\label{sec:gaps}
+% =====================================================================
+
+Running \texttt{python3 verify\_and\_generate\_figs\_v14\_1.py} reproduces \texttt{verification\_report\_v14\_1.json}, verifies Theorem~T8 over $\mathbb{Q}$, and regenerates all three vector PDF figures. Key open gaps remaining for external reviewers are: (i) full non-local FRG/form-factor RG integration beyond $R^2+C^2$ truncations for ASQG and IDG; (ii) replacing illustrative Planck+BK18 reference ellipses in Fig.~\ref{fig:fig1} with full MCMC posterior chains for publication-final likelihood fits; and (iii) independent 2-loop RGE re-integration confirming the strict-stability ($\lambda_H > 0$) $M_R^{\max}$ curve alongside the cited W40-A5 metastability benchmarks ($3.136\times 10^{14}$ and $1.230\times 10^{15}\text{ GeV}$).
+
+\begin{thebibliography}{9}
+\bibitem{DavidsonIbarra2002}
+S.~Davidson and A.~Ibarra, ``A lower bound on the right-handed neutrino mass from leptogenesis,'' \emph{Phys. Lett. B} \textbf{535}, 25--32 (2002).
+\bibitem{GondoloGelmini1991}
+P.~Gondolo and G.~Gelmini, ``Cosmic abundances of stable particles: Improved analysis,'' \emph{Nucl. Phys. B} \textbf{360}, 145--179 (1991).
+\bibitem{Abazajian2016}
+K.~N. Abazajian \emph{et al.} (CMB-S4 Collaboration), ``CMB-S4 Science Book, First Edition,'' \emph{arXiv:1610.02743} (2016).
+\bibitem{GlavanLin2020}
+D.~Glavan and C.~Lin, ``Einstein--Gauss--Bonnet Gravity in Four-Dimensional Spacetime,'' \emph{Phys. Rev. Lett.} \textbf{124}, 081301 (2020).
+\bibitem{Gurses2020}
+M.~G\"urses, T.~\c{C}.~\c{S}i\c{s}man, and B.~Tekin, ``Comment on Einstein--Gauss--Bonnet Gravity in Four-Dimensional Spacetime,'' \emph{Phys. Rev. Lett.} \textbf{125}, 149001 (2020).
+\end{thebibliography}
+
+\end{document}

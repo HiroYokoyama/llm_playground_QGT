@@ -1,0 +1,57 @@
+model,N_star,n_s,r,pass_BK18,P-ACT-LB_1sig,P-ACT-LB_2sig,Planck18_1sig,Planck18_2sig
+Starobinsky R^2 (alpha=1),50,0.96157,0.00419,True,False,False,True,True
+Starobinsky R^2 (alpha=1),55,0.96498,0.0035,True,False,False,True,True
+Starobinsky R^2 (alpha=1),60,0.96783,0.00296,True,False,True,True,True
+Starobinsky R^2 (alpha=1),65,0.97025,0.00254,True,False,True,False,True
+Metric Higgs (alpha=1),50,0.96157,0.00419,True,False,False,True,True
+Metric Higgs (alpha=1),55,0.96498,0.0035,True,False,False,True,True
+Metric Higgs (alpha=1),60,0.96783,0.00296,True,False,True,True,True
+Metric Higgs (alpha=1),65,0.97025,0.00254,True,False,True,False,True
+E-model alpha=0.1,50,0.96039,0.00047,True,False,False,False,True
+E-model alpha=0.1,55,0.96397,0.00039,True,False,False,True,True
+E-model alpha=0.1,60,0.96695,0.00033,True,False,False,True,True
+E-model alpha=0.1,65,0.96947,0.00028,True,False,True,False,True
+E-model alpha=5,50,0.96322,0.01609,True,False,False,True,True
+E-model alpha=5,55,0.96645,0.01363,True,False,False,True,True
+E-model alpha=5,60,0.96915,0.01169,True,False,True,False,True
+E-model alpha=5,65,0.97145,0.01015,True,True,True,False,True
+E-model alpha=10,50,0.96391,0.02619,True,False,False,True,True
+E-model alpha=10,55,0.96709,0.02238,True,False,False,True,True
+E-model alpha=10,60,0.96975,0.01937,True,False,True,False,True
+E-model alpha=10,65,0.97201,0.01693,True,True,True,False,True
+E-model alpha=100,50,0.96411,0.07875,False,False,False,False,False
+E-model alpha=100,55,0.9674,0.06952,False,False,False,False,False
+E-model alpha=100,60,0.97014,0.06197,False,False,False,False,False
+E-model alpha=100,65,0.97245,0.0557,False,False,False,False,False
+T-model alpha=0.1,50,0.96017,0.00047,True,False,False,False,True
+T-model alpha=0.1,55,0.96377,0.00039,True,False,False,True,True
+T-model alpha=0.1,60,0.96678,0.00033,True,False,False,True,True
+T-model alpha=0.1,65,0.96933,0.00028,True,False,True,False,True
+T-model alpha=1,50,0.96031,0.00459,True,False,False,False,True
+T-model alpha=1,55,0.9639,0.00381,True,False,False,True,True
+T-model alpha=1,60,0.96689,0.00321,True,False,False,True,True
+T-model alpha=1,65,0.96942,0.00274,True,False,True,False,True
+T-model alpha=5,50,0.96037,0.02051,True,False,False,False,True
+T-model alpha=5,55,0.96394,0.01718,True,False,False,True,True
+T-model alpha=5,60,0.96693,0.0146,True,False,False,True,True
+T-model alpha=5,65,0.96945,0.01256,True,False,True,False,True
+T-model alpha=10,50,0.96038,0.0363,False,False,False,False,False
+T-model alpha=10,55,0.96395,0.03068,True,False,False,True,True
+T-model alpha=10,60,0.96693,0.02628,True,False,False,True,True
+T-model alpha=10,65,0.96946,0.02277,True,False,True,False,True
+Monomial phi^(2/3),50,0.97342,0.05316,False,False,False,False,False
+Monomial phi^(2/3),55,0.97583,0.04834,False,False,False,False,False
+Monomial phi^(2/3),60,0.97784,0.04432,False,False,False,False,False
+Monomial phi^(2/3),65,0.97954,0.04092,False,False,False,False,False
+Monomial phi^1,50,0.97015,0.0796,False,False,False,False,False
+Monomial phi^1,55,0.97285,0.0724,False,False,False,False,False
+Monomial phi^1,60,0.9751,0.06639,False,False,False,False,False
+Monomial phi^1,65,0.97701,0.0613,False,False,False,False,False
+Monomial phi^(4/3),50,0.96689,0.10596,False,False,False,False,False
+Monomial phi^(4/3),55,0.96988,0.09639,False,False,False,False,False
+Monomial phi^(4/3),60,0.97238,0.0884,False,False,False,False,False
+Monomial phi^(4/3),65,0.97449,0.08163,False,False,False,False,False
+Monomial phi^2,50,0.9604,0.15842,False,False,False,False,False
+Monomial phi^2,55,0.96396,0.14414,False,False,False,False,False
+Monomial phi^2,60,0.96694,0.13223,False,False,False,False,False
+Monomial phi^2,65,0.96947,0.12214,False,False,False,False,False

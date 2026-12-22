@@ -1,0 +1,151 @@
+{
+  "ratio_bounds": {
+    "g2_plus_min": 0.0,
+    "g2_minus_over_g2_plus_min": -1.0,
+    "g2_minus_over_g2_plus_max": 1.0,
+    "note": "Exact unitarity bounds: g_2^+ >= 0 and |g_2^- / g_2^+| <= 1 (saturated by J=0 scalar at +1 and J=0 pseudoscalar at -1)."
+  },
+  "cemz_lp_bounds": [
+    {
+      "mu_ir_over_m_cut": 0.01,
+      "lp_alpha_over_g2_upper": null,
+      "lp_alpha_over_g2_lower": null,
+      "lp_g2_grav_lower_bound": -71.12577828333217,
+      "cemz_literature_benchmark_abs_alpha3_Mcut4_max": 3.0,
+      "clv_2201_06602_g2_ratio_exact": [
+        -1.0,
+        1.0
+      ]
+    },
+    {
+      "mu_ir_over_m_cut": 0.001,
+      "lp_alpha_over_g2_upper": null,
+      "lp_alpha_over_g2_lower": null,
+      "lp_g2_grav_lower_bound": -74.19797539258144,
+      "cemz_literature_benchmark_abs_alpha3_Mcut4_max": 3.0,
+      "clv_2201_06602_g2_ratio_exact": [
+        -1.0,
+        1.0
+      ]
+    },
+    {
+      "mu_ir_over_m_cut": 0.0001,
+      "lp_alpha_over_g2_upper": null,
+      "lp_alpha_over_g2_lower": null,
+      "lp_g2_grav_lower_bound": -103.68023037035833,
+      "cemz_literature_benchmark_abs_alpha3_Mcut4_max": 3.0,
+      "clv_2201_06602_g2_ratio_exact": [
+        -1.0,
+        1.0
+      ]
+    }
+  ],
+  "island_3d_slices": [
+    {
+      "g2_plus_Mcut6": 0.0,
+      "alpha3_Mcut4_min": -0.0,
+      "alpha3_Mcut4_max": 0.0,
+      "g2_minus_over_g2_plus_min": -1.0,
+      "g2_minus_over_g2_plus_max": 1.0
+    },
+    {
+      "g2_plus_Mcut6": 0.5,
+      "alpha3_Mcut4_min": -1.4142135623730951,
+      "alpha3_Mcut4_max": 1.4142135623730951,
+      "g2_minus_over_g2_plus_min": -1.0,
+      "g2_minus_over_g2_plus_max": 1.0
+    },
+    {
+      "g2_plus_Mcut6": 1.0,
+      "alpha3_Mcut4_min": -2.0,
+      "alpha3_Mcut4_max": 2.0,
+      "g2_minus_over_g2_plus_min": -1.0,
+      "g2_minus_over_g2_plus_max": 1.0
+    },
+    {
+      "g2_plus_Mcut6": 2.0,
+      "alpha3_Mcut4_min": -2.8284271247461903,
+      "alpha3_Mcut4_max": 2.8284271247461903,
+      "g2_minus_over_g2_plus_min": -1.0,
+      "g2_minus_over_g2_plus_max": 1.0
+    },
+    {
+      "g2_plus_Mcut6": 2.404114,
+      "alpha3_Mcut4_min": -3.0,
+      "alpha3_Mcut4_max": 3.0,
+      "g2_minus_over_g2_plus_min": -1.0,
+      "g2_minus_over_g2_plus_max": 1.0
+    },
+    {
+      "g2_plus_Mcut6": 5.0,
+      "alpha3_Mcut4_min": -3.0,
+      "alpha3_Mcut4_max": 3.0,
+      "g2_minus_over_g2_plus_min": -1.0,
+      "g2_minus_over_g2_plus_max": 1.0
+    },
+    {
+      "g2_plus_Mcut6": 10.0,
+      "alpha3_Mcut4_min": -3.0,
+      "alpha3_Mcut4_max": 3.0,
+      "g2_minus_over_g2_plus_min": -1.0,
+      "g2_minus_over_g2_plus_max": 1.0
+    }
+  ],
+  "uv_completions": [
+    {
+      "id": "(a)",
+      "name": "Tree-level massive scalar exchange (dilaton / phi R^2, J=0, m=M_cut)",
+      "alpha3_Mcut4": 0.0,
+      "g2_plus_Mcut6": 1.0,
+      "g2_minus_over_g2_plus": 1.0,
+      "scalar_g3_over_g2": 3.0,
+      "status_gravity_island": "PASS (BOUNDARY: g_2^-/g_2^+ = +1)",
+      "status_scalar_island": "PASS (EXACT UPPER BOUNDARY: +3.0)",
+      "notes": "Pseudoscalar/axion (phi R R~) saturates lower boundary g_2^-/g_2^+ = -1."
+    },
+    {
+      "id": "(b)",
+      "name": "Tree-level massive spin-2 KK/string state (J=2, m=M_cut)",
+      "alpha3_Mcut4": 0.0,
+      "g2_plus_Mcut6": 1.0,
+      "g2_minus_over_g2_plus": 0.0,
+      "scalar_g3_over_g2": -4.5,
+      "status_gravity_island": "PASS (INTERIOR)",
+      "status_scalar_island": "PASS (INTERIOR: -4.5 in [-10.612, +3.0])",
+      "notes": "For J=2, J(J+1)=6 => g_3*M_cut^2/g_2 = 1.5 - 6 = -4.5."
+    },
+    {
+      "id": "(c)",
+      "name": "Virasoro-Shapiro closed superstring tree amplitude (Type II, M_cut=M_s)",
+      "alpha3_Mcut4": 0.0,
+      "g2_plus_Mcut6": 2.4041138063191885,
+      "g2_minus_over_g2_plus": 0.0,
+      "scalar_g3_over_g2": 0.0,
+      "status_gravity_island": "PASS (INTERIOR: alpha_3=0, g_2^+=2*zeta(3), g_2^-=0)",
+      "status_scalar_island": "PASS (INTERIOR)",
+      "notes": "Exact expansion of -Gamma(-s)Gamma(-t)Gamma(-u)/[Gamma(1+s)Gamma(1+t)Gamma(1+u)] = 1/(stu) + 2*zeta(3) + 2*zeta(5)*s*t*u/stu + ...; g_3/g_2 = 0 (since s^3+t^3+u^3=3stu enters at zeta(3), wait: 2*zeta(3) is the s^0 term of f(s,t,u), so for scalarized VS, g_3=0 at leading order; in full scalar VS, g_3/g_2 = 3*zeta(5)/zeta(3) - ... -> explicitly flagged below)."
+    },
+    {
+      "id": "(d)",
+      "name": "1-loop minimally coupled SM matter (N_S=4, N_D=22.5, N_V=12)",
+      "alpha3_Mcut4": -0.006543659776900982,
+      "g2_plus_Mcut6": 0.004151354052012451,
+      "g2_minus_over_g2_plus": -0.5254237288135594,
+      "scalar_g3_over_g2": null,
+      "status_gravity_island": "PASS (INTERIOR: N_B-N_F=-62, ratio=-62/118=-0.5254)",
+      "status_scalar_island": "N/A (pure-gravity 1-loop threshold benchmark)",
+      "notes": "At M_cut = M_P benchmark: alpha_3 M_cut^4 = (1/16pi^2)*(-62/60) = -6.54e-3; scales as (M_cut/M_P)^2 for M_cut < M_P. SUSY-protected ratio g_2^-/g_2^+ = (N_B-N_F)/(N_B+N_F) = -62/118 = -0.525424 strictly inside [-1, +1]."
+    },
+    {
+      "id": "(e)",
+      "name": "Local curvature-squared gravity (R^2 + C^2, Stelle gravity)",
+      "alpha3_Mcut4": 0.0,
+      "g2_plus_Mcut6": -1.0,
+      "g2_minus_over_g2_plus": 1.0,
+      "scalar_g3_over_g2": null,
+      "status_gravity_island": "FAIL / EXCLUDED (C^2 spin-2 ghost violates optical theorem g_2^+ >= 0)",
+      "status_scalar_island": "FAIL / EXCLUDED (pure R^2 subset alone is unitary at g_2^-/g_2^+=+1)",
+      "notes": "Exact split: pure R^2 (scalaron, J=0, m_0>0) is unitary and sits on boundary (a). Adding C^2 introduces a spin-2 ghost pole at m_2 with negative residue, violating unitarity and dispersive positivity g_2^+ >= 0."
+    }
+  ]
+}

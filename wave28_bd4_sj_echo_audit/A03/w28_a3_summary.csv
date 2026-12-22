@@ -1,0 +1,7 @@
+Mechanism,Boundary_Condition,Scaling,Abs_R_at_30Msun,Inner_Wall_Echo_R,Reaches_1e-3,Verdict
+Schwarzschild RW/Zerilli (classical barrier),Ingoing at r_+,O(1) prompt barrier,0.7289432416631613,0.0,NO (no cavity/echo),BENCHMARK
+Bonanno-Reuter RG-improved (sub-extremal),Ingoing at r_+ (no mirror),eps^1.001 ~ (ell_P/r_s)^2,1.3804739648208704e-79,4.237457648035702e-80,NO,FAIL
+R^2 / higher-curvature metric (eps_r2/r^4),Ingoing at r_+ (no mirror),eps_r2^0.998 ~ (ell_P/r_s)^2,6.322272085102911e-81,6.322272085102911e-81,NO,FAIL
+Bonanno-Reuter super-extremal regular core,Regular at r=0 (Q~r^{l+1}),Requires M < M_cr = 3.50 M_P,0.0,0.0,NO (30 M_sun = 7.83e38 M_cr),FAIL
+Causal-set covariant B_{ell_0} (ell_0 = ell_P),"Lorentz-covariant, no wall",(ell_0/r_s)^2.000,2.875529154588207e-81,7.360237816797992e-81,NO (needs ell_0 >= 9.35 km),FAIL
+"Static-frame LV dispersion (c_lv=+1, preferred frame)",Breaks local Lorentz invariance,O(1) scale-invariant,0.48530506270603446,0.48530506270603446,YES (non-covariant LV only),PARTIAL (violates LI)

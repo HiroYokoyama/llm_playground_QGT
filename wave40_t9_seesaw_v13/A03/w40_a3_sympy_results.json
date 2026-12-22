@@ -1,0 +1,50 @@
+{
+  "ppwave_bach_lanczos": {
+    "R_uu": "-Derivative(H(u, x, y), (x, 2))/2 - Derivative(H(u, x, y), (y, 2))/2",
+    "R_uxux": "-Derivative(H(u, x, y), (x, 2))/2",
+    "R_uyuy": "-Derivative(H(u, x, y), (y, 2))/2",
+    "R_uxuy": "-Derivative(H(u, x, y), x, y)/2",
+    "R_scalar": "0",
+    "Ricci_squared": "0",
+    "Kretschmann": "0",
+    "GB_scalar": "0",
+    "bach_lanczos_identically_zero": true
+  },
+  "cemz_shockwave_delay": {
+    "tidal_tensor_at_b": [
+      [
+        "c_sw/b**2",
+        "0"
+      ],
+      [
+        "0",
+        "-c_sw/b**2"
+      ]
+    ],
+    "laplacian_f_outside_source": "0",
+    "Delta_t_plus": "4*gamma_GB*s/b**2",
+    "Delta_t_cross": "-4*gamma_GB*s/b**2",
+    "trace_sum": "0",
+    "M_HS_higherD_in_gamma_GB": "1/(2*Abs(sqrt(gamma_GB)))",
+    "M_HS_higherD_in_xi_MP": "sqrt(2)*M_P/sqrt(xi_star)"
+  },
+  "dynamical_egb_4d": {
+    "G1_xx": "2*Derivative(h_p(u, v), u, v)",
+    "G1_yy": "-2*Derivative(h_p(u, v), u, v)",
+    "G1_xy": "2*Derivative(h_x(u, v), u, v)",
+    "C1_xx": "-Derivative(h_p(u, v), (u, 2))*Derivative(xi(v), (v, 2))",
+    "C1_yy": "Derivative(h_p(u, v), (u, 2))*Derivative(xi(v), (v, 2))",
+    "C1_xy": "-Derivative(h_x(u, v), (u, 2))*Derivative(xi(v), (v, 2))",
+    "eom_plus": "2*M_P**2*Derivative(h_p(u, v), u, v) - Derivative(h_p(u, v), (u, 2))*Derivative(xi(v), (v, 2))",
+    "eom_cross": "2*M_P**2*Derivative(h_x(u, v), u, v) - Derivative(h_x(u, v), (u, 2))*Derivative(xi(v), (v, 2))",
+    "parity_even_for_scalar_wave": true,
+    "constant_xi_gives_zero": true
+  },
+  "scattering_power_counting": {
+    "M4_hh_scalar_exch_scaling": "t**3/Lambda_7**6",
+    "M4_hh_has_long_range_pole": false,
+    "M4_hs_su_sum_scaling": "s*t*u**2/(Lambda_7**6*(s + t))",
+    "M4_hs_has_long_range_pole": false,
+    "uv_cutoff_4D_exact": "Lambda_7 = (8 M_P^2 / |xi'|)^{1/3}"
+  }
+}

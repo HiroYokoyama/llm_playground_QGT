@@ -1,0 +1,114 @@
+{
+  "manuscript": "quantum_gravity_icsf_htn_v14_1",
+  "wave": "Wave 42 Track A9",
+  "date": "2026-12-22",
+  "t7_gondolo_gelmini": {
+    "sigma_v_0_cm3_s": 2.2386e-26,
+    "sigma_SI_20TeV_cm2": 8.9468e-46,
+    "rejected_w39_a4_cm2": 1.042e-45,
+    "reduction_vs_w39_pct": 14.14,
+    "f_N_band": [
+      0.28,
+      0.32
+    ],
+    "f_N_sigma_SI_rel_pct": 13.8,
+    "sigma_SI_20TeV_fN_band_cm2": [
+      7.794e-46,
+      1.0179e-45
+    ],
+    "m_S_crit_LZ2024_TeV": [
+      14.7,
+      17.0
+    ],
+    "unitarity_4pi_TeV": 40.038,
+    "unitarity_8pi_TeV": 79.119,
+    "GK_unitarity_TeV": 120.28
+  },
+  "t9_flavor_and_scales": {
+    "T_tau_1loop_GeV": 353000000000.0,
+    "T_mu_1loop_GeV": 1267000000.0,
+    "T_e_1loop_GeV": 29070.0,
+    "transition_band_width": "~1 decade around T_tau and T_mu",
+    "T_tau_over_T_mu": 278.61,
+    "M1_min_2fl_GeV": 2889000000.0,
+    "M1_min_1fl_GeV": 7858000000.0,
+    "M1_min_3fl_GeV": 3918000000.0,
+    "M1_DI_no_washout_GeV": 647900000.0,
+    "M1_DI_strong_washout_GeV": 132700000000.0,
+    "M_R_y_nu_0p1_y_t_GeV": 1164000000000.0,
+    "y_t_at_2p9e14_GeV": 0.4385,
+    "M_R_2p90e14_y_nu": 0.6916,
+    "M_R_2p90e14_y_nu_over_y_t": 1.58,
+    "M_R_max_metastab_lamHphi_0_GeV": 313600000000000.0,
+    "M_R_max_metastab_lamHphi_0p59_GeV": 1230000000000000.0
+  },
+  "theorem_t8_farkas": {
+    "y": [
+      "1/2",
+      "1",
+      "1/2"
+    ],
+    "yTA": [
+      "0",
+      "0",
+      "0"
+    ],
+    "yTb": "-1/2",
+    "certificate_valid_exact_Q": true,
+    "w41_a8_full_system_yTb": "-569/5000"
+  },
+  "nonlinear_audit_w41_a3": {
+    "funnel_width_GeV": 3.7,
+    "funnel_m_S_range_GeV": [
+      58.9,
+      62.6
+    ],
+    "metastability_survives": true,
+    "strict_lambdaH_gt_0_survives": false,
+    "rge_min_lamH_at_funnel": -0.01628,
+    "non_funnel_feasible": false,
+    "non_funnel_V_max_star_range": [
+      0.822,
+      0.855
+    ],
+    "stiff_reheating_w_reh": 1.0,
+    "pact_lb_95cl_rescue": "w_reh = 1 raises n_s into P-ACT-LB 95% CL window (CMB-only vs particle-physics exclusions separated)"
+  },
+  "t10_dNeff_tiers": {
+    "g_star_s_decoupling": 106.75,
+    "sigma_CMB_S4": 0.03,
+    "dNeff_unit_exact": 0.026772,
+    "tiers": [
+      {
+        "species": "Real scalar / Goldstone",
+        "g_X": 1.0,
+        "dNeff": 0.0268,
+        "cmb_s4_sigma": 0.89
+      },
+      {
+        "species": "Weyl fermion",
+        "g_X": 1.75,
+        "dNeff": 0.0469,
+        "cmb_s4_sigma": 1.56
+      },
+      {
+        "species": "Complex scalar / Vector",
+        "g_X": 2.0,
+        "dNeff": 0.0535,
+        "cmb_s4_sigma": 1.78
+      },
+      {
+        "species": "Dirac fermion",
+        "g_X": 3.5,
+        "dNeff": 0.0937,
+        "cmb_s4_sigma": 3.12
+      },
+      {
+        "species": "3 Weyl fermions",
+        "g_X": 5.25,
+        "dNeff": 0.1406,
+        "cmb_s4_sigma": 4.69
+      }
+    ]
+  }
+}

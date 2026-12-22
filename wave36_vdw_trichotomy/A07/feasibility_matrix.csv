@@ -1,0 +1,12 @@
+id,name,k_eff,full_6_axiom_feasible,K_max,A1,A2,A3,A4,A5,A6,farkas_gap,farkas_err,farkas_certified,notes
+C1,"Pure Starobinsky (R + R^2, pure SM)",1,False,4,PASS,PASS,FAIL,FAIL,PASS,PASS,0.013861488859963403,0.0,True,Exact mpmath.iv Starobinsky n_s(57.5)=0.966463 < 0.9709; pure SM min_lamH=-0.01386 < 0. Also lacks DM particle (A5 trivial only for zero DM).
+C2,Quadratic Gravity / Fakeon / ASQG (R + R^2 + C^2),3,False,3,FAIL,PASS,FAIL,FAIL,PASS,PASS,1.0,0.0,True,"Violates A1 (OS/KL positivity via Weyl spin-2 ghost / Fakeon non-analytic cut), A3 (plateau n_s too low), and A4 (SM vacuum unstable)."
+C3,Non-local IDG (infinite-derivative gravity),>=6 (function space),False,2,FAIL,PASS,FAIL,FAIL,PASS,FAIL,1.0,0.0,True,"Violates A1 (essential singularity violates polynomial boundedness & dispersion positivity), A3 (plateau n_s if Starobinsky-like), A4 (pure SM), and A6 (non-local form-factor parsimony)."
+C4,Cold Plateau + Kination (w_re = 1),3,False,4,PASS,PASS,FAIL,FAIL,PASS,PASS,2.2323230003489885,9.355436297004821e-17,True,"Internal A3 contradiction: n_s>=0.9709 requires N_kin>=17.99, while Delta_N_eff<=0.28 caps N_kin<=13.19."
+C5a,"Minimal Singlet-R^2 (Presc_I, unbroken_Z2)",5,False,4,PASS,PASS,FAIL,PASS,PASS,PASS,0.06749999999999999,0.0,True,Subcase Presc_I/unbroken_Z2.
+C5b,"Minimal Singlet-R^2 (Presc_I, broken_Z2)",6,False,4,PASS,PASS,FAIL,PASS,PASS,FAIL,1.0,0.0,True,Subcase Presc_I/broken_Z2.
+C5c,"Minimal Singlet-R^2 (Presc_II, unbroken_Z2)",5,False,3,PASS,PASS,FAIL,PASS,PASS,FAIL,0.06749999999999999,0.0,True,Subcase Presc_II/unbroken_Z2.
+C5d,"Minimal Singlet-R^2 (Presc_II, broken_Z2)",6,False,4,PASS,PASS,FAIL,PASS,PASS,FAIL,1.0,0.0,True,Subcase Presc_II/broken_Z2.
+C6a,IPL Hilltop q=1 + Singlet (broken Z2),6,False,5,PASS,PASS,PASS,PASS,PASS,FAIL,1.0,0.0,True,"EXACT P-ACT-LB 1-sigma match (n_s=0.97491 at mu=M_P, N=55); fails A6 (k_eff=6 > 5 & UV eta-problem without shift symmetry)."
+C6b,IPL Hilltop q=2 + Singlet (broken Z2),6,False,5,PASS,PASS,PASS,PASS,PASS,FAIL,1.0,0.0,True,"EXACT P-ACT-LB 1-sigma match (n_s=0.97279 at mu=M_P, N=55); fails A6 (k_eff=6 > 5 & UV eta-problem without shift symmetry)."
+C7,"Warm Linear Inflation c=1 (Q_*=5, pure SM)",2,False,5,PASS,PASS,PASS,FAIL,PASS,PASS,0.013861488859963403,0.0,True,"Passes A1,A2,A3 (n_s=0.97384, r=0.00507),A5 (trivial zero-DM),A6 (k_eff=2); fails A4 (pure SM min_lamH=-0.01386 < 0)."

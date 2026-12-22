@@ -1,0 +1,7 @@
+channel,species,mass_GeV,k_swerve_max_GeV,k_DHS_max_GeV3,log10_k_swerve_GeV,log10_k_DHS_GeV3,log10_ratio_to_mP,log10_ratio_to_m2_over_mP,notes
+"Cold H2 / lab gas (T=10 K, 1 yr)",massive,0.9387829988999999,6.381390269865434e-45,5.624005514998559e-45,-44.2,-44.25,-63.28,-25.05,Heating rate < k_B T / t_obs
+"ISM cold neutral gas (T=100 K, 10 Myr)",massive,0.9387829988999999,6.381390269865433e-51,5.624005514998559e-51,-50.2,-50.25,-69.28,-31.05,Kaloper & Mattingly (2006) HI cloud heating bound
+"Cold neutron / proton trap (T=1 mK, 1000 s)",massive,0.938272,2.0150636097484698e-44,1.7739700062762722e-44,-43.7,-43.75,-62.78,-24.55,Ultracold nucleon heating bound
+"Pierre Auger UHECR p (10^20 eV, 100 Mpc)",ultrarelativistic,0.938272,1.0380841593839826e-33,9.138819012108363e-34,-32.98,-33.04,-52.07,-13.84,"Extragalactic UHECR energy/pointing conservation (angle: 1.04e-33 GeV, dE: 2.27e-31 GeV)"
+"IceCube PeV nu (1 PeV, m=0.05 eV, 1 Gpc)",ultrarelativistic,5e-11,1.9480106007870557e-29,4.87002650196764e-50,-28.71,-49.31,-47.8,10.98,"TXS 0506+056 / NGC 1068 pointing & spectrum (angle: 1.95e-29 GeV, dE: 4.26e-27 GeV)"
+"White dwarf / NS cooling (T~10^7 K, 1 Gyr)",massive,0.938272,6.384865683613656e-48,5.620944253093385e-48,-47.19,-47.25,-66.28,-28.05,Compact object thermalization ceiling

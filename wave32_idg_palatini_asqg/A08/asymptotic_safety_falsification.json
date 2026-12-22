@@ -1,0 +1,137 @@
+{
+  "candidate": "Asymptotic Safety (FRG)",
+  "EH_fixed_point_scheme_dependence": {
+    "schemes": [
+      {
+        "scheme": "Litim_TypeIa_full_eta",
+        "converged": true,
+        "g_star": 0.4546,
+        "lambda_star": 0.0668,
+        "g_times_lambda": 0.0304,
+        "theta_real": 2.657,
+        "theta_imag": 1.3026
+      },
+      {
+        "scheme": "Litim_TypeIa_no_eta_rhs",
+        "converged": true,
+        "g_star": 0.4984,
+        "lambda_star": 0.0251,
+        "g_times_lambda": 0.0125,
+        "theta_real": 2.9207,
+        "theta_imag": 0.277
+      },
+      {
+        "scheme": "Exp_cutoff_shift_A",
+        "converged": true,
+        "g_star": 0.4457,
+        "lambda_star": 0.1108,
+        "g_times_lambda": 0.0494,
+        "theta_real": 2.6174,
+        "theta_imag": 1.7298
+      },
+      {
+        "scheme": "Exp_cutoff_shift_B",
+        "converged": true,
+        "g_star": 0.4607,
+        "lambda_star": 0.025,
+        "g_times_lambda": 0.0115,
+        "theta_real": 2.6848,
+        "theta_imag": 0.8794
+      },
+      {
+        "scheme": "Sharp_cutoff_proxy",
+        "converged": true,
+        "g_star": 0.4655,
+        "lambda_star": 0.1546,
+        "g_times_lambda": 0.072,
+        "theta_real": 2.3106,
+        "theta_imag": 2.1576
+      }
+    ],
+    "scheme_spread": {
+      "g_star_rel_spread_pct": 11.3,
+      "lambda_star_rel_spread_pct": 169.5,
+      "g_lambda_rel_spread_pct": 172.1,
+      "theta_real_rel_spread_pct": 23.1
+    }
+  },
+  "wick_rotation_and_truncation_poles": {
+    "model": "Gamma^(2)(p^2)/p^2 = 1 + x/(1+0.5x) truncated to degree N in x = p^2/k^2",
+    "true_singularity": "single pole at x = -2.0 (Lorentzian m^2 = 2 k^2)",
+    "truncation_scan": [
+      {
+        "truncation_order_N": 2,
+        "total_spurious_poles": 2,
+        "real_timelike_poles": 1,
+        "complex_conjugate_ghost_pairs": 0,
+        "closest_pole_abs_x": 0.7321,
+        "closest_pole_re_x": -0.7321
+      },
+      {
+        "truncation_order_N": 3,
+        "total_spurious_poles": 3,
+        "real_timelike_poles": 1,
+        "complex_conjugate_ghost_pairs": 1,
+        "closest_pole_abs_x": 0.685,
+        "closest_pole_re_x": -0.685
+      },
+      {
+        "truncation_order_N": 4,
+        "total_spurious_poles": 4,
+        "real_timelike_poles": 1,
+        "complex_conjugate_ghost_pairs": 1,
+        "closest_pole_abs_x": 0.6724,
+        "closest_pole_re_x": -0.6724
+      },
+      {
+        "truncation_order_N": 5,
+        "total_spurious_poles": 5,
+        "real_timelike_poles": 1,
+        "complex_conjugate_ghost_pairs": 2,
+        "closest_pole_abs_x": 0.6685,
+        "closest_pole_re_x": -0.6685
+      },
+      {
+        "truncation_order_N": 6,
+        "total_spurious_poles": 6,
+        "real_timelike_poles": 1,
+        "complex_conjugate_ghost_pairs": 2,
+        "closest_pole_abs_x": 0.6673,
+        "closest_pole_re_x": -0.6673
+      },
+      {
+        "truncation_order_N": 8,
+        "total_spurious_poles": 8,
+        "real_timelike_poles": 1,
+        "complex_conjugate_ghost_pairs": 3,
+        "closest_pole_abs_x": 0.6667,
+        "closest_pole_re_x": -0.6667
+      },
+      {
+        "truncation_order_N": 10,
+        "total_spurious_poles": 10,
+        "real_timelike_poles": 1,
+        "complex_conjugate_ghost_pairs": 4,
+        "closest_pole_abs_x": 0.6667,
+        "closest_pole_re_x": -0.6667
+      }
+    ],
+    "takeaway": "Polynomial/derivative truncations in Euclidean FRG always generate order-dependent fictitious ghost poles in the complex p^2 plane, preventing unambiguous Wick rotation."
+  },
+  "sm_higgs_mass_and_inflation": {
+    "Shaposhnikov_Wetterich_2010_mH_pred_GeV": "126 +/- 3 (assumes f_lambda > 0, no new physics below M_P)",
+    "observed_mH_GeV": 125.2,
+    "observed_mt_GeV": 172.57,
+    "EW_stability_status": "Conditional on gravitational fixed-point contribution f_lambda > 0 (scheme-dependent!)",
+    "P_ACT_LB_ns_obs": 0.9743,
+    "P_ACT_LB_ns_err": 0.0034,
+    "FRG_R2_inflation_ns_N60": 0.9667,
+    "tension_sigma_N60": 2.25
+  },
+  "parameters_k_eff": {
+    "UV_relevant_directions_predicted": "3 (G, Lambda, R^2 coupling in f(R) truncations)",
+    "hidden_methodological_degrees_of_freedom": "Regulator function R_k(z), gauge parameters (alpha, beta), splitting scheme (linear vs exponential), truncation order N",
+    "k_eff_physical_UV_relevant": 3,
+    "k_eff_scheme_and_truncation": "unlimited (uncontrolled systematic error)"
+  }
+}

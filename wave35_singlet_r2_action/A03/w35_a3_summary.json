@@ -1,0 +1,305 @@
+{
+  "benchmark_W34_A5": {
+    "M_phi_GeV": 1000.0,
+    "lam_hphi_range": [
+      0.3,
+      0.35
+    ],
+    "f_N": 0.3,
+    "m_h_GeV": 125.25,
+    "m_N_avg_GeV": 0.938918754,
+    "results_1TeV": [
+      {
+        "M_phi_GeV": 1000.0,
+        "lam_hphi": 0.3,
+        "Omega_h2": 0.06416266707552108,
+        "Omega_frac": 0.534688892296009,
+        "overclosed": false,
+        "x_f": 25.345129629484152,
+        "sv_xf_cm3_s": 3.771716282755997e-26,
+        "sigma_SI_cm2": 7.911048740537501e-46,
+        "sigma_SI_eff_cm2": 4.229949887977733e-46,
+        "LZ_2024_cm2": 4.700000000000005e-47,
+        "LZ_1000d_cm2": 3.1333333333333367e-47,
+        "XENONnT_2023_cm2": 5.400000000000007e-46,
+        "DARWIN_XLZD_cm2": 2.199999999999984e-48,
+        "nu_fog_cm2": 1.8000000000000016e-48,
+        "ratio_to_LZ2024": 8.999893378676019,
+        "allowed_LZ2024": false,
+        "allowed_LZ2024_no_overclosure_cut": false,
+        "allowed_DARWIN": false
+      },
+      {
+        "M_phi_GeV": 1000.0,
+        "lam_hphi": 0.35,
+        "Omega_h2": 0.04778683021998199,
+        "Omega_frac": 0.3982235851665166,
+        "overclosed": false,
+        "x_f": 25.61136098436909,
+        "sv_xf_cm3_s": 5.132784039031221e-26,
+        "sigma_SI_cm2": 1.0767816341287154e-45,
+        "sigma_SI_eff_cm2": 4.2879984278419745e-46,
+        "LZ_2024_cm2": 4.700000000000005e-47,
+        "LZ_1000d_cm2": 3.1333333333333367e-47,
+        "XENONnT_2023_cm2": 5.400000000000007e-46,
+        "DARWIN_XLZD_cm2": 2.199999999999984e-48,
+        "nu_fog_cm2": 1.8000000000000016e-48,
+        "ratio_to_LZ2024": 9.123400910302063,
+        "allowed_LZ2024": false,
+        "allowed_LZ2024_no_overclosure_cut": false,
+        "allowed_DARWIN": false
+      }
+    ]
+  },
+  "annihilation_channels_1TeV_lam032_cm3_s": {
+    "WW": 1.1412883227624592e-26,
+    "ZZ": 5.691197261272311e-27,
+    "hh": 5.586350750985974e-27,
+    "tt": 4.743308231509873e-28,
+    "bb": 2.902963873442629e-31,
+    "cc": 2.6798250586140795e-32,
+    "tautau": 1.7485707184989008e-32,
+    "total": 2.316509664337898e-26
+  },
+  "relic_matches_from_run1": {
+    "0.25": {
+      "M_relic_GeV": 1153.7,
+      "sigma_SI_cm2": 4.128e-46,
+      "LZ_2024_cm2": 5.423e-47,
+      "ratio_to_LZ2024": 7.6
+    },
+    "0.30": {
+      "M_relic_GeV": 1382.1,
+      "sigma_SI_cm2": 4.143e-46,
+      "LZ_2024_cm2": 6.496e-47,
+      "ratio_to_LZ2024": 6.4
+    },
+    "0.35": {
+      "M_relic_GeV": 1611.1,
+      "sigma_SI_cm2": 4.151e-46,
+      "LZ_2024_cm2": 7.572e-47,
+      "ratio_to_LZ2024": 5.5
+    },
+    "0.45": {
+      "M_relic_GeV": 2070.5,
+      "sigma_SI_cm2": 4.156e-46,
+      "LZ_2024_cm2": 9.732e-47,
+      "ratio_to_LZ2024": 4.3
+    },
+    "0.55": {
+      "M_relic_GeV": 2531.0,
+      "sigma_SI_cm2": 4.155e-46,
+      "LZ_2024_cm2": 1.19e-46,
+      "ratio_to_LZ2024": 3.5
+    }
+  },
+  "direct_detection_crossings_ignoring_overclosure": {
+    "0.30": {
+      "M_cross_LZ2024_TeV": 7.76,
+      "M_cross_LZ1000d_TeV": 11.38,
+      "M_cross_DARWIN_TeV": 142.8,
+      "M_cross_nufog_TeV": 193.6
+    },
+    "0.35": {
+      "M_cross_LZ2024_TeV": 7.86,
+      "M_cross_LZ1000d_TeV": 11.52,
+      "M_cross_DARWIN_TeV": 144.8,
+      "M_cross_nufog_TeV": 196.3
+    }
+  },
+  "free_lambda_LZ2024_minimum_on_Omega_012": {
+    "M_phi_TeV": 8.94,
+    "lam_hphi": 1.95
+  },
+  "soft_z2_breaking_1TeV": {
+    "mu3_min_BBN_GeV": 4.0581086649652844e-10,
+    "mu3_min_BBN_eV": 0.4058108664965284,
+    "mu3_max_LHC_GeV": 859.8470525655623,
+    "mu3_max_dmh2_1pct_GeV": 12524.999999998076,
+    "window_orders_of_magnitude": 12.326097534839278,
+    "scan": [
+      {
+        "M_phi_GeV": 1000.0,
+        "mu_3_GeV": 1e-12,
+        "v_phi_GeV": -3.031205802306125e-14,
+        "sin_theta": 2.4771743699366823e-16,
+        "Gamma_hh_GeV": 8.03812578148353e-30,
+        "Gamma_WW_GeV": 1.9371591907829805e-29,
+        "Gamma_ZZ_GeV": 9.578654507792705e-30,
+        "Gamma_tt_GeV": 2.9780697379498497e-30,
+        "Gamma_bb_GeV": 2.1108441139891026e-33,
+        "Gamma_tot_GeV": 3.996855277916988e-29,
+        "tau_phi_s": 16468.245936666375,
+        "BBN_ok": false,
+        "LHC_sintheta_ok": true,
+        "delta_mh2_frac": 6.374476595710774e-35
+      },
+      {
+        "M_phi_GeV": 1000.0,
+        "mu_3_GeV": 1e-10,
+        "v_phi_GeV": -3.0312058023061254e-12,
+        "sin_theta": 2.477174369936683e-14,
+        "Gamma_hh_GeV": 8.03812578148353e-26,
+        "Gamma_WW_GeV": 1.9371591907829812e-25,
+        "Gamma_ZZ_GeV": 9.578654507792709e-26,
+        "Gamma_tt_GeV": 2.9780697379498507e-26,
+        "Gamma_bb_GeV": 2.1108441139891034e-29,
+        "Gamma_tot_GeV": 3.996855277916989e-25,
+        "tau_phi_s": 1.6468245936666372,
+        "BBN_ok": false,
+        "LHC_sintheta_ok": true,
+        "delta_mh2_frac": 6.374476595710775e-31
+      },
+      {
+        "M_phi_GeV": 1000.0,
+        "mu_3_GeV": 1e-09,
+        "v_phi_GeV": -3.0312058023061255e-11,
+        "sin_theta": 2.4771743699366824e-13,
+        "Gamma_hh_GeV": 8.038125781483532e-24,
+        "Gamma_WW_GeV": 1.9371591907829808e-23,
+        "Gamma_ZZ_GeV": 9.578654507792707e-24,
+        "Gamma_tt_GeV": 2.9780697379498506e-24,
+        "Gamma_bb_GeV": 2.1108441139891028e-27,
+        "Gamma_tot_GeV": 3.996855277916989e-23,
+        "tau_phi_s": 0.016468245936666372,
+        "BBN_ok": true,
+        "LHC_sintheta_ok": true,
+        "delta_mh2_frac": 6.374476595710774e-29
+      },
+      {
+        "M_phi_GeV": 1000.0,
+        "mu_3_GeV": 1e-06,
+        "v_phi_GeV": -3.031205802306125e-08,
+        "sin_theta": 2.477174369936683e-10,
+        "Gamma_hh_GeV": 8.03812578148353e-18,
+        "Gamma_WW_GeV": 1.9371591907829813e-17,
+        "Gamma_ZZ_GeV": 9.578654507792711e-18,
+        "Gamma_tt_GeV": 2.9780697379498516e-18,
+        "Gamma_bb_GeV": 2.110844113989103e-21,
+        "Gamma_tot_GeV": 3.9968552779169894e-17,
+        "tau_phi_s": 1.646824593666637e-08,
+        "BBN_ok": true,
+        "LHC_sintheta_ok": true,
+        "delta_mh2_frac": 6.374476595710774e-23
+      },
+      {
+        "M_phi_GeV": 1000.0,
+        "mu_3_GeV": 0.001,
+        "v_phi_GeV": -3.031205802306125e-05,
+        "sin_theta": 2.4771743699364547e-07,
+        "Gamma_hh_GeV": 8.038125781482145e-12,
+        "Gamma_WW_GeV": 1.9371591907826245e-11,
+        "Gamma_ZZ_GeV": 9.578654507790946e-12,
+        "Gamma_tt_GeV": 2.978069737949302e-12,
+        "Gamma_bb_GeV": 2.110844113988715e-15,
+        "Gamma_tot_GeV": 3.9968552779162626e-11,
+        "tau_phi_s": 1.6468245936669365e-14,
+        "BBN_ok": true,
+        "LHC_sintheta_ok": true,
+        "delta_mh2_frac": 6.374476595710774e-17
+      },
+      {
+        "M_phi_GeV": 1000.0,
+        "mu_3_GeV": 1.0,
+        "v_phi_GeV": -0.03031205802306125,
+        "sin_theta": 0.0002477174141922992,
+        "Gamma_hh_GeV": 8.038124395006941e-06,
+        "Gamma_WW_GeV": 1.9371588341679592e-05,
+        "Gamma_ZZ_GeV": 9.578652744441456e-06,
+        "Gamma_tt_GeV": 2.9780691897117866e-06,
+        "Gamma_bb_GeV": 2.1108437254001206e-09,
+        "Gamma_tot_GeV": 3.996854551456517e-05,
+        "tau_phi_s": 1.6468248929902568e-20,
+        "BBN_ok": true,
+        "LHC_sintheta_ok": true,
+        "delta_mh2_frac": 6.374476595710774e-11
+      },
+      {
+        "M_phi_GeV": 1000.0,
+        "mu_3_GeV": 10.0,
+        "v_phi_GeV": -0.3031205802306125,
+        "sin_theta": 0.0024771515689254596,
+        "Gamma_hh_GeV": 0.0008037987137139792,
+        "Gamma_WW_GeV": 0.001937123530002933,
+        "Gamma_ZZ_GeV": 0.000957847817623814,
+        "Gamma_tt_GeV": 0.00029780149152536066,
+        "Gamma_bb_GeV": 2.1108052558776877e-07,
+        "Gamma_tot_GeV": 0.003996782633391675,
+        "tau_phi_s": 1.646854525940132e-22,
+        "BBN_ok": true,
+        "LHC_sintheta_ok": true,
+        "delta_mh2_frac": 6.374476595710774e-09
+      },
+      {
+        "M_phi_GeV": 1000.0,
+        "mu_3_GeV": 100.0,
+        "v_phi_GeV": -3.031205802306125,
+        "sin_theta": 0.024748978405459605,
+        "Gamma_hh_GeV": 0.08024294415961072,
+        "Gamma_WW_GeV": 0.19336003186378237,
+        "Gamma_ZZ_GeV": 0.09561056983088458,
+        "Gamma_tt_GeV": 0.029725985461721414,
+        "Gamma_bb_GeV": 2.10696615478173e-05,
+        "Gamma_tot_GeV": 0.3989606009775469,
+        "tau_phi_s": 1.6498169375302387e-24,
+        "BBN_ok": true,
+        "LHC_sintheta_ok": true,
+        "delta_mh2_frac": 6.374476595710774e-07
+      },
+      {
+        "M_phi_GeV": 1000.0,
+        "mu_3_GeV": 500.0,
+        "v_phi_GeV": -15.156029011530626,
+        "sin_theta": 0.12111652279026411,
+        "Gamma_hh_GeV": 1.927803573527062,
+        "Gamma_WW_GeV": 4.630831121758121,
+        "Gamma_ZZ_GeV": 2.2898031101577385,
+        "Gamma_tt_GeV": 0.7119155767312059,
+        "Gamma_bb_GeV": 0.0005046029599812983,
+        "Gamma_tot_GeV": 9.56085798513411,
+        "tau_phi_s": 6.884444449686774e-26,
+        "BBN_ok": true,
+        "LHC_sintheta_ok": true,
+        "delta_mh2_frac": 1.5936191489276934e-05
+      },
+      {
+        "M_phi_GeV": 1000.0,
+        "mu_3_GeV": 800.0,
+        "v_phi_GeV": -24.249646418449,
+        "sin_theta": 0.18755956543863464,
+        "Gamma_hh_GeV": 4.652269584011281,
+        "Gamma_WW_GeV": 11.105307570828995,
+        "Gamma_ZZ_GeV": 5.491231950883208,
+        "Gamma_tt_GeV": 1.7072618793886352,
+        "Gamma_bb_GeV": 0.0012101005034309107,
+        "Gamma_tot_GeV": 22.95728108561555,
+        "tau_phi_s": 2.867116338582529e-26,
+        "BBN_ok": true,
+        "LHC_sintheta_ok": true,
+        "delta_mh2_frac": 4.079665021254895e-05
+      },
+      {
+        "M_phi_GeV": 1000.0,
+        "mu_3_GeV": 1000.0,
+        "v_phi_GeV": -30.31205802306125,
+        "sin_theta": 0.22797209212675382,
+        "Gamma_hh_GeV": 6.920060551068613,
+        "Gamma_WW_GeV": 16.406484220565016,
+        "Gamma_ZZ_GeV": 8.112500241801278,
+        "Gamma_tt_GeV": 2.5222322665009176,
+        "Gamma_bb_GeV": 0.0017877483075738876,
+        "Gamma_tot_GeV": 33.96306502824339,
+        "tau_phi_s": 1.9380228384942188e-26,
+        "BBN_ok": true,
+        "LHC_sintheta_ok": false,
+        "delta_mh2_frac": 6.374476595710774e-05
+      }
+    ]
+  },
+  "verdict": {
+    "unbroken_Z2_W34_A5_1TeV": "FAIL (excluded by LZ 2024 by 9.0x-9.1x even after underabundance rescaling; bare sigma_SI excluded by 16.8x-22.9x)",
+    "unbroken_Z2_lam_025_055": "FAIL (no allowed mass window in [100 GeV, 10^8 GeV]: excluded by LZ 2024 below ~7.8 TeV and overclosed above 1.15-2.53 TeV)",
+    "unbroken_Z2_free_lambda": "PARTIAL (allowed on Omega h^2=0.120 only for M_phi >= 8.94 TeV with lam_{H phi} >= 1.95, outside W34-A5 range)",
+    "soft_Z2_breaking_1TeV": "PASS (~12.4 orders of magnitude open window for mu_3 in [0.41 eV, 862 GeV])"
+  }
+}

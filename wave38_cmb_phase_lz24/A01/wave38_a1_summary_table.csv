@@ -1,0 +1,97 @@
+model,reheating,dataset,track,sigma_crit,f_surv_1s,f_surv_2s,f_surv_3s,d_min_1s,d_min_2s,d_min_3s,k_max_1s,k_max_2s,k_max_3s
+Metric Starobinsky R^2,standard,P-ACT-LB,inflation_only,2.4753,0.0,0.0,0.4425,1.47526,0.47526,0.0,3,3,4
+Metric Starobinsky R^2,standard,P-ACT-LB,full_6of6,,0.0,0.0,0.0,2.04362,1.49193,1.41421,3,3,4
+Metric Starobinsky R^2,standard,Planck18+BK18,inflation_only,0.0007,1.0,1.0,1.0,0.0,0.0,0.0,4,4,4
+Metric Starobinsky R^2,standard,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,inflation_only,1.606,0.0,0.22,0.6975,0.60596,0.0,0.0,3,4,4
+Metric Starobinsky R^2,stiff,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.53857,1.41421,1.41421,3,4,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,inflation_only,0.0007,1.0,1.0,1.0,0.0,0.0,0.0,4,4,4
+Metric Starobinsky R^2,stiff,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Palatini R^2,standard,P-ACT-LB,inflation_only,2.8954,0.0,0.0,0.0725,1.89544,0.89544,0.0,3,3,4
+Palatini R^2,standard,P-ACT-LB,full_6of6,,0.0,0.0,0.0,2.36489,1.67386,1.41421,3,3,4
+Palatini R^2,standard,Planck18+BK18,inflation_only,0.1058,0.6925,0.8475,0.8475,0.0,0.0,0.0,4,4,4
+Palatini R^2,standard,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Palatini R^2,stiff,P-ACT-LB,inflation_only,1.9674,0.0,0.015,0.425,0.96739,0.0,0.0,3,4,4
+Palatini R^2,stiff,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.71343,1.41421,1.41421,3,4,4
+Palatini R^2,stiff,Planck18+BK18,inflation_only,0.0014,0.78,0.8625,0.8625,0.0,0.0,0.0,4,4,4
+Palatini R^2,stiff,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+alpha-attractors,standard,P-ACT-LB,inflation_only,1.9446,0.0,0.005,0.485,0.94463,0.0,0.0,3,4,4
+alpha-attractors,standard,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.70068,1.41421,1.41421,3,4,4
+alpha-attractors,standard,Planck18+BK18,inflation_only,0.0028,0.9925,1.0,1.0,0.0,0.0,0.0,4,4,4
+alpha-attractors,standard,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+alpha-attractors,stiff,P-ACT-LB,inflation_only,1.1355,0.0,0.275,0.75,0.13552,0.0,0.0,3,4,4
+alpha-attractors,stiff,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.42069,1.41421,1.41421,3,4,4
+alpha-attractors,stiff,Planck18+BK18,inflation_only,0.0007,0.9475,1.0,1.0,0.0,0.0,0.0,4,4,4
+alpha-attractors,stiff,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Higgs-R^2,standard,P-ACT-LB,inflation_only,2.1242,0.0,0.0,0.49,1.12423,0.12423,0.0,3,3,4
+Higgs-R^2,standard,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.56113,1.03085,1.0,4,4,5
+Higgs-R^2,standard,Planck18+BK18,inflation_only,0.0005,1.0,1.0,1.0,0.0,0.0,0.0,4,4,4
+Higgs-R^2,standard,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.0,1.0,1.0,5,5,5
+Higgs-R^2,stiff,P-ACT-LB,inflation_only,1.283,0.0,0.2675,0.7375,0.28299,0.0,0.0,3,4,4
+Higgs-R^2,stiff,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.03927,1.0,1.0,4,5,5
+Higgs-R^2,stiff,Planck18+BK18,inflation_only,0.0024,0.9625,1.0,1.0,0.0,0.0,0.0,4,4,4
+Higgs-R^2,stiff,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.0,1.0,1.0,5,5,5
+Singlet-R^2,standard,P-ACT-LB,inflation_only,2.0191,0.0,0.0,0.55,1.01907,0.01907,0.0,3,3,4
+Singlet-R^2,standard,P-ACT-LB,full_6of6,2.0474,0.0,0.0,0.285,1.04742,0.04742,0.0,5,5,6
+Singlet-R^2,standard,Planck18+BK18,inflation_only,0.0001,1.0,1.0,1.0,0.0,0.0,0.0,4,4,4
+Singlet-R^2,standard,Planck18+BK18,full_6of6,0.002,0.485,0.485,0.485,0.0,0.0,0.0,6,6,6
+Singlet-R^2,stiff,P-ACT-LB,inflation_only,1.1173,0.0,0.2925,0.76,0.11734,0.0,0.0,3,4,4
+Singlet-R^2,stiff,P-ACT-LB,full_6of6,1.1173,0.0,0.145,0.3675,0.11734,0.0,0.0,5,6,6
+Singlet-R^2,stiff,Planck18+BK18,inflation_only,0.002,0.94,1.0,1.0,0.0,0.0,0.0,4,4,4
+Singlet-R^2,stiff,Planck18+BK18,full_6of6,0.002,0.465,0.49,0.49,0.0,0.0,0.0,6,6,6
+IPL Hilltop+Singlet,standard,P-ACT-LB,inflation_only,4.3519,0.0,0.0,0.0,3.35187,2.35187,1.35187,3,3,3
+IPL Hilltop+Singlet,standard,P-ACT-LB,full_6of6,4.3519,0.0,0.0,0.0,3.35187,2.35187,1.35187,5,5,5
+IPL Hilltop+Singlet,standard,Planck18+BK18,inflation_only,1.2849,0.0,0.14,0.535,0.28485,0.0,0.0,3,4,4
+IPL Hilltop+Singlet,standard,Planck18+BK18,full_6of6,1.2849,0.0,0.1375,0.425,0.28485,0.0,0.0,5,6,6
+IPL Hilltop+Singlet,stiff,P-ACT-LB,inflation_only,3.3577,0.0,0.0,0.0,2.35774,1.35774,0.35774,3,3,3
+IPL Hilltop+Singlet,stiff,P-ACT-LB,full_6of6,3.3577,0.0,0.0,0.0,2.35774,1.35774,0.35774,5,5,5
+IPL Hilltop+Singlet,stiff,Planck18+BK18,inflation_only,0.4801,0.0825,0.355,0.6675,0.0,0.0,0.0,4,4,4
+IPL Hilltop+Singlet,stiff,Planck18+BK18,full_6of6,0.4801,0.0825,0.325,0.5375,0.0,0.0,0.0,6,6,6
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,inflation_only,2.5235,0.0,0.0,0.065,1.52354,0.52354,0.0,3,3,4
+Scale-Invariant Quadratic Gravity,standard,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.82241,1.12876,1.0,4,4,5
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,inflation_only,0.0041,0.28,0.325,0.325,0.0,0.0,0.0,4,4,4
+Scale-Invariant Quadratic Gravity,standard,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.0,1.0,1.0,5,5,5
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,inflation_only,1.7331,0.0,0.02,0.105,0.7331,0.0,0.0,3,4,4
+Scale-Invariant Quadratic Gravity,stiff,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.23994,1.0,1.0,4,5,5
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,inflation_only,0.0199,0.1975,0.225,0.225,0.0,0.0,0.0,4,4,4
+Scale-Invariant Quadratic Gravity,stiff,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.0,1.0,1.0,5,5,5
+Weyl+Singlet,standard,P-ACT-LB,inflation_only,1.7664,0.0,0.0925,0.7625,0.7664,0.0,0.0,3,4,4
+Weyl+Singlet,standard,P-ACT-LB,full_6of6,1.7664,0.0,0.07,0.5725,0.7664,0.0,0.0,5,6,6
+Weyl+Singlet,standard,Planck18+BK18,inflation_only,0.0031,1.0,1.0,1.0,0.0,0.0,0.0,4,4,4
+Weyl+Singlet,standard,Planck18+BK18,full_6of6,0.0031,0.7375,0.7375,0.7375,0.0,0.0,0.0,6,6,6
+Weyl+Singlet,stiff,P-ACT-LB,inflation_only,0.9185,0.0325,0.45,0.8775,0.0,0.0,0.0,4,4,4
+Weyl+Singlet,stiff,P-ACT-LB,full_6of6,0.9185,0.025,0.325,0.675,0.0,0.0,0.0,6,6,6
+Weyl+Singlet,stiff,Planck18+BK18,inflation_only,0.0027,0.7675,1.0,1.0,0.0,0.0,0.0,4,4,4
+Weyl+Singlet,stiff,Planck18+BK18,full_6of6,0.007,0.585,0.7575,0.7575,0.0,0.0,0.0,6,6,6
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,inflation_only,0.2006,0.0425,0.165,0.275,0.0,0.0,0.0,4,4,4
+Regge/Virasoro-Shapiro+R^2,standard,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,inflation_only,0.0212,0.27,0.535,0.585,0.0,0.0,0.0,4,4,4
+Regge/Virasoro-Shapiro+R^2,standard,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,inflation_only,0.0168,0.09,0.2375,0.355,0.0,0.0,0.0,4,4,4
+Regge/Virasoro-Shapiro+R^2,stiff,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,inflation_only,0.0037,0.3025,0.53,0.6125,0.0,0.0,0.0,4,4,4
+Regge/Virasoro-Shapiro+R^2,stiff,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Warm Inflation,standard,P-ACT-LB,inflation_only,0.0012,0.4075,0.675,1.0,0.0,0.0,0.0,4,4,4
+Warm Inflation,standard,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Warm Inflation,standard,Planck18+BK18,inflation_only,0.0112,0.4675,0.815,1.0,0.0,0.0,0.0,4,4,4
+Warm Inflation,standard,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Warm Inflation,stiff,P-ACT-LB,inflation_only,0.0033,0.4275,0.8275,1.0,0.0,0.0,0.0,4,4,4
+Warm Inflation,stiff,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Warm Inflation,stiff,Planck18+BK18,inflation_only,0.0032,0.36,0.7125,0.97,0.0,0.0,0.0,4,4,4
+Warm Inflation,stiff,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+ASQG-FRG,standard,P-ACT-LB,inflation_only,1.2998,0.0,0.0925,0.3425,0.24855,0.0,0.0,3,4,4
+ASQG-FRG,standard,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.43589,1.41421,1.41421,3,4,4
+ASQG-FRG,standard,Planck18+BK18,inflation_only,0.0016,0.6175,0.775,0.775,0.0,0.0,0.0,4,4,4
+ASQG-FRG,standard,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+ASQG-FRG,stiff,P-ACT-LB,inflation_only,0.4274,0.0425,0.2175,0.5075,0.0,0.0,0.0,4,4,4
+ASQG-FRG,stiff,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+ASQG-FRG,stiff,Planck18+BK18,inflation_only,0.0026,0.62,0.79,0.79,0.0,0.0,0.0,4,4,4
+ASQG-FRG,stiff,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Non-local IDG,standard,P-ACT-LB,inflation_only,0.0712,0.1375,0.4225,0.665,0.0,0.0,0.0,4,4,4
+Non-local IDG,standard,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Non-local IDG,standard,Planck18+BK18,inflation_only,0.0012,0.4575,0.7075,0.73,0.0,0.0,0.0,4,4,4
+Non-local IDG,standard,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Non-local IDG,stiff,P-ACT-LB,inflation_only,0.0005,0.2625,0.555,0.7325,0.0,0.0,0.0,4,4,4
+Non-local IDG,stiff,P-ACT-LB,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4
+Non-local IDG,stiff,Planck18+BK18,inflation_only,0.0241,0.3425,0.6325,0.77,0.0,0.0,0.0,4,4,4
+Non-local IDG,stiff,Planck18+BK18,full_6of6,,0.0,0.0,0.0,1.41421,1.41421,1.41421,4,4,4

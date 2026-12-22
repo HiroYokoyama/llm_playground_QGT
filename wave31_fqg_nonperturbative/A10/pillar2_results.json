@@ -1,0 +1,174 @@
+{
+  "acausal_precursor_free_like_gamma_0.05m": [
+    {
+      "t_times_mchi": -0.1,
+      "G_ret_t_lt_0": 0.0,
+      "G_fakeon_t_lt_0": 0.04966774770201824,
+      "acausal_envelope_ratio_to_peak": 0.9950124791926823
+    },
+    {
+      "t_times_mchi": -0.5,
+      "G_ret_t_lt_0": 0.0,
+      "G_fakeon_t_lt_0": 0.2337942399401006,
+      "acausal_envelope_ratio_to_peak": 0.9753099120283326
+    },
+    {
+      "t_times_mchi": -1.0,
+      "G_ret_t_lt_0": 0.0,
+      "G_fakeon_t_lt_0": 0.40021598030643224,
+      "acausal_envelope_ratio_to_peak": 0.951229424500714
+    },
+    {
+      "t_times_mchi": -2.0,
+      "G_ret_t_lt_0": 0.0,
+      "G_fakeon_t_lt_0": 0.41138316795784585,
+      "acausal_envelope_ratio_to_peak": 0.9048374180359595
+    },
+    {
+      "t_times_mchi": -5.0,
+      "G_ret_t_lt_0": 0.0,
+      "G_fakeon_t_lt_0": -0.3734054880069156,
+      "acausal_envelope_ratio_to_peak": 0.7788007830714049
+    },
+    {
+      "t_times_mchi": -10.0,
+      "G_ret_t_lt_0": 0.0,
+      "G_fakeon_t_lt_0": -0.16498274164266458,
+      "acausal_envelope_ratio_to_peak": 0.6065306597126334
+    },
+    {
+      "t_times_mchi": -20.0,
+      "G_ret_t_lt_0": 0.0,
+      "G_fakeon_t_lt_0": 0.16792689432890098,
+      "acausal_envelope_ratio_to_peak": 0.36787944117144233
+    },
+    {
+      "t_times_mchi": -50.0,
+      "G_ret_t_lt_0": 0.0,
+      "G_fakeon_t_lt_0": -0.01076851975261632,
+      "acausal_envelope_ratio_to_peak": 0.0820849986238988
+    }
+  ],
+  "b0_average_continuation_across_threshold": [
+    {
+      "s_over_m2": 3.5,
+      "Re_B0_Feyn": 1.085757,
+      "Im_B0_Feyn": 0.0,
+      "Im_B0_Fakeon_Avg": 0.0,
+      "dRe_ds": 0.7591,
+      "dIm_ds_Feyn": 0.0
+    },
+    {
+      "s_over_m2": 3.8,
+      "Re_B0_Feyn": 1.382742,
+      "Im_B0_Feyn": 0.0,
+      "Im_B0_Fakeon_Avg": 0.0,
+      "dRe_ds": 1.3612,
+      "dIm_ds_Feyn": 0.0
+    },
+    {
+      "s_over_m2": 3.95,
+      "Re_B0_Feyn": 1.671754,
+      "Im_B0_Feyn": 0.0,
+      "Im_B0_Fakeon_Avg": 0.0,
+      "dRe_ds": 3.0709,
+      "dIm_ds_Feyn": 0.0
+    },
+    {
+      "s_over_m2": 3.99,
+      "Re_B0_Feyn": 1.847732,
+      "Im_B0_Feyn": 0.0,
+      "Im_B0_Fakeon_Avg": 0.0,
+      "dRe_ds": 7.382,
+      "dIm_ds_Feyn": 0.0
+    },
+    {
+      "s_over_m2": 3.999,
+      "Re_B0_Feyn": 1.950821,
+      "Im_B0_Feyn": 0.0,
+      "Im_B0_Fakeon_Avg": 0.0,
+      "dRe_ds": 24.3768,
+      "dIm_ds_Feyn": 0.0001
+    },
+    {
+      "s_over_m2": 4.001,
+      "Re_B0_Feyn": 1.999691,
+      "Im_B0_Feyn": 0.050277,
+      "Im_B0_Fakeon_Avg": 0.0,
+      "dRe_ds": -0.1989,
+      "dIm_ds_Feyn": 23.5685
+    },
+    {
+      "s_over_m2": 4.01,
+      "Re_B0_Feyn": 1.994719,
+      "Im_B0_Feyn": 0.157119,
+      "Im_B0_Fakeon_Avg": 0.0,
+      "dRe_ds": -0.5592,
+      "dIm_ds_Feyn": 7.8559
+    },
+    {
+      "s_over_m2": 4.05,
+      "Re_B0_Feyn": 1.974932,
+      "Im_B0_Feyn": 0.348804,
+      "Im_B0_Fakeon_Avg": 0.0,
+      "dRe_ds": 2.0945,
+      "dIm_ds_Feyn": 0.0005
+    },
+    {
+      "s_over_m2": 4.2,
+      "Re_B0_Feyn": 1.903188,
+      "Im_B0_Feyn": 0.685038,
+      "Im_B0_Fakeon_Avg": 0.0,
+      "dRe_ds": 2.688,
+      "dIm_ds_Feyn": 0.0003
+    },
+    {
+      "s_over_m2": 4.5,
+      "Re_B0_Feyn": 1.774051,
+      "Im_B0_Feyn": 1.047198,
+      "Im_B0_Fakeon_Avg": 0.0,
+      "dRe_ds": -0.4273,
+      "dIm_ds_Feyn": 7.8555
+    },
+    {
+      "s_over_m2": 5.0,
+      "Re_B0_Feyn": 1.569354,
+      "Im_B0_Feyn": 1.404643,
+      "Im_B0_Fakeon_Avg": 0.0,
+      "dRe_ds": 0.0486,
+      "dIm_ds_Feyn": 0.0
+    }
+  ],
+  "kramers_kronig_check_at_s_2m2": {
+    "Re_B0_s_minus_Re_B0_0_exact": 0.429204,
+    "KK_integral_Feynman_cutoff_2000m2": 0.427453,
+    "KK_integral_Fakeon_average": 0.0,
+    "KK_violation_magnitude": 0.429204
+  },
+  "curvature_breakdown": [
+    {
+      "case": "m_chi = m_phi (3.2e13 GeV)",
+      "m_chi_GeV": 31660000000000.0,
+      "inflation_R_over_mchi2": 6.0,
+      "BH_crit_mass_GeV": 4.381e+24,
+      "BH_crit_mass_grams": 7.81,
+      "Hawking_T_at_M_crit_over_mchi": 0.0428
+    },
+    {
+      "case": "m_chi = 0.1 m_phi (3.2e12 GeV)",
+      "m_chi_GeV": 3166000000000.0,
+      "inflation_R_over_mchi2": 600.0,
+      "BH_crit_mass_GeV": 4.381e+25,
+      "BH_crit_mass_grams": 78.1,
+      "Hawking_T_at_M_crit_over_mchi": 0.0428
+    },
+    {
+      "case": "m_chi = 10 m_phi (3.2e14 GeV)",
+      "m_chi_GeV": 316600000000000.0,
+      "inflation_R_over_mchi2": 0.06,
+      "BH_crit_mass_GeV": 4.381e+23,
+      "BH_crit_mass_grams": 0.781,
+      "Hawking_T_at_M_crit_over_mchi": 0.0428
+    }
+  ]
+}

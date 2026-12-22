@@ -1,0 +1,6 @@
+model,key_param,N_efolds,r,n_s,alpha_s,n_T,n_T_over_minus_r_over_8,alpha_T,distinguishable_by_LiteBIRD
+Starobinsky R+R^2 (GR),alpha_R = 4.95e+08,57.74,0.0036,0.96536,-0.0006,-0.00045,1.0,-1.559e-05,Excluded if r=0.0013 (sigma_r ~ 0.001)
+Meromorphic FQG (k_eff=2),m_chi = 1.67e+13 GeV (m_chi/m_phi=0.529),57.74,0.0013,0.96536,-0.0006,-0.000163,1.0,-5.68e-06,"NO — exact (r, n_s, alpha_s, n_T) degeneracy with alpha-attractor"
+T/E-model alpha-attractor,alpha = 0.361,57.74,0.0013,0.96536,-0.0006,-0.000162,1.0,-5.63e-06,Baseline degenerate twin
+Quartic Hilltop (p=4),mu = 5.62 M_Pl,57.74,0.0013,0.94804,-0.0009,-0.000162,1.0,-5.63e-06,"Separable by n_s (0.948 vs 0.965), NOT by r"
+Non-minimal / Higgs+R^2,effective alpha_eff ~ 0.36,57.74,0.0013,0.96536,-0.0006,-0.000162,1.0,-5.63e-06,"NO — degenerate in (r, n_s, alpha_s, n_T)"
